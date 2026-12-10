@@ -1,0 +1,1578 @@
+[
+ {
+  "slug": "canada-employment-amount",
+  "name": "Canada employment amount",
+  "short": "Canada employment amount",
+  "jurisdiction": "federal",
+  "kind": "credit",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you had employment income, you get a federal credit on up to $1,501 of it for 2026, worth about $210 in tax. There is no Ontario version.",
+  "answer": "The Canada employment amount is a federal credit for people with employment income. For 2026 you claim the smaller of $1,501 and your employment income. At the 14% lowest federal rate, that cuts your federal tax by up to about $210. It stands in for small work costs you cannot itemize, so you need no receipts. Ontario has no matching credit.",
+  "who": "Anyone who reports employment income on line 10100 or line 10400 of the return. The CRA lists \"you are not self-employed\" as a condition. The credit is non-refundable, so it only helps if you owe federal tax before credits.",
+  "amounts": [
+   {
+    "label": "Maximum claim, 2026",
+    "value": "$1,501",
+    "source": 1
+   },
+   {
+    "label": "Maximum claim, 2027 (announced)",
+    "value": "$1,540",
+    "source": 1
+   },
+   {
+    "label": "Federal rate that sets the credit's value",
+    "value": "14%",
+    "source": 3
+   },
+   {
+    "label": "Most it can cut your 2026 federal tax",
+    "value": "$210",
+    "derived": true,
+    "calc": "14% x $1,501 = $210.14"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 31260, Schedule 1",
+   "t1_line": "31260",
+   "on_line": null,
+   "form": "Schedule 1"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118(10)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html"
+  },
+  "steps": [
+   {
+    "step": "Add up your employment income",
+    "detail": "Use the amounts on lines 10100 and 10400 of your return."
+   },
+   {
+    "step": "Take the smaller figure",
+    "detail": "Compare your employment income with $1,501 and use whichever is less."
+   },
+   {
+    "step": "Enter it on line 31260",
+    "detail": "Tax software fills this in for you once your T4 income is entered."
+   }
+  ],
+  "needs": [
+   "Your T4 slips"
+  ],
+  "watch_outs": [
+   "The CRA's line 31260 page still shows 2025 text and the 2025 maximum of $1,471. The 2026 maximum of $1,501 comes from the CRA indexation table.",
+   "On the CRA indexation table the columns run 2027, 2026, 2025, 2024. Read the second column for 2026.",
+   "It is a non-refundable credit worth at most about $210. It cannot create a refund by itself.",
+   "The CRA's page for this line says Ontario has no matching amount, so the full benefit is federal."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the maximum rises to $1,540 for 2027.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You work for an employer and earn at least $40,000, so you claim the full 2026 amount",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 1501
+    }
+   ],
+   "note": "The saving is the same at every income shown here because the credit is a flat amount at the lowest federal rate."
+  },
+  "finance_measure": "Canada Employment Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Canada employment amount (maximum) | $1,540 | $1,501 | $1,471 | $1,433",
+    "figure": "$1,501",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31260-canada-employment-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Provincial or territorial: Not applicable ... You are reporting employment income on line 10100 or line 10400 (or both) for the year ... You are not self-employed",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(10) For the purpose of computing the tax payable under this Part by an individual for a taxation year, there may be deducted the amount determined by the formula",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "cpp-ei-credits",
+   "employment-expenses",
+   "basic-personal-amount",
+   "lowest-rate-cut"
+  ]
+ },
+ {
+  "slug": "cpp-ei-credits",
+  "name": "CPP and EI credits and overpayment refunds",
+  "short": "CPP and EI credits",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "CPP and EI taken from your pay earn tax credits and a deduction, and the CRA refunds any extra you paid, which is common with two jobs.",
+  "answer": "Your employer takes CPP contributions and EI premiums from every paycheque. On your return, base CPP and all EI premiums earn a 14% federal credit and a 5.05% Ontario credit. The enhanced part of CPP is a deduction from income instead. All of this is automatic in tax software. If two jobs pushed you past the yearly maximum, the CRA refunds the excess. For 2026 the CPP maximum is $4,230.45, plus up to $416 of second additional CPP, and the EI maximum is $1,123.07.",
+  "who": "Employees who had CPP contributions or EI premiums deducted in 2026, shown on the T4 slip. Overpayments mostly happen when you had more than one employer, because each employer calculates the maximums separately.",
+  "amounts": [
+   {
+    "label": "Most CPP an employee pays in 2026 (base and first additional parts)",
+    "value": "$4,230.45",
+    "source": 1
+   },
+   {
+    "label": "Base CPP part that earns the credit, at most (2026)",
+    "value": "$3,519.45",
+    "source": 2
+   },
+   {
+    "label": "Second additional CPP, most you pay in 2026",
+    "value": "$416",
+    "source": 4
+   },
+   {
+    "label": "Most EI premiums an employee pays in 2026",
+    "value": "$1,123.07",
+    "source": 3
+   },
+   {
+    "label": "Ontario credit rate on base CPP and EI",
+    "value": "5.05%",
+    "source": 8
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 lines 30800 (base CPP credit), 22215 (enhanced CPP deduction), 31200 (EI credit), with Schedule 8; overpayments on lines 44800 and 45000",
+   "t1_line": "30800",
+   "on_line": "ON428 lines 58240 (CPP) and 58300 (EI), 2025 form",
+   "form": "Schedule 8"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.7",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.7.html"
+  },
+  "steps": [
+   {
+    "step": "Enter every T4",
+    "detail": "Type in boxes 16 and 16A (CPP) and box 18 (EI) from each T4 slip."
+   },
+   {
+    "step": "Let the software split CPP",
+    "detail": "The base amount goes on line 30800 as a credit and the enhanced amount on line 22215 as a deduction. Schedule 8 does the split."
+   },
+   {
+    "step": "Check for overpayments",
+    "detail": "If you had two or more employers, look for amounts on lines 44800 and 45000. The CRA refunds them or uses them against tax you owe."
+   },
+   {
+    "step": "Claim the Ontario twin",
+    "detail": "Ontario's form copies the same base CPP and EI amounts. Software does this for you."
+   }
+  ],
+  "needs": [
+   "T4 slips from every employer"
+  ],
+  "watch_outs": [
+   "Line 31200 is only for people with more than $2,000 of insurable earnings. With $2,000 or less, the premiums go on line 45000 as a refund instead.",
+   "The CRA works out any overpayment when you file, and refunds it or uses it against tax you owe.",
+   "CPP is split into three parts. Only the base part earns a credit. The first and second additional parts are a deduction, which saves more at higher incomes.",
+   "If you are self-employed you pay both halves of CPP and deduct half. That is a separate entry on the self-employed list.",
+   "The CRA's line pages still show 2025 limits. Use the 2026 figures from the CRA payroll tables."
+  ],
+  "in_2027": {
+   "line": "The CPP rate drops from 5.95% to 5.75% for 2027, so the most you pay falls to $4,209.00.",
+   "status": "law",
+   "source": 6
+  },
+  "value": {
+   "scenario": "You are an employee with one job, and CPP and EI are deducted at the maximums that apply to your pay",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": {
+      "by_income": [
+       2458.75,
+       4642.52,
+       4642.52,
+       4642.52,
+       4642.52
+      ]
+     },
+     "on": {
+      "by_income": [
+       2458.75,
+       4642.52,
+       4642.52,
+       4642.52,
+       4642.52
+      ]
+     }
+    },
+    {
+     "kind": "deduction",
+     "amount": {
+      "by_income": [
+       365,
+       727,
+       1127,
+       1127,
+       1127
+      ]
+     }
+    }
+   ],
+   "note": "Credit amounts are base CPP plus EI premiums for a full year at each income; the deduction is the enhanced CPP."
+  },
+  "finance_measure": "Tax treatment of Canada Pension Plan and Quebec Pension Plan contributions and benefits",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $74,600 | $3,500 | $71,100 | 5.95 | $4,230.45 | $8,460.90",
+    "figure": "$4,230.45",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/cpp-qpp-br-01-26e.csv",
+    "publisher": "Canada Revenue Agency",
+    "quote": "CPP (Canada except QC),\"74,600.00\",0.0495,\"3,519.45\"",
+    "figure": "3,519.45",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $68,900 | 1.63 | $1,123.07 | $1,572.30",
+    "figure": "$1,123.07",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $85,000 | 4% | $416 | $832",
+    "figure": "$416",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/news/2023/05/the-canada-pension-plan-enhancement--businesses-individuals-and-self-employed-what-it-means-for-you.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim a non-refundable tax credit for your base CPP contributions. You will claim a tax deduction for the enhanced portions such as first additional and CPP2 contributions.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| New 2027 | $76,700 | $3,500 | $73,200 | 5.75 | $4,209.00 | $8,418.00",
+    "figure": "$4,209.00",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws.justice.gc.ca/eng/AnnualStatutes/2026_22/page-1.html?wbdisable=true",
+    "publisher": "Justice Laws Website",
+    "quote": "Division 5 of Part 3 amends the Canada Pension Plan to reduce the contribution rate for employees, employers and self-employed persons for the year 2027 and each subsequent year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Employees are entitled to claim 5.05 per cent of their base CPP and QPP contributions. ... Tax filers are entitled to claim 5.05 per cent of their EI premiums.",
+    "figure": "5.05 per cent",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31200-employment-insurance-premiums-through-employment.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Do not claim EI premiums on line 31200 if your insurable earnings are $2,000 or less. Instead, enter the amount you paid on line 45000. ... Since each employer calculates EI premiums separately, you may have paid more EI premiums than required for the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-44800-cpp-overpayment.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The CRA will refund the excess contributions to you or use them to reduce your balance owing.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-employment-amount",
+   "cpp-self-employed-deduction",
+   "file-a-return-to-get-benefits"
+  ]
+ },
+ {
+  "slug": "union-professional-dues",
+  "name": "Union and professional dues",
+  "short": "Union and professional dues",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Union dues and required professional dues you paid for your job come off your income, which lowers both federal and Ontario tax.",
+  "answer": "You can deduct yearly dues you pay because of your job: trade union dues, professional board dues, professional liability insurance premiums your profession requires, and similar required dues. The amount comes off your income, so it cuts both federal and Ontario tax at your marginal rate. Your employer usually shows the dues in box 44 of your T4. There is no dollar cap, but initiation fees, special assessments and pension charges do not count.",
+  "who": "Employees who paid union or professional dues related to their employment, or whose employer withheld them and reported them on the T4. The dues must be annual, ordinary operating dues of the organization.",
+  "amounts": [
+   {
+    "label": "Where your employer reports the dues",
+    "value": "Box 44 of the T4",
+    "source": 2
+   },
+   {
+    "label": "T1 line to claim them",
+    "value": "Line 21200",
+    "source": 3
+   },
+   {
+    "label": "T1 line for the GST/HST rebate on dues",
+    "value": "Line 45700",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 21200 (Ontario follows automatically through net income)",
+   "t1_line": "21200",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 8(1)(i)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html"
+  },
+  "steps": [
+   {
+    "step": "Gather your T4 slips and dues receipts",
+    "detail": "Look at box 44 of each T4. Ask the union or professional body for a receipt if the T4 shows nothing."
+   },
+   {
+    "step": "Add up the dues once",
+    "detail": "Use the T4 total, or the receipt total for dues not on a T4. Do not count the same dues twice."
+   },
+   {
+    "step": "Enter the total on line 21200",
+    "detail": "The deduction lowers your net income, so it also lowers Ontario tax and income-tested benefits."
+   },
+   {
+    "step": "Look at the GST/HST rebate",
+    "detail": "The dues include GST/HST you paid. You may be able to get some back on line 45700."
+   }
+  ],
+  "needs": [
+   "T4 slips with box 44",
+   "Dues receipts from the union or professional body"
+  ],
+  "watch_outs": [
+   "Initiation fees, licences, special assessments and charges for anything beyond ordinary operating costs are not deductible.",
+   "Pension plan charges do not count as dues, even when your receipt calls them dues.",
+   "If your employer reports dues in box 44 and you also get a receipt for the same dues, claim the amount once.",
+   "The amount in box 44 or on your receipt includes GST/HST you paid, which you may be able to claim back separately."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You pay $900 in union dues for the year and claim them on line 21200",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 900
+    }
+   ],
+   "note": "The saving is your marginal federal and Ontario rate times the dues, so it grows with income."
+  },
+  "finance_measure": "Deduction of union and professional dues",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21200-annual-union-professional-like-dues.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Annual membership dues do not include initiation fees, licences, special assessments, or charges for anything other than the organization's ordinary operating costs. You cannot claim charges for pension plans as membership dues even if your receipts show them as dues.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21200-annual-union-professional-like-dues.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The amount shown in box 44 of your T4 slips, or on your receipts, includes any GST/HST that you paid. ... You may be eligible for a rebate of any GST/HST that you paid as part of your dues. See line 45700.",
+    "figure": "box 44",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21200-annual-union-professional-like-dues.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Claim on line 21200 of your return the amount from box 44 of all of your T4 slips or the amount shown on all your receipts. ... Do not claim the same amount twice.",
+    "figure": "line 21200",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(iv) annual dues to maintain membership in a trade union as defined",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "employment-expenses",
+   "employee-gst-hst-rebate",
+   "reduce-tax-at-source"
+  ]
+ },
+ {
+  "slug": "employment-expenses",
+  "name": "Employment expenses with a signed T2200",
+  "short": "Employment expenses",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If your job makes you pay your own work costs, such as a work vehicle or supplies, and your employer signs Form T2200, you can deduct them from income.",
+  "answer": "Most employees cannot deduct work costs. You can when your contract makes you pay them, your employer has not repaid you, and your employer signs Form T2200. Eligible costs include vehicle and travel costs when you must work away from your employer's place, supplies, parking at work sites and extra help you hire. Commission employees can deduct more, up to the commission they earned. The deduction lowers federal and Ontario tax at your marginal rate.",
+  "who": "Employees whose employment contract requires them to pay certain costs, who got no allowance for them (or included the allowance in income), and whose employer completed and signed Form T2200. Commission employees follow extra rules.",
+  "amounts": [
+   {
+    "label": "Limit on meals and drinks",
+    "value": "50%",
+    "source": 3
+   },
+   {
+    "label": "Time away needed before you can claim meals",
+    "value": "12 consecutive hours",
+    "source": 3
+   },
+   {
+    "label": "Vehicle cost limit (2025 figure; the CRA page has not shown a 2026 figure)",
+    "value": "$38,000",
+    "source": 4
+   },
+   {
+    "label": "T1 line for the total",
+    "value": "Line 22900",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 22900, with Form T777 and a signed Form T2200 kept on file",
+   "t1_line": "22900",
+   "on_line": null,
+   "form": "Form T777"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 8(1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html"
+  },
+  "steps": [
+   {
+    "step": "Ask your employer for Form T2200",
+    "detail": "Your employer completes and signs it. Keep it with your records. You do not send it in with your return."
+   },
+   {
+    "step": "List your costs on Form T777",
+    "detail": "Put each cost on its own line, such as vehicle, parking, supplies and food. Take off anything your employer paid back."
+   },
+   {
+    "step": "Keep a vehicle log",
+    "detail": "If you use a car for both work and personal trips, keep a record of the total kilometres driven to earn employment income."
+   },
+   {
+    "step": "Enter the T777 total on line 22900",
+    "detail": "Software handles the T777 for you. Paper filers attach it to the return."
+   }
+  ],
+  "needs": [
+   "Signed Form T2200",
+   "Receipts for each cost",
+   "Vehicle log of work kilometres if you claim vehicle costs"
+  ],
+  "watch_outs": [
+   "The cost of travel to and from work is personal, and so are most tools and clothing.",
+   "Commission employees cannot deduct more than the commissions they received, except for vehicle interest and capital cost allowance.",
+   "Food and drink only count when your employer requires you to be away at least 12 consecutive hours, and then only 50% of the cost.",
+   "Parking at your employer's office is a personal cost. Parking only counts when you work away from the office.",
+   "If you got a non-taxable vehicle allowance, you can only deduct costs above it, and only if you include the allowance in income."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your employer requires you to use your own car and buy supplies, signs Form T2200, and you deduct $3,000",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 3000
+    }
+   ],
+   "note": "Real claims vary widely with the job and the kilometres driven."
+  },
+  "finance_measure": "Deduction of other employment expenses",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Most employees cannot claim employment expenses. You cannot deduct the cost of travel to and from work, or other expenses, such as most tools and clothing. These expenses are personal.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, except for interest and capital cost allowance (CCA) on your vehicle, the total of the expenses you can deduct cannot be more than the commissions or similar amounts you received in the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can deduct food and beverage expenses if your employer requires you to be away for at least 12 consecutive hours from the municipality and the metropolitan area (if there is one) of your employer's location where you normally report for work. The most you can deduct for food and beverage expenses is 50% of the lesser of:",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum capital cost of each vehicle that may be included in Class 10.1 is now $38,000, before tax.",
+    "figure": "$38,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Enter on line 22900, the allowable amount of your employment expenses from the total expenses line of Form T777.",
+    "figure": "22900",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html",
+    "publisher": "Justice Laws Website",
+    "quote": "8 (1) In computing a taxpayer's income for a taxation year from an office or employment, there may be deducted such of the following amounts as are wholly applicable to that source or such part of the following amounts as may reasonably be regarded as applicable thereto",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "home-office-employee",
+   "tradesperson-tools",
+   "employee-gst-hst-rebate",
+   "vehicle-expenses",
+   "union-professional-dues"
+  ]
+ },
+ {
+  "slug": "home-office-employee",
+  "name": "Home office expenses for employees",
+  "short": "Home office (employee)",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If your employer requires you to work from home, you can deduct a share of rent, utilities and internet using the detailed method and a signed T2200.",
+  "answer": "Employees who work from home can deduct part of their home costs under the detailed method. You need your employer to require home work, to have worked more than 50% of the time from your home work space for at least four consecutive weeks, and to hold a signed Form T2200. You claim a share of rent, utilities, internet, minor repairs and supplies for those periods. Mortgage interest, furniture and equipment are not allowed. The flat rate method is gone.",
+  "who": "Employees whose employer required them to work from home, who paid for the work space costs themselves, and who have a signed Form T2200. You must work more than 50% of the time from home for at least four consecutive weeks, or use the space only for work and to meet clients regularly.",
+  "amounts": [
+   {
+    "label": "Share of your time at home needed",
+    "value": "More than 50%",
+    "source": 1
+   },
+   {
+    "label": "Minimum length of the period",
+    "value": "4 consecutive weeks",
+    "source": 1
+   },
+   {
+    "label": "Flat rate method ended for tax years",
+    "value": "2023 and later",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 22900, with Form T777 and a signed Form T2200 kept on file",
+   "t1_line": "22900",
+   "on_line": null,
+   "form": "Form T777"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 8(13)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html"
+  },
+  "steps": [
+   {
+    "step": "Get Form T2200 signed",
+    "detail": "Your employer certifies that you were required to work from home and to pay your own costs."
+   },
+   {
+    "step": "Find your eligible periods",
+    "detail": "List each stretch of at least four consecutive weeks when you worked more than 50% of the time from home."
+   },
+   {
+    "step": "Work out your share",
+    "detail": "Use a reasonable basis, such as the work space area divided by your home's finished area. A shared room also depends on hours used for work."
+   },
+   {
+    "step": "Total the costs for those periods and enter them on line 22900",
+    "detail": "Use Form T777. Only costs from the eligible periods count."
+   }
+  ],
+  "needs": [
+   "Signed Form T2200",
+   "Rent, utility and internet bills for the periods you worked at home",
+   "Floor areas of your work space and your home"
+  ],
+  "watch_outs": [
+   "You cannot claim mortgage interest, principal payments, capital costs such as new windows or flooring, or furniture such as a desk or chair.",
+   "If you own your home, you cannot claim the rental value of the work space. Renters can claim a reasonable part of the rent.",
+   "You can only claim costs paid during the part of the year you worked from home, not the whole year.",
+   "Costs your employer paid back, or will pay back, cannot be claimed.",
+   "The temporary flat rate method does not apply to 2023 and later years. Only the detailed method is available."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You rent, work from a spare room all year as required, and your share of rent, utilities and internet comes to $1,500",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 1500
+    }
+   ],
+   "note": "Your own claim depends on your home's size, your costs and how many weeks you qualify."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses/work-space-home-expenses/who-claim/detailed-method.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You worked more than 50% of the time from the work space in your home for a period of at least 4 consecutive weeks in the year.",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses/work-space-home-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The temporary flat rate method does not apply to the 2023 and later tax years.",
+    "figure": "2023",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses/work-space-home-expenses/expenses-can-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you rent your home, you can claim a reasonable portion of the rent related to the work space. If you own your home, you cannot claim the rental value of the work space in your home.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses/work-space-home-expenses/who-claim/detailed-method.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot claim any expenses that were or will be reimbursed by your employer. Keep a copy of Form T2200 or Form T2200S, in case the CRA asks to see it.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html",
+    "publisher": "Justice Laws Website",
+    "quote": "Marginal note:Work space in home ... (13) Notwithstanding paragraphs 8(1)(f) and 8(1)(i),",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "employment-expenses",
+   "business-use-of-home",
+   "employee-gst-hst-rebate"
+  ]
+ },
+ {
+  "slug": "tradesperson-tools",
+  "name": "Tradesperson's and apprentice mechanic's tools deduction",
+  "short": "Tradesperson's tools",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Employed tradespeople who must buy their own new tools can deduct up to $1,000 a year, once their tool costs pass $1,501.",
+  "answer": "If you are an employed tradesperson and your employer requires you to buy your own tools, you can deduct up to $1,000 a year. The deduction is the cost of new tools above a $1,501 threshold for 2026, capped at $1,000. You need more than $1,501 of eligible tool costs to get anything, and $2,501 to reach the full $1,000. Apprentice mechanics can claim a second deduction on top, and they can carry its unused part forward.",
+  "who": "Employees working as tradespeople who bought new tools that their employer certified, on Form T2200, they had to provide for the job. Registered apprentice mechanics can also claim the apprentice mechanic deduction. Computers and phones generally do not count.",
+  "amounts": [
+   {
+    "label": "Most you can deduct a year",
+    "value": "$1,000",
+    "source": 2
+   },
+   {
+    "label": "Tool cost threshold, 2026",
+    "value": "$1,501",
+    "source": 1
+   },
+   {
+    "label": "Tool cost threshold, 2027 (announced)",
+    "value": "$1,540",
+    "source": 1
+   },
+   {
+    "label": "Tool cost you need for the full $1,000, 2026",
+    "value": "$2,501",
+    "derived": true,
+    "calc": "$1,501 threshold + $1,000 maximum"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 22900, with Form T777 (tradesperson's tools line) and a signed Form T2200 kept on file",
+   "t1_line": "22900",
+   "on_line": null,
+   "form": "Form T777"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 8(1)(s) and (r)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html"
+  },
+  "steps": [
+   {
+    "step": "Ask your employer to certify the tools",
+    "detail": "Your employer completes question 12 of Part C of Form T2200 and you attach a list of tools and receipts. Apprentice mechanics use question 13."
+   },
+   {
+    "step": "Add up eligible tool costs for 2026",
+    "detail": "Include GST and PST or HST. Count only tools that were new when you bought them."
+   },
+   {
+    "step": "Subtract the threshold",
+    "detail": "Take your tool costs, then subtract $1,501. Your deduction is the result, up to $1,000."
+   },
+   {
+    "step": "Enter it on Form T777 and line 22900",
+    "detail": "Keep the T2200, list and receipts. You do not send them in unless the CRA asks."
+   }
+  ],
+  "needs": [
+   "Signed Form T2200 with the tools certified",
+   "List of tools and receipts",
+   "T4 slip showing employment income as a tradesperson"
+  ],
+  "watch_outs": [
+   "Your claim cannot be more than your income from employment as a tradesperson, plus certain apprenticeship grants received, minus any grant overpayments repaid.",
+   "Tools must be new and not used before you bought them. Cell phones and computers do not count unless they only measure, locate or calculate.",
+   "If you sell a tool you claimed, the sale can be taxable income. The CRA's guide has a formula for this.",
+   "Apprentice mechanics must calculate the tradesperson's deduction first. They may claim a second amount, and the unused part carries forward.",
+   "The CRA guide still shows 2025 figures ($1,471 threshold). Use $1,501 for 2026."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes that apprentice vehicle mechanics claim all their tool costs under their own deduction, and stop using the tradesperson's deduction for those tools.",
+   "status": "proposed",
+   "source": 4
+  },
+  "value": {
+   "scenario": "You buy $3,000 of new tools that your employer certifies you must provide",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 1000
+    }
+   ],
+   "max": {
+    "scenario": "You buy $2,501 or more of eligible tools and claim the $1,000 maximum",
+    "components": [
+     {
+      "kind": "deduction",
+      "amount": 1000
+     }
+    ]
+   },
+   "note": "Apprentice mechanics may claim a second deduction not counted here.",
+   "person": "a tradesperson whose employer requires them to buy tools"
+  },
+  "finance_measure": "Deduction for tradespeople's tool expenses",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Threshold amount relating to cost of eligible tools | $1,540 | $1,501 | $1,471 | $1,433",
+    "figure": "$1,501",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4044/employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Maximum deduction for eligible tools is the lesser of the following amounts: a) $1,000",
+    "figure": "$1,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4044/employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Have your employer complete question 12 of Part C of the form to certify that the tools being claimed were bought and provided by you as a condition of your employment as a tradesperson.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to allow apprentice vehicle mechanics to deduct all eligible expenses under the apprentice vehicle mechanics' tools deduction. ... Apprentice vehicle mechanics' tools would no longer qualify for the deduction for tradespeople's tool expenses.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(s) if the taxpayer is employed as a tradesperson at any time in the taxation year, the lesser of $1,000 and the amount determined by the formula",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4044/employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you do not want to claim the maximum deduction, you can carry forward the unused amount for use against income earned in a future year.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "employment-expenses",
+   "labour-mobility-deduction",
+   "employee-gst-hst-rebate",
+   "canada-employment-amount"
+  ]
+ },
+ {
+  "slug": "labour-mobility-deduction",
+  "name": "Labour mobility deduction for tradespeople",
+  "short": "Labour mobility deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Construction tradespeople and apprentices working away from home can deduct up to $10,000 of lodging, travel and meal costs for 2026.",
+  "answer": "If you are a construction tradesperson or apprentice who takes a temporary job far from home, you can deduct up to $10,000 a year in lodging, one round trip and meals for 2026. The limit rose from $4,000 and the distance test dropped from 150 to 120 kilometres under a law passed in June 2026. For each relocation, the deduction cannot exceed 50% of what you earned at that site.",
+  "who": "Employed tradespeople and apprentices in construction who live in Canada, work under a temporary contract outside their usual area, are away from their ordinary home for at least 36 hours, and stay in temporary lodging at least 120 kilometres closer to the site than their home is.",
+  "amounts": [
+   {
+    "label": "Yearly limit, 2026",
+    "value": "$10,000",
+    "source": 1
+   },
+   {
+    "label": "Yearly limit, 2027 (indexed)",
+    "value": "$10,260",
+    "source": 1
+   },
+   {
+    "label": "Distance test: lodging closer to the site by at least",
+    "value": "120 kilometres",
+    "source": 3
+   },
+   {
+    "label": "Cap per relocation, as a share of your pay at that site",
+    "value": "50%",
+    "source": 4
+   },
+   {
+    "label": "Minimum time away from your ordinary home",
+    "value": "36 hours",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 22900, with the labour mobility section on page 2 of Form T777",
+   "t1_line": "22900",
+   "on_line": null,
+   "form": "Form T777"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 8(1)(t) and s. 8(14)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html"
+  },
+  "steps": [
+   {
+    "step": "Check the distance test",
+    "detail": "Your ordinary home must be at least 120 kilometres farther from the work site than your temporary lodging is. Each lodging must pass."
+   },
+   {
+    "step": "Keep your home available",
+    "detail": "To claim temporary lodging, your ordinary home must stay your main residence, unrented and available to you."
+   },
+   {
+    "step": "Add up eligible costs",
+    "detail": "Count reasonable lodging, one round trip between home and lodging, and meals on that trip. Costs from the prior year and up to January 31 of the next year can count."
+   },
+   {
+    "step": "Complete the labour mobility section of Form T777",
+    "detail": "Carry the result to line 22900. Costs you could not use because of the 50% limit can count again in the next year for the same relocation, unless you already deducted them."
+   }
+  ],
+  "needs": [
+   "Lodging receipts",
+   "Proof of the round trip and meals",
+   "Distance from your home and from your lodging to the work site",
+   "Proof of the temporary employment contract and pay at the site"
+  ],
+  "watch_outs": [
+   "The CRA's 2025 guide still says $4,000 and 150 kilometres. Those were the 2025 rules. For 2026 the law says $10,000 and 120 kilometres.",
+   "If you rent out or sublet your ordinary home, only the round-trip transport and meals count, not the lodging.",
+   "You cannot deduct the same costs as moving expenses or anywhere else on your return.",
+   "Costs paid back to you or covered by an allowance do not count.",
+   "Local travel at the work site, such as a rental car there, does not count. Only one round trip per relocation does."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes an optional flat $1,500 a year in place of tracking actual costs, starting in 2027.",
+   "status": "proposed",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You work a temporary construction contract far from home, earn at least $12,000 there, and pay $6,000 for lodging, one round trip and meals",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 6000
+    }
+   ],
+   "max": {
+    "scenario": "You claim the full $10,000 limit, with at least $20,000 of pay at the temporary site",
+    "components": [
+     {
+      "kind": "deduction",
+      "amount": 10000
+     }
+    ]
+   },
+   "note": "The deduction cannot exceed half your pay at the temporary site.",
+   "person": "a tradesperson on a temporary construction contract away from home"
+  },
+  "finance_measure": "Labour Mobility Deduction for Tradespeople",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Maximum per-year deduction | $10,260 | $10,000 | $4,000 | $4,000",
+    "figure": "$10,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(iii) the taxpayer was required by their duties of employment referred to in subparagraph (i) to be away from the ordinary residence for a period of not less than 36 hours,",
+    "figure": "36 hours",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws.justice.gc.ca/eng/AnnualStatutes/2026_22/page-1.html?wbdisable=true",
+    "publisher": "Justice Laws Website",
+    "quote": "is not less than 120 kilometres greater than the distance between each temporary lodging referred to in subparagraph (iv) and each temporary work location of the taxpayer referred to in subparagraph (i); ... (3) Subsections (1) and (2) apply to the 2026 and subsequent taxation years.",
+    "figure": "120 kilometres",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Eligible tradespeople and apprentices working in the construction industry who undertake an eligible temporary relocation are entitled to deduct up to $10,000 in eligible temporary relocation expenses in 2026. For a particular eligible temporary relocation, the deduction is limited to 50 per cent of the individual's employment income in respect of the relocation.",
+    "figure": "50 per cent",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to allow eligible tradespeople and apprentices working in the construction industry who undertake an eligible temporary relocation to deduct a flat $1,500 per year instead of claiming actual eligible expenses incurred.",
+    "figure": "$1,500",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4044/employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "This deduction allows an eligible tradesperson to deduct up to $4,000 in eligible temporary relocation expenses per year.",
+    "figure": "$4,000",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(t) if the taxpayer is an eligible tradesperson for the year, an amount equal to the lesser of ... (i) $10,000,",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tradesperson-tools",
+   "moving-expenses",
+   "employment-expenses"
+  ]
+ },
+ {
+  "slug": "moving-expenses",
+  "name": "Moving expenses",
+  "short": "Moving expenses",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee",
+   "self-employed",
+   "student"
+  ],
+  "status": "law",
+  "status_note": "The moving expense deduction is law. An optional flat claim from 2027 is proposed and not in a passed bill.",
+  "summary": "If you move at least 40 km closer to a new job, business or full-time school, you can deduct moving costs from the income you earn there.",
+  "answer": "You can deduct eligible moving costs when your new home is at least 40 kilometres closer to your new work location or full-time post-secondary school. The deduction comes off income earned at the new location, or taxable scholarships and similar awards for students. Costs include travel, moving and storing belongings, up to 15 days of meals and lodging near the old or new home, lease cancellation and selling costs. Unused costs carry forward, never back.",
+  "who": "Employees and self-employed people who moved to work or run a business at a new location, and full-time post-secondary students who moved to attend school. The new home must be at least 40 kilometres closer by the shortest public route. Moves in Canada follow the main rules; moves in or out of Canada have extra ones.",
+  "amounts": [
+   {
+    "label": "Distance the new home must be closer",
+    "value": "40 kilometres",
+    "source": 1
+   },
+   {
+    "label": "Days of meals and lodging that can count",
+    "value": "15 days",
+    "source": 2
+   },
+   {
+    "label": "Limit on carrying costs of the old home",
+    "value": "$5,000",
+    "source": 3
+   },
+   {
+    "label": "Optional flat claim proposed for 2027",
+    "value": "$1,000",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 21900, with Form T1-M",
+   "t1_line": "21900",
+   "on_line": null,
+   "form": "Form T1-M"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 62",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-62.html"
+  },
+  "steps": [
+   {
+    "step": "Check the distance",
+    "detail": "Measure by the shortest public route. The new home must be at least 40 kilometres closer to the new work location or school."
+   },
+   {
+    "step": "Add up eligible costs on Form T1-M",
+    "detail": "Include travel, transport and storage, up to 15 days of meals and lodging, lease cancellation, selling costs and similar items. Subtract any reimbursement you did not include in income."
+   },
+   {
+    "step": "Match costs to income at the new location",
+    "detail": "The deduction cannot exceed the income you earned there that year."
+   },
+   {
+    "step": "Enter the result on line 21900",
+    "detail": "Carry any unused amount forward to a later year against income from the same new location."
+   }
+  ],
+  "needs": [
+   "Moving company, storage, travel and lodging receipts",
+   "Proof of old and new addresses",
+   "Letter from your employer if the CRA asks that you were not reimbursed"
+  ],
+  "watch_outs": [
+   "If your employer reimbursed you, you can only claim the costs if you include the reimbursement in income or reduce your claim by it.",
+   "You can only deduct moving costs from income earned at the new work location, not from investment income or EI benefits.",
+   "You cannot carry moving costs back to an earlier year, even if you earned income at the new location that year.",
+   "Costs you claim here cannot also be claimed under the labour mobility deduction or elsewhere.",
+   "The $5,000 limit on old-home carrying costs applies only while the old home is empty and unrented."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes an optional flat $1,000 claim per relocation instead of tracking costs, starting in 2027.",
+   "status": "proposed",
+   "source": 4
+  },
+  "value": {
+   "scenario": "You move 100 km closer to a new job and pay $4,000 of eligible costs, with at least $4,000 of pay at the new job",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 4000
+    }
+   ],
+   "note": "Your own claim depends on your costs and on income earned at the new location."
+  },
+  "finance_measure": "Moving expense deduction",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21900-moving-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your new home must be at least 40 kilometres closer (by the shortest public route) to your new work location or school",
+    "figure": "40 kilometres",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-62.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) the cost to the taxpayer of meals and lodging near the old residence or the new residence for the taxpayer and members of the taxpayer's household for a period not exceeding 15 days,",
+    "figure": "15 days",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-62.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(g) interest, property taxes, insurance premiums and the cost of heating and utilities in respect of the old residence, to the extent of the lesser of $5,000 and the total of such expenses",
+    "figure": "$5,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to allow individuals making an eligible relocation to deduct a flat $1,000 in respect of the relocation instead of tracking and claiming their deductible moving expenses.",
+    "figure": "$1,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21900-moving-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot carry back moving expenses to a prior year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21900-moving-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot deduct moving expenses from any other type of income, such as investment income or employment insurance benefits, even if you received this income at the new location.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "labour-mobility-deduction",
+   "employment-expenses",
+   "scholarship-exemption"
+  ]
+ },
+ {
+  "slug": "northern-residents-deduction",
+  "name": "Northern residents deductions",
+  "short": "Northern residents deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee",
+   "self-employed"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you live in a prescribed northern or intermediate zone, you can deduct $11 a day for living costs, plus a travel deduction, on both returns.",
+  "answer": "If you lived for at least six consecutive months in a prescribed northern zone (Zone A) or intermediate zone (Zone B), you can deduct a residency amount and a travel amount. The residency amount is $11 for each day you lived there, plus another $11 a day if you kept up a self-contained home and no one else in your household claims it. Zone B gets half. The residency deduction cannot exceed 20% of your income.",
+  "who": "People who lived on a permanent basis for at least six consecutive months in a place the CRA lists in Zone A or Zone B, including places in northern Ontario. Check the CRA's list of places by province. Special rules apply to people who get board and lodging at remote work sites.",
+  "amounts": [
+   {
+    "label": "Residency amount per day, Zone A",
+    "value": "$11",
+    "source": 1
+   },
+   {
+    "label": "Extra amount per day for a self-contained home, Zone A",
+    "value": "$11",
+    "source": 1
+   },
+   {
+    "label": "Zone B share of the deductions",
+    "value": "one-half",
+    "source": 2
+   },
+   {
+    "label": "Residency deduction cap, share of income",
+    "value": "20%",
+    "source": 1
+   },
+   {
+    "label": "Daily amount, Zone B (2025 example on CRA page)",
+    "value": "$5.50",
+    "source": 3
+   },
+   {
+    "label": "Minimum stay",
+    "value": "six consecutive months",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 25500, with Form T2222",
+   "t1_line": "25500",
+   "on_line": null,
+   "form": "Form T2222"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110.7",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.7.html"
+  },
+  "steps": [
+   {
+    "step": "Check your community",
+    "detail": "Find it on the CRA's list of prescribed zones for your province. If it is not listed and you think it should be, contact the CRA."
+   },
+   {
+    "step": "Count your days",
+    "detail": "You need a continuous period of at least six consecutive months, which can start or end in the tax year."
+   },
+   {
+    "step": "Complete Form T2222",
+    "detail": "Step 2 gives the residency deduction and Step 3 the travel deduction. Reduce the residency amount by any non-taxable board and lodging benefits."
+   },
+   {
+    "step": "Enter the total on line 25500",
+    "detail": "The deduction lowers taxable income, which also lowers Ontario tax."
+   }
+  ],
+  "needs": [
+   "Proof of where and when you lived in the zone",
+   "Travel receipts for the travel deduction",
+   "Employer information on any board and lodging benefits"
+  ],
+  "watch_outs": [
+   "Only one person in a household can claim the extra $11 a day for the home. Check who in your household claims it.",
+   "Non-taxable board and lodging at a special work site reduces your residency amount.",
+   "The residency deduction cannot exceed 20% of your income for the year.",
+   "Zone B residents get half of the deductions.",
+   "CRA examples use 2025 dates. The $11 a day is written into the Act itself and is the same for 2026."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes to drop the 20% cap and the board and lodging reduction, and to remove an employer-benefit limit on travel claims, from 2027.",
+   "status": "proposed",
+   "source": 4
+  },
+  "value": {
+   "scenario": "You live all year in a Zone A community in a self-contained home that no one else in your household claims. Your employment income is the income shown, and the deduction is 20% of it, up to $8,030",
+   "components": [
+    {
+     "kind": "deduction_ti",
+     "amount": {
+      "pct_income": 0.2,
+      "cap": 8030
+     }
+    }
+   ],
+   "note": "Annual amount is 365 days at $11 plus 365 days at $11, limited to 20% of income. Travel deduction not included. The deduction comes off taxable income only, so your net income does not drop and income-tested benefits and credits stay the same.",
+   "person": "an employee living all year in a Zone A northern community"
+  },
+  "finance_measure": "Northern Residents Deductions",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.7.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) 20% of the taxpayer's income for the year, and ... (A) $11.00 multiplied by the number of days in the year included in the qualifying period in which the taxpayer resided in the particular area, and",
+    "figure": "$11.00",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25500-northern-residents-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You qualify if you lived, on a permanent basis, for a continuous period of at least six consecutive months in one or more of the following: ... intermediate zone (Zone B), you can claim one-half of the deductions",
+    "figure": "one-half",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25500-northern-residents-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim $5.50 for each day that you lived in Vanrena (292 days) and an additional residency amount of $5.50 per day as you maintained and lived in a house",
+    "figure": "$5.50",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The amount of the residency deduction is reduced by the amount of non-taxable employer-provided benefits received by the taxpayer for board and lodging at special work sites in the north. The residency deduction cannot exceed 20 per cent of the individual's net income. Budget 2026 proposes to eliminate both of these restrictions.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25500-northern-residents-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you received non-taxable benefits for board and lodging at a special work site (shown in box 31 of your T4 slip, Statement of Remuneration Paid, or box 124 of your T4A slip, Statement of Pension, Retirement, Annuity, and Other Income), your residency amounts will be reduced.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "northern-ontario-energy-credit",
+   "employment-expenses",
+   "moving-expenses"
+  ]
+ },
+ {
+  "slug": "reduce-tax-at-source",
+  "name": "Get your refund on each paycheque (Form T1213)",
+  "short": "Reduce tax at source",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Filing and fixing",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you expect a big refund from deductions your employer does not know about, Form T1213 can cut the tax taken from each paycheque.",
+  "answer": "If you will have large deductions or credits that your payroll form (TD1) does not cover, such as RRSP contributions you make yourself, child care costs, employment expenses, support payments or donations, you can ask the CRA to approve lower tax withholding. You send Form T1213 and support. If approved, you give your employer the CRA's letter of authority. This does not cut your yearly tax. It gives you the money sooner.",
+  "who": "Employees whose employer withholds tax from pay and who expect a refund from deductions or credits not on the TD1. You must have filed your previous returns, had them assessed, and paid any amounts owing. You must ask again every year.",
+  "amounts": [
+   {
+    "label": "Form to use",
+    "value": "T1213",
+    "source": 2
+   },
+   {
+    "label": "How often to ask",
+    "value": "Every year",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any time. Ask before the pay periods you want covered, and repeat the request each year.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T1213 sent to the CRA (My Account or Sudbury Tax Centre); give the CRA's letter of authority to your employer",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form T1213"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 153(1.1) (the CRA's power to approve a lower amount of withholding)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-153.html"
+  },
+  "steps": [
+   {
+    "step": "Check you qualify",
+    "detail": "Your earlier returns must be filed and assessed, and anything owing paid in full."
+   },
+   {
+    "step": "Fill in all four parts of Form T1213",
+    "detail": "List the deductions and credits in Part 3, with the support the form asks for, such as T2200 and T777 for employment expenses."
+   },
+   {
+    "step": "Send it to the CRA",
+    "detail": "Upload it through My Account under Submit documents, or mail or fax it to the Sudbury Tax Centre."
+   },
+   {
+    "step": "Give your employer the letter of authority",
+    "detail": "Your employer lowers the withholding by the amount the letter names."
+   },
+   {
+    "step": "Repeat next year",
+    "detail": "A new request is needed each year. If your support payments stay the same or rise, the form allows a request every two years."
+   }
+  ],
+  "needs": [
+   "Form T1213",
+   "Support for each deduction or credit, such as T2200, T777, receipts or contracts",
+   "Your last notice of assessment"
+  ],
+  "watch_outs": [
+   "It moves your refund into your paycheques. It does not change the tax you owe for the year.",
+   "If you ask for too much reduction and your deductions come in lower, you may owe tax when you file.",
+   "Items already on Form TD1 are changed on the TD1 itself. T1213 is for items not on it.",
+   "Do not use T1213 for old age security recovery tax. There is a separate form for that.",
+   "The CRA decides each request and approval is not automatic. It checks that your deductions will produce a refund based on your income that year."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "This does not change your yearly tax. It moves money you would get as a refund after filing into each paycheque during the year. The gain is having cash earlier, which depends on the size of the deductions you expect and when your employer applies the letter of authority."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t1213/t1213-26e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You must make this request every year. This is because a deduction or a credit must be reviewed by the CRA to ensure it will generate a refund, based on your income for this year, before an approval can be provided.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t1213.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "T1213 Request to Reduce Tax Deductions at Source ... Individuals use this form to ask for reduced tax deductions at source for any deductions or non-refundable tax credits that are not part of the Form TD1.",
+    "figure": "T1213",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/set-up-new-employee/increase-reduce-income-tax-deducted-source.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A letter of authority from the CRA is required when employees want to reduce income tax deductions in the following situations: ... employee has employment-related expenses",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t1213/t1213-26e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You filed your income tax and benefit returns for the previous years and the CRA has assessed them ... You have paid any amounts owing in full",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-153.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(1.1) Where the Minister is satisfied that the deducting or withholding of the amount otherwise required to be deducted or withheld under subsection 153(1) from a payment would cause undue hardship, the Minister may determine a lesser amount",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "child-care-expenses",
+   "employment-expenses",
+   "charitable-donations"
+  ]
+ }
+]

@@ -1,0 +1,83 @@
+# Line by Line: what the data fields mean
+
+Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General information, not tax advice. No tax professional has reviewed it.
+
+## Which file to read
+
+| File | Size | Use it for |
+|---|---|---|
+| `breaks.md` | about 42,000 words | Reading every entry in short form. A chat assistant should start here. |
+| `breaks/<slug>.md` | about 1,000 words each, up to 2,000 | One entry in full: steps, watch-outs, working, quoted sources. |
+| `breaks-index.json` | under 500 KB | The short form as JSON, for programs, plus `who`, `in_2027`, the example's note and upper case, and `illustrative` text where there is no figure. |
+| `breaks.json` | over 1 MB | Everything. Too large for most context windows. |
+
+## Fields on every entry
+
+- `slug`: the entry's id. `breaks/<slug>.md` and `breaks/<slug>.html` are its pages.
+- `kind`: deduction, credit, refundable credit, benefit, exemption, registered plan, deferral, rebate, rate, or strategy. A `strategy` is a legal planning move that no form names.
+- `status`: `law`, `proposed` (in a bill or budget that has not passed; do not treat as available) or `ended` (gone; listed so nobody claims it).
+- `status_note`: required when status is proposed or ended. On a `law` entry it flags a part that is still in a bill or changed during the year. Read it out to the user.
+- `has_pending_note`: true when a `law` entry's `status_note` flags a part that is not law yet. `has_proposed_2027_change`: true when its `in_2027` change is only proposed.
+- `jurisdiction`: federal, ontario, or federal+ontario.
+- `for`: who it fits. Values: everyone, employee, self-employed, business owner, investor, parent, senior, student, homeowner, home buyer, renter, low income, caregiver, disability, farmer, donor, landlord, newcomer. `self-employed` means an unincorporated business on the personal return. `business owner` covers both that and an owner of a corporation; the entry's `who` text says which.
+- `summary`, `answer`, `who`: plain-language text. `who` is the eligibility rule.
+- `amounts`: the key figures. Each has `label`, `value` and `source` (the number of the source that states it, counting from 1). A figure the site worked out itself has `derived: true` and a `calc`.
+- `deadline`: `type` is year-end (act by December 31, 2026), rrsp (act by March 1, 2027), fixed-date (see `date`), filing (claimed on the 2026 return), rolling (any time) or none. Added by the build: `kind` (act, file, any time, automatic, depends, proposed, ended; `depends` means the date is set by a transaction or a company's year-end, so read `words`), `act_by` (the last day to do the thing) and `file_by` (the due date of the return it is claimed on). A move with no deadline can still carry `counts_for_2026_if_done_by`: do it by that day for it to land on the 2026 return. `words` is the sentence to show a person. `act_by` and `file_by` are null where no single date applies; never print a null as a date. `exceptions` (rare) lists people with an earlier date: each has `applies_to`, `act_by` and `why`. Example: `rrsp-deduction` has `act_by` 2027-03-01 and an exception of 2026-12-31 for anyone who turns 71 in 2026. A rolling entry can still carry `file_by` when a 2026 return must be filed to keep the benefit.
+- `done_by`: you, your employer, automatic, or a professional. `done_by_kind` names the professional.
+- `claim`: `where` (form and line), `t1_line` (five-digit federal line when there is one), `on_line` (Ontario form and line).
+- `law`: `cite` and `url` of the statute or regulation.
+- `steps`: what to do, in order. `steps[0]` is the first step.
+- `watch_outs`: the ways it goes wrong. `watch_outs[0]` is the main one.
+- `in_2027`: what changes next year. `status` is `law` (a passed statute fixes it), `announced` (the tax agency has published the figure under an indexing formula already in law, or a government has announced it with no statute yet; the line says which) or `proposed` (in a bill that has not passed).
+- `sources`: `n` (counting from 1), `url`, `publisher`, `quote`. Each quote was matched to its page by script. A quote containing "..." or " | " joins pieces that were each found on the page but are not side by side there.
+- `related`: slugs of related entries.
+- `care` (planning moves that are law): the site's own label, `routine`, `needs care` or `get advice first`. `catch` is the main risk in one sentence.
+- `narrow`: true for one-off events and breaks that fit very few people.
+- `condition`: a short condition shown beside the figure on the site.
+- `figure_not_additional`: true where the figure repeats or overlaps another entry's figure, for example two plans that share the same RRSP room, or one credit reached by two routes. Do not total it. The entry's own page and Markdown file carry the same warning. This flag is about overlap only. Whether a figure is a deferral, a grant or company tax is in `worth.nature`, and only `saved`, `paid` and `refund` figures are money a person keeps this year.
+- `line_stats`: returns that used the entry's federal line, for the year given, counting every kind of claim on that line.
+
+## The worked example: `value` and `worth`
+
+`value` is the input. `worth` is the result. An entry with no fair single figure has `value.illustrative` (text) and `worth: null`.
+
+`worth` holds:
+
+- `incomes`: 40000, 75000, 120000, 180000, 300000.
+- `values`: dollars at each income for `scenario`. `max_values` and `max_scenario` give an upper case where one exists.
+- `person`: who the example is about. The default is a single Ontario employee who claims only the basic personal amount. A figure applies to a user only if the scenario and the person fit them.
+- `nature`: what kind of money the figure is.
+  - `saved`: tax reduced.
+  - `deferred`: tax put off until money leaves a plan or a later year. Not a permanent saving.
+  - `paid`: cash paid to the person, set by income. Not a cut in tax.
+  - `refund`: a refundable credit, paid even when no tax is owed.
+  - `plan`: a grant or bond paid into a registered plan, not to the person.
+  - `corporate`: tax inside a corporation. Personal tax still applies on payout. The income columns mean nothing for these.
+- `working`: at each income, `tax_before`, `tax_after`, and the difference split into `federal`, `ontario` (with surtax and the low-income workers credit), `health_premium` and `other`. `other` is anything worked outside that subtraction: a benefit or grant computed from its own rule, or the tax on income that is moved to another person, added on top, or exempt. When `tax_before` equals `tax_after`, the whole figure is in `other`.
+- `note`: limits of the example.
+- `nature_words`: the `nature` value as a phrase to show a person.
+- In `working`, an example with two people or two years also has `people`: for each one, `label`, and their tax `before` and `after` the example. `tax_before` and `tax_after` are then everyone's tax together.
+
+Do not add `worth.values` across entries. Several entries price the same dollars.
+
+`value.components` is the model behind the figure. Each component has a `kind`:
+
+| kind | fields | meaning |
+|---|---|---|
+| `deduction` | `amount` | lowers net income and taxable income |
+| `deduction_ti` | `amount`, optional `on_top` | a deduction on lines 24400 to 25600: lowers taxable income only. With `on_top`, the amount is also income received on top of the level |
+| `gain_deduction` | `amount` (the full gain) | a capital gain that is reported, then removed by the capital gains deduction; net income still includes half of it |
+| `credit` | `fed`, `on` | amounts that earn the non-refundable credit at the lowest federal rate (14%) and Ontario rate (5.05%) |
+| `tax_credit` | `fed`, `on` | dollars taken straight off federal or Ontario tax, not refundable |
+| `donation` | `amount` | charitable gifts, at the donation credit rates |
+| `medical` | `amount` | medical expenses, less the 3% of income threshold |
+| `refundable` | `amount`, optional `slopes` | a benefit or refundable credit. Each slope `{"above": A, "rate": r, "to": B}` shrinks it by `r` for each dollar of income above A, up to B when `to` is given |
+| `fixed` | `amount` | the same dollars at every income |
+| `exempt_income` | `amount`, optional `above` | income that would otherwise be taxed on top of the level (plus `above`) |
+| `exempt_gain` | `amount` (the full gain), optional `above` | a capital gain that would otherwise be half taxed on top of the level |
+| `shift_income` | `amount`, `to_income`, optional `on_top` | income taxed in the hands of a person whose own income is `to_income` instead of the example person. With `on_top`, it is new income on top of the level |
+| `household` | `before`, `after` (lists of people), optional `couple` | the example names its own people instead of the default single employee. The figure is the sum of everyone's tax in `before` minus the sum in `after`. Person fields: `label`, `employment`, `other`, `gain`, `deduction`, `ti_deduction`, `credit_fed`, `credit_on`, `tax_credit_fed`, `tax_credit_on`, `donation`, `medical`, `claims_spouse`, `eligible_dependant` (the dependant's net income), `dependants` (count, for Ontario's tax reduction), `resident` (false: no low-income workers credit). With `couple: true` the low-income workers credit is tested on family net income (5% over $65,000) and the spouse amount shrinks with the other person's net income. An amount may also be `"level"` or `{"level": k, "plus": c}`, meaning k times the income level plus c. Entry pages show each person's tax both ways |
+
+An amount can be a number, `{"by_income": [a, b, c, d, e]}` with one value per income, or `{"pct_income": p, "cap": c}`. `value.lift: false` leaves Ontario's low-income workers credit out, because the example person has no employment income or the family's income is past it.
+
+Other keys you may see: `name`, `short` (one-line label), `topic`, `url`, `markdown`, `needs` (what to have ready), `finance_measure` (the federal tax expenditure it maps to), `first_step` and `main_watch_out` (the first sentence of `steps[0]` and `watch_outs[0]`). `status_note` is empty or null when there is none.

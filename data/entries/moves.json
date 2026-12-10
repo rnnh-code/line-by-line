@@ -1,0 +1,1996 @@
+[
+ {
+  "slug": "pool-medical-and-donations",
+  "name": "Pool medical expenses and donations on one return",
+  "short": "Pool medical and donations",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Filing and fixing",
+  "for": [
+   "everyone",
+   "donor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Either spouse can claim the family's medical costs and gifts, so put them on the return where they save the most tax.",
+  "answer": "You and your spouse or common-law partner choose who claims the family's medical expenses and donations. Medical costs count only above the lesser of 3% of the claimant's net income and $2,890 for 2026, so the partner with the lower net income often gets a bigger claim. Gifts can be combined on one return, which means only one first $200 earns the lower credit rate. A credit cannot cut tax below zero, so check who owes tax before you decide.",
+  "who": "Couples who file two returns. Medical costs can cover you, your spouse or common-law partner and your children under 18. Other dependants use line 33199. Either partner can claim gifts that either of you made, as long as each gift is claimed only once.",
+  "amounts": [
+   {
+    "label": "Medical floor: lesser of 3% of net income and",
+    "value": "$2,890",
+    "source": 3
+   },
+   {
+    "label": "Federal gifts: first slice taxed at the lowest rate",
+    "value": "$200",
+    "source": 6
+   },
+   {
+    "label": "Ontario credit on the first $200 of gifts",
+    "value": "5.05%",
+    "source": 7
+   },
+   {
+    "label": "Ontario credit on gifts above $200",
+    "value": "11.16%",
+    "source": 7
+   },
+   {
+    "label": "Years you can carry unclaimed gifts forward",
+    "value": "5 years",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse is self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 33099 (medical), line 34900 with Schedule 9 (gifts); Ontario lines 58689 and 58969 on the 2025 form",
+   "t1_line": "33099",
+   "on_line": "ON428 line 58689 and line 58969 (2025 form)",
+   "form": "Schedule 9"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.1 (gifts) and s. 118.2 (medical)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.1.html"
+  },
+  "steps": [
+   {
+    "step": "Add up the family's medical costs",
+    "detail": "Pick a 12-month period that ends in 2026. Include your costs, your spouse's and your children's under 18, but not amounts already claimed in an earlier year."
+   },
+   {
+    "step": "Test the claim on each return",
+    "detail": "On each return subtract the lesser of 3% of that person's net income (line 23600) and $2,890 from the family total. Compare the results."
+   },
+   {
+    "step": "Put all gifts on one return",
+    "detail": "Add every official receipt from both of you and claim the total on one Schedule 9. Carry forward what you cannot use."
+   },
+   {
+    "step": "Enter the claims",
+    "detail": "Medical goes on line 33099, gifts on line 34900. Use the same amounts on the Ontario form."
+   }
+  ],
+  "needs": [
+   "Medical receipts for your chosen 12-month period",
+   "Official donation receipts",
+   "Both partners' net income (line 23600)",
+   "Last year's notice of assessment, for gifts carried forward"
+  ],
+  "watch_outs": [
+   "A credit only reduces tax you owe. If the lower-income partner owes little tax, part of the medical credit can go unused, so run both versions before you choose.",
+   "Each gift and each medical expense can be claimed once. Keep a record of what you claimed and what you carried forward.",
+   "Pooling gifts adds little: about $30 federally and $12 in Ontario, from moving one first $200 from the lowest rate to the higher rate. It matters more when gifts are large.",
+   "An expense claimed for one 12-month period cannot be claimed again, so choose the period that gives the largest claim."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the medical expense ceiling rises to $2,966 for 2027.",
+   "status": "announced",
+   "source": 3
+  },
+  "value": {
+   "illustrative": "The saving depends on how far apart your two net incomes are and how much tax each of you owes. The CRA's own example shows a $6,300 family total giving a $5,040 claim on the lower-income partner's return and $4,650 on the higher one."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Compare the amount you can claim with the amount your spouse or common-law partner would be able to claim. It may be better for the spouse or common-law partner with the lower net income (line 23600) to claim the eligible medical expenses.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Since Jen is under 18, Richard and Pauline can combine her medical expenses with theirs, for a total of $6,300. Either Richard or Pauline can claim this amount on line 33099 of their tax return",
+    "figure": "$6,300",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Medical expense tax credit (3% of net income ceiling) | $2,966 | $2,890 | $2,834 | $2,759",
+    "figure": "$2,890",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/how-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Include the eligible amount of all donations and gifts either you or your spouse or common-law partner want to claim on your tax return.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/how-much-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may carry forward amounts on your return for any of the next 5 years. ... You can only claim the amounts once, so keep a record of the portion of the eligible amount you are claiming this year and the amount you are carrying forward.",
+    "figure": "5 years",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is the lesser of $200 and the individual's total gifts for the year;",
+    "figure": "$200",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Budget 2026 Fall Statement",
+    "quote": "Tax filers may claim a credit of 5.05 per cent of the first $200 of eligible charitable donations and gifts plus 11.16 per cent on the part of eligible charitable donations and gifts above $200.",
+    "figure": "11.16",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses",
+   "charitable-donations",
+   "medical-expenses-other-dependants",
+   "spouse-amount"
+  ]
+ },
+ {
+  "slug": "transfer-credits-from-spouse",
+  "name": "Transfer a spouse's unused credits (Schedule 2)",
+  "short": "Spouse's unused credits",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Family and children",
+  "for": [
+   "everyone",
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If your spouse cannot use all their age, pension, disability or tuition credits, you can claim the unused part on line 32600.",
+  "answer": "When your spouse or common-law partner owes too little federal tax to use all of their credits, you can claim the leftover on line 32600 with Schedule 2. It covers the age amount, pension income amount, disability amount, the Canada caregiver amount for infirm children under 18, and current-year tuition. Ontario has its own schedule, ON(S2), and its own transfer of unused amounts. Each dollar transferred earns the 14% federal credit and the 5.05% Ontario credit.",
+  "who": "You need a spouse or common-law partner at year-end who qualified for one of those amounts and did not need all of them to bring their own federal tax to zero. If you were separated because of a relationship breakdown for 90 days or more that included December 31, you cannot claim.",
+  "amounts": [
+   {
+    "label": "Federal pension income amount, maximum",
+    "value": "$2,000",
+    "source": 4
+   },
+   {
+    "label": "Ontario pension income amount, maximum",
+    "value": "$1,796",
+    "source": 5
+   },
+   {
+    "label": "Federal age amount, 2026",
+    "value": "$9,208",
+    "source": 6
+   },
+   {
+    "label": "Ontario age amount, maximum",
+    "value": "$6,342",
+    "source": 7
+   },
+   {
+    "label": "Separation period that blocks a claim",
+    "value": "90 days",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 32600, with Schedule 2; Ontario line 58640 on the 2025 form, with Schedule ON(S2)",
+   "t1_line": "32600",
+   "on_line": "ON428 line 58640 (2025 form)",
+   "form": "Schedule 2"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118; Taxation Act, 2007 (Ontario), s. 9",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html"
+  },
+  "steps": [
+   {
+    "step": "Finish your spouse's return first",
+    "detail": "The transferable amount is what your spouse does not need to reduce their own federal tax payable to zero."
+   },
+   {
+    "step": "Fill in Schedule 2",
+    "detail": "Use the federal Schedule 2 for residents outside Quebec. It shows which of your spouse's amounts you can pick up."
+   },
+   {
+    "step": "Fill in Schedule ON(S2)",
+    "detail": "This works out the Ontario part of the same transfer."
+   },
+   {
+    "step": "Enter the result",
+    "detail": "Put the federal amount on line 32600 and the Ontario amount on line 58640 of the 2025 form layout."
+   }
+  ],
+  "needs": [
+   "Your spouse's completed return or its credit figures",
+   "Schedule 2 and Schedule ON(S2)",
+   "Tuition slips, if tuition is being transferred"
+  ],
+  "watch_outs": [
+   "If your spouse needs the amounts to reduce their own federal tax to zero, nothing transfers. Their own claim comes first.",
+   "Only current-year tuition can be transferred. Tuition carried forward from an earlier year stays with the student.",
+   "The transfer only helps if you owe tax. A transferred credit that you cannot use is lost.",
+   "Compare it with pension income splitting, which can move taxable income to a spouse who can use their own credits."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the federal age amount rises to $9,448 for 2027.",
+   "status": "announced",
+   "source": 6
+  },
+  "value": {
+   "scenario": "Your spouse pays no tax and has an unused pension income amount of $2,000 federal and $1,796 Ontario, which you claim",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 2000,
+     "on": 1796
+    }
+   ],
+   "note": "A larger transfer, such as an unused age amount, scales the same way.",
+   "person": "a married or common-law employee whose spouse has no tax to pay, priced on your own return"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32600-amounts-transferred-your-spouse-common-law-partner.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may be able to claim all or part of certain unused non-refundable tax credits that your spouse or common-law partner qualifies for, if they do not need those amounts to reduce their own federal tax payable to zero.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32600-amounts-transferred-your-spouse-common-law-partner.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You were separated because of a breakdown in your relationship for a period of 90 days or more that included December 31, 2025. ... The amount is a tuition amount carried forward from a previous year (only current-year tuition may be transferred).",
+    "figure": "90 days",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32600-amounts-transferred-your-spouse-common-law-partner.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Complete Schedule ON(S2), Provincial Amounts Transferred from your Spouse or Common-Law Partner, to calculate your claim.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is the lesser of ... (a) $2,000, and ... (b) the total of ... (i) the eligible pension income of the individual for the taxation year",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Budget 2026 Fall Statement",
+    "quote": "Pension Income Credit - A 5.05 per cent tax credit on up to $1,796 of eligible pension income may be claimed by qualifying tax filers. Any unused portion may be transferred to a spouse or common-law partner.",
+    "figure": "$1,796",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Age amount | $9,448 | $9,208 | $9,028 | $8,790 | Net income threshold for age amount | $47,639 | $46,432 | $45,522 | $44,325",
+    "figure": "$9,208",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Budget 2026 Fall Statement",
+    "quote": "Age Credit, the maximum claim Reduced by 15 per cent of the individual's net income above $47,210 Fully phased out when individual's net income exceeds $89,490 | $6,342",
+    "figure": "$6,342",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "pension-income-splitting",
+   "age-amount",
+   "pension-income-amount",
+   "disability-amount-transfer",
+   "tuition-transfer-carryforward",
+   "spouse-amount"
+  ]
+ },
+ {
+  "slug": "realize-gains-in-a-low-income-year",
+  "name": "Sell winners in a low-income year",
+  "short": "Realize gains in a low year",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Investing",
+  "for": [
+   "investor",
+   "student"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Sell investments with gains in a year when your other income is low, so the taxable half of the gain is taxed at lower rates.",
+  "answer": "Half of a capital gain is added to your income and taxed at your usual rates, so the same gain costs less in a year when your other income is low, such as a leave, a gap before retirement or a student year. Selling and rebuying the same investment is common practice, not something a CRA page confirms, and the price can move before you rebuy. Watch the side effects: higher net income can shrink the Canada child benefit and trigger an Old Age Security repayment.",
+  "who": "Anyone with unrealized gains in a non-registered account and a year of unusually low income. Typical cases are time off work, early retirement before pensions start, or years as a full-time student.",
+  "amounts": [
+   {
+    "label": "Share of a capital gain that is taxable",
+    "value": "One-half",
+    "source": 1
+   },
+   {
+    "label": "Federal rate on the first $58,523 of taxable income",
+    "value": "14%",
+    "source": 2
+   },
+   {
+    "label": "Canada child benefit starts to shrink above family income of (payments July 2026 to June 2027, based on 2025 income)",
+    "value": "$38,237",
+    "source": 3
+   },
+   {
+    "label": "Same threshold for payments from July 2027, which are based on your 2026 income",
+    "value": "$39,231",
+    "source": 9
+   },
+   {
+    "label": "Old Age Security repayment threshold, 2026",
+    "value": "$95,323",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any year your income is low. A sale counts for 2026 only if it settles by December 31, 2026, so place the trade by Wednesday, December 30, 2026.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 12700, with Schedule 3",
+   "t1_line": "12700",
+   "on_line": null,
+   "form": "Schedule 3"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 38(a)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html"
+  },
+  "steps": [
+   {
+    "step": "Spot a low-income year",
+    "detail": "Estimate your other income for the year. Look for a year well below your usual level, or below the top of the 14% federal band."
+   },
+   {
+    "step": "Estimate the gain",
+    "detail": "Work out the gain on each investment you could sell. Half of it will be added to your income."
+   },
+   {
+    "step": "Check your benefits",
+    "detail": "Add the taxable half to your net income and test the effect on the Canada child benefit or any Old Age Security you receive."
+   },
+   {
+    "step": "Sell and report",
+    "detail": "Report each sale on Schedule 3. Some investors rebuy at once. That is common practice with no government rule behind it, and you still pay trading costs and the price may change."
+   }
+  ],
+  "needs": [
+   "Cost base and current value for each holding",
+   "Your income forecast for the year",
+   "Trade confirmations and T5008 slips after the sale"
+  ],
+  "watch_outs": [
+   "More net income shrinks income-tested benefits. A gain in 2026 counts for Canada child benefit payments from July 2027, which start to fall at $39,231 of family income, and Old Age Security is repaid at 15% above the threshold.",
+   "You still pay tax on the gain. The move saves money only if your income this year is clearly below your usual level, so test the numbers before you sell.",
+   "The superficial loss rule applies to a sale at a loss. If some of your holdings are down, selling them and buying back soon can have the loss denied.",
+   "Once you sell, the tax is due for that year. Waiting can also work: a gain you never sell is not taxed.",
+   "Income-tested benefits use the previous year's income. The Canada child benefit page says your payment is based on your 2025 adjusted family net income, so a 2026 gain affects later payments."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You have a $30,000 capital gain to realize ($15,000 taxable). The figure compares realizing it in a low year, when you earn $20,000 from a job, with a normal year, when you earn the income shown from a job. The taxable $15,000 is added on top of that year's pay each time.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "A normal year",
+       "employment": "level",
+       "gain": 30000
+      },
+      {
+       "label": "The low year",
+       "employment": 20000
+      }
+     ],
+     "after": [
+      {
+       "label": "A normal year",
+       "employment": "level"
+      },
+      {
+       "label": "The low year",
+       "employment": 20000,
+       "gain": 30000
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "The figure is the tax saved by choosing the low year. Ignores any benefits lost on the extra income.",
+   "person": "a single Ontario employee in both years"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) subject to paragraphs (a.1) to (a.3), a taxpayer's taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer's capital gain for the year from the disposition of the property;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14% | $58,523.01 | $117,045 | 20.5%",
+    "figure": "$58,523",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your total payment is reduced by 7% of your income greater than $38,237.",
+    "figure": "$38,237",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Old age security repayment threshold | $97,801 | $95,323 | $93,454 | $90,997",
+    "figure": "$95,323",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The first step is to figure out how much higher your income is than the threshold. You must repay 15% of that amount.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A superficial loss can occur when you dispose of capital property for a loss and both of the following conditions are met",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Adjusted family net income at which phase out begins | $39,231 | $38,237 | $37,487 | $36,502",
+    "figure": "$39,231",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-gains-inclusion",
+   "tax-loss-selling",
+   "lower-income-for-ccb",
+   "oas-clawback"
+  ]
+ },
+ {
+  "slug": "fund-a-spouse-tfsa",
+  "name": "Give your spouse money for their TFSA",
+  "short": "Fund your spouse's TFSA",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "everyone",
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Money you give your spouse to put in their TFSA grows tax-free in their account, and the income is not taxed back to you.",
+  "answer": "Income from money you give your spouse is normally taxed back to you. The CRA says a gift your spouse puts in their own TFSA, and the income it earns, is not allocated back to you. The Income Tax Act applies that only to the extent your spouse has no excess TFSA amount. Your spouse still needs their own room, which is $7,000 for 2026 plus unused room from earlier years.",
+  "who": "A person with a spouse or common-law partner who is 18 or older, resident in Canada and has unused TFSA room. The gift must go into a TFSA that your spouse holds.",
+  "amounts": [
+   {
+    "label": "TFSA dollar limit, 2026",
+    "value": "$7,000",
+    "source": 3
+   },
+   {
+    "label": "Tax on over-contributions",
+    "value": "1% per month",
+    "source": 4
+   },
+   {
+    "label": "Minimum age to open a TFSA",
+    "value": "18",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any time. Unused TFSA room carries forward, so the gift has no deadline.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Nothing to claim. TFSA income is not reported on either return.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 74.5(12)(c)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.5.html"
+  },
+  "steps": [
+   {
+    "step": "Check your spouse's room",
+    "detail": "Your spouse finds their TFSA contribution room in CRA My Account and compares it with their own bank records."
+   },
+   {
+    "step": "Give the money",
+    "detail": "Transfer the cash to your spouse, or contribute it directly to their TFSA, up to their room."
+   },
+   {
+    "step": "Invest inside the TFSA",
+    "detail": "The money must be held under the TFSA when it earns income. Income earned before it goes in is not covered."
+   },
+   {
+    "step": "Track the room",
+    "detail": "Each spouse's room is separate. The gift uses your spouse's room, not yours."
+   }
+  ],
+  "needs": [
+   "Your spouse's TFSA contribution room",
+   "A TFSA in your spouse's name"
+  ],
+  "watch_outs": [
+   "The exception covers property held under the spouse's TFSA. Income earned before the money goes in, or in another account, is still taxed to you.",
+   "The protection applies only to the extent your spouse has no excess TFSA amount. An over-contribution is taxed at 1% per month.",
+   "Room is specific to each person. A gift to your spouse's TFSA uses their room and does not change yours.",
+   "Anything your spouse withdraws gets room back only on January 1 of the next year, so do not count on re-contributing in the same year."
+  ],
+  "in_2027": {
+   "line": "The TFSA dollar limit rises to $7,500 for 2027.",
+   "status": "announced",
+   "source": 6
+  },
+  "value": {
+   "illustrative": "Nothing is deducted. The saving is the tax avoided on interest, dividends and gains earned inside your spouse's TFSA, which would otherwise be taxed to you at your higher rate. It grows with the amount, the return and the years."
+  },
+  "finance_measure": "Tax-Free Savings Account",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "to the individual's spouse or common-law partner, while the property (or property substituted for it) is held under a TFSA or FHSA of which the spouse or common-law partner is the holder and to the extent that the spouse or common-law partner does not have ... an excess TFSA amount (as defined in subsection 207.01(1))",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your contribution room is the maximum amount you can contribute to your tax-free savings account (TFSA). It is specific to you and can change each year, as well as when you make TFSA contributions and withdrawals.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The TFSA dollar limit for 2026 is $7,000. The dollar limit is added to your contribution room on January 1, 2026.",
+    "figure": "$7,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you contribute more than your available contribution room, it is an over-contribution and is taxable at a rate of 1% per month.",
+    "figure": "1%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/opening.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Be 18 years of age or older",
+    "figure": "18",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $7,500 | $190,000",
+    "figure": "$7,500",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Any contribution you make to your TFSA and any income you earn through interest, dividends or capital gains are generally tax-free, even when you make a withdrawal.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/how.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you may gift your spouse or common-law partner money so that they can contribute to their own TFSA. This amount or any income earned from this amount will not be allocated back to you.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tfsa",
+   "gis-and-tfsa",
+   "prescribed-rate-spousal-loan",
+   "gift-to-adult-children"
+  ]
+ },
+ {
+  "slug": "rrsp-withdrawals-in-low-income-years",
+  "name": "Take RRSP money out in low-income years",
+  "short": "Low-income RRSP withdrawals",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "senior",
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Withdrawing RRSP money in a year with little other income can cost less tax than leaving it to be taxed later at a higher rate.",
+  "answer": "RRSP withdrawals are fully taxable income in the year you take them. In a low-income year, such as a leave or the first years of retirement, withdrawing some can be taxed at lower rates than the same money would face later beside pensions and RRIF payments. The bank withholds 10%, 20% or 30%, which can be too little or too much. By the end of the year you turn 71 you must withdraw the plan, move it to a RRIF or buy an annuity.",
+  "who": "People with RRSP savings whose income this year is well below what it will be later. Common cases are a year off work, a gap before CPP or OAS starts, or a partner with little income. It does not suit people who rely on income-tested benefits.",
+  "amounts": [
+   {
+    "label": "Tax withheld on withdrawals up to $5,000",
+    "value": "10%",
+    "source": 1
+   },
+   {
+    "label": "Tax withheld on $5,001 to $15,000",
+    "value": "20%",
+    "source": 1
+   },
+   {
+    "label": "Tax withheld on amounts over $15,000",
+    "value": "30%",
+    "source": 1
+   },
+   {
+    "label": "Year you must choose what to do with your RRSP",
+    "value": "71",
+    "source": 4
+   },
+   {
+    "label": "Federal rate on the first $58,523 of taxable income",
+    "value": "14%",
+    "source": 5
+   },
+   {
+    "label": "Old Age Security repayment threshold, 2026",
+    "value": "$95,323",
+    "source": 7
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any year your income is low. A withdrawal counts for 2026 if you take it by December 31, 2026.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 12900 (RRSP income), with tax withheld on line 43700",
+   "t1_line": "12900",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146(8)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html"
+  },
+  "steps": [
+   {
+    "step": "Find a low-income year",
+    "detail": "Estimate your other income. A year well below your expected future income is the best fit."
+   },
+   {
+    "step": "Choose how much to take out",
+    "detail": "Compare the tax on the extra income with the tax you expect on the same money later. Stay below the point where benefits start to shrink."
+   },
+   {
+    "step": "Withdraw it",
+    "detail": "Ask your financial institution. It withholds 10%, 20% or 30% depending on the amount."
+   },
+   {
+    "step": "Report it",
+    "detail": "Enter the T4RSP amount on line 12900 and the tax withheld on line 43700. Pay any extra tax when you file."
+   }
+  ],
+  "needs": [
+   "Your T4RSP slip after the withdrawal",
+   "A forecast of this year's other income",
+   "Your age, to plan for the year you turn 71"
+  ],
+  "watch_outs": [
+   "Withholding is only a down payment. The CRA says the tax withheld may not be enough for your bracket, so you may owe more when you file.",
+   "Money you take out does not create new RRSP room. The CRA lists what builds your deduction limit (earned income, pension adjustments and unused room) and withdrawals are not on that list. That is an inference from the list, not a CRA sentence.",
+   "A larger net income can shrink the age amount, the Canada child benefit or Old Age Security, which is repaid at 15% above the threshold.",
+   "A spousal RRSP can undo the plan. If your spouse or partner contributed to a spousal RRSP of yours in the year you withdraw or in either of the two calendar years before, the withdrawal, up to what they contributed in those three years, is taxed to them instead of you."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 announces plans to merge the core features of the RRSP and RRIF into one plan. The proposal is not law.",
+   "status": "announced",
+   "source": 8
+  },
+  "value": {
+   "scenario": "You take $20,000 from your RRSP. The figure compares taking it in a low year, when you earn $15,000 from a job, with taking it in a normal year, when you earn the income shown from a job. The $20,000 is added on top of that year's pay each time.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "A normal year",
+       "employment": "level",
+       "other": 20000
+      },
+      {
+       "label": "The low year",
+       "employment": 15000
+      }
+     ],
+     "after": [
+      {
+       "label": "A normal year",
+       "employment": "level"
+      },
+      {
+       "label": "The low year",
+       "employment": 15000,
+       "other": 20000
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "The figure is the tax saved by choosing the low year. Ignores withholding timing and any benefits lost on the extra income. It treats the $15,000 as job income. If your low-year income is a pension or investment income instead, Ontario's low-income workers credit does not apply and the saving differs.",
+   "person": "a single Ontario employee in both years"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "10% (5% in Quebec) on amounts up to $5,000 ... 20% (10% in Quebec) on amounts exceeding $5,000, up to and including $15,000 ... 30% (15% in Quebec) on amounts over $15,000",
+    "figure": "$5,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The tax that was withheld may not always be enough to account for the tax you owe at your tax bracket. You may have to pay more tax on the withdrawal when you include the withdrawal on your income tax and benefit return for that year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, you generally have to pay tax when you cash in, make withdrawals, or receive payments from the plan.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/rrsp-options-when-you-turn-71/options-your-rrsps.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In the year you turn 71 years old, you have to choose one of the following options for your RRSPs:",
+    "figure": "71",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14% | $58,523.01 | $117,045 | 20.5%",
+    "figure": "$58,523",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+    "publisher": "Justice Laws Website",
+    "quote": "There shall be included in computing a taxpayer's income for a taxation year the total of all amounts received by the taxpayer in the year as benefits out of or under registered retirement savings plans",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Old age security repayment threshold | $97,801 | $95,323 | $93,454 | $90,997",
+    "figure": "$95,323",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 announces the government's intention to merge the core features of the RRSP and RRIF under the Income Tax Act into a single",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The calculation is based, in part, on your earned income in the previous year. Pension adjustments (PAs), past service pension adjustments (PSPAs), pension adjustment reversals (PARs), prescribed amount for connected persons, and your unused RRSP deduction room at the end of the previous year are also used to calculate the limit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you made contributions to your spouse's or common-law partner's RRSPs or SPP in 2024, 2025, or 2026, and your spouse or common-law partner withdrew amounts from their spousal or common-law partner RRSPs or SPP, you may have to include all or part of those withdrawn amounts in your 2026 income.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrif-at-65",
+   "oas-clawback",
+   "rrsp-deduct-later",
+   "age-amount",
+   "tfsa"
+  ]
+ },
+ {
+  "slug": "canada-dental-care-plan",
+  "name": "Canadian Dental Care Plan",
+  "short": "Canadian Dental Care Plan",
+  "jurisdiction": "federal",
+  "kind": "benefit",
+  "topic": "Health and disability",
+  "for": [
+   "low income",
+   "parent",
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "This health plan is outside the tax system, yet your tax return sets eligibility. It pays part or all of dental costs if you have no coverage and income under $90,000.",
+  "answer": "The Canadian Dental Care Plan pays oral health providers directly for covered care. To qualify you must have no access to private dental insurance, you and your spouse must have filed last year's return, your adjusted family net income must be under $90,000, and you must be a Canadian resident for tax purposes. Under $70,000 the plan covers 100% of its set fees. From $70,000 to $79,999 it covers 60%, and from $80,000 to $89,999 it covers 40%.",
+  "who": "Canadian residents for tax purposes with no access to dental insurance through a job, pension, family member, professional group or a plan they bought. Having coverage you never use still counts as access. You and your spouse or common-law partner both need to have filed a return.",
+  "amounts": [
+   {
+    "label": "Adjusted family net income must be under",
+    "value": "$90,000",
+    "source": 1
+   },
+   {
+    "label": "Share the plan covers under $70,000",
+    "value": "100%",
+    "source": 2
+   },
+   {
+    "label": "Share the plan covers from $70,000 to $79,999",
+    "value": "60%",
+    "source": 2
+   },
+   {
+    "label": "Share the plan covers from $80,000 to $89,999",
+    "value": "40%",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Applications for the 2026-2027 benefit period are open. Apply through canada.ca/dental.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "You do not claim it on your return. Apply to the plan at canada.ca/dental. Your tax return supplies the income test.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Department of Health Act, S.C. 1996, c. 8, s. 4(1) (the plan is established under this Act; the Dental Care Measures Act only covers reporting and penalties)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/H-3.2/section-4.html"
+  },
+  "steps": [
+   {
+    "step": "Check you have no dental coverage",
+    "detail": "Look at box 45 on your T4 and box 015 on your T4A. A 1 means your work or pension plan reported no access."
+   },
+   {
+    "step": "Confirm you and your spouse filed",
+    "detail": "Both of you must have filed your tax returns to assess family income for the previous year."
+   },
+   {
+    "step": "Work out your adjusted family net income",
+    "detail": "Use line 23600 on both returns, minus UCCB and RDSP income."
+   },
+   {
+    "step": "Apply",
+    "detail": "Apply online or by phone for the current benefit period, then check your status and renew when asked."
+   }
+  ],
+  "needs": [
+   "Social insurance number",
+   "Last year's notice of assessment",
+   "Your spouse's tax information",
+   "T4 and T4A slips for the dental access codes"
+  ],
+  "watch_outs": [
+   "Any dental coverage disqualifies you, even if you never used it or it does not cover the full cost. Opting out of a pension plan after December 11, 2023 does not help.",
+   "The plan pays its own set fees. Your provider may charge more, and you pay any difference plus your co-payment.",
+   "Line 23600 is net income after deductions, so an RRSP deduction lowers your adjusted family net income and can move you into a better coverage tier.",
+   "The plan can review your eligibility later and may remove you if your tax slips show you had access to coverage.",
+   "The plan looks at last year's income. You and your spouse must have filed returns for the previous year, so a big income change this year does not show up until you file."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The value depends on the care you need. Under $70,000 of family income the plan covers 100% of its set fees, so a cleaning, exam and filling that cost $500 at plan fees could be fully covered. At $85,000 only 40% of those fees would be covered."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To be eligible for the CDCP, your adjusted family net income must be less than $90,000.",
+    "figure": "$90,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/services/benefits/dental/dental-care-plan/coverage.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Lower than $70,000 | 100% of eligible oral health care service costs will be covered at the CDCP established fees. ... | Between $70,000 and $79,999 | 60% of eligible oral health care service costs will be covered at the CDCP established fees.",
+    "figure": "100%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/services/benefits/dental/dental-care-plan/coverage.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Between $80,000 and $89,999 | 40% of eligible oral health care service costs will be covered at the CDCP established fees.",
+    "figure": "40%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You are not eligible for the CDCP if you have any kind of dental insurance or coverage, even if: ... you have never used it ... it does not cover the full cost of your dental care",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/services/benefits/dental/dental-care-plan/qualify.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you and your spouse or common-law-partner (if applicable) must have filed your tax returns in Canada to assess your family income for the previous year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/D-1.57/FullText.html",
+    "publisher": "Justice Laws Website",
+    "quote": "Canadian Dental Care Plan means the plan established under the authority of the Department of Health Act in respect of dental service for individuals.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/H-3.2/section-4.html",
+    "publisher": "Justice Laws Website",
+    "quote": "The powers, duties and functions of the Minister extend to and include all matters over which Parliament has jurisdiction relating to the promotion and preservation of the health of the people of Canada not by law assigned to any other department, board or agency of the Government of Canada.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses",
+   "private-health-services-plan",
+   "oas-clawback",
+   "lower-income-for-ccb"
+  ]
+ },
+ {
+  "slug": "rental-housing-gst-rebates",
+  "name": "GST/HST rebates for new rental housing",
+  "short": "New rental housing rebates",
+  "jurisdiction": "federal+ontario",
+  "kind": "rebate",
+  "topic": "Home and housing",
+  "for": [
+   "landlord"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Landlords who buy or build new rental housing can get back part or all of the GST and the Ontario part of the HST.",
+  "answer": "If you buy, build or substantially renovate housing to rent long-term, the regular federal rebate is 36% of the GST or federal part of the HST, up to $6,300 per unit. It shrinks for units worth $350,000 to $450,000 and ends at $450,000. A purpose-built rental building gets 100% of the federal part and 100% of the Ontario part if construction began after September 13, 2023 and before 2031. Ontario also has a temporary enhanced rebate for housing where construction begins from April 1, 2026 to March 31, 2027.",
+  "who": "Landlords who buy new or substantially renovated rental housing, build their own, or add units. The rental must be meant for long-term residence. The purpose-built rebate needs a complex with at least 4 units that each have a kitchen, bath and living area, or at least 10 units, with 90% held for long-term rental.",
+  "amounts": [
+   {
+    "label": "Regular federal rebate: 36% of the GST or federal HST, up to (per unit)",
+    "value": "$6,300",
+    "source": 11
+   },
+   {
+    "label": "Regular federal rebate shrinks above a unit value of $350,000 and ends at",
+    "value": "$450,000",
+    "source": 1
+   },
+   {
+    "label": "Purpose-built federal rebate",
+    "value": "100%",
+    "source": 2
+   },
+   {
+    "label": "Purpose-built construction must begin before",
+    "value": "2031",
+    "source": 3
+   },
+   {
+    "label": "Ontario regular rebate: 75% of the Ontario part, up to",
+    "value": "$24,000",
+    "source": 5
+   },
+   {
+    "label": "Combined Ontario regular and enhanced rebate, generally up to",
+    "value": "$80,000",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Within two years after the end of the month in which tax first became payable (purchaser) or the self-supply occurred (builder). Other cases have their own deadlines.",
+   "type": "fixed-date"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form GST524 and the Ontario schedule RC7524-ON, plus GST525 for co-ops and multiple units. Not on the T1.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "GST524"
+  },
+  "law": {
+   "cite": "Excise Tax Act, s. 256.2",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-256.2.html"
+  },
+  "steps": [
+   {
+    "step": "Work out which rebate fits",
+    "detail": "A building with 4 or more qualifying units, or 10 or more, that you hold for long-term rental can use the purpose-built rebate. Other new rentals use the regular rebate."
+   },
+   {
+    "step": "Check the dates and values",
+    "detail": "Compare the unit's fair market value and your construction or agreement dates with the limits."
+   },
+   {
+    "step": "Collect the paperwork",
+    "detail": "Gather the purchase agreement, the GST/HST paid, and proof the units are for long-term residential rental."
+   },
+   {
+    "step": "File on time",
+    "detail": "File GST524 with the Ontario schedule, within the deadline for your application type."
+   }
+  ],
+  "needs": [
+   "Agreement of purchase and sale or self-supply records",
+   "Proof of GST/HST paid or deemed paid",
+   "Fair market value of each unit",
+   "Dates construction began and was substantially completed"
+  ],
+  "watch_outs": [
+   "The purpose-built rebate is not available for condominium units, single-unit housing, duplexes or triplexes. Those can still qualify for the regular rebate.",
+   "You cannot claim both the Ontario enhanced rebate and the purpose-built rebate for the same housing. If the housing qualifies for the purpose-built rebate, only that one applies.",
+   "The regular federal rebate shrinks from a unit value of $350,000 and ends at $450,000, though the Ontario rebate can still apply above that.",
+   "The Ontario enhanced rebate is temporary. It generally covers construction that begins from April 1, 2026 to March 31, 2027, or certain housing bought in that period if construction began earlier.",
+   "The purpose-built rebate also needs the building to be substantially completed before 2036."
+  ],
+  "in_2027": {
+   "line": "The Ontario enhanced rental rebate only covers construction that begins, or certain purchases made, up to March 31, 2027.",
+   "status": "law",
+   "source": 8
+  },
+  "value": {
+   "illustrative": "The amount scales with the tax you paid. The regular federal rebate is capped at $6,300 per unit. A purpose-built project can recover all of the federal part and the Ontario part, which can be large across a whole building."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-residential-rental-property-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To be eligible for the GST/HST NRRP rebate, the fair market value of the qualifying residential unit must be less than $450,000 when the tax was payable on the purchase or self-supply of the property.",
+    "figure": "$450,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-residential-rental-property-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The GST/HST NRRP rebate has increased from the current maximum of 36% to 100% of the GST or federal part of the HST paid, or deemed paid, on the purchase or self-supply purpose-built rental housing, with no phase-out thresholds.",
+    "figure": "36%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/purpose-built-rental-housing.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Construction began after September 13, 2023, but before 2031, and must be substantially completed before 2036",
+    "figure": "2031",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/new-residential-rental-property-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A rebate of 100% of the provincial part of the HST is also available for purpose-built rental housing situated in Newfoundland and Labrador, Nova Scotia, and Ontario where conditions for the federal PBRH rebate are met.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4231/gst-hst-new-residential-rental-property-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Multiply the amount from line A by 75%, up to a maximum of $24,000.",
+    "figure": "$24,000",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4231/gst-hst-new-residential-rental-property-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the maximum combined Ontario NRRP rebate and Ontario ENRRP rebate is generally $80,000.",
+    "figure": "$80,000",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4231/gst-hst-new-residential-rental-property-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you are a purchaser/landlord, you have to file the GST/HST NRRP rebate application within two years after the end of the month in which tax first becomes payable on your purchase",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/housing-rebates/ontario-enhanced-new-residential-rental-property-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, the Ontario ENRRP rebate applies to new housing where construction begins between April 1, 2026, and March 31, 2027, or to certain housing purchased during that period if construction began earlier.",
+    "figure": "March 31, 2027",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/19-3-9/purpose-built-rental-housing-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The proposed amendments mentioned in this memorandum received royal assent on March 26, 2026, and are now law.",
+    "figure": "March 26, 2026",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-256.2.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is 36% of the total tax under subsection 165(1) that is payable in respect of the purchase from the supplier or is deemed to have been paid in respect of the deemed purchase, and",
+    "figure": "36%",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-256.2.html",
+    "publisher": "Justice Laws Website",
+    "quote": "A × ($450,000 - B)/$100,000 ... is the lesser of $6,300 and the amount determined by the formula",
+    "figure": "$6,300",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4231/gst-hst-new-residential-rental-property-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For units with a FMV between $350,000 and $450,000, the rebate for some of the GST or federal part of the HST is gradually reduced. No rebate is available for the GST or federal part of the HST if a unit has a FMV of $450,000 or more.",
+    "figure": "$350,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "gst-hst-new-housing-rebate",
+   "rental-property-expenses",
+   "secondary-suite-and-short-term-rental-rules",
+   "gst-hst-small-supplier"
+  ]
+ },
+ {
+  "slug": "legal-fees-deduction",
+  "name": "Legal fees you can deduct",
+  "short": "Deductible legal fees",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Filing and fixing",
+  "for": [
+   "employee",
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Legal fees to collect pay, a pension or a retiring allowance, or to fight a CRA assessment come off your income.",
+  "answer": "You can deduct legal fees you pay to collect or establish a right to salary or wages, a pension benefit or a retiring allowance, and fees to object to or appeal an assessment. Different fees go on different lines: salary on line 22900, pension, retiring allowance and objection fees on line 23200, and fees tied to support you receive on line 22100. Fees to separate, divorce or settle custody are not deductible. Reduce the claim by any award or reimbursement for the fees.",
+  "who": "Employees chasing unpaid wages or severance, people fighting for a pension or retiring allowance, anyone disputing a CRA, EI or CPP decision, and people who receive support and pay lawyers to collect or establish it.",
+  "amounts": [
+   {
+    "label": "Carry-forward for unused pension and retiring allowance fees",
+    "value": "Seven years",
+    "source": 2
+   },
+   {
+    "label": "Cap on pension and retiring allowance fees in a year",
+    "value": "The pension or retiring allowance income you received that year, less any amount moved to an RRSP",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim fees paid in 2026 on your 2026 return, due April 30, 2027 (June 15, 2027 if self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 23200 (pension, retiring allowance and objection fees), line 22900 with Form T777 (salary), line 22100 (fees tied to support you receive)",
+   "t1_line": "23200",
+   "on_line": null,
+   "form": "Form T777 for line 22900"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 60(o) and s. 60(o.1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html"
+  },
+  "steps": [
+   {
+    "step": "Sort the fees by purpose",
+    "detail": "Ask your lawyer for an invoice that shows what the work was for, so deductible work is separate from other work."
+   },
+   {
+    "step": "Pick the right line",
+    "detail": "Salary fees go on T777 and line 22900. Pension, retiring allowance and objection fees go on line 23200. Fees tied to support you receive go on line 22100."
+   },
+   {
+    "step": "Subtract awards and reimbursements",
+    "detail": "Reduce your claim by any amount a court or the other side paid toward the fees."
+   },
+   {
+    "step": "Carry forward what you cannot use",
+    "detail": "Unused pension and retiring allowance fees can be carried forward for up to seven years."
+   }
+  ],
+  "needs": [
+   "Itemized invoices from your lawyer or accountant",
+   "Proof of payment",
+   "Court or settlement documents showing any fee award"
+  ],
+  "watch_outs": [
+   "Fees to separate or divorce, or to settle custody or visitation of a child, are not deductible.",
+   "Pension and retiring allowance fees are limited to the pension or retiring allowance income you received in the year, less any part you moved to an RRSP. The excess carries forward for up to seven years.",
+   "If you are awarded the cost of your legal fees in a later year, you report that amount as income that year.",
+   "Fees about support you receive go on line 22100, and fees to try to make child support non-taxable go on line 23200. Putting them on the wrong line can delay the claim."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You pay $5,000 in legal fees to object to a CRA reassessment and deduct them",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 5000
+    }
+   ],
+   "note": "Pension and retiring allowance fees are capped by the income you received that year."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23200-other-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "for advice or assistance to respond to the CRA when the CRA reviewed your income, deductions or credits for a year ... to object to or appeal an assessment or decision under the Income Tax Act, the Employment Insurance Act, the Canada Pension Plan or the Quebec Pension Plan",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23200-other-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim only up to the retiring allowance or pension income you received in the year minus any part of these amounts transferred to a RRSP or RRP. You can carry forward the legal fees you cannot claim in the year for up to seven years",
+    "figure": "seven years",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23200-other-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot claim legal fees that you incurred to separate or divorce, or to establish custody of, or visitation arrangements for, a child.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can deduct any legal fees you paid in the year to collect or establish a right to collect salary or wages.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22100-carrying-charges-interest-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "legal fees you incurred relating to support payments that your current or former spouse or common-law partner, or the natural parent of your child, paid or will have to pay to you",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23200-other-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You must reduce your claim by any award or reimbursement you received for these expenses. If you are awarded the cost of your deductible legal fees in a future year, report that amount as income for that year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html",
+    "publisher": "Justice Laws Website",
+    "quote": "amounts paid by the taxpayer in the year in respect of fees or expenses incurred in preparing, instituting or prosecuting an objection to, or an appeal in relation to,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23200-other-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "fees that you paid to collect (or establish a right to) a retiring allowance or pension benefit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the total of all legal expenses (other than those relating to a division or settlement of property arising out of, or on a breakdown of, a marriage or common-law partnership) paid by the taxpayer in the year or in any of the 7 preceding taxation years to collect or establish a right to an amount of",
+    "figure": "7",
+    "primary": true
+   }
+  ],
+  "related": [
+   "support-payments",
+   "employment-expenses",
+   "severance-to-rrsp",
+   "other-payments-deduction",
+   "taxpayer-relief",
+   "adjust-past-returns"
+  ]
+ },
+ {
+  "slug": "severance-to-rrsp",
+  "name": "Move severance pay straight into your RRSP",
+  "short": "Severance into your RRSP",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Part of a severance payment for service before 1996 can go straight into your RRSP with no room needed and no tax withheld.",
+  "answer": "A retiring allowance (severance) is taxable income, but you can move part of it into your own RRSP and deduct it. You can transfer $2,000 for each year or part-year you worked for the employer before 1996, plus $1,500 for each year before 1989 with no vested pension or DPSP benefit. This eligible part needs no RRSP room, and no tax is withheld when the employer transfers it directly. The rest can also go in, but only up to your RRSP deduction limit.",
+  "who": "Employees who receive a retiring allowance and worked for the paying employer, or a related employer, before 1996. The eligible part goes only to your own RRSP, not a spousal RRSP, and not if you were over 71 at the end of the year.",
+  "amounts": [
+   {
+    "label": "Eligible transfer per year or part-year of service before 1996",
+    "value": "$2,000",
+    "source": 1
+   },
+   {
+    "label": "Extra per year before 1989 with no vested pension or DPSP benefit",
+    "value": "$1,500",
+    "source": 1
+   },
+   {
+    "label": "Tax withheld on cash you take, up to $5,000",
+    "value": "10%",
+    "source": 4
+   },
+   {
+    "label": "Tax withheld on cash over $15,000",
+    "value": "30%",
+    "source": 4
+   },
+   {
+    "label": "Eligible part with 12 years of pre-1996 service",
+    "value": "$24,000",
+    "source": 1,
+    "derived": true,
+    "calc": "12 years x $2,000"
+   }
+  ],
+  "deadline": {
+   "date": "2027-03-01",
+   "words": "A transfer you make yourself must happen in the year you are paid or in the first 60 days of the next year (March 1, 2027 for 2026 pay)",
+   "type": "rrsp"
+  },
+  "done_by": "your employer",
+  "claim": {
+   "where": "Report the allowance on T1 line 13000, deduct the transfer on line 20800, and enter it on line 24640 and Schedule 7",
+   "t1_line": "20800",
+   "on_line": null,
+   "form": "Schedule 7"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 60(j.1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html"
+  },
+  "steps": [
+   {
+    "step": "Count your pre-1996 years",
+    "detail": "Count each year or part-year you worked for the employer or a related employer before 1996. The eligible part shows in box 66 of your T4."
+   },
+   {
+    "step": "Ask for a direct transfer",
+    "detail": "Tell the employer in writing that you want the eligible part sent straight to your RRSP, so no tax is withheld."
+   },
+   {
+    "step": "Decide on the rest",
+    "detail": "Part of the non-eligible amount can also go in, up to your RRSP deduction limit, with a written statement to your employer."
+   },
+   {
+    "step": "Report it",
+    "detail": "Include the full allowance on line 13000, deduct the transfer on line 20800, and fill in Schedule 7."
+   }
+  ],
+  "needs": [
+   "Your service dates with the employer",
+   "Your RRSP deduction limit from your notice of assessment",
+   "RRSP account details for the direct transfer",
+   "Your T4 slip with the code 66 and 67 amounts"
+  ],
+  "watch_outs": [
+   "Only service before 1996 counts. Years after that add nothing to the eligible amount.",
+   "The eligible part must go to your own RRSP. A spousal RRSP is not allowed for it, and amounts cannot be transferred if you were over 71 at year-end.",
+   "Cash you take instead of transferring is taxed at 10%, 20% or 30% withholding, which can be more or less than your actual tax.",
+   "If the allowance is paid in instalments, you can choose how the eligible and non-eligible parts apply to each year's instalment, so plan it before the first payment."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your income for the year is the level shown, and $24,000 of it is severance (a retiring allowance); the rest is wages. You transfer an eligible $24,000 (12 years of pre-1996 service) straight to your RRSP.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": {
+        "level": 1,
+        "plus": -24000
+       },
+       "other": 24000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": {
+        "level": 1,
+        "plus": -24000
+       },
+       "other": 24000,
+       "deduction": 24000
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "The severance is taxed as other income, so only the wages count for Ontario's low-income workers credit. The deduction does not reduce your RRSP room. This is tax put off: the $24,000 is taxed in full in the year you take it out of the RRSP or RRIF.",
+   "person": "an employee whose income includes $24,000 of severance; the rest is wages"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/transferring-eligible-part-a-retiring-allowance.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "$2,000 for each year or part-year of service before 1996 in which you were employed by the employer, or a person related to the employer from whom you received the retiring allowance ... you can also transfer an additional $1,500 for each year or part-year of service before 1989",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/transferring-eligible-part-a-retiring-allowance.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "No tax is withheld if your employer directly transfers the eligible part of your retiring allowance. ... The transfer of the eligible part of your retiring allowance to your RRSP, PRPP or SPP has no effect on your deduction limit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/transferring-eligible-part-a-retiring-allowance.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot transfer any part directly to a spousal or common-law partner RRSP. Also, amounts cannot be transferred to an RRSP if you were over 71 years old at the end of the tax year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/determining-tax-treatment/retiring-allowances.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "10% (5% for Quebec), $5,000 or less ... 20% (10% for Quebec), $5,001 to $15,000 ... 30% (15% for Quebec), $15,001 or more",
+    "figure": "$5,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/determining-tax-treatment/transfer-a-retiring-allowance.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Only the eligible portion of a retiring allowance can be contributed to an RRSP if the contributor is also the annuitant. In this case, the rollover is completed regardless of the RRSP room available to the person receiving the retiring allowance.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/determining-tax-treatment/transfer-a-retiring-allowance.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The part that you transfer cannot be more than the employee's available RRSP deduction limit for the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-2-employers-employees/series-2-employers-employees-folio-1-specific-plans-offered-employers-employees/income-tax-folio-s2-f1-c2-retiring-allowances.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the transfer must be made in the year in which the individual receives the retiring allowance or in the first 60 days of the following year.",
+    "figure": "60 days",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/transferring/transferring-eligible-part-a-retiring-allowance.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Claim a deduction for the amount you transfer to your RRSP on line 20800 of your income tax and benefit return. Write the amount of the transfer on line 24640 and in box 15 of Schedule 7.",
+    "figure": "line 20800",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(A) $2,000 multiplied by the number of years before 1996 during which the employee or former employee in respect of whom the payment was made (in this paragraph referred to as the \"retiree\") was employed by the employer or a person related to the employer",
+    "figure": "$2,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "legal-fees-deduction",
+   "reduce-tax-at-source",
+   "rrsp-deduct-later",
+   "spousal-rrsp"
+  ]
+ },
+ {
+  "slug": "deferred-salary-leave-plan",
+  "name": "Deferred salary leave plan (self-funded leave)",
+  "short": "Deferred salary leave plan",
+  "jurisdiction": "federal+ontario",
+  "kind": "deferral",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A written plan lets you set aside up to a third of your pay for up to six years to fund a leave, and you are taxed when you receive it.",
+  "answer": "In a deferred salary leave plan you and your employer agree in writing to hold back part of your pay and pay it to you during a leave of absence. You are taxed when you receive the money, not when you earn it. Each year you can defer at most 33 1/3% of your salary, the deferral period can last at most six years, the leave must run at least six consecutive months (three for full-time study), and you must return to work for at least as long as the leave.",
+  "who": "Employees whose employer offers a plan that follows the rules in the Income Tax Regulations. The plan must be mainly for funding a leave and not for retirement. Your employer decides whether to offer one.",
+  "amounts": [
+   {
+    "label": "Maximum share of salary deferred each year",
+    "value": "33 1/3%",
+    "source": 1
+   },
+   {
+    "label": "Longest deferral period",
+    "value": "Six years",
+    "source": 2
+   },
+   {
+    "label": "Shortest leave, general case",
+    "value": "Six consecutive months",
+    "source": 2
+   },
+   {
+    "label": "Shortest leave for full-time study",
+    "value": "Three consecutive months",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Set up the written plan before you start deferring salary",
+   "type": "rolling"
+  },
+  "done_by": "your employer",
+  "claim": {
+   "where": "No separate line. Salary paid during the leave is employment income on your T4 (box 14, T1 line 10100).",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Regulations, s. 6801(a)",
+   "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-6801.html"
+  },
+  "steps": [
+   {
+    "step": "Ask your employer for a written plan",
+    "detail": "The plan must set out the deferral percentage, deferral period, leave and return to work, and how the money is held."
+   },
+   {
+    "step": "Defer part of your salary",
+    "detail": "Up to 33 1/3% of your pay each year for a period of up to six years."
+   },
+   {
+    "step": "Take the leave",
+    "detail": "The leave must start right after the deferral period. You get your deferred salary plus interest, and no other pay from your employer."
+   },
+   {
+    "step": "Go back to work",
+    "detail": "Return to the same employer, or another employer in the same or a similar plan, for at least as long as the leave."
+   }
+  ],
+  "needs": [
+   "A written plan from your employer",
+   "Your leave and return dates",
+   "T4 slips for the deferral and leave years"
+  ],
+  "watch_outs": [
+   "If the plan stops meeting the conditions, it must be ended and all the deferred salary is paid to you and included in your income, according to the Department of Finance.",
+   "The regulation says the plan must be set up mainly to fund a leave, not to provide benefits on or after retirement, and it must require you to return to work for at least as long as the leave.",
+   "Interest earned on the deferred salary is employment income and is taxed as you receive it, not deferred.",
+   "CPP contributions are deducted on the deferred amounts when they are paid. All amounts must be paid out by the end of the first taxation year after the deferral period.",
+   "If the plan does not meet the regulation, the CRA treats the deferred pay as employment income in the year you earn it, so you get no deferral."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The plan mostly moves when you are taxed. You pay tax on the deferred pay in the leave year, when your income is lower than in your working years if the leave pay is smaller than your normal salary. The saving depends on how far your tax rate falls and is usually modest. The tax is put off, not removed: the deferred pay is taxed in the year the plan pays it to you."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-6801.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the amount of salary or wages deferred by the employee under all such arrangements ... does not exceed 33 1/3 per cent of the amount of the salary or wages that the employee would, but for the arrangements, reasonably be expected to have received in the year in respect of the services",
+    "figure": "33 1/3",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-6801.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(B) in any other case, six consecutive months ... not exceeding six years after the date on which the deferrals for the leave of absence commence",
+    "figure": "six years",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-6801.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(v) the arrangement provides that the employee is to return to his regular employment with the employer or an employer that participates in the same or a similar arrangement after the leave of absence for a period that is not less than the period of the leave of absence",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Salary and wages that are deferred under prescribed plans or arrangements are not covered by the preceding salary-deferral rules. Treat the deferred amounts in these cases as employment income in the year in which the employee receives them.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the arrangement is not a prescribed plan (see the following section), treat the deferred salary and wages as employment income in the year in which the employee earns the amount.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/department-finance/news/2020/07/relief-measures-for-registered-pension-plans-and-deferred-salary-leave-plans.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Under existing tax rules, when an employee's DSLP ceases to meet the relevant conditions, the plan must be terminated and all deferred salary must be paid to the employee and included in their income.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The interest income and other amounts earned by the deferred amount are employment income paid to the participant and must be reported in box 14 on the T4 slip.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-6801.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(vi) subject to subparagraph (iv), the arrangement provides that all amounts held for the employee's benefit under the arrangement shall be paid to the employee out of or under the arrangement no later than the end of the first taxation year that commences after the end of the deferral period;",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "employment-expenses",
+   "rpp-deduction",
+   "reduce-tax-at-source",
+   "severance-to-rrsp"
+  ]
+ },
+ {
+  "slug": "choose-which-home-to-designate",
+  "name": "Own a home and a cottage: choose which one to shelter",
+  "short": "Pick the home to shelter",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Home and housing",
+  "for": [
+   "homeowner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A family can designate only one home as its principal residence per year, so with a house and a cottage you choose which years shelter which gain.",
+  "answer": "Since 1982 a family can name only one home as its principal residence for each year. A cottage can qualify, so if you own a house and a cottage you can choose, when you sell, which years go to which property. The exempt part of the gain is the gain times one plus the years you designate, divided by the years you owned it. Sheltering the property whose gain grows faster per year of ownership leaves less taxable gain overall.",
+  "who": "Families that own two properties they lived in at some time, such as a house and a cottage. Your family means you, your spouse or common-law partner and your unmarried children under 18. You, your spouse or a child must have lived in the property during the year.",
+  "amounts": [
+   {
+    "label": "Principal residences per family per year (after 1981)",
+    "value": "One",
+    "source": 1
+   },
+   {
+    "label": "Land that counts with the home",
+    "value": "Half a hectare (1.24 acres)",
+    "source": 9
+   },
+   {
+    "label": "Holding period to avoid flipped-property tax",
+    "value": "365 consecutive days",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Designate in the year you sell, on that year's return (April 30 of the next year)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Schedule 3 and Form T2091(IND) for each property sold",
+   "t1_line": "12700",
+   "on_line": null,
+   "form": "Form T2091(IND)"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 40(2)(b) and s. 54 (definition of principal residence)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html"
+  },
+  "steps": [
+   {
+    "step": "List both properties",
+    "detail": "Write down each property's cost, current value and the years you have owned it."
+   },
+   {
+    "step": "Compare gain per year of ownership",
+    "detail": "Divide each estimated gain by the years you owned it. Each year you designate shelters about that much gain on that property."
+   },
+   {
+    "step": "Choose the years",
+    "detail": "You can designate fewer than all the years you owned the home, and the designation can be split between the two properties across years."
+   },
+   {
+    "step": "Report when you sell",
+    "detail": "Complete Schedule 3 and Form T2091(IND) for each property. Keep your decision in writing for when you sell the other one."
+   }
+  ],
+  "needs": [
+   "Purchase and sale records for both properties",
+   "Years each was lived in by you or your family",
+   "Estimated gain on each",
+   "Your spouse's records, because the designation covers the whole family"
+  ],
+  "watch_outs": [
+   "Only one home per family can be designated for any year after 1981. Using a year on the cottage uses it up for the house.",
+   "The CRA allows the exemption only if you report the sale and the designation on your return.",
+   "The extra \"plus 1\" year covers a year when one home is sold and another bought. It does not add a year to a second property you keep.",
+   "Before 1982 more than one housing unit per family could be designated, and spouses could designate different homes.",
+   "A home owned for less than 365 consecutive days is generally treated as business income, so the exemption does not help a quick flip."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The saving depends on both gains and the years you owned each property. Each designated year shelters roughly one year's share of that property's gain, so you want the years going to the property whose gain grows fastest."
+  },
+  "finance_measure": "Non-taxation of capital gains on principal residences",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can only designate one home as your family's principal residence for each year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can designate your home as your principal residence for all the years that you own and use it as your principal residence. However, in some situations, you may choose not to designate your home as your principal residence for one or more of those years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "There is a special rule (the \"plus 1\" rule) that allows a taxpayer to treat both properties as eligible for the principal residence exemption for a year when one residence is sold and another is purchased in the same year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is the amount determined by the formula ... A - (A × B/C) - D ... one plus the number of taxation years that end after the acquisition date for which the property is the taxpayer's principal residence",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your principal residence can be any of the following types of housing units: ... a cottage",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "owned or held for less than 365 consecutive days before its disposition is deemed to be business income and not a capital gain",
+    "figure": "365",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Effective 2016 and later tax years, the CRA will only allow the principal residence exemption if you report the disposition and designation of your principal residence on your income tax and benefit return.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, you should keep your decision in writing for future reference, especially for when you sell property 2.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Usually, the amount of land that you can consider as part of your principal residence is limited to half of a hectare (1.24 acres)",
+    "figure": "1.24",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "More than one housing unit per family can be designated as a principal residence. Therefore, spouses can designate different principal residences for these years.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "principal-residence-exemption",
+   "capital-gains-inclusion",
+   "change-in-use-election",
+   "secondary-suite-and-short-term-rental-rules"
+  ]
+ }
+]

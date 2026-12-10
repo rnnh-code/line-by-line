@@ -1,0 +1,1868 @@
+[
+ {
+  "slug": "dividend-tax-credit",
+  "name": "Dividend tax credit on Canadian dividends",
+  "short": "Dividend tax credit",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Investing",
+  "for": [
+   "investor",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Canadian dividends are taxed on a grossed-up amount, then a federal and an Ontario credit cut the tax, so dividends are usually taxed less than interest.",
+  "answer": "When a taxable Canadian corporation pays you a dividend, you report more than you received: 138% of an eligible dividend, or 115% of any other dividend. You then claim a federal credit and an Ontario credit that offset most of that extra tax. The result is a lower tax rate than on interest, and the gap is widest for eligible dividends. The credits come from your T5 or T3 slips and only apply to dividends from Canadian corporations held outside registered plans.",
+  "who": "Anyone resident in Ontario on December 31, 2026 who receives dividends from taxable Canadian corporations in a non-registered account, directly or through funds and trusts. Foreign dividends do not qualify. Dividends inside an RRSP or TFSA are not reported on your return, so they earn no credit.",
+  "amounts": [
+   {
+    "label": "Eligible dividends are reported at",
+    "value": "138% of the amount received",
+    "source": 2
+   },
+   {
+    "label": "Other dividends are reported at",
+    "value": "115% of the amount received",
+    "source": 2
+   },
+   {
+    "label": "Federal credit on eligible dividends (share of the reported amount)",
+    "value": "15.0198%",
+    "source": 3
+   },
+   {
+    "label": "Federal credit on other dividends (share of the reported amount)",
+    "value": "9.0301%",
+    "source": 3
+   },
+   {
+    "label": "Ontario credit on eligible dividends (2025 worksheet; 2026 not yet published)",
+    "value": "10%",
+    "source": 4
+   },
+   {
+    "label": "Ontario credit on other dividends (2025 worksheet; 2026 not yet published)",
+    "value": "2.9863%",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim it on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse are self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 40425 (federal credit); Ontario credit worked out on Worksheet ON428",
+   "t1_line": "40425",
+   "on_line": "ON428 line 61520 (line 57 on the 2025 form)",
+   "form": "Federal Worksheet; Worksheet ON428"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 121; Taxation Act, 2007 (Ontario), s. 19.1",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html"
+  },
+  "steps": [
+   {
+    "step": "Collect your slips",
+    "detail": "T5, T3 and T4PS slips show the grossed-up dividend amount and the federal credit already worked out."
+   },
+   {
+    "step": "Report the taxable amounts",
+    "detail": "Enter the grossed-up amounts on lines 12000 and 12010. Tax software copies them from the slip boxes."
+   },
+   {
+    "step": "Claim the federal credit",
+    "detail": "Enter the total credit from your slips on line 40425. With no slip, the Federal Worksheet gives the amount."
+   },
+   {
+    "step": "Claim the Ontario credit",
+    "detail": "Use Worksheet ON428 to work out the Ontario credit. It comes off after Ontario surtax is calculated."
+   }
+  ],
+  "needs": [
+   "T5, T3 or T4PS slips",
+   "Your broker's year-end tax package for non-registered accounts"
+  ],
+  "watch_outs": [
+   "Only dividends from taxable Canadian corporations qualify. Foreign dividends get no dividend credit, though they may earn a foreign tax credit.",
+   "The grossed-up amount is what counts as income, so it can raise your net income and reduce income-tested benefits or credits even when your tax stays low.",
+   "The credits are non-refundable. They reduce tax to zero but never produce a refund on their own.",
+   "The Ontario rates in the amounts list come from the 2025 worksheet. The 2026 worksheet was not published when this was written. The 2.9863% rate on other dividends applies to 2026 and falls to 1.9863% for 2027."
+  ],
+  "in_2027": {
+   "line": "Ontario's credit on non-eligible dividends falls from 2.9863% to 1.9863% for tax years ending after December 31, 2026. It is law (Bill 97, assented to April 24, 2026).",
+   "status": "law",
+   "source": 8
+  },
+  "value": {
+   "illustrative": "The saving depends on how many dividends you receive and your other income. The credits are built so that Canadian dividends are taxed at a lower rate than interest, and at lower incomes eligible dividends can be taxed at close to zero or less."
+  },
+  "finance_measure": "Dividend gross-up and tax credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40425-federal-dividend-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You received dividends from taxable Canadian corporations (foreign dividends do not qualify for this credit)",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Multiply the actual amount received by 138% and include the result on line 12000 ... Multiply the actual amount received by 115% and include the result on line 12000 and line 12010",
+    "figure": "138%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000-d1-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "of your return (1) - B × 9.0301% = 6 ... Amount A minus amount B = C × 15.0198% = + 7",
+    "figure": "15.0198%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d/5006-d-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Amount from line 12010 of your return - B × 2.9863% = 1 ... Amount A minus amount B = C × 10% = + 2",
+    "figure": "2.9863%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(ii) for taxation years after 2018, 9/13, and ... (iv) for taxation years after 2011, 6/11.",
+    "figure": "6/11",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.budget.ontario.ca/2026/annex.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Ontario's small business (non‐eligible) dividend tax credit rate would be reduced from 2.9863 per cent to 1.9863 per cent, effective January 1, 2027.",
+    "figure": "1.9863",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c2-taxable-dividends-corporations-resident-canada.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For the eligible dividend, the dividend gross-up (percentage of the dividend amount) is 38% and the federal dividend tax credit (fraction of the gross-up amount) is 6/11.",
+    "figure": "38%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.ontario.ca/laws/statute/s26002",
+    "publisher": "Ontario e-Laws, Government of Ontario",
+    "quote": "Plan to Protect Ontario Act (Budget Measures), 2026, S.O. 2026, c. 2 - Bill 97 ... Assented to April 24, 2026 ... (a.4) 15.2283 per cent of any amount required under subparagraph 82 (1) (b) (i) of the Federal Act to be included in computing the individual's income for the year, if the year ends after December 31, 2026",
+    "figure": "15.2283 per cent",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tax-free-eligible-dividends",
+   "foreign-tax-credit",
+   "asset-location",
+   "minimum-tax-carryover"
+  ]
+ },
+ {
+  "slug": "tax-free-eligible-dividends",
+  "name": "Eligible dividends can be almost tax-free at low income",
+  "short": "Almost tax-free dividends",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Investing",
+  "for": [
+   "investor",
+   "low income",
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "At lower incomes the federal and Ontario dividend credits can wipe out the tax on eligible dividends and even reduce tax on your other income.",
+  "answer": "Eligible dividends are reported at 138% of the cash you receive, then the federal credit (15.0198% of that amount) and the Ontario credit (10%) are subtracted. In the lowest federal and Ontario brackets the credits are bigger than the tax, so the combined rate is below zero. The dividends pay no tax and can absorb tax on other income. This holds only while your taxable income stays in the first brackets. The credits never create a refund.",
+  "who": "Ontario residents with low taxable income who hold shares of Canadian public companies, or funds that pay eligible dividends, in a non-registered account. It suits retirees and adults with little other income. It does nothing inside an RRSP or TFSA, where dividends are not reported.",
+  "amounts": [
+   {
+    "label": "Eligible dividends are reported at",
+    "value": "138% of the amount received",
+    "source": 1
+   },
+   {
+    "label": "Federal credit on eligible dividends (share of the reported amount)",
+    "value": "15.0198%",
+    "source": 2
+   },
+   {
+    "label": "Ontario credit on eligible dividends (2025 worksheet; 2026 not yet published)",
+    "value": "10%",
+    "source": 3
+   },
+   {
+    "label": "Top of the 5.05% Ontario bracket (taxable income)",
+    "value": "$53,891",
+    "source": 4
+   },
+   {
+    "label": "Combined federal and Ontario rate on eligible dividends in the lowest brackets",
+    "value": "-8.24%",
+    "derived": true,
+    "calc": "1.38 x (14% + 5.05%) minus 1.38 x (15.0198% + 10%) = -8.24%"
+   },
+   {
+    "label": "Cash eligible dividends that fill the 5.05% Ontario bracket",
+    "value": "about $39,000",
+    "derived": true,
+    "calc": "$53,891 divided by 1.38 = $39,051"
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "No deadline. The credits apply every year to the dividends you receive that year.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 lines 12000, 12010 and 40425; Ontario credit worked out on Worksheet ON428",
+   "t1_line": "40425",
+   "on_line": "ON428 line 61520 (line 57 on the 2025 form)",
+   "form": "Federal Worksheet; Worksheet ON428"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 121",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html"
+  },
+  "steps": [
+   {
+    "step": "Estimate your taxable income",
+    "detail": "Add your other income to 138% of the eligible dividends you expect. Compare the total with the bracket tops of $58,523 federal and $53,891 Ontario."
+   },
+   {
+    "step": "Check which dividends you hold",
+    "detail": "Dividends from most Canadian public companies are eligible. Your T5 slip shows eligible and other dividends in separate boxes."
+   },
+   {
+    "step": "Hold them outside registered plans",
+    "detail": "Dividends earn the credit only in a non-registered account. Inside an RRSP or TFSA they are not reported."
+   },
+   {
+    "step": "Report the slips and claim the credits",
+    "detail": "Enter the grossed-up amounts on line 12000, the federal credit on line 40425, and work out the Ontario credit on Worksheet ON428."
+   }
+  ],
+  "needs": [
+   "Estimate of your total income for the year",
+   "T5 or T3 slips showing eligible dividends"
+  ],
+  "watch_outs": [
+   "Only eligible dividends get this result. Other dividends carry a smaller credit, so some tax is still due at low incomes.",
+   "The credits are non-refundable. Once your tax reaches zero, extra credit is wasted, so large dividends with no other income do not produce a refund.",
+   "The grossed-up amount counts as income, so it can reduce income-tested benefits and credits.",
+   "The Ontario Health Premium is based on taxable income, which includes the grossed-up dividends, so some Ontario cost can remain."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "In the lowest brackets each dollar of eligible dividends produces a combined tax of about minus 8 cents, while interest in the same brackets is taxed at 19.05% (14% federal plus 5.05% Ontario). Your saving depends on how many dividends you hold and your other income."
+  },
+  "finance_measure": "Dividend gross-up and tax credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Multiply the actual amount received by 138% and include the result on line 12000",
+    "figure": "138%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000-d1-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Amount A minus amount B = C × 15.0198% = + 7",
+    "figure": "15.0198%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d/5006-d-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Amount A minus amount B = C × 10% = + 2",
+    "figure": "10%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14% ... | $0 | $53,891 | 5.05%",
+    "figure": "$53,891",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(iv) for taxation years after 2011, 6/11.",
+    "figure": "6/11",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "when taxable income is greater than $20,000 and less than or equal to $36,000, the premium is equal to the lesser of (i) $300 and (ii) 6% of taxable income greater than $20,000",
+    "figure": "$20,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "dividend-tax-credit",
+   "asset-location",
+   "tfsa"
+  ]
+ },
+ {
+  "slug": "foreign-tax-credit",
+  "name": "Foreign tax credit",
+  "short": "Foreign tax credit",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If another country taxed your foreign income, a federal and Ontario credit lets you offset that tax against what you owe in Canada.",
+  "answer": "If you paid tax to another country on foreign income that you report in Canada, you can claim a foreign tax credit. It reduces your federal tax. If it covers less than the foreign tax you paid, Ontario offers a second credit for the gap. For income from property, such as US dividends, the federal credit is capped at 15% of your net income from that property. Foreign tax above that cap can be deducted instead.",
+  "who": "Canadian residents who reported foreign income on their return and paid foreign income tax on it, such as US withholding on dividends from stocks in a non-registered account. Tax withheld inside a TFSA cannot be claimed, because income in a TFSA is not reported on your return.",
+  "amounts": [
+   {
+    "label": "Cap on the federal credit for foreign income from property",
+    "value": "15% of net income from that property",
+    "source": 2
+   },
+   {
+    "label": "US treaty limit on withholding from dividends paid to most Canadian residents",
+    "value": "15%",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim it on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse are self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 40500 with Form T2209; Ontario credit with Form T2036",
+   "t1_line": "40500",
+   "on_line": "ON428 line 82 on the 2025 form",
+   "form": "T2209; T2036"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 126",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-126.html"
+  },
+  "steps": [
+   {
+    "step": "Gather your slips",
+    "detail": "T3 and T5 slips show foreign income and the foreign tax paid. Your broker may also send a foreign income summary."
+   },
+   {
+    "step": "Convert to Canadian dollars",
+    "detail": "Use the Bank of Canada rate on the day the income and tax arose, or the annual average rate for payments spread through the year."
+   },
+   {
+    "step": "Report the full foreign income",
+    "detail": "Report the income before foreign tax. Do not subtract the foreign tax from it."
+   },
+   {
+    "step": "Complete Form T2209",
+    "detail": "Enter the amount from line 12 of Form T2209 on line 40500 of your return."
+   },
+   {
+    "step": "Complete Form T2036 for Ontario",
+    "detail": "If the federal credit is less than the foreign tax, Form T2036 gives the Ontario credit. Enter it on Form ON428."
+   }
+  ],
+  "needs": [
+   "T3 or T5 slips showing foreign income and foreign tax",
+   "Bank of Canada exchange rates",
+   "Form T2209 and Form T2036"
+  ],
+  "watch_outs": [
+   "Report the full foreign income. Do not subtract the foreign tax from it first.",
+   "The credit is limited to the Canadian tax on that income, so at lower incomes you may recover less than the tax withheld.",
+   "On foreign income from property, any foreign tax over 15% can be deducted on line 23200 instead of claimed as a credit.",
+   "Foreign dividends do not earn the dividend tax credit. The foreign tax credit is the only relief for them."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your job pays the income shown. On top of that you receive $2,000 of US dividends in a non-registered account, on which 15% ($300) is withheld, so your net income is the job income plus $2,000. The federal credit is the lesser of the $300 and your federal tax times $2,000 over your net income. Ontario's credit covers what is left, up to the same share of your Ontario tax.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "other": 2000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "other": 2000,
+       "tax_credit_fed": {
+        "by_income": [
+         170.32,
+         251.37,
+         300.0,
+         300.0,
+         300.0
+        ]
+       },
+       "tax_credit_on": {
+        "by_income": [
+         69.76,
+         48.63,
+         0.0,
+         0.0,
+         0.0
+        ]
+       }
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "The credit is limited to the Canadian tax on the foreign income, so lower incomes recover part of the $300 and the federal credit is topped up by the Ontario one."
+  },
+  "finance_measure": "Foreign tax credit for individuals",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40500-federal-foreign-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You were a resident of Canada at any time in the year You included on your Canadian tax return income from sources outside Canada that you paid non-business or business taxes on to a foreign country",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2209/t2209-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "non-business foreign tax credit for that income cannot be more than 15% of your net income from that property. However, you may be able to deduct the part of the foreign taxes you paid over 15% on line 23200 of your return.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "(b) 15 per cent of the gross amount of the dividends in all other cases.",
+    "figure": "15 per cent",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-126.html",
+    "publisher": "Justice Laws Website",
+    "quote": "A taxpayer who was resident in Canada at any time in a taxation year may deduct from the tax for the year otherwise payable under this Part by the taxpayer an amount equal to",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If your federal foreign tax credit on non-business income is less than the related tax you paid to a foreign country, you may be able to claim a provincial foreign tax credit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12100-interest-other-investment-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Do not subtract the foreign taxes from your income when you report it.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "dividend-tax-credit",
+   "asset-location",
+   "tfsa",
+   "foreign-property-reporting"
+  ]
+ },
+ {
+  "slug": "carrying-charges-interest",
+  "name": "Interest and carrying charges on investments",
+  "short": "Investment interest and fees",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Interest on money you borrowed to earn investment income, and some investment management fees, come off your income before tax.",
+  "answer": "You can deduct interest on money you borrowed to earn investment income such as interest or dividends, along with fees to manage investments held outside registered plans. The deduction reduces your taxable income at your marginal rate, federal and Ontario. It does not cover interest on loans to buy an RRSP, TFSA or other registered plan, brokerage commissions, or interest on an investment that can only produce capital gains.",
+  "who": "Anyone who borrowed money to buy investments that can pay interest or dividends in a non-registered account, or who pays fees to manage or advise on those investments. The borrowed money must still be used to earn income when you pay the interest.",
+  "amounts": [
+   {
+    "label": "Interest on money borrowed to earn investment income",
+    "value": "Deductible",
+    "source": 1
+   },
+   {
+    "label": "Interest on money borrowed to contribute to an RRSP, TFSA or other registered plan",
+    "value": "Not deductible",
+    "source": 1
+   },
+   {
+    "label": "Fees to manage investments inside a registered plan",
+    "value": "Not deductible",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim it on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse are self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 22100, using the Federal Worksheet",
+   "t1_line": "22100",
+   "on_line": null,
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 20(1)(c)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html"
+  },
+  "steps": [
+   {
+    "step": "Add up what you paid in 2026",
+    "detail": "Total the interest on investment loans and the fees for managing or advising on non-registered investments."
+   },
+   {
+    "step": "Check what the borrowed money is used for",
+    "detail": "Interest is deductible only on borrowed money used to earn income from property. Keep investment loans apart from personal borrowing."
+   },
+   {
+    "step": "Claim it on line 22100",
+    "detail": "Use the chart on the Federal Worksheet for line 22100 and enter the result on your return."
+   },
+   {
+    "step": "Keep your records",
+    "detail": "Keep loan statements, interest receipts and fee invoices in case the CRA asks to see them."
+   }
+  ],
+  "needs": [
+   "Loan statements showing interest paid",
+   "Broker or adviser fee statements for non-registered accounts",
+   "Records showing what the borrowed money bought"
+  ],
+  "watch_outs": [
+   "If the only earnings your investment can produce are capital gains, you cannot claim the interest you paid.",
+   "The CRA looks at the current use of the borrowed money. If you move it to a personal use, interest on that part stops being deductible.",
+   "Interest on money borrowed to contribute to an RRSP, TFSA, RESP or similar plan is never deductible.",
+   "Brokerage fees and commissions are added to your cost or taken off your proceeds when you work out a capital gain. They do not go on line 22100."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You pay $3,000 of interest on a loan used to buy dividend-paying shares",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 3000
+    }
+   ],
+   "note": "The dividends and interest the investment pays are taxable income in the same year or later."
+  },
+  "finance_measure": "Deduction of interest and carrying charges incurred to earn investment income",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22100-carrying-charges-interest-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "most interest you paid on money you borrowed and used to try to earn investment income, such as interest and dividends ... If the only earnings your investment can produce are capital gains, you cannot claim the interest you paid.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) borrowed money used for the purpose of earning income from a business or property (other than borrowed money used to acquire property the income from which would be exempt or to acquire a life insurance policy),",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Several decisions of the Supreme Court of Canada, notably Canada Safeway, Bronfman Trust and Shell, have made it clear that the relevant use is the current use and not the original use of borrowed money.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "make-mortgage-interest-deductible",
+   "prescribed-rate-spousal-loan",
+   "dividend-tax-credit"
+  ]
+ },
+ {
+  "slug": "make-mortgage-interest-deductible",
+  "name": "Make your mortgage interest deductible (the Smith manoeuvre)",
+  "short": "Make mortgage interest deductible",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Investing",
+  "for": [
+   "investor",
+   "homeowner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "The Smith manoeuvre turns mortgage debt into investment debt so the interest can be deducted. It adds risk, and the CRA can challenge it.",
+  "answer": "Interest on a mortgage for your home is not deductible. Interest on money borrowed to earn investment income is. This idea is widely called the Smith manoeuvre. The simple version is to sell non-registered investments, pay down the mortgage, then borrow to reinvest. The CRA traces borrowed money to its current use, so records matter. Selling can trigger capital gains tax, and the idea works only with taxable accounts. Ask a tax professional before you start.",
+  "who": "Homeowners with a mortgage and non-registered investments, ideally with little accrued gain, or a mortgage that comes with a linked credit line. The new investments must be able to earn interest or dividends. RRSP and TFSA holdings cannot be used this way.",
+  "amounts": [
+   {
+    "label": "Share of a capital gain included in income when you sell",
+    "value": "One half",
+    "source": 4
+   },
+   {
+    "label": "Interest deduction on a borrowing",
+    "value": "Only for the part traced to an income-earning use",
+    "source": 1
+   },
+   {
+    "label": "Repaying part of a loan used for both income and personal purposes",
+    "value": "Reduces both parts together",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "No deadline. Interest counts in the year you pay it, so the structure needs to be in place before that year ends.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 22100, using the Federal Worksheet",
+   "t1_line": "22100",
+   "on_line": null,
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 20(1)(c)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html"
+  },
+  "steps": [
+   {
+    "step": "List your non-registered investments",
+    "detail": "Note the cost and the current value of each one. Selling triggers a capital gain on the difference, so compare the tax with the interest you expect to save."
+   },
+   {
+    "step": "Pay down the mortgage with the proceeds",
+    "detail": "Keep a clear record of the sale and the payment so the money can be traced."
+   },
+   {
+    "step": "Borrow a separate amount to invest",
+    "detail": "Use a loan or credit line used only for investments. Mixing personal spending into it makes the interest harder to trace."
+   },
+   {
+    "step": "Or use a readvanceable mortgage (common practice)",
+    "detail": "Some lenders link a credit line to a mortgage. Each mortgage payment frees room on the line, and you borrow that room to invest. No government page describes this setup. The same tracing rules apply."
+   },
+   {
+    "step": "Claim the interest on line 22100",
+    "detail": "Deduct the interest paid each year and keep the statements."
+   },
+   {
+    "step": "Ask a tax professional first",
+    "detail": "The rules on tracing and on tax avoidance turn on your own loans, dates and records."
+   }
+  ],
+  "needs": [
+   "Brokerage statements showing cost and sale proceeds",
+   "Mortgage and loan statements",
+   "A separate account or loan for the new investments"
+  ],
+  "watch_outs": [
+   "Trace the money. The borrowed money must be traced directly to an income-producing use (CRA Income Tax Folio S3-F6-C1, Interest Deductibility). Repaying principal on one account used for both income and personal purposes reduces both parts, so keep the loans separate.",
+   "The purpose test in ITA 20(1)(c) needs borrowed money used to earn income from a business or property. If the new investments can only produce capital gains, the interest is not deductible.",
+   "The general anti-avoidance rule (ITA 245) lets the CRA deny the tax benefit of a transaction done for a main purpose of getting that benefit, if it misuses or abuses the Act. Ask a tax professional before you do this.",
+   "Borrowing to invest adds risk. Your investments can fall in value while the debt stays the same, and the interest is due either way.",
+   "Selling investments with a gain creates tax on half the gain. The strategy can cost more than it saves."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You move $200,000 of mortgage debt into a $200,000 investment loan at 5% and deduct $10,000 of interest",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 10000
+    }
+   ],
+   "note": "The saving is the tax refund on the interest. Selling investments to pay down the mortgage can trigger a one-time capital gain. The interest is money you pay out and the figure is only the tax back on it, so the move pays only if the investments earn more than the loan costs after tax."
+  },
+  "finance_measure": "Deduction of interest and carrying charges incurred to earn investment income",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In determining what borrowed money has been used for, the onus is on a taxpayer to trace or link the borrowed money to a specific eligible use, giving effect to the existing legal relationships.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "any repayment of the principal portion of a borrowing would reduce the portions of the line of credit, mortgage or loan that are used for both eligible and ineligible purposes.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) borrowed money used for the purpose of earning income from a business or property (other than borrowed money used to acquire property the income from which would be exempt or to acquire a life insurance policy),",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+    "publisher": "Justice Laws Website",
+    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer's capital gain for the year from the disposition of the property;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22100-carrying-charges-interest-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the only earnings your investment can produce are capital gains, you cannot claim the interest you paid.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The term use refers to the current use of the borrowed money and in certain situations may include indirect use.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-245.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(2) Where a transaction is an avoidance transaction, the tax consequences to a person shall be determined as is reasonable in the circumstances in order to deny a tax benefit that, but for this section, would result, directly or indirectly, from that transaction or from a series of transactions that includes that transaction.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "carrying-charges-interest",
+   "capital-gains-inclusion",
+   "prescribed-rate-spousal-loan"
+  ]
+ },
+ {
+  "slug": "prescribed-rate-spousal-loan",
+  "name": "Prescribed-rate loan to a lower-income spouse",
+  "short": "Prescribed-rate spousal loan",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Lend money to a lower-income spouse at the CRA prescribed rate, 3% through March 31, 2027, and the investment income is taxed to the spouse who earns it.",
+  "answer": "Income from money you give or lend to your spouse is normally taxed back to you. A loan at the CRA prescribed rate switches that off. The rate in force on the day you make the loan applies for the whole loan. It is 3% for loans made from October 1 to December 31, 2026, and 3% for January 1 to March 31, 2027. Your spouse invests the money and pays you the interest by January 30 each year.",
+  "who": "Married or common-law couples where one partner pays tax at a higher rate and has savings to lend. The lower-income partner invests the loan in their own name and pays the interest every year. Loans to related minors follow similar rules.",
+  "amounts": [
+   {
+    "label": "Prescribed rate for loans made October 1 to December 31, 2026",
+    "value": "3%",
+    "source": 1
+   },
+   {
+    "label": "Prescribed rate for loans made January 1 to March 31, 2027",
+    "value": "3%",
+    "source": 2
+   },
+   {
+    "label": "Interest for each year must be paid within",
+    "value": "30 days after the end of the year",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-01-30",
+   "words": "The legal date to pay 2026 interest is January 30, 2027, a Saturday. As a caution, pay by Friday, January 29, 2027, so the payment is clearly in time.",
+   "type": "fixed-date"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Lender reports the interest on T1 line 12100. Borrower deducts it on line 22100.",
+   "t1_line": "22100",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 74.5(2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.5.html"
+  },
+  "steps": [
+   {
+    "step": "Sign a loan agreement",
+    "detail": "State the amount and an interest rate at least equal to the prescribed rate on the day the loan is made."
+   },
+   {
+    "step": "Move the money to your spouse's own account",
+    "detail": "Keep it apart from joint money so the loan and its investments are easy to trace."
+   },
+   {
+    "step": "Your spouse invests in their own name",
+    "detail": "The investment income and gains belong to the borrower, as long as the conditions are met every year."
+   },
+   {
+    "step": "Pay the interest by January 30",
+    "detail": "Each year's interest must be paid within 30 days after the year ends. Keep proof of the payment."
+   },
+   {
+    "step": "Report it on both returns",
+    "detail": "You report the interest as investment income. Your spouse deducts it as an investment loan expense."
+   }
+  ],
+  "needs": [
+   "A signed loan agreement showing the date, amount and rate",
+   "Proof of each yearly interest payment",
+   "A separate investment account in the borrower's name"
+  ],
+  "watch_outs": [
+   "Miss one year's interest payment and the income is taxed back to you for that year and every year after. The legal deadline for 2026 interest is January 30, 2027, which is a Saturday. As a caution, pay by Friday, January 29, 2027, and keep the bank record.",
+   "If you miss the deadline, the attribution rules apply again: income from the lent money is taxed to you under ITA 74.1(1), and capital gains under ITA 74.2. You also lose the protection for every later year, because ITA 74.5(2) needs each earlier year's interest to have been paid on time.",
+   "The rate is fixed by the day the loan is made. The law tests the prescribed rate in effect when the loan was made, so a lower rate later does not help an older loan.",
+   "The interest is taxable income for you. The plan helps only if the investment return beats the loan rate.",
+   "Do not mix the loan with joint accounts or gifts. The attribution rules cover property you lend or transfer to your spouse."
+  ],
+  "in_2027": {
+   "line": "The prescribed rate is 3% for January 1 to March 31, 2027, so a loan made in that quarter locks in 3%.",
+   "status": "announced",
+   "source": 2
+  },
+  "value": {
+   "scenario": "You earn the income shown from a job and your spouse earns $30,000 from a job. You lend your spouse $200,000 at 3% for the whole year, and they invest it at 6% in ordinary interest ($12,000). They pay you $6,000 of interest, which is your income, and deduct it. The figure compares that with you investing the $200,000 yourself and paying tax on all $12,000.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "other": 12000
+      },
+      {
+       "label": "Your spouse",
+       "employment": 30000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "other": 6000
+      },
+      {
+       "label": "Your spouse",
+       "employment": 30000,
+       "other": 6000
+      }
+     ],
+     "couple": true
+    }
+   ],
+   "note": "Both spouses are priced on their own returns, with $6,000 of interest on your return and $6,000 left on your spouse's. Ontario's low-income workers credit is tested on your combined income, so it adds little at these incomes. The loan pays only when the investments earn more than the 3% loan rate, and at a return equal to the loan rate nothing is shifted. A spouse with more income gains less.",
+   "person": "a married couple who both have job income"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2026-q4.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "These rates will be in effect from October 1, 2026 to December 31, 2026. ... The interest rate used to calculate taxable benefits for employees and shareholders from interest free and low-interest loans will be 3%.",
+    "figure": "3%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2027-q1.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "These rates will be in effect from January 1, 2027  to March 31, 2027. ... The interest rate used to calculate taxable benefits for employees and shareholders from interest free and low-interest loans will be 3%.",
+    "figure": "3%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) the amount of interest that was payable in respect of the particular year in respect of the loan was paid not later than 30 days after the end of the particular year; and",
+    "figure": "30 days",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "do not apply to any income, gain or loss derived in a particular taxation year from lent property or from property substituted therefor if (a) interest was charged on the loan at a rate equal to or greater than the lesser of (i) the prescribed rate that was in effect at the time the loan was made",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-4301.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) every other provision of the Act in which reference is made to a prescribed rate of interest or to interest at a prescribed rate, the prescribed rate in effect during any particular quarter is the rate determined under subparagraph (a)(i) in respect of the particular quarter.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may have to report income, such as dividends (line 12000) or interest (line 12100) from property (including money and any replacement property) that you loaned or transferred to: your spouse or common-law partner",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "any income or loss, as the case may be, of that person for a taxation year from the property or from property substituted therefor ... is deemed to be income or a loss, as the case may be, of the individual for the year and not of that person.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "gift-to-adult-children",
+   "carrying-charges-interest",
+   "spouse-amount"
+  ]
+ },
+ {
+  "slug": "gift-to-adult-children",
+  "name": "Give investments to adult children or minors to split income",
+  "short": "Gift investments to children",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Investing",
+  "for": [
+   "investor",
+   "parent"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Income from investments you give to an adult child is taxed to the child. Capital gains on investments given to a minor are not taxed back to you.",
+  "answer": "Income on property you give or lend to a child under 18 is taxed to you, but capital gains on that property are not. Once the child is 18 by year-end, attribution stops, so income from a gift to an adult child is taxed in their hands at their own rate. The gift itself counts as a sale at fair market value, so you report any accrued gain. Dividends and gains on private company shares can face the tax on split income.",
+  "who": "Parents or grandparents with taxable investments who have an adult child in a lower tax bracket, or who want a minor child to realize capital gains. The gift must be real. You give up ownership of the property. Interest and dividends on gifts to a minor are still taxed to you.",
+  "amounts": [
+   {
+    "label": "Child's age at year-end when attribution of income stops",
+    "value": "18",
+    "source": 1
+   },
+   {
+    "label": "Federal rate on split income for a specified individual",
+    "value": "33%",
+    "source": 5
+   },
+   {
+    "label": "Share of a capital gain included in income when you gift the property",
+    "value": "One half",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "No deadline. You choose when to give. The gift counts as a sale in the year you make it, so a gift on or before December 31, 2026 is reported on your 2026 return.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "You report any gain on Schedule 3 (T1 line 12700). The child reports the income on their own return.",
+   "t1_line": "12700",
+   "on_line": null,
+   "form": "Schedule 3"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 74.1(2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.1.html"
+  },
+  "steps": [
+   {
+    "step": "Check the child's age",
+    "detail": "Attribution of income stops for a year only if the child is 18 or older by the end of that year."
+   },
+   {
+    "step": "Work out your gain on the gift",
+    "detail": "A gift of capital property counts as a sale at fair market value. Subtract your adjusted cost base to find the gain."
+   },
+   {
+    "step": "Transfer the investments",
+    "detail": "Move the shares to an account in the child's name. The child reports the income on their own return."
+   },
+   {
+    "step": "Report your gain",
+    "detail": "Include any taxable capital gain from the gift on Schedule 3 of your own return."
+   }
+  ],
+  "needs": [
+   "Adjusted cost base of the investments",
+   "Fair market value on the date of the gift",
+   "Child's age and income level"
+  ],
+  "watch_outs": [
+   "The gift counts as a sale at fair market value, so you owe tax on half of any gain even though you receive no cash.",
+   "While the child is under 18, dividends and interest on the gift are taxed to you. Only capital gains escape attribution.",
+   "Taxable dividends on private company shares, and some gains on them, are taxed as split income at the top federal rate for a child under 18.",
+   "Once given, the property belongs to the child. A gift cannot be reversed to get it back without further tax effects."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You earn the income shown from a job. You give $100,000 in cash to a single adult child who earns $30,000 from a job. The money earns 5% ordinary interest ($5,000) in a non-registered account, taxed to your child. The figure compares that with you keeping the money and paying tax on the same $5,000.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "other": 5000
+      },
+      {
+       "label": "Your adult child",
+       "employment": 30000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level"
+      },
+      {
+       "label": "Your adult child",
+       "employment": 30000,
+       "other": 5000
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "The figure compares $5,000 taxed on top of your income with $5,000 taxed on top of your child's $30,000. The saving is only the gap between the two tax rates. The money now belongs to your child and cannot be taken back. Giving property that has gained in value can trigger a gain for you.",
+   "person": "a parent with job income and a single adult child who earns $30,000 from a job"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "who was under 18 years of age ... is deemed to be income or a loss, as the case may be, of the individual and not of that person unless that person has, before the end of the taxation year, attained the age of 18 years.",
+    "figure": "18",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.2.html",
+    "publisher": "Justice Laws Website",
+    "quote": "to or for the benefit of a person (in this subsection referred to as the \"recipient\") who is the individual's spouse or common-law partner or who has since become the individual's spouse or common-law partner",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/transfers-capital-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you give capital property as a gift, you are considered to have sold it at its fair market value (FMV) at the time you give the gift.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "a related minor (including a niece or a nephew) who was under 18 years of age at the end of 2025 ... You may also have to report capital gains on line 12700 from property that you loaned or transferred to your spouse or common-law partner",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t1206/t1206-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Amount from line 7 multiplied by 33%",
+    "figure": "33%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+    "publisher": "Justice Laws Website",
+    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer's capital gain for the year from the disposition of the property;",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "prescribed-rate-spousal-loan",
+   "capital-gains-inclusion",
+   "asset-location"
+  ]
+ },
+ {
+  "slug": "asset-location",
+  "name": "Hold the right investment in the right account",
+  "short": "Right investment, right account",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "The account that holds an investment decides how it is taxed, so interest often belongs in an RRSP or TFSA and Canadian dividends and growth stocks in a taxable account.",
+  "answer": "The same investment is taxed differently depending on the account. Interest is fully taxable outside a registered plan. Eligible Canadian dividends earn a credit there, and only half of a capital gain is taxable. A TFSA is tax-free, while RRSP withdrawals are taxed in full as income. Putting interest-paying holdings inside registered plans and Canadian dividend or growth holdings in a taxable account can lower your tax. US dividends in an RRSP avoid US withholding.",
+  "who": "Anyone with both registered accounts (RRSP, TFSA) and a taxable investment account. It matters most when you have room in more than one type of account and hold a mix of interest, dividend and growth investments.",
+  "amounts": [
+   {
+    "label": "Income and gains in a TFSA",
+    "value": "Generally tax-free",
+    "source": 1
+   },
+   {
+    "label": "RRSP withdrawals",
+    "value": "Included in income in full",
+    "source": 2
+   },
+   {
+    "label": "Share of a capital gain included in income",
+    "value": "One half",
+    "source": 3
+   },
+   {
+    "label": "US withholding on dividends for most Canadian residents",
+    "value": "15%",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "No deadline. Choose the account each time you buy, and review every year.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "No claim to make. Report income from taxable accounts as usual (T1 lines 12000, 12100 and 12700).",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.2 (TFSA) and s. 146(8) (RRSP)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.2.html"
+  },
+  "steps": [
+   {
+    "step": "List what you hold by type",
+    "detail": "Sort holdings into interest-paying, Canadian dividend, foreign dividend and growth investments."
+   },
+   {
+    "step": "Fill registered room first with interest-paying holdings",
+    "detail": "Bonds, GICs and similar holdings are taxed in full as interest outside a registered plan."
+   },
+   {
+    "step": "Keep Canadian dividend and growth holdings in the taxable account",
+    "detail": "They get the dividend credit and the one-half inclusion on gains, which a registered plan would not use."
+   },
+   {
+    "step": "Put US dividend stocks in an RRSP if you can",
+    "detail": "The Canada-US treaty exempts pension and retirement arrangements from US withholding. A TFSA is not covered."
+   },
+   {
+    "step": "Review each year",
+    "detail": "Contribution room, income and holdings change. Selling in a taxable account to rebalance can trigger a gain."
+   }
+  ],
+  "needs": [
+   "Your RRSP and TFSA contribution room",
+   "A list of holdings and the accounts that hold them"
+  ],
+  "watch_outs": [
+   "Contribution room limits how much you can move into registered plans.",
+   "Selling a holding in a taxable account to move it triggers a taxable capital gain on the increase in value.",
+   "The dividend tax credit is wasted inside an RRSP, because withdrawals are taxed as ordinary income whatever the source.",
+   "US withholding on dividends paid to a TFSA is generally not exempt, and the tax withheld cannot be claimed back.",
+   "Trading in a TFSA with the frequency and experience of a professional trader can turn the income into taxable business income."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The saving comes from the gap between tax rates on each type of income. Interest is taxed at your full marginal rate, eligible dividends at a much lower rate and capital gains on half the gain. Moving $10,000 a year of interest income into a TFSA saves your marginal rate on that interest."
+  },
+  "finance_measure": "Tax-Free Savings Account",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Any contribution you make to your TFSA and any income you earn through interest, dividends or capital gains are generally tax-free, even when you make a withdrawal.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+    "publisher": "Justice Laws Website",
+    "quote": "There shall be included in computing a taxpayer's income for a taxation year the total of all amounts received by the taxpayer in the year as benefits out of or under registered retirement savings plans",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+    "publisher": "Justice Laws Website",
+    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer's capital gain for the year from the disposition of the property;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "income referred to in Articles X (Dividends) and XI (Interest) derived by a trust, company, organization or other arrangement that is a resident of a Contracting State, generally exempt from income taxation in a taxable year in that State and operated exclusively to administer or provide pension, retirement or employee benefits shall be exempt",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1995-1997-2007.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "(b) 15 per cent of the gross amount of the dividends in all other cases.",
+    "figure": "15 per cent",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.disnat.com/en/learning/trading-basics/dbulletin/foreign-investments-in-an-rrsp-or-tfsa",
+    "publisher": "Desjardins Online Brokerage",
+    "quote": "By contrast, this exemption does not apply in the case of a TFSA since such an account is not treated as the equivalent of a pension plan. A 15% tax will be deducted at source in the United States on US-based dividends paid to a TFSA.",
+    "figure": "15%",
+    "primary": false
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "TFSA holders who invest with the frequency and experience of a professional trader may have their account deregistered and any income earned taxed as a business.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tfsa",
+   "rrsp-deduction",
+   "dividend-tax-credit",
+   "foreign-tax-credit"
+  ]
+ },
+ {
+  "slug": "flow-through-shares",
+  "name": "Flow-through shares and mineral exploration tax credits",
+  "short": "Flow-through shares",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "The deduction and credits are law for now. Extending the federal credits to March 31, 2032 is proposed in Budget 2026 and not in a passed bill.",
+  "summary": "Flow-through shares let you deduct a mining company's exploration spending, plus a 15% federal credit (30% for critical minerals) and a 5% Ontario refundable credit.",
+  "answer": "A mining exploration company can pass its exploration spending to you when you buy flow-through shares. You deduct the renounced expenses on line 22400. Ontario adds a refundable 5% credit for Ontario spending. The federal Mineral Exploration Tax Credit is 15% of the spending left after that Ontario credit, and the critical mineral version is 30%. You add both credits to next year's income. The shares cost nil for tax, so the full sale price is a capital gain.",
+  "who": "Ontario residents with enough tax to use a large deduction who accept the risk of junior mining shares. Individuals only can claim the Ontario credit. The company must be a mining exploration company, and you must buy under a flow-through share agreement.",
+  "amounts": [
+   {
+    "label": "Federal Mineral Exploration Tax Credit",
+    "value": "15% of specified exploration expenses",
+    "source": 1
+   },
+   {
+    "label": "Federal Critical Mineral Exploration Tax Credit",
+    "value": "30% of specified critical mineral expenses",
+    "source": 2
+   },
+   {
+    "label": "Ontario focused flow-through share credit (refundable)",
+    "value": "5% of eligible Ontario exploration expenses",
+    "source": 3
+   },
+   {
+    "label": "Unused federal credit can be carried",
+    "value": "back 3 years and forward 20 years",
+    "source": 4
+   },
+   {
+    "label": "Federal credits end for agreements made after (program expiry under current law, not your 2026 action date)",
+    "value": "March 31, 2027",
+    "source": 1
+   },
+   {
+    "label": "Federal credit on $1,000 of Ontario spending, after the $50 Ontario credit",
+    "value": "$142.50",
+    "source": 10
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "For your 2026 return, buy under the flow-through agreement and have the company renounce the spending to you effective on or before December 31, 2026. March 31, 2027 is a separate date: it is when the federal credits are set to expire for new agreements under current law",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 22400 with Form T1229. Federal credit on line 41200 with Form T2038(IND). Ontario credit on Form ON479 with Form T1221.",
+   "t1_line": "22400",
+   "on_line": "ON479 line 17 on the 2025 form",
+   "form": "T1229; T2038(IND); T1221; ON479"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 66(12.6)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-66.html"
+  },
+  "steps": [
+   {
+    "step": "Buy under a flow-through share agreement",
+    "detail": "The company must incur the exploration expenses within 24 months after the month of the agreement and then renounce them to you."
+   },
+   {
+    "step": "Wait for your T101 slip",
+    "detail": "The company reports the renounced expenses on the slip. Use it to complete Form T1229."
+   },
+   {
+    "step": "Claim the deduction",
+    "detail": "Enter the amount on line 22400 of your return."
+   },
+   {
+    "step": "Claim the federal credit",
+    "detail": "Complete Form T2038(IND) and enter the credit on line 41200."
+   },
+   {
+    "step": "Claim the Ontario credit",
+    "detail": "Complete Form T1221, then enter 5% of the qualifying expenses on Form ON479."
+   }
+  ],
+  "needs": [
+   "T101 slip from the company",
+   "Form T1229",
+   "Form T2038(IND)",
+   "Form T1221 and Form ON479 for Ontario"
+  ],
+  "watch_outs": [
+   "The shares are treated as costing nil, so when you sell, the whole proceeds are a capital gain.",
+   "The credits apply only to expenses that qualify. The federal credits cover specified mineral exploration expenses incurred in Canada and renounced to you.",
+   "Budget 2026 proposes to extend the federal credits to agreements on or before March 31, 2032. Until the bill passes, the March 31, 2027 end date stands.",
+   "Next year you must add both credits to your income. On $20,000 of shares that is $3,850 ($2,850 federal and $1,000 Ontario), taxed at your rate then. The figure above is first-year relief only.",
+   "Junior mining shares can lose most of their value. The tax benefit does not protect your money."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes to extend the 15% and 30% federal credits to agreements made on or before March 31, 2032, and to add antimony.",
+   "status": "proposed",
+   "source": 7
+  },
+  "value": {
+   "scenario": "You buy $20,000 of flow-through shares in an Ontario exploration company, which renounces $20,000 of qualifying mineral exploration spending. The Ontario credit is 5%, or $1,000, and the federal credit is 15% of the other $19,000, or $2,850. This is first-year relief only",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 20000
+    },
+    {
+     "kind": "tax_credit",
+     "fed": 2850
+    },
+    {
+     "kind": "refundable",
+     "amount": 1000
+    }
+   ],
+   "note": "First year only. The figure has three parts: the tax saved by the $20,000 deduction ($4,114 at $40,000 income, $5,851 at $75,000, $7,082 at $120,000, $8,994 at $180,000 and $10,706 at $300,000), the federal credit ($2,850, but only as far as it reduces your federal tax, so $497 at $40,000), and the $1,000 Ontario refundable credit. Next year you add the credits to your income, which gives back part of this relief. Unused federal credit carries back or forward. The shares cost nil for tax, so a sale triggers a gain."
+  },
+  "finance_measure": "Mineral Exploration Tax Credit for Flow-Through Share Investors",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The Mineral Exploration Tax Credit (METC) is equal to 15 per cent of the specified mineral exploration expenses incurred in Canada and renounced to flow-through share investors. The METC is set to expire on March 31, 2027.",
+    "figure": "15 per cent",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The Critical Mineral Exploration Tax Credit (CMETC) is equal to 30 per cent of specified critical mineral exploration expenses incurred in Canada and renounced to flow-through share investors.",
+    "figure": "30 per cent",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-focused-flow-through-share-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "You can also claim 5% of Ontario mineral mining exploration expenses and 5% of Ontario critical mineral mining exploration expenses as a refundable tax credit on your personal Income Tax and Benefit Return.",
+    "figure": "5%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-41200-investment-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can carry back the credit you earn for up to three years ... You can carry forward credits earned in tax years ending after 1997 for up to 20 years",
+    "figure": "20 years",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-66.html",
+    "publisher": "Justice Laws Website",
+    "quote": "in the period that begins on the day on which the agreement was made and ends 24 months after the end of the month that includes that day, the corporation incurred Canadian exploration expenses",
+    "figure": "24 months",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22400-exploration-development-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Complete Form T1229, Statement of Resource Expenses and Depletion Allowance, using the information that the principals of the venture gave you, such as a T5 slip, T101 slip or T5013 slip.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to extend eligibility for the METC and CMETC for five years, to flow-through share agreements entered into on or before March 31, 2032.",
+    "figure": "March 31, 2032",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-66.3.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) shall, if acquired after November 12, 1981, be deemed to have been acquired by the taxpayer at a cost to the taxpayer of nil.",
+    "figure": "nil",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "(c) extending the 15% Mineral Exploration Tax Credit and the 30% Critical Mineral Exploration Tax Credit (CMETC) for five years and expanding the CMETC to include antimony;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.ontario.ca/page/ontario-focused-flow-through-share-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The federal credit is calculated using the $1,000 investment minus the $50 Ontario credit ($950 × 15% = $142.50). You must include the $50 Ontario credit and the $142.50 federal credit in your income when you file your tax return for the following year.",
+    "figure": "$142.50",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-66.html",
+    "publisher": "Income Tax Act, section 66",
+    "quote": "renounce, effective on the day on which the renunciation is made or on an earlier day set out in the form prescribed for the purposes of subsection 66(12.7)",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-gains-inclusion",
+   "minimum-tax-carryover",
+   "tax-loss-selling"
+  ]
+ },
+ {
+  "slug": "minimum-tax-carryover",
+  "name": "Alternative minimum tax and the minimum tax carryover",
+  "short": "Minimum tax carryover",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Large gains or big deductions can trigger alternative minimum tax, but minimum tax you paid comes back as a credit over the next 7 years.",
+  "answer": "Alternative minimum tax is a second tax calculation, and you pay whichever of regular tax or minimum tax is higher. The federal rate is 20.5% of adjusted taxable income above a basic exemption of $181,440 for 2026, after limits on many credits and deductions. Minimum tax you pay becomes a carryover credit. You can use it for 7 years against regular tax that is higher than your minimum tax in a later year.",
+  "who": "People with a large one-time income, such as a big capital gain, a business sale or large tax-reducing claims. Most taxpayers never pay it. If your notice of assessment shows a minimum tax carryover from a recent year, you may be able to recover it.",
+  "amounts": [
+   {
+    "label": "Federal minimum tax rate",
+    "value": "20.5%",
+    "source": 1
+   },
+   {
+    "label": "Basic exemption for 2026 (start of the 29% bracket)",
+    "value": "$181,440",
+    "source": 2
+   },
+   {
+    "label": "Carryover period for minimum tax paid",
+    "value": "7 years",
+    "source": 4
+   },
+   {
+    "label": "Capital gains counted in adjusted taxable income",
+    "value": "100%",
+    "source": 7
+   },
+   {
+    "label": "Ontario carryover credit (share of the federal carryover, 2025 form)",
+    "value": "24.63%",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "With your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse are self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T691 works out minimum tax. The carryover credit goes on T1 line 40427.",
+   "t1_line": "40427",
+   "on_line": "ON428 lines 56 to 60 (carryover) and line 72 (additional tax) on the 2025 form",
+   "form": "T691"
+  },
+  "law": {
+   "cite": "Income Tax Act, ss. 127.5 and 120.2",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.5.html"
+  },
+  "steps": [
+   {
+    "step": "Check your notice of assessment",
+    "detail": "Your carryover amount appears on your notice of assessment or reassessment for the most recent year."
+   },
+   {
+    "step": "Complete Form T691",
+    "detail": "Do it in any year with a large gain or large deductions. It shows whether minimum tax applies and how much carryover you can use."
+   },
+   {
+    "step": "Claim the carryover on line 40427",
+    "detail": "You can claim it only when your regular tax is higher than your minimum tax for the year."
+   },
+   {
+    "step": "Claim the Ontario part",
+    "detail": "Ontario Form ON428 gives you a share of the federal carryover as an Ontario credit."
+   }
+  ],
+  "needs": [
+   "Notice of assessment showing your minimum tax carryover",
+   "Form T691 from earlier years",
+   "Records of large gains, deductions or credits"
+  ],
+  "watch_outs": [
+   "Capital gains count at 100% for minimum tax, against one half for regular tax, so a large gain can trigger it.",
+   "Only part of most non-refundable credits count against minimum tax. The T691 form halves most of them and allows 80% of the donation credit.",
+   "Any carryover not used within 7 years is lost.",
+   "You can claim the carryover only in a year when your regular tax is higher than your minimum tax.",
+   "The exemption rises to $186,157 for 2027, so planning on a large gain depends on the year."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the basic exemption rises to $186,157 for 2027, the indexed start of the 29% bracket.",
+   "status": "announced",
+   "source": 2
+  },
+  "value": {
+   "illustrative": "Minimum tax is an extra cost in the year of a large gain, and the carryover gives it back over later years. For example, a year with a large taxable gain can mean you pay minimum tax, then recover it in later years when your regular tax is higher."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-119.html",
+    "publisher": "Justice Laws Website",
+    "quote": "127.51 An individual's minimum amount for a taxation year is the amount determined by the formula A(B - C) - D where A is 20.5%;",
+    "figure": "20.5%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Taxable income above which the 29% bracket begins | $186,157 | $181,440",
+    "figure": "$181,440",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-119.html",
+    "publisher": "Justice Laws Website",
+    "quote": "C is (a) the first dollar amount for the year referred to in paragraph 117(2)(d), in the case of an individual (other than a trust)",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.2.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) the portion of the total of the individual's additional taxes determined under subsection 120.2(3) for the 7 taxation years immediately preceding the particular year that was not deducted",
+    "figure": "7 taxation years",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40427-minimum-tax-carryover.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Any available minimum tax carryover amount that is not used within the 7-year carry-forward period is lost. ... You can claim this credit only if your regular tax for the year is higher than your minimum tax.",
+    "figure": "7-year",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Amount from line 40427 of your return × 24.63% = 59",
+    "figure": "24.63%",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://fin.canada.ca/drleg-apl/2023/ita-lir-0823-n-1-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "This amendment will set the minimum tax inclusion rate for capital gains, allowable capital losses and gains from listed personal property at 100%, or 1/1.",
+    "figure": "100%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-24e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Federal tax rate × 20.5% 97",
+    "figure": "20.5%",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-gains-inclusion",
+   "flow-through-shares",
+   "dividend-tax-credit",
+   "lifetime-capital-gains-exemption"
+  ]
+ },
+ {
+  "slug": "foreign-property-reporting",
+  "name": "Foreign property reporting threshold (Form T1135)",
+  "short": "Foreign property reporting",
+  "jurisdiction": "federal",
+  "kind": "exemption",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "The $100,000 reporting threshold is law for 2026. The $200,000 threshold is proposed in Budget 2026 and not in a passed bill.",
+  "summary": "You file Form T1135 only if foreign property you own cost more than $100,000 at any time in the year. Budget 2026 proposes raising that to $200,000 from 2027.",
+  "answer": "If your specified foreign property cost more than $100,000 in total at any time in 2026, you must file Form T1135 with your return. That includes foreign shares held through a Canadian broker and foreign bank accounts, but not property held inside an RRSP or TFSA. Below $100,000 you do not file, though you still report the income. Late filing costs $25 a day for up to 100 days, with a $100 minimum and a $2,500 maximum. Knowing omissions cost far more.",
+  "who": "Canadian residents who, at any time in the year, owned specified foreign property costing more than $100,000 in total. The test uses cost, not market value, and counts property outside registered plans.",
+  "amounts": [
+   {
+    "label": "File Form T1135 when total cost of specified foreign property is more than",
+    "value": "$100,000",
+    "source": 1
+   },
+   {
+    "label": "Simplified reporting applies when total cost is less than",
+    "value": "$250,000",
+    "source": 2
+   },
+   {
+    "label": "Late-filing penalty",
+    "value": "$25 a day for up to 100 days, minimum $100, maximum $2,500",
+    "source": 3
+   },
+   {
+    "label": "Proposed threshold for tax years ending after 2026",
+    "value": "$200,000",
+    "source": 4
+   },
+   {
+    "label": "Proposed simplified reporting limit for tax years ending after 2026",
+    "value": "$500,000",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "With your 2026 return: April 30, 2027, or June 15, 2027 if you or your spouse carried on a business",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "File Form T1135 with your T1 return. There is no line to claim.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T1135"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 233.3",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-233.3.html"
+  },
+  "steps": [
+   {
+    "step": "Add up the cost of your foreign property",
+    "detail": "Count shares of non-resident corporations, foreign bank accounts and other foreign property outside registered plans."
+   },
+   {
+    "step": "Compare the total with $100,000",
+    "detail": "If the cost was over $100,000 at any time in 2026, you must file Form T1135."
+   },
+   {
+    "step": "Pick the reporting method",
+    "detail": "If the total cost was under $250,000 all year, the simplified method lets you check a box for each type of property."
+   },
+   {
+    "step": "File it with your return",
+    "detail": "Send Form T1135 by the same due date as your return. Report the gross income from the property."
+   }
+  ],
+  "needs": [
+   "Cost records for each foreign holding",
+   "Statements for foreign accounts and brokerage accounts",
+   "The income earned on each foreign property"
+  ],
+  "watch_outs": [
+   "The test uses cost, not market value, and you count the highest total at any time in the year.",
+   "Foreign shares held in a non-registered Canadian brokerage account count. Specified foreign property in an RRSP or TFSA does not.",
+   "Foreign income is taxable whether or not you file Form T1135.",
+   "If you fail to file knowingly or through gross negligence, the penalty is $500 a month for up to 24 months, to a maximum of $12,000, then 5% of the cost of the property.",
+   "The $200,000 threshold is only proposed. For 2026 the threshold is $100,000."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes to raise the filing threshold to $200,000 and the simplified reporting limit to $500,000 for tax years ending after 2026.",
+   "status": "proposed",
+   "source": 4
+  },
+  "value": {
+   "illustrative": "This is a reporting duty with no tax saving. The cost of missing it is the penalty: $25 a day for up to 100 days, with a $100 minimum and a $2,500 maximum for late filing, and more if the CRA finds the failure was knowing or grossly negligent."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Canadian resident individuals, corporations, and certain trusts that, at any time during the year, own specified foreign property costing more than $100,000",
+    "figure": "$100,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Part A is a simplified reporting method for taxpayers who held specified foreign property with a total cost of more than $100,000, but less than $250,000, throughout the year.",
+    "figure": "$250,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/penalties.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The penalty for failing to file a return is $25 per day for up to 100 days (minimum $100 and maximum $2,500).",
+    "figure": "$2,500",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to increase the threshold above which Form T1135 must be filed from $100,000 to $200,000. The Canada Revenue Agency would also increase the threshold for simplified reporting from less than $250,000 to less than $500,000.",
+    "figure": "$200,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-form-t1135.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Specified foreign property held in an RRSP or a TFSA is excluded from Form T1135 reporting requirements.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-233.3.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the total of all amounts each of which is the cost amount to the entity of a specified foreign property of the entity exceeds $100,000.",
+    "figure": "$100,000",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/penalties.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "When failing to file is done knowingly or under circumstances amounting to gross negligence, the penalty is $500 per month for up to 24 months (maximum $12,000), less any penalties already levied.",
+    "figure": "$12,000",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "a share of the capital stock of a non-resident corporation held by you or an agent on your behalf",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "foreign-tax-credit",
+   "asset-location"
+  ]
+ }
+]

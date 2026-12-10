@@ -1,0 +1,652 @@
+[
+ {
+  "slug": "household-expense-swap",
+  "name": "The higher earner pays the bills, the lower earner invests",
+  "short": "Higher earner pays, lower invests",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Investing",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "The higher earner pays the household bills, so the lower earner can invest all of their own pay and the investment income is taxed at the lower rate.",
+  "answer": "Income from money you give or lend to your spouse is taxed back to you. Your spouse's own pay is not money you gave. So if the higher earner pays the household costs and the lower earner invests their own pay in their own name, the investment income is taxed to the lower earner. No government page names or endorses this move. It rests on how the attribution rules read. The saving is the rate gap on the investment income only, and it is small at first.",
+  "who": "A couple, married or common-law, where one partner is in a lower tax bracket and has pay to invest. It needs separate bank and investment accounts, and a higher earner whose pay can carry the household bills. The saving comes only from investments held in a taxable account.",
+  "amounts": [
+   {
+    "label": "Example: pay the lower earner invests each year",
+    "value": "$20,000",
+    "source": 1,
+    "derived": true,
+    "calc": "Worked example chosen for illustration, not a limit"
+   },
+   {
+    "label": "Example: first-year return at 5%",
+    "value": "$1,000",
+    "source": 1,
+    "derived": true,
+    "calc": "$20,000 x 5%"
+   },
+   {
+    "label": "Combined federal and Ontario rate in the lowest bracket (before personal credits)",
+    "value": "19.05%",
+    "source": 5,
+    "derived": true,
+    "calc": "14% federal (to $58,523) plus 5.05% Ontario (to $53,891)"
+   },
+   {
+    "label": "Combined rate on taxable income above $258,482",
+    "value": "53.53%",
+    "source": 6,
+    "derived": true,
+    "calc": "33% federal plus 13.16% Ontario x 1.56 (20% and 36% Ontario surtax) = 20.53% Ontario"
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any time. Start at the beginning of a year or whenever the bills next change hands.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Nothing to file for the move itself. The lower earner reports the investment income on their own return, for example interest on T1 line 12100 and capital gains on line 12700.",
+   "t1_line": "12100",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 74.1 and s. 74.2 (the attribution rules this move stays outside)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.1.html"
+  },
+  "steps": [
+   {
+    "step": "Open the investing account in the lower earner's name only",
+    "detail": "Use a taxable account in their name. Do not use a joint account for these investments."
+   },
+   {
+    "step": "Move the household bills to the higher earner",
+    "detail": "Mortgage or rent, groceries, utilities, insurance and property tax come out of the higher earner's pay, from an account the lower earner never pays into."
+   },
+   {
+    "step": "Keep the lower earner's pay in their own account",
+    "detail": "Their pay goes into a bank account in their name. They buy investments from that account and no other."
+   },
+   {
+    "step": "Do not pay the lower earner's own debts or tax bill",
+    "detail": "The Act reaches transfers made directly or indirectly. No government page says that one spouse paying the other's tax bill or loan is safe, so do not rely on it. Ask a CPA before you try it."
+   },
+   {
+    "step": "Keep a simple record",
+    "detail": "Save statements that show the pay arriving, the investments bought and who paid which household bills. This is your proof if the CRA asks."
+   }
+  ],
+  "needs": [
+   "Separate bank accounts for each of you",
+   "Investment accounts in the lower earner's name only",
+   "Statements showing the lower earner's pay going in and the investments bought from it",
+   "A note of which household bills each person pays"
+  ],
+  "watch_outs": [
+   "Any of the higher earner's money that reaches the lower earner's investments, even once, as a gift, a loan or a paid-off debt, makes the income on that money taxable to the higher earner again. A mixed account also makes the rest of the plan hard to prove.",
+   "No government page says this move works in so many words, and the CRA has not endorsed it. The Act and the CRA bulletin describe what is attributed: property one spouse transfers or lends to the other, directly or indirectly. The move rests on a spouse's own pay not being that kind of property. The CRA bulletin is archived and dates from 1994. Have a CPA check your facts.",
+   "If your spouse borrows to buy investments and the higher earner pays down that loan, the attribution rules apply to the income from those investments (ITA 74.1(3); CRA bulletin IT-511R, paragraph 7). Keep each person's debts paid from their own money.",
+   "The saving is the rate gap on the investment income only. Pay is still taxed at each person's own rate. If you both earn about the same, the gap is small. If the lower earner's income climbs, the saving shrinks.",
+   "The higher earner's pay has to carry every household bill. If it does not, the lower earner has to cover the gap from their own pay, and less is left to invest."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "A couple who both have job income. The lower earner is paid $40,000 and invests $20,000 of their own pay, which earns 5% interest ($1,000) in year one. The figure compares that $1,000 taxed to the lower earner with the same $1,000 taxed to the higher earner, whose pay is the level shown.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "The higher earner",
+       "employment": "level",
+       "other": 1000
+      },
+      {
+       "label": "The lower earner",
+       "employment": 40000
+      }
+     ],
+     "after": [
+      {
+       "label": "The higher earner",
+       "employment": "level"
+      },
+      {
+       "label": "The lower earner",
+       "employment": 40000,
+       "other": 1000
+      }
+     ],
+     "couple": true
+    }
+   ],
+   "note": "The year-one saving is small, because only $1,000 of income moves to the lower rate. At $40,000 both partners earn the same, so the figure is $0. It grows as the savings pile up: after ten years of $20,000 a year at 5% the pile is about $251,558 and earns about $12,578 a year. The example treats the return as interest.",
+   "person": "a two-income couple; the lower earner is paid $40,000"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.1.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "an individual has transferred or lent property ... either directly or indirectly ... by any other means whatever, to or for the benefit of a person who is the individual's spouse or common-law partner ... is deemed to be income or a loss ... of the individual for the year and not of that person.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.2.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "Where an individual has lent or transferred property ... either directly or indirectly, by means of a trust or by any other means whatever, to or for the benefit of a person ... who is the individual's spouse or common-law partner",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it511r/archived-interspousal-certain-other-transfers-loans-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Transferred or Loaned Property: means all transfers or loans of property whether accomplished directly or indirectly, by means of a trust or by any other means. ... A transfer includes a sale whether or not at fair market value, as well as a gift but does not include a genuine loan.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it511r/archived-interspousal-certain-other-transfers-loans-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Pursuant to subsection 74.1(3), the attribution rules in subsection 74.1(1) apply to transferred or loaned property which is used either to repay borrowed money that was used to acquire property or to reduce an amount payable for that property.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14% ... | $258,482.01 | unlimited | 33% ... | $0 | $53,891 | 5.05% ... | $220,000.01 | unlimited | 13.16%",
+    "figure": "13.16%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "where the basic provincial tax payable is greater than $7,446, the surtax is 20% of the basic provincial tax payable over $5,818, plus 36% of the basic provincial tax payable over $7,446",
+    "figure": "36%",
+    "primary": true
+   }
+  ],
+  "related": [
+   "prescribed-rate-spousal-loan",
+   "spousal-rrsp",
+   "gift-to-adult-children",
+   "pension-income-splitting",
+   "tfsa"
+  ]
+ },
+ {
+  "slug": "rrsp-at-71",
+  "name": "Last-year RRSP moves at 71",
+  "short": "Final RRSP moves at 71",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "In the year you turn 71, contribute to your own RRSP by December 31, consider a December top-up that next year's room clears, and keep funding a younger spouse's RRSP.",
+  "answer": "Your own RRSP contributions end on December 31 of the year you turn 71, so the usual March 1 window does not help. Two moves follow. First, a December contribution above your room costs 1% a month on the excess over $2,000. New room opens January 1 from this year's earned income, so the excess can clear after one month. You deduct it later, which defers tax and does not remove it. No CRA page names this as a plan. Second, you can still fund a spousal RRSP while your spouse is 71 or younger.",
+  "who": "Anyone in the year they turn 71 who has RRSP room, or earned income that year for the December move. The spousal move needs a spouse or common-law partner who is 71 or younger on December 31 of the year you contribute, and your own deduction room.",
+  "amounts": [
+   {
+    "label": "Last day to contribute to your own RRSP",
+    "value": "December 31 of the year you turn 71",
+    "source": 1
+   },
+   {
+    "label": "Tax on RRSP contributions above your room plus $2,000",
+    "value": "1% per month",
+    "source": 3
+   },
+   {
+    "label": "Allowance before that tax starts",
+    "value": "$2,000",
+    "source": 3
+   },
+   {
+    "label": "2026 RRSP dollar limit",
+    "value": "$33,810",
+    "source": 7
+   },
+   {
+    "label": "2027 RRSP dollar limit, the cap on room that opens January 1, 2027",
+    "value": "$35,390",
+    "source": 9
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "December 31 of the year you turn 71. If that year is 2026, the date is December 31, 2026.",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Deduct contributions on T1 line 20800, with Schedule 7. Report any 1% excess tax on Form T1-OVP, due 90 days after the end of the year.",
+   "t1_line": "20800",
+   "on_line": null,
+   "form": "Schedule 7 and T1-OVP"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146(2)(b.4) (plan ends by the year you turn 71) and s. 204.1 (1% tax on excess amounts)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-204.1.html"
+  },
+  "steps": [
+   {
+    "step": "Check your room and your year",
+    "detail": "Find your RRSP deduction limit and unused contributions on your latest notice of assessment or in CRA My Account. Your own RRSP closes to new money after December 31 of the year you turn 71, and it must be closed out by then too: withdraw it, move it to a RRIF or buy an annuity."
+   },
+   {
+    "step": "Move 1: use any room by December 31",
+    "detail": "Contribute up to your deduction limit before the end of that year. You do not have to deduct it that year. Unused contributions carry forward."
+   },
+   {
+    "step": "Move 2: size the December contribution",
+    "detail": "New room on January 1 is the lesser of 18% of this year's earned income and the next year's RRSP dollar limit, less any pension adjustment. Contribute no more than your current room, plus $2,000, plus that new room, and make it in December, so only one month-end carries the 1% tax."
+   },
+   {
+    "step": "File the T1-OVP for the excess",
+    "detail": "If any month-end left you over your room by more than $2,000, file Form T1-OVP and pay the 1% tax within 90 days after the end of the year, which is March 31, 2027 for a 2026 contribution."
+   },
+   {
+    "step": "Deduct it in the year you choose",
+    "detail": "Claim the unused contributions on line 20800 in any later year, up to your room for that year. Track them on Schedule 7."
+   },
+   {
+    "step": "Move 3: keep funding a spousal RRSP",
+    "detail": "After the year you turn 71, contribute up to your deduction limit to your spouse's RRSP while your spouse is 71 or younger on December 31 of the year you contribute."
+   }
+  ],
+  "needs": [
+   "Your latest notice of assessment showing your RRSP deduction limit",
+   "An estimate of this year's earned income and any pension adjustment",
+   "Your spouse's date of birth, for the spousal move",
+   "Contribution receipts with exact dates",
+   "Form T1-OVP, if you over-contribute"
+  ],
+  "watch_outs": [
+   "If you do nothing by December 31 of the year you turn 71, your RRSP stops being an RRSP and the CRA treats you as having received the whole balance as income that year. It is all taxed in one year. Before then, close it by withdrawing it, moving it to a RRIF or buying an annuity. Ask your plan issuer how it handles a December contribution that sits above your room when the plan is converted. Budget 2026 floats an \"RRSP for life\" that would end this conversion. It is a consultation only, not law, and the age-71 rule is unchanged for 2026.",
+   "If next year's new room turns out smaller than you guessed, the leftover over-contribution costs 1% of it every month, about 12% a year, until you deduct it or take it out. The December move also defers tax and does not remove it, because money you deduct now is taxed when you withdraw it later.",
+   "No CRA page names the December move as a plan, and the CRA has not said it accepts it. The pages give the pieces: your last day is December 31, a 1% tax applies at the end of each month with an excess, the room for a year is based on the earlier year's earned income, and unused contributions can be deducted in later years. The move rests on those pieces together. Ask a CPA to run your numbers first.",
+   "The new room comes from earned income in the year you turn 71, and 18% of it is the most that opens (the dollar limit caps it). A pension adjustment reduces it, and only income the Act counts as earned income (defined in section 146(1)) creates room. Check your own figures with your CPA and your notice of assessment.",
+   "A spousal RRSP contribution is taxed to you if your spouse withdraws from any spousal plan in the year you contribute or in either of the two years after. Make these contributions only if your spouse will leave the money in for that three-year window."
+  ],
+  "in_2027": {
+   "line": "The RRSP dollar limit for 2027 is $35,390, so the most new room that can open on January 1, 2027 is $35,390.",
+   "status": "announced",
+   "source": 9
+  },
+  "value": {
+   "illustrative": "This is tax put off, not tax saved. Worked line for the December move: you put $10,000 into your RRSP in December with no room left. The $2,000 allowance covers part of it, so the 1% tax applies to the other $8,000, which is $80, charged once because new room opens on January 1. For that to clear the excess, the new room must be at least $8,000, which takes earned income of at least $44,445 (18%) and no pension adjustment. That $8,000 of new room supports an $8,000 deduction, which at an example 30% combined tax rate cuts tax by $2,400 in the year you use it. The other $2,000 stays unused inside the allowance until you earn more room, so it gives no deduction yet. The withdrawals that follow are taxed, so it only pays if your tax rate is lower when you withdraw. The cost is the $80."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/rrsp-options-when-you-turn-71.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "December 31 of the year you turn 71 years old is the last day that you can contribute to your RRSPs.",
+    "figure": "December 31",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/rrsp-options-when-you-turn-71/spousal-rrsps-common-law-partner-rrsps.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "After December of the year you turn 71 years old, you can contribute up to your RRSP deduction limit to a spousal or common-law partner RRSP if your spouse or common-law partner is 71 or younger on December 31 of the year you make the contribution.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/what-happens-you-over-your-rrsp-prpp-deduction-limit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, you have to pay a tax of 1% per month on your unused contributions that exceed your RRSP deduction limit by more than $2,000. ... pay the tax no later than 90 days after the end of the year in which you had the excess contributions.",
+    "figure": "1%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-204.1.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "Where, at the end of any month after December, 1990, an individual has a cumulative excess amount in respect of registered retirement savings plans, the individual shall, in respect of that month, pay a tax under this Part equal to 1% of that cumulative excess amount.",
+    "figure": "1%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-204.2.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "The cumulative excess amount of an individual in respect of registered retirement savings plans at any time in a taxation year is the amount, if any, by which ... the lesser of the RRSP dollar limit for the year and 18% of the individual's earned income (as defined in subsection 146(1)) for the preceding taxation year",
+    "figure": "18%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Even if you can no longer contribute to your RRSP in 2026 because of your age, you can deduct your unused RRSP, PRPP and SPP contributions up to your RRSP deduction limit. ... You can carry forward indefinitely any part of your RRSP deduction room accumulated after 1990 that you do not use.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "18% of your earned income in the previous year ... the annual RRSP limit (for 2026, the annual limit is $33,810)",
+    "figure": "$33,810",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/withdrawing-spousal-common-law-partner-rrsps.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "make sure you have not contributed to any of your spouse's or common-law partner's RRSPs in the year your spouse or common-law partner withdraws the funds, or in either of the two preceding years. Otherwise, you (the contributor) will probably have to include in your income the funds your spouse or common-law partner (the annuitant) withdraws.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $36,390 | $4,043.33 | $35,390 | $18,195 | $76,700 | $87,400",
+    "figure": "$35,390",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "the plan does not provide for maturity after the end of the year in which the annuitant attains 71 years of age;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/rrsp-options-when-you-turn-71/options-your-rrsps.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In the year you turn 71 years old, you have to choose one of the following options for your RRSPs:",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/receiving-income-rrsp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "it is no longer an RRSP. It is now an amended plan or fund. In such a case, we consider you to have received in 2026 an amount that equals the fair market value of all the property the plan held at the time it ceased being an RRSP.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 announces the government's intention to merge the core features of the RRSP and RRIF under the Income Tax Act into a single \"RRSP for life\" ... written representations to the Department of Finance Canada at RRSP-consultation-REER@fin.gc.ca by January 8, 2027.",
+    "figure": "January 8, 2027",
+    "primary": true
+   }
+  ],
+  "related": [
+   "spousal-rrsp",
+   "rrsp-deduction",
+   "rrsp-deduct-later",
+   "rrif-at-65",
+   "rrif-younger-spouse"
+  ]
+ },
+ {
+  "slug": "lcge-crystallization",
+  "name": "Lock in the capital gains exemption before you need it",
+  "short": "Lock in your gains exemption",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Trigger a gain on your company shares on purpose, claim the lifetime capital gains exemption now, and raise your cost base, so the exemption is banked for a later sale.",
+  "answer": "Crystallizing means using the lifetime capital gains exemption before you sell. You transfer qualifying small business shares to a holding company under section 85 at an elected amount above their cost. That creates a gain, the exemption erases it for income tax, and the cost base of your new shares goes up by the same amount. The limit is $1,275,000 for 2026. No government page recommends this move. It rests on how the rules read. You pay fees and take on tax risk now, in case the shares fail the tests later or the rules change. See a tax professional first.",
+  "who": "A Canadian resident who owns qualified small business corporation shares with a large unrealized gain and unused exemption room. The CRA tests: no one outside your family has owned the shares for 24 months, more than 50% of the company's assets were in active business over those 24 months, and 90% or more are at the time of sale. Farm and fishing property has its own tests.",
+  "amounts": [
+   {
+    "label": "Lifetime exemption limit on eligible gains, 2026",
+    "value": "$1,275,000",
+    "source": 1
+   },
+   {
+    "label": "Deduction limit, half of the gain, 2026",
+    "value": "$637,500",
+    "source": 1
+   },
+   {
+    "label": "Combined federal and Ontario rate on taxable income above $258,482",
+    "value": "53.53%",
+    "source": 11,
+    "derived": true,
+    "calc": "33% federal plus 13.16% Ontario x 1.56 (20% and 36% Ontario surtax) = 20.53% Ontario; excludes the Ontario Health Premium"
+   },
+   {
+    "label": "Most tax the full limit shelters on a later sale, at the top rate",
+    "value": "about $341,254",
+    "source": 1,
+    "derived": true,
+    "calc": "$1,275,000 x 1/2 inclusion x 53.53%"
+   },
+   {
+    "label": "Minimum tax allows only this share of the deduction, so about 30% of an exempt gain still counts",
+    "value": "7/5",
+    "source": 9
+   },
+   {
+    "label": "Share tests: holding period, asset test over that period, asset test at sale",
+    "value": "24 months; more than 50%; 90% or more",
+    "source": 14
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any time while the shares still qualify. To use it on your 2026 return, the transfer has to close by December 31, 2026.",
+   "type": "rolling"
+  },
+  "done_by": "a professional",
+  "done_by_kind": "a CPA and a lawyer",
+  "claim": {
+   "where": "Report the gain on Schedule 3 and claim the deduction on T1 line 25400 with Form T657 (and Form T936 if you have investment income or expenses back to 1988). File Form T2057 for the section 85 election. Check minimum tax on Form T691.",
+   "t1_line": "25400",
+   "on_line": null,
+   "form": "T657, T2057"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110.6(2.1) (the deduction) and s. 85(1) (the transfer)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html"
+  },
+  "steps": [
+   {
+    "step": "See a tax professional first",
+    "detail": "This plan has several steps and traps, and mistakes are costly. Ask a CPA and a lawyer to confirm the shares qualify, run your cumulative net investment loss, minimum tax and section 84.1 numbers, and write the plan."
+   },
+   {
+    "step": "Confirm the shares and your unused room",
+    "detail": "The shares must be qualified small business corporation shares on the transfer date. Past capital gains deductions, investment losses and business investment losses cut the limit. Form T657 and Form T936 work this out."
+   },
+   {
+    "step": "Set up the holding company and value the shares",
+    "detail": "Use a holding company you control, and get a valuation report for the fair market value of the shares. The valuation drives the size of the gain."
+   },
+   {
+    "step": "Transfer the shares under section 85",
+    "detail": "You sell the shares to the holding company for its shares only, and the two of you elect an amount that makes the gain equal to the exemption you want to use. Take back no cash or notes."
+   },
+   {
+    "step": "File the election and claim the deduction",
+    "detail": "File Form T2057 by the earliest return due date of the parties. Report the gain on Schedule 3 and claim line 25400 using Form T657. Run Form T691 for minimum tax."
+   },
+   {
+    "step": "Keep the paperwork for the later sale",
+    "detail": "Keep the valuation, the T2057, T657 and the new cost base of your holding company shares. They show how much exemption you used."
+   }
+  ],
+  "needs": [
+   "A valuation report for the shares",
+   "Your past Form T657 and Form T936 history, and any business investment losses claimed",
+   "Corporate records showing the shares meet the small business tests",
+   "A lawyer's transfer documents and the signed Form T2057",
+   "An estimate of minimum tax from Form T691"
+  ],
+  "watch_outs": [
+   "Done wrong, the exemption can be denied or the gain can come back as a taxable dividend, and you pay professional fees and possibly minimum tax now either way. Have a tax professional confirm your shares qualify and run the plan before you transfer anything.",
+   "Alternative minimum tax can bill you in the year of the transfer. The minimum tax calculation allows only 7/5 of the deduction, so about 30% of an exempt gain stays in that tax base. A large crystallized gain can produce minimum tax even when regular tax is nil. Ask your CPA how any minimum tax you pay can be recovered later, and see the minimum tax carryover entry.",
+   "Your claim can be smaller than the headline limit. Your cumulative net investment loss, deductions you claimed before and allowable business investment losses all cut it. The CRA says an ABIL you claim reduces the capital gains deduction you can claim in that year and future years. Form T936 works out the investment loss.",
+   "Section 84.1 can turn the later extraction into a dividend. If you take cash, a note or shares with high paid-up capital back from the holding company, a deemed dividend arises when that is more than the greater of the old shares' paid-up capital and your original cost. The bump in cost from the election does not count. Take back shares only, and ask your CPA to track paid-up capital.",
+   "Anti-avoidance rules can deny the deduction. Section 110.6(7) bars it if the sale is part of a series that includes certain dividends or a purchase for significantly less than market value, and the general anti-avoidance rule in section 245 can apply. A CRA example from 1990 says a plain crystallization to a related corporation is not abusive. It is not a promise about your facts."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes a separate Canada Growth Incentive exemption of up to $15 million per person for each qualifying business. It is not law. Ask whether it would suit your business better before you crystallize.",
+   "status": "proposed",
+   "source": 12
+  },
+  "value": {
+   "illustrative": "Crystallizing the full 2026 limit of $1,275,000 uses up that room now. At the one-half inclusion rate, a gain that size would add $637,500 to taxable income, and at the top combined rate of 53.53% that is about $341,254 of tax. That is the most the exemption can shelter. Crystallizing saves that tax only if the shares would not have qualified at a later sale, or the rules would have changed. If they would have qualified, you moved the claim earlier and paid fees, and possibly minimum tax, for it."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Exemption limit | $1,308,150 | $1,275,000 | $1,250,000 | Footnote 6 | Deduction limit (since ½ of the capital gain is taxable) | $654,075 | $637,500 | $625,000 | Footnote 6",
+    "figure": "$1,275,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "In computing the taxable income for a taxation year of an individual (other than a trust) who was resident in Canada throughout the year ... there may be deducted such amount as the individual may claim not exceeding the least of",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-85.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "the amount that the taxpayer and the corporation have agreed on in their election in respect of the property shall be deemed to be the taxpayer's proceeds of disposition of the property and the corporation's cost of the property",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic88-2s1/general-anti-avoidance-rule.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the individual sells the shares to a related corporation in consideration for shares and elects an amount under subsection 85(1) of the Act that will permit the individual to take the maximum capital gains deduction. ... Accordingly, the sale of shares to the related corporation would not be viewed as an abuse of the Act read as a whole.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-84.1.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "a dividend shall be deemed to be paid to the taxpayer by the purchaser corporation and received by the taxpayer from the purchaser corporation at the time of the disposition ... is the fair market value, immediately after the disposition, of any consideration (other than the new shares) received by the taxpayer from the purchaser corporation for the subject shares,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "(d) all amounts deducted under this section in computing the individual's taxable incomes for preceding taxation years, and (e) the individual's cumulative net investment loss at the end of the year;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Any ABIL that you claim for 2025 will reduce the capital gains deduction you can claim in 2025 and future years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "no amount may be deducted under this section ... if the capital gain is from a disposition of property which disposition is part of a series of transactions or events ... any property is acquired by a corporation or partnership for consideration that is significantly less than the fair market value of the property",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/page-119.html",
+    "publisher": "Department of Justice Canada",
+    "quote": "(ii) 7/5 of the amounts deducted under any of paragraph 110(1)(d.01) and subsections 110.6(2) and (2.1),",
+    "figure": "7/5",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25400-capital-gains-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Complete Form T657, Calculation of Capital Gains Deduction, to calculate your capital gains deduction. If you have investment income or investment expenses in any years from 1988 to 2025, you must also complete Form T936",
+    "figure": "Form T657",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14% ... | $258,482.01 | unlimited | 33% ... | $0 | $53,891 | 5.05% ... | $220,000.01 | unlimited | 13.16%",
+    "figure": "13.16%",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to introduce a new Canada Growth Incentive (CGI) capital gains exemption which would allow a Canadian-resident individual to claim a tax exemption on capital gains realized on the disposition of qualifying shares of a qualifying corporation, up to a $15-million limit.",
+    "figure": "$15-million",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "where the basic provincial tax payable is greater than $7,446, the surtax is 20% of the basic provincial tax payable over $5,818, plus 36% of the basic provincial tax payable over $7,446",
+    "figure": "36%",
+    "primary": true
+   },
+   {
+    "n": 14,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/definitions-capital-gains.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "more than 50% of the fair market value of the assets of the corporation were: ... used mainly in an active business ... throughout the 24 months immediately before the share was disposed of, no one owned the share other than you ... all or most (90% or more) of the fair market value (FMV) of its assets",
+    "figure": "90%",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lifetime-capital-gains-exemption",
+   "section-85-rollover",
+   "holding-company",
+   "lcge-farm-fishing",
+   "minimum-tax-carryover",
+   "business-investment-loss"
+  ]
+ }
+]

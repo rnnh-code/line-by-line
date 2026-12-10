@@ -1,0 +1,2250 @@
+[
+ {
+  "slug": "age-amount",
+  "name": "Age amount (65 and over)",
+  "short": "Age amount (65+)",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "At 65 or older you get an extra federal and Ontario credit amount that shrinks as your net income rises past about $46,000.",
+  "answer": "If you are 65 or older on December 31, 2026, you can claim an extra $9,208 on your federal return and $6,342 on your Ontario return. Each amount earns the lowest-rate credit, worth up to about $1,289 federally and $320 in Ontario. The amounts shrink by 15 cents for every dollar of net income above $46,432 federally ($47,210 in Ontario). They reach zero at about $107,819 federally and $89,490 in Ontario. You can transfer unused amounts to a spouse or common-law partner.",
+  "who": "You were 65 or older on December 31, 2026. The credit starts to shrink once your net income (line 23600) passes $46,432 federally or $47,210 in Ontario. A spouse or common-law partner can claim the part you cannot use.",
+  "amounts": [
+   {
+    "label": "2026 federal age amount (full)",
+    "value": "$9,208",
+    "source": 1
+   },
+   {
+    "label": "Federal net income where it starts to shrink",
+    "value": "$46,432",
+    "source": 1
+   },
+   {
+    "label": "2026 Ontario age amount (full)",
+    "value": "$6,342",
+    "source": 2
+   },
+   {
+    "label": "Ontario net income where it starts to shrink",
+    "value": "$47,210",
+    "source": 2
+   },
+   {
+    "label": "Reduction for each dollar of net income above the threshold",
+    "value": "15%",
+    "source": 3
+   },
+   {
+    "label": "Federal net income where it reaches zero",
+    "value": "$107,819",
+    "derived": true,
+    "calc": "46,432 + 9,208 / 0.15 = 107,819 (rounded)"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 (June 15, 2027 if you or your spouse is self-employed; tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 30100, using the Federal Worksheet; Ontario line 58080 on Form ON428 (line number from the 2025 form)",
+   "t1_line": "30100",
+   "on_line": "ON428 line 58080 on the 2025 form",
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118(2); Taxation Act, 2007 (Ontario), s. 9(8)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html"
+  },
+  "steps": [
+   {
+    "step": "Find your net income",
+    "detail": "Use line 23600 of your return. It sets how much of the age amount you keep."
+   },
+   {
+    "step": "Complete the federal worksheet",
+    "detail": "If net income is above $46,432, use the chart for line 30100 on the Federal Worksheet. Tax software does this for you."
+   },
+   {
+    "step": "Claim the Ontario amount",
+    "detail": "Enter the Ontario age amount on line 58080 of Form ON428. The Ontario threshold is $47,210."
+   },
+   {
+    "step": "Transfer any unused part",
+    "detail": "If you cannot use all of it against your own tax, you may transfer it to a spouse or common-law partner on line 32600 of their return."
+   }
+  ],
+  "needs": [
+   "Your net income for 2026",
+   "Your spouse's or common-law partner's net income if you plan to transfer an amount"
+  ],
+  "watch_outs": [
+   "Each extra dollar of net income above the threshold cuts the claimable amount by 15 cents. Before Ontario surtax, that costs roughly 2.1 cents of federal tax and 0.76 cents of Ontario tax on each extra dollar, on top of your normal rate, so a RRIF or RRSP withdrawal costs more than the bracket suggests.",
+   "The test is net income (line 23600), after deductions such as RRSP and pension splitting, not your taxable income.",
+   "The federal and Ontario thresholds differ ($46,432 and $47,210). Claim each on its own form.",
+   "You must be 65 or older on December 31, 2026. You do not need to be retired."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: for 2027 the federal age amount rises to $9,448 and the net income threshold to $47,639.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You are 66 and claim the age amount at each income level (net income equals income)",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": {
+      "by_income": [
+       9208,
+       4922.8,
+       0,
+       0,
+       0
+      ]
+     },
+     "on": {
+      "by_income": [
+       6342,
+       2173.5,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "note": "Credit dollars are calculated for a single person with no other credits; the amount fades out completely above about $108,000.",
+   "person": "a single senior aged 66 with net income at the level shown and no other credits"
+  },
+  "finance_measure": "Age Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Age amount | $9,448 | $9,208 | $9,028 | $8,790 | Net income threshold for age amount | $47,639 | $46,432 | $45,522 | $44,325",
+    "figure": "$9,208",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Age Credit - Tax filers aged 65 and over are entitled to claim a credit of 5.05 per cent of up to $6,342. The base amount is reduced by the lesser of $6,342 and 15 per cent of the individual's net income above $47,210. Any unused portion may be transferred to a spouse or common-law partner.",
+    "figure": "$6,342",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "who, before the end of the year, has attained the age of 65 years, there may be deducted the amount determined by the formula ... is 15% of the amount, if any, by which the individual's income for the year would exceed $25,921",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30100-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may be able to transfer all or part of your age amount to your spouse or common-law partner. You may also be able to claim all or part of their age amount.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Age Credit, the maximum claim Reduced by 15 per cent of the individual's net income above $47,210 Fully phased out when individual's net income exceeds $89,490 | $6,342",
+    "figure": "$89,490",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "pension-income-amount",
+   "pension-income-splitting",
+   "oas-clawback"
+  ]
+ },
+ {
+  "slug": "pension-income-amount",
+  "name": "Pension income amount",
+  "short": "Pension income amount",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you have eligible pension income, you can claim a credit on up to $2,000 federally and $1,796 in Ontario, at any income.",
+  "answer": "If you receive eligible pension income, you can claim up to $2,000 on your federal return and $1,796 on your Ontario return. Each earns the lowest-rate credit, so the most it saves is about $280 federally and $91 in Ontario. At 65 or older, income from a workplace pension plan, a RRIF or an annuity counts. Under 65, only lifetime payments from a workplace pension plan count. Old Age Security and CPP do not qualify. There is no income test.",
+  "who": "Anyone with eligible pension income. At 65 or older that includes pension plan payments, RRIF payments and annuity payments. Under 65, lifetime payments from a registered pension plan qualify, and most other types count only if you received them because a spouse or common-law partner died.",
+  "amounts": [
+   {
+    "label": "Federal maximum amount",
+    "value": "$2,000",
+    "source": 1
+   },
+   {
+    "label": "2026 Ontario maximum amount",
+    "value": "$1,796",
+    "source": 2
+   },
+   {
+    "label": "Most the federal credit can save (14% of $2,000)",
+    "value": "$280",
+    "derived": true,
+    "calc": "2,000 x 14% lowest federal rate"
+   },
+   {
+    "label": "Most the Ontario credit can save (5.05% of $1,796)",
+    "value": "$91",
+    "derived": true,
+    "calc": "1,796 x 5.05% = 90.70"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 (June 15, 2027 if you or your spouse is self-employed; tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 31400, using the Federal Worksheet; Ontario line 58360 on Form ON428 (line number from the 2025 form)",
+   "t1_line": "31400",
+   "on_line": "ON428 line 58360 on the 2025 form",
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118(3); Taxation Act, 2007 (Ontario), s. 9(10)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html"
+  },
+  "steps": [
+   {
+    "step": "Find your pension slips",
+    "detail": "Look at your T4A, T4RIF and T4RSP slips and note the amounts reported on lines 11500, 11600 or 12900."
+   },
+   {
+    "step": "Check the CRA list for your age",
+    "detail": "The CRA lists which slip boxes qualify at 65 or older and which qualify under 65."
+   },
+   {
+    "step": "Claim on line 31400",
+    "detail": "Enter the lesser of $2,000 and your eligible pension income, using the chart on the Federal Worksheet."
+   },
+   {
+    "step": "Claim the Ontario amount",
+    "detail": "Enter the lesser of $1,796 and your eligible pension income on line 58360 of Form ON428."
+   }
+  ],
+  "needs": [
+   "T4A, T4RIF and T4RSP slips",
+   "Form T1032 if you split pension income"
+  ],
+  "watch_outs": [
+   "Only the first $2,000 counts, so more pension income does not raise the credit.",
+   "Some RRSP withdrawals do not qualify. Amounts shown in T4RSP boxes 18, 20, 22, 26, 28 and 34 are excluded, and any RRIF money moved to an RRSP, another RRIF or an annuity does not count.",
+   "Foreign pensions can count, including US Social Security if it is not deducted on line 25600. Income that is tax-free in Canada under a treaty, and US IRA income, does not qualify.",
+   "Under 65, RRIF and RRSP income generally qualifies only when you received it because your spouse or common-law partner died."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are 66 and receive at least $2,000 a year of eligible pension income, such as RRIF or pension plan payments",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 2000,
+     "on": 1796
+    }
+   ],
+   "note": "Old Age Security and CPP do not count as pension income for this credit.",
+   "person": "a single senior aged 66 with at least $2,000 of eligible pension income"
+  },
+  "finance_measure": "Pension Income Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is the lesser of ... (a) $2,000, and ... (b) the total of ... (i) the eligible pension income of the individual for the taxation year",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Pension Income Credit - A 5.05 per cent tax credit on up to $1,796 of eligible pension income may be claimed by qualifying tax filers. Any unused portion may be transferred to a spouse or common-law partner.",
+    "figure": "$1,796",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| T4RIF | Box 16 Box 22 | RRIF income | None Note: Any portion transferred to an RRSP, a RRIF or to purchase an annuity does not qualify for the pension income amount. | line 11500",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following types of pension income do not qualify for the pension income amount: ... Old age security benefits ... Canada Pension Plan benefits ... Quebec Pension Plan benefits",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Provincial or territorial: Line 58360",
+    "figure": "58360",
+    "primary": true
+   }
+  ],
+  "related": [
+   "pension-income-splitting",
+   "rrif-at-65",
+   "age-amount"
+  ]
+ },
+ {
+  "slug": "pension-income-splitting",
+  "name": "Pension income splitting with a spouse",
+  "short": "Pension income splitting",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If one spouse has more pension income than the other, you can tax up to half of it on the lower earner's return and cut your household's tax.",
+  "answer": "You and your spouse or common-law partner can choose to report up to 50% of one partner's eligible pension income on the other partner's return. The partner who gives up the income deducts it, and the partner who receives it reports it, so more income is taxed at lower rates. It helps most when one of you has much more income than the other. You both sign Form T1032 and file it with your returns. Old Age Security and CPP cannot be split.",
+  "who": "Couples who were not living apart because of a relationship breakdown for 90 days or more that includes December 31, where one partner received eligible pension income. At 65 or older that includes RRIF, annuity and RRSP annuity payments. Under 65, lifetime pension plan payments qualify.",
+  "amounts": [
+   {
+    "label": "Most of your eligible pension income you can move",
+    "value": "50%",
+    "source": 1
+   },
+   {
+    "label": "Pension income amount each of you can still claim",
+    "value": "$2,000",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "File Form T1032 with both returns by April 30, 2027 (June 15, 2027 if either of you is self-employed). The CRA may allow a late or amended election.",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 21000 for the partner who gives up income and line 11600 for the partner who receives it, with Form T1032",
+   "t1_line": "21000",
+   "on_line": null,
+   "form": "T1032"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 60.03",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.03.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm which payments are eligible",
+    "detail": "Use the CRA list for your age. RRIF and annuity payments count at 65 or older."
+   },
+   {
+    "step": "Test different splits",
+    "detail": "Try 0%, 25% and 50% in tax software. The age amount and OAS repayment depend on each partner's net income."
+   },
+   {
+    "step": "Complete Form T1032 together",
+    "detail": "Both of you must sign, and the figures on both copies must match."
+   },
+   {
+    "step": "File with both returns",
+    "detail": "The giver deducts the amount on line 21000. The receiver reports it on line 11600. Keep the form if you file online."
+   },
+   {
+    "step": "Share the tax withheld",
+    "detail": "Tax withheld at source is shared in the same proportion as the pension income."
+   }
+  ],
+  "needs": [
+   "T4A and T4RIF slips showing the eligible pension income",
+   "Both partners' expected net income",
+   "Form T1032"
+  ],
+  "watch_outs": [
+   "Only one joint election can be made each year, and one of you must be the giving partner. Splitting changes each partner's net income, so it also changes the age amount and any OAS repayment for each of you.",
+   "Splitting can cost money. If your income is $40,000 and you move $10,000 to a spouse who already has $20,000 of other income, your household's income tax goes up about $396. The extra income pushes your spouse into the Ontario Health Premium and removes the Ontario Tax Reduction they had. Run both returns before you elect.",
+   "Old Age Security, CPP and QPP cannot be split. CPP has its own sharing rules (see CPP pension sharing).",
+   "Under 65, RRIF or RRSP income can be split only if you received it because your spouse or common-law partner died. Which payments qualify depends on the age of the partner who gives up the income, not the partner who receives it.",
+   "Moving income to a spouse with little income shrinks or removes the spouse amount you claim for them, because that amount falls by every dollar of their net income. The figure above already counts this loss."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are 66 and your income is the level shown, none of it from a job. Your spouse has $10,000 of income, and you claim the spouse amount for them. You elect to move $10,000 of eligible pension income to your spouse. The figure is the couple's combined tax before and after, including the spouse amount you lose.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "other": "level",
+       "claims_spouse": true
+      },
+      {
+       "label": "Your spouse",
+       "other": 10000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "other": "level",
+       "deduction": 10000,
+       "claims_spouse": true
+      },
+      {
+       "label": "Your spouse",
+       "other": 20000
+      }
+     ],
+     "couple": true
+    }
+   ],
+   "max": {
+    "scenario": "All of your income is eligible pension income, your spouse has no other income, and you move the legal limit of half of it. The spouse amount you claimed before is lost and is counted.",
+    "components": [
+     {
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "other": "level",
+        "claims_spouse": true
+       },
+       {
+        "label": "Your spouse"
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "other": "level",
+        "deduction": {
+         "level": 0.5
+        },
+        "claims_spouse": true
+       },
+       {
+        "label": "Your spouse",
+        "other": {
+         "level": 0.5
+        }
+       }
+      ],
+      "couple": true
+     }
+    ]
+   },
+   "note": "Counts income tax only, including the spouse amount you lose. It ignores the age amount, pension credit and OAS repayment, which also change. The saving grows with the income gap between you, and it can turn negative when the receiving spouse already has income of their own, as the second watch-out shows.",
+   "person": "a retired couple with no employment income; the pensioner claims the spouse amount"
+  },
+  "finance_measure": "Pension income splitting",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can allocate up to 50% of your eligible pension income to your spouse or common-law partner.",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The transferring spouse or common-law partner will be able to claim whichever amount is less: $2,000 ... amount of your eligible pension income excluding amounts allocated to the receiving spouse or common-law partner",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pension-income-splitting.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following amounts received by the transferring spouse or common-law partner are not eligible for pension income splitting: ... old age security payments ... Canada Pension Plan and Quebec Pension Plan",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.03.html",
+    "publisher": "Justice Laws Website",
+    "quote": "split-pension amount for a taxation year is the amount elected by a pensioner and a pension transferee in a joint election for the taxation year not exceeding the amount determined by the formula ... 0.5A × B/C",
+    "figure": "0.5A",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21000-deduction-elected-split-pension-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "File Form T1032 by the filing due date for the year. ... Only one joint election can be made for a tax year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Pension Income Splitting - Individuals may allocate up to half of their qualifying pension income to their spouse or common-law partner and may claim a deduction from income for the allocated amount.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "pension-income-amount",
+   "cpp-pension-sharing",
+   "rrif-at-65",
+   "oas-clawback"
+  ]
+ },
+ {
+  "slug": "rrif-at-65",
+  "name": "Open a RRIF at 65 to use the pension income amount",
+  "short": "RRIF at 65",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "At 65 or older, RRIF payments count as pension income, which earns the pension credit and can be split with a spouse.",
+  "answer": "RRIF payments you receive at 65 or older are eligible pension income. That makes you eligible for the $2,000 federal and $1,796 Ontario pension income amounts, and for pension income splitting. There is no required payment in the year you open a RRIF, so you can take as little as $2,000 to claim the full credit. The credit is worth about $280 federally and $91 in Ontario. If you have no other eligible pension income, it is a simple way to start using it.",
+  "who": "Anyone 65 or older on December 31, 2026 who has RRSP savings and no other eligible pension income, such as a workplace pension or annuity. If you already receive $2,000 or more of eligible pension income, a RRIF adds nothing to this credit.",
+  "amounts": [
+   {
+    "label": "Federal pension income amount",
+    "value": "$2,000",
+    "source": 3
+   },
+   {
+    "label": "2026 Ontario pension income amount",
+    "value": "$1,796",
+    "source": 4
+   },
+   {
+    "label": "Required payment in the year you open the RRIF",
+    "value": "Nil",
+    "source": 2
+   },
+   {
+    "label": "Age by which most people convert an RRSP to a RRIF",
+    "value": "71",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "December 31, 2026 for the RRIF to be open and paying you in 2026",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Report RRIF income on T1 line 11500, then claim the credit on line 31400; Ontario line 58360 on Form ON428 (2025 form)",
+   "t1_line": "31400",
+   "on_line": "ON428 line 58360 on the 2025 form",
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.3 and s. 118(3)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.3.html"
+  },
+  "steps": [
+   {
+    "step": "Check your other pension income",
+    "detail": "If you already have $2,000 a year of eligible pension income, you do not need a RRIF for this credit."
+   },
+   {
+    "step": "Open a RRIF",
+    "detail": "Ask your bank or broker to open a RRIF and move RRSP money into it by transfer."
+   },
+   {
+    "step": "Receive at least $2,000 in the year",
+    "detail": "Payments must be paid to you in 2026 to count on your 2026 return."
+   },
+   {
+    "step": "Report and claim",
+    "detail": "RRIF income goes on line 11500. Claim the pension income amount on line 31400 and on the Ontario form."
+   }
+  ],
+  "needs": [
+   "Your RRSP statement",
+   "Your T4RIF slip when it arrives in early 2027"
+  ],
+  "watch_outs": [
+   "RRIF payments are fully taxable. They raise your net income, which can cut the age amount and trigger OAS repayment.",
+   "From the year after you open a RRIF, you must be paid a minimum each year, based on your January 1 balance.",
+   "Under 65, RRIF income qualifies only if you received it because your spouse or common-law partner died.",
+   "Any RRIF money moved to an RRSP, another RRIF or an annuity does not qualify for the credit.",
+   "RRIF withdrawals are taxed at your normal rates, so this helps most when you would otherwise have little pension income."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 announces an intention to merge the RRSP and RRIF into one 'RRSP for life', which would end the conversion at 71. It is a consultation only, not law, with comments due January 8, 2027, and the age-71 rule is unchanged for 2026.",
+   "status": "announced",
+   "source": 6
+  },
+  "value": {
+   "scenario": "You are 66 and take $2,000 from a RRIF, with no other eligible pension income",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 2000,
+     "on": 1796
+    }
+   ],
+   "note": "The saving is the credit only. The RRIF withdrawal itself is taxable income. This is the same credit as on the pension income amount entry, so do not add the two figures.",
+   "person": "a single senior aged 66 who takes $2,000 from a RRIF and has no other eligible pension income"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31400-pension-income-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| T4RIF | Box 16 Box 22 | RRIF income | None Note: Any portion transferred to an RRSP, a RRIF or to purchase an annuity does not qualify for the pension income amount. | line 11500",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.3.html",
+    "publisher": "Justice Laws Website",
+    "quote": "minimum amount under a retirement income fund for a year means, for the year in which the fund was entered into, a nil amount",
+    "figure": "nil",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is the lesser of ... (a) $2,000, and ... (b) the total of ... (i) the eligible pension income of the individual for the taxation year",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Pension Income Credit - A 5.05 per cent tax credit on up to $1,796 of eligible pension income may be claimed by qualifying tax filers.",
+    "figure": "$1,796",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Most Canadians convert their RRSP to a Registered Retirement Income Fund (RRIF) by age 71.",
+    "figure": "71",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 announces the government's intention to merge the core features of the RRSP and RRIF under the Income Tax Act into a single \"RRSP for life\" ... written representations to the Department of Finance Canada at RRSP-consultation-REER@fin.gc.ca by January 8, 2027.",
+    "figure": "January 8, 2027",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-retirement-income-fund-rrif/receiving-income-a-rrif.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Starting in the year after the year you establish a RRIF, you have to be paid a yearly minimum amount.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "pension-income-amount",
+   "pension-income-splitting",
+   "rrif-younger-spouse",
+   "rrsp-deduction"
+  ]
+ },
+ {
+  "slug": "rrif-younger-spouse",
+  "name": "Base RRIF minimums on a younger spouse's age",
+  "short": "RRIF younger spouse's age",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If your spouse or partner is younger, you can base your RRIF minimum on their age, so less must come out each year and your taxable income stays lower.",
+  "answer": "Each year a RRIF must pay out a minimum: the January 1 balance times a factor that rises with age. If your spouse or common-law partner is younger, you can choose to use their age, which gives a smaller factor and a smaller forced withdrawal. For example, on a $500,000 RRIF, a 72-year-old using their own age must withdraw $27,000 (factor 0.0540). Using a 62-year-old spouse's age, the factor is 1 divided by 28, so the minimum is about $17,857.",
+  "who": "A RRIF owner with a spouse or common-law partner who is younger than they are. The choice must be made with the RRIF carrier before any payment is made from that RRIF. You can still take out more than the minimum whenever you like.",
+  "amounts": [
+   {
+    "label": "Factor at age 72 (most RRIFs)",
+    "value": ".0540",
+    "source": 1
+   },
+   {
+    "label": "Factor if the age used is 70 or younger",
+    "value": "1 divided by (90 minus the age)",
+    "source": 2
+   },
+   {
+    "label": "Minimum at 72 on a $500,000 RRIF",
+    "value": "$27,000",
+    "derived": true,
+    "calc": "500,000 x 0.0540"
+   },
+   {
+    "label": "Minimum using a 62-year-old spouse's age",
+    "value": "$17,857",
+    "derived": true,
+    "calc": "500,000 / (90 - 62) = 17,857"
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Before the first payment is made from the RRIF, usually when you open it",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Not claimed on your return. Tell your RRIF carrier when you set up the RRIF.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.3(1), definition of \"minimum amount\"",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.3.html"
+  },
+  "steps": [
+   {
+    "step": "Check the age gap",
+    "detail": "The election only helps if your spouse or common-law partner is younger than you."
+   },
+   {
+    "step": "Ask for it when you open the RRIF",
+    "detail": "Tell your carrier you want the minimum based on your spouse's age. It must be done before any payment comes out."
+   },
+   {
+    "step": "Look up the factor",
+    "detail": "Use the CRA chart with your spouse's age on January 1 of each year."
+   },
+   {
+    "step": "Decide how much extra to take",
+    "detail": "You can withdraw more than the minimum if you want to use your lower tax brackets."
+   }
+  ],
+  "needs": [
+   "Your spouse's or common-law partner's date of birth",
+   "Your RRIF application"
+  ],
+  "watch_outs": [
+   "The choice closes after the first payment. A RRIF set up without it cannot be changed later.",
+   "It uses the person who was your spouse or common-law partner at the time of the election.",
+   "It only lowers the forced minimum. Money left in the RRIF is still taxed when it comes out, so this defers tax and does not remove it.",
+   "A smaller withdrawal can waste low tax brackets. If your income is low now, taking more may cost less tax over your lifetime.",
+   "There is no minimum in the year you open the RRIF. The first minimum is due the following year."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes merging the RRSP and RRIF into one 'RRSP for life'. It is a consultation only, with comments due January 8, 2027.",
+   "status": "announced",
+   "source": 5
+  },
+  "value": {
+   "illustrative": "This is tax put off, not tax saved. Using the example above, the forced withdrawal falls by about $9,143 a year ($27,000 minus $17,857). That much less income is taxed this year, which delays tax of about $2,700 at a 30% combined rate. The saving depends on your own rate and on whether you would have taken the money anyway."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 72 | .0556 | .0540 | .0540",
+    "figure": "0540",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the age is 70 years or younger, the prescribed factor is calculated as follows: 1 divided by (90 minus the age).",
+    "figure": "90",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.3.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) where paragraph (a) does not apply and the first annuitant under the fund so elects before any payment has been made under the fund by the carrier, the prescribed factor for the year in respect of an individual who was the spouse or common-law partner of the first annuitant at the time of the election",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-retirement-income-fund-rrif/receiving-income-a-rrif.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your carrier calculates the minimum amount based on your age at the beginning of each year. However, you can elect to have the payment based on your spouse's or common-law partner's age.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 announces the government's intention to merge the core features of the RRSP and RRIF under the Income Tax Act into a single \"RRSP for life\" ... written representations to the Department of Finance Canada at RRSP-consultation-REER@fin.gc.ca by January 8, 2027.",
+    "figure": "January 8, 2027",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrif-at-65",
+   "pension-income-amount",
+   "rrsp-deduction"
+  ]
+ },
+ {
+  "slug": "cpp-pension-sharing",
+  "name": "CPP pension sharing with a spouse",
+  "short": "CPP pension sharing",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you and your spouse have different incomes, sharing your CPP retirement pensions makes each of you pay tax on your share, which can lower your household's tax.",
+  "answer": "CPP pension sharing lets spouses or common-law partners who live together split their CPP retirement pensions, so each pays tax on the part they receive. The combined pension does not change. The shareable portion depends on how many months you lived together during your joint contributory period. If one of you has much lower income, moving some CPP to that person can lower your total tax. You apply to Service Canada. It is not the same as CRA pension income splitting.",
+  "who": "Spouses or common-law partners who are both at least 60, live together, and have applied for their CPP retirement pensions. If only one of you has contributed to CPP, the other must be at least 60. Couples who are voluntarily separated when they apply cannot share.",
+  "amounts": [
+   {
+    "label": "Minimum age for each partner",
+    "value": "60",
+    "source": 1
+   },
+   {
+    "label": "Share of the assignable pension for each month you lived together",
+    "value": "50%",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any time. Sharing starts when Service Canada approves your application and cannot be backdated",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Not claimed on your return. Apply to Service Canada; each of you then reports your own CPP on T1 line 11400.",
+   "t1_line": "11400",
+   "on_line": null,
+   "form": "Online application in My Service Canada Account"
+  },
+  "law": {
+   "cite": "Canada Pension Plan, s. 65.1",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html"
+  },
+  "steps": [
+   {
+    "step": "Check you qualify",
+    "detail": "Both of you must be at least 60, live together and have applied for your CPP retirement pensions."
+   },
+   {
+    "step": "Estimate the tax effect",
+    "detail": "Compare your household tax with and without sharing. The saving depends on the gap between your two incomes."
+   },
+   {
+    "step": "Apply online",
+    "detail": "Sign in to My Service Canada Account, pick CPP pension sharing, complete the form and upload any documents."
+   },
+   {
+    "step": "Report your share",
+    "detail": "Once approved, each of you reports the CPP you receive on line 11400 of your own return."
+   }
+  ],
+  "needs": [
+   "Both partners' Social Insurance Numbers",
+   "Proof of marriage or common-law union if requested",
+   "Your CPP Statement of Contributions"
+  ],
+  "watch_outs": [
+   "It cannot be backdated. Sharing starts when Service Canada approves your application, and it stops when you divorce, when one of you dies, in the 12th month after you start living apart, or when you both ask to cancel.",
+   "Pension sharing is separate from pension income splitting, and CPP cannot be split on Form T1032. The CPP post-retirement benefit cannot be shared.",
+   "Moving CPP changes each partner's net income, which also changes the age amount and OAS repayment for each of you.",
+   "Moving CPP to a spouse with little income shrinks or removes the spouse amount you claim for them, because that amount falls by every dollar of their net income. The figure above already counts the part you lose.",
+   "Sharing can cost money. If your income is $40,000 and you share $5,000 of CPP with a spouse who already has $20,000 of other income, your household's income tax goes up about $396. The extra income pushes your spouse into the Ontario Health Premium and removes the Ontario Tax Reduction they had."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are 66 and your income is the level shown, none of it from a job. Your spouse has $10,000 of income, and you claim the spouse amount for them. Service Canada moves $5,000 a year of your CPP to your spouse. The figure is the couple's combined tax before and after, including the part of the spouse amount you lose.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "other": "level",
+       "claims_spouse": true
+      },
+      {
+       "label": "Your spouse",
+       "other": 10000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "other": {
+        "level": 1,
+        "plus": -5000
+       },
+       "claims_spouse": true
+      },
+      {
+       "label": "Your spouse",
+       "other": 15000
+      }
+     ],
+     "couple": true
+    }
+   ],
+   "note": "The couple's combined CPP does not change. The saving comes only from the second partner's lower tax rates, net of the spouse amount you lose. It can turn negative when that partner already has income of their own, as the last watch-out shows. The figure leaves out the age amount, which also grows as the sharer's income falls, so the real saving can be a little higher.",
+   "person": "a retired couple with no employment income; the higher earner claims the spouse amount"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "you and your spouse or common-law partner are at least age 60 ... you are living with your spouse or common-law partner",
+    "figure": "60",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "if both of you contributed, you and your spouse or common-law partner may receive a share of both pensions. The combined total amount of the 2 pensions stays the same whether you decide to share your pensions or not",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-65.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "an amount calculated by multiplying ... 50% of the ratio that the number of months in the period of cohabitation bears to the number of months in the joint contributory period",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "pension sharing is not the same as Canada Revenue Agency's pension income splitting",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/share-cpp.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "A pension-sharing arrangement cannot be backdated.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "pension-income-splitting",
+   "oas-clawback",
+   "age-amount"
+  ]
+ },
+ {
+  "slug": "oas-clawback",
+  "name": "Keep income under the OAS recovery tax threshold",
+  "short": "OAS recovery tax threshold",
+  "jurisdiction": "federal",
+  "kind": "strategy",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If your 2026 net income is above $95,323, you repay 15 cents of OAS for each dollar over. Lowering net income below that line keeps more of your pension.",
+  "answer": "Old Age Security is clawed back through a 15% recovery tax once your net income is above a yearly threshold: $95,323 for 2026. For each dollar over the line you repay 15 cents, up to the whole pension. You report the repayment on lines 23500 and 42200, and Service Canada also withholds it from your monthly OAS payments starting the following July. Lowering net income, for example with an RRSP deduction or pension splitting, reduces the repayment by 15 cents per dollar.",
+  "who": "Anyone who receives OAS and whose net income before adjustments is above the threshold: $95,323 for 2026 income. OAS is fully repaid at higher incomes. For 2025 income that point is $152,062 at ages 65 to 74.",
+  "amounts": [
+   {
+    "label": "Threshold for 2026 income",
+    "value": "$95,323",
+    "source": 1
+   },
+   {
+    "label": "Share of each dollar over the threshold you repay",
+    "value": "15%",
+    "source": 2
+   },
+   {
+    "label": "Threshold for 2025 income (withheld July 2026 to June 2027)",
+    "value": "$93,454",
+    "source": 1
+   },
+   {
+    "label": "Threshold for 2027 income",
+    "value": "$97,801",
+    "source": 1
+   },
+   {
+    "label": "Income where OAS ends, ages 65 to 74 (2025 income)",
+    "value": "$152,062",
+    "source": 5
+   },
+   {
+    "label": "Maximum monthly OAS, ages 65 to 74 (October to December 2026)",
+    "value": "$762.50",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Repayment is due with your 2026 return by April 30, 2027. You can ask in writing to reduce the monthly withholding at any time",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 lines 23500 and 42200 (repayment), using the Federal Worksheet. Form T1213(OAS) asks Service Canada to withhold less.",
+   "t1_line": "23500",
+   "on_line": null,
+   "form": "Federal Worksheet; Form T1213(OAS)"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 180.2",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-180.2.html"
+  },
+  "steps": [
+   {
+    "step": "Estimate your 2026 net income",
+    "detail": "Use line 23400 (net income before adjustments). Include RRIF withdrawals, CPP, pensions, interest and taxable gains."
+   },
+   {
+    "step": "Work out the repayment",
+    "detail": "Repayment = 15% x (net income before adjustments minus $95,323), up to the OAS you received."
+   },
+   {
+    "step": "Look for ways to lower net income",
+    "detail": "RRSP deductions (contribute by March 1, 2027), pension income splitting and moving savings to a TFSA all help."
+   },
+   {
+    "step": "Ask for lower withholding if income will drop",
+    "detail": "If your next year's income will be much lower, send Form T1213(OAS) so less is held back from July."
+   }
+  ],
+  "needs": [
+   "Your T4A(OAS) slip",
+   "An estimate of all 2026 income",
+   "Your notice of assessment"
+  ],
+  "watch_outs": [
+   "The test is net income before adjustments (line 23400), so one-time income such as a large RRIF withdrawal or a capital gain can push you over for the year.",
+   "The repayment is based on the year's income, but Service Canada withholds it from the next 12 monthly payments starting in July.",
+   "Each extra dollar over the line costs 15 cents of OAS on top of your income tax. The repayment is deductible on line 23500, so at a 30% tax rate the combined cost is about 40 cents on the dollar.",
+   "Splitting income with a lower-income spouse helps only if the receiving spouse stays under the threshold.",
+   "Because the repayment is deductible, cutting net income by $10,000 lowers taxable income by less than $10,000. A smaller repayment means a smaller deduction on line 23500."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the recovery tax threshold rises to $97,801 for 2027 income.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You are 66, get the full OAS pension and have no employment income. Your net income before adjustments is the level shown, and you cut it by $10,000 with an RRSP deduction. The figure is only the extra you keep from repaying less OAS above the $95,323 threshold, after counting that the repayment is itself deductible on line 23500.",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": {
+      "by_income": [
+       0,
+       0,
+       680,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "note": "The figure is the extra from a smaller repayment. The RRSP's own tax saving comes on top and is in the RRSP deduction entry. At $120,000 the repayment falls by $1,500, but the line 23500 deduction shrinks by the same $1,500, so taxable income falls by $8,500 and not $10,000. The whole move is worth $4,561 there: $3,881 is the RRSP's own saving and $680 is this extra. The extra is $0 at $40,000 and $75,000 because no OAS is repaid, and at $180,000 and $300,000 because all of the OAS is repaid with or without the RRSP deduction.",
+   "lift": false,
+   "person": "a single person aged 66 with the full OAS pension and no employment income"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Old age security repayment threshold | $97,801 | $95,323 | $93,454 | $90,997",
+    "figure": "$95,323",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "Your repayment calculation is based on the difference between your income and the threshold amount for the year. The first step is to figure out how much higher your income is than the threshold. You must repay 15% of that amount.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-180.2.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) 15% of the amount, if any, by which the individual's adjusted income for the year exceeds $50,000",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If your net income was more than the 2025 threshold and your 2026 net income is expected to be substantially lower, you can request a waiver from the CRA to have Service Canada reduce your income tax withheld at source beginning in July 2026.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "| 65 to 74 | $762.50 | Less than $152,062",
+    "figure": "$152,062",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "If you have to pay back part of your Old Age Security pension this year, an appropriate amount will be deducted from your future OAS pension payments as a recovery tax.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "oas-deferral",
+   "pension-income-splitting",
+   "rrsp-deduction",
+   "gis-and-tfsa"
+  ]
+ },
+ {
+  "slug": "oas-deferral",
+  "name": "Delay OAS to 70 for a bigger pension and less clawback",
+  "short": "Delay OAS up to age 70",
+  "jurisdiction": "federal",
+  "kind": "strategy",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Starting OAS after 65 raises your pension by 0.6% for each month you wait, up to 36% at 70, and avoids OAS repayments while your income is high.",
+  "answer": "You can start Old Age Security at any time from 65 to 70. For each month you wait after you qualify, your pension rises by 0.6%, or 7.2% a year, to a maximum of 36% at age 70. At the October to December 2026 rate, the full pension is $762.50 a month at 65 and $1,037.00 a month at 70. The increase lasts for life. Waiting also means no OAS to repay in years when your income is high, but you cannot get the Guaranteed Income Supplement while you wait.",
+  "who": "Anyone qualified for OAS, which generally means age 65 and enough years of residence in Canada. Waiting suits people who are healthy, have other income to live on and are not eligible for the Guaranteed Income Supplement.",
+  "amounts": [
+   {
+    "label": "Increase for each month you wait",
+    "value": "0.6%",
+    "source": 1
+   },
+   {
+    "label": "Largest increase, at age 70",
+    "value": "36%",
+    "source": 1
+   },
+   {
+    "label": "Full monthly pension at 65 (October to December 2026)",
+    "value": "$762.50",
+    "source": 2
+   },
+   {
+    "label": "Full monthly pension at 70 (October to December 2026)",
+    "value": "$1,037.00",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any time from 65 to 70. The increase stops after the month you turn 70",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Not claimed on your return. Apply to Service Canada for the start date you want. OAS you receive is reported on T1 line 11300.",
+   "t1_line": "11300",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Old Age Security Act, s. 7.1",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/O-9/section-7.1.html"
+  },
+  "steps": [
+   {
+    "step": "Check whether you may get GIS",
+    "detail": "If you are eligible for the Guaranteed Income Supplement, there is no benefit to waiting."
+   },
+   {
+    "step": "Compare start ages",
+    "detail": "Use the Service Canada table: each year of waiting adds 7.2% for life."
+   },
+   {
+    "step": "Pick your start date",
+    "detail": "Apply for the month you want payments to begin. Your pension does not grow after the month you turn 70."
+   },
+   {
+    "step": "Plan your income meanwhile",
+    "detail": "Waiting means living on other income, such as savings, CPP or work, until OAS starts."
+   }
+  ],
+  "needs": [
+   "Your Social Insurance Number and proof of age",
+   "Your residence history in Canada"
+  ],
+  "watch_outs": [
+   "You receive nothing during the waiting years. The extra pension pays off only if you live long enough, so it depends on your health and family history.",
+   "You cannot get the Guaranteed Income Supplement while you wait, and GIS does not increase when you delay OAS.",
+   "A bigger pension is still subject to the OAS recovery tax threshold ($95,323 for 2026 income), so very high income later can claw back some of the gain.",
+   "If you live outside Canada with fewer than 20 years of residence and no social security agreement, delaying does not increase your payments."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "At the October to December 2026 maximum, starting at 70 instead of 65 raises the monthly pension from $762.50 to $1,037.00. That is $274.50 more a month, or $3,294 a year, before tax. You give up about $45,750 of payments over the five years you wait ($762.50 x 60). The gain is taxable, and it makes you more exposed to the OAS recovery tax."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "If you wait until after age 65 to start your OAS pension, payments increase by 0.6% each month (7.2% per year), up to 36% at age 70.",
+    "figure": "36%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "| 65 | n/a | $762.50",
+    "figure": "$762.50",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "| 70 | 60 months X 0.6% = 36% | $ 1,037.00",
+    "figure": "1,037.00",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/O-9/section-7.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is increased by 0.6% for each month in the period that begins in the month after the month in which the person becomes qualified for that pension and that ends in the month in which the person's application is approved",
+    "figure": "0.6%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "If you don't receive the OAS pension: ... You cannot get the Guaranteed Income Supplement",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "oas-clawback",
+   "gis-and-tfsa",
+   "cpp-pension-sharing"
+  ]
+ },
+ {
+  "slug": "gis-and-tfsa",
+  "name": "GIS: keep taxable income low with a TFSA",
+  "short": "GIS and your TFSA",
+  "jurisdiction": "federal",
+  "kind": "strategy",
+  "topic": "Seniors",
+  "for": [
+   "senior",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "GIS generally drops $1 for every $2 of other income. TFSA withdrawals do not count as income. RRSP and RRIF withdrawals do.",
+  "answer": "The Guaranteed Income Supplement (GIS) is a tax-free monthly top-up for low-income people who get Old Age Security. It is reduced by $1 for every $2 of other net income, and RRSP withdrawals count as income. TFSA withdrawals and TFSA earnings do not, so spending from a TFSA keeps your GIS higher. The first $5,000 of employment income is also ignored, plus half of the next $10,000. For October to December 2026, a single person can get GIS with income under $23,112.",
+  "who": "People receiving OAS who have a low income. For October to December 2026, GIS is paid if annual income is under $23,112 for a single person, or under $30,528 combined for a couple where the spouse gets full OAS. GIS is recalculated each July from your previous year's income.",
+  "amounts": [
+   {
+    "label": "Income limit, single (October to December 2026)",
+    "value": "$23,112",
+    "source": 2
+   },
+   {
+    "label": "Combined income limit, couple with a spouse on full OAS",
+    "value": "$30,528",
+    "source": 2
+   },
+   {
+    "label": "Maximum monthly GIS, single (October to December 2026)",
+    "value": "$1,138.90",
+    "source": 5
+   },
+   {
+    "label": "GIS reduction for each $2 of other net income",
+    "value": "$1",
+    "source": 1
+   },
+   {
+    "label": "Employment income ignored in full",
+    "value": "$5,000",
+    "source": 4
+   },
+   {
+    "label": "2026 TFSA dollar limit",
+    "value": "$7,000",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "File your 2026 return by April 30, 2027 so GIS renews in July. TFSA contributions can be made at any time",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Not claimed on your return. File your return each year and Service Canada sets GIS from your net income.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Old Age Security Act, s. 11",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/O-9/section-11.html"
+  },
+  "steps": [
+   {
+    "step": "Check if GIS applies to you",
+    "detail": "Compare your expected income to the limit for your situation."
+   },
+   {
+    "step": "Draw from the TFSA first",
+    "detail": "Spend from a TFSA before taking RRSP or RRIF money, since TFSA withdrawals do not count as income."
+   },
+   {
+    "step": "Keep work income in the exempt range",
+    "detail": "The first $5,000 is ignored and half of the next $10,000."
+   },
+   {
+    "step": "File every year",
+    "detail": "GIS renews each July from your tax return. Filing late can stop payments."
+   }
+  ],
+  "needs": [
+   "Last year's net income",
+   "Your TFSA statements",
+   "Your notice of assessment"
+  ],
+  "watch_outs": [
+   "RRSP and RRIF withdrawals, pensions, interest, dividends and capital gains outside a TFSA all count as income for GIS.",
+   "A RRSP withdrawal counts the year you take it, even if you put the money into a TFSA afterwards.",
+   "A RRIF minimum is required from the year after you open it, so a large RRSP balance can still reduce GIS.",
+   "GIS is paid only to people who receive OAS. If you delay OAS, you do not get GIS while you wait.",
+   "OAS, GIS, Allowance and RDSP payments are not counted as income for the GIS calculation."
+  ],
+  "in_2027": {
+   "line": "The TFSA dollar limit rises to $7,500 for 2027.",
+   "status": "announced",
+   "source": 6
+  },
+  "value": {
+   "illustrative": "If GIS applies to you, each $1,000 of RRSP or RRIF income you add generally cuts GIS by up to $500, on top of income tax. It cannot cut GIS by more than the GIS you still have left, and in the lowest income range the cut can differ because of the top-up rules, so check Service Canada's benefit table. For example, a single senior with $12,000 of pension income (not job income, so the earnings exemption does not apply) who takes $5,000 from an RRSP has $17,000 of income, still under the $23,112 limit, and loses up to about $2,500 of GIS and pays tax on the $5,000. The same $5,000 from a TFSA costs neither. The effect is zero if your income is already above the GIS limit."
+  },
+  "finance_measure": "Non-taxation of Guaranteed Income Supplement and Allowance benefits",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://search.open.canada.ca/qpnotes/record/esdc-edsc%2CPA-SEN_009_20260106",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "Generally, the GIS is reduced by $1 for every $2 of net income as defined in the Income Tax Act until it is completely phased out when individual or combined income reaches a threshold.",
+    "figure": "$1",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/eligibility.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "| I am single, divorced, or widowed. | Less than $23,112 | I have a spouse or common-law partner who receives the full OAS pension. | Less than $30,528 (combined annual income of couple)",
+    "figure": "$23,112",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/guaranteed-income-supplement/eligibility.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "RRSP withdrawals taxable interest, dividends and capital gains Don't include: Old Age Security pension, Guaranteed Income Supplement, Allowance or Allowance for the Survivor payments",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/employment-social-development/programs/old-age-security/reports/oas-toolkit.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "you can earn up to $5,000 and still receive the full GIS amount. For earnings between $5,000 and $15,000 your GIS will be reduced by 50 cents for every dollar of income you receive.",
+    "figure": "$5,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "| I am single, widowed or divorced | less than $23,112 | up to $1,138.90",
+    "figure": "$1,138.90",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $7,500 | $190,000 ... | 2026 | $7,000 | $180,000",
+    "figure": "$7,000",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can also withdraw funds from your TFSA at any time, for any reason, without affecting your eligibility for federal benefits and credits.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tfsa",
+   "oas-deferral",
+   "oas-clawback",
+   "ontario-gains"
+  ]
+ },
+ {
+  "slug": "alda",
+  "name": "Advanced life deferred annuity (ALDA)",
+  "short": "Advanced life deferred annuity",
+  "jurisdiction": "federal+ontario",
+  "kind": "deferral",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "ALDAs are law. Applying the 25% test across all your RRSPs and RRIFs is proposed in Bill C-31, which is in the Senate and is not law.",
+  "summary": "An ALDA lets you move RRSP or RRIF money into an annuity that can start as late as 85, which shrinks forced RRIF withdrawals and your taxable income until then.",
+  "answer": "An advanced life deferred annuity (ALDA) is a life annuity bought by direct transfer from your RRSP or RRIF, with payments that must start by the end of the year you turn 85. The money leaves your RRIF, so each later year's minimum is figured on a smaller January 1 balance. For 2026 your lifetime ALDA limit is $180,000, and each transfer is also capped at 25% of the plan's value at the end of the previous year. The annuity payments are taxable once they start.",
+  "who": "Canadians with an RRSP, RRIF, DPSP, PRPP or money purchase RPP who want to delay part of their registered savings until as late as 85. The annuity must come from a licensed annuities provider and must say that it is meant to be an ALDA.",
+  "amounts": [
+   {
+    "label": "Lifetime ALDA dollar limit for 2026",
+    "value": "$180,000",
+    "source": 2
+   },
+   {
+    "label": "Share of a plan's value you can transfer",
+    "value": "25%",
+    "source": 1
+   },
+   {
+    "label": "Tax on amounts over the limits, per month",
+    "value": "1%",
+    "source": 1
+   },
+   {
+    "label": "Latest age to start payments (end of that year)",
+    "value": "85",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any time. The 25% test uses your plan's value at the end of the year before you buy",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Not claimed on your return. Give Form T2157 to your annuity provider. File Form T1-OVP-ALDA only if you transfer more than the limits.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2157"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.5",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.5.html"
+  },
+  "steps": [
+   {
+    "step": "Check your limits",
+    "detail": "Find your plan value at the end of last year and your lifetime ALDA limit ($180,000 for 2026)."
+   },
+   {
+    "step": "Choose a licensed provider",
+    "detail": "Ask for a contract that states it is intended to qualify as an ALDA, with payments starting by the end of the year you turn 85."
+   },
+   {
+    "step": "Complete Form T2157",
+    "detail": "Give page 2 of Form T2157 to your provider so the money moves by direct transfer."
+   },
+   {
+    "step": "File Form T1-OVP-ALDA if needed",
+    "detail": "Only if you went over the 25% limit or the dollar limit, by the filing due date."
+   }
+  ],
+  "needs": [
+   "Your plan's value at the end of last year",
+   "Your past ALDA purchases, if any",
+   "Form T2157"
+  ],
+  "watch_outs": [
+   "Amounts over the 25% or dollar limits are taxed at 1% a month for every month they stay in the ALDA.",
+   "Today the 25% test is applied plan by plan. Bill C-31, tabled May 6, 2026, would apply it to the total of all your RRSPs and RRIFs, effective August 12, 2024. The bill is in the Senate and is not law.",
+   "Payments must start by the end of the year you turn 85, and they are taxable income that can raise OAS repayments and cut the age amount.",
+   "A transfer during the year does not lower that year's RRIF minimum. The carrier must keep enough in the fund to pay this year's minimum, so the lower minimum starts the next January 1.",
+   "An annuity bought without the ALDA wording or from an unlicensed seller does not qualify. The money is also locked into a life annuity, so it is not available as a lump sum."
+  ],
+  "in_2027": {
+   "line": "The lifetime ALDA dollar limit rises to $190,000 for 2027.",
+   "status": "announced",
+   "source": 2
+  },
+  "value": {
+   "illustrative": "This is tax put off, not tax saved. Say your RRIF holds $500,000 on January 1, 2027, when you are 72. The age 72 factor is 0.0540, so the 2027 minimum is $27,000. If you had moved $100,000 into an ALDA before that January 1, the RRIF would hold $400,000 and the 2027 minimum would be $21,600. That is $5,400 less forced income for 2027 only. A transfer made during 2027 would not lower the 2027 minimum, because it is set from the January 1 balance. Each later year has its own opening balance and age factor, so the gap changes and is not $5,400 again. The tax comes later, when the ALDA starts paying taxable income."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/alda.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A purchase that results in an excess ALDA transfer (informally referred to as an amount in excess of the 25% limit). ... ALDA cumulative excess amounts are subject to a tax of 1% per month for every month they are left in the ALDA at the end of the month.",
+    "figure": "25%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $7,500 | $190,000 ... | 2026 | $7,000 | $180,000",
+    "figure": "$180,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) commence to be paid no later than the end of the calendar year in which the annuitant attains 85 years of age",
+    "figure": "85",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/alda.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The government proposed in Bill C-31, tabled on May 6, 2026, to amend the definition of \"Excess ALDA transfer\" in subsection 205(1) of the Income Tax Act, effective August 12, 2024.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/alda.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To purchase an ALDA, you must directly transfer a lump-sum amount from one of the following registered plans:",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 72 | .0556 | .0540 | .0540",
+    "figure": "0540",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic78-18/registered-retirement-income-funds.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For each subsequent year, the minimum amount is calculated by multiplying the fair market value (FMV) of the property (other than certain types of annuities) held in connection with the fund at the beginning of the year by a prescribed factor.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic78-18/registered-retirement-income-funds.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you must retain property in the fund sufficient to ensure that the total of the two amounts below is not less than the amount (if any) by which the minimum amount for the annuitant for the year exceeds what has already been paid to the annuitant for the year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+    "publisher": "Parliament of Canada",
+    "quote": "Current status At consideration in committee in the Senate",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrif-at-65",
+   "rrif-younger-spouse",
+   "oas-clawback"
+  ]
+ },
+ {
+  "slug": "ontario-seniors-care-at-home",
+  "name": "Ontario seniors care at home tax credit",
+  "short": "Ontario seniors care at home",
+  "jurisdiction": "ontario",
+  "kind": "refundable credit",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you or your spouse are 70 or older with modest income, Ontario pays you cash back on 25% of your medical expenses, up to $1,500, even if you owe no tax.",
+  "answer": "The Ontario Seniors Care at Home Tax Credit is a refundable credit for people who turn 70 or older in the year, or whose spouse does. It pays 25% of claimable medical expenses up to $6,000, so the most is $1,500. Claimable means eligible medical expenses above 3% of your net income. The credit shrinks by 5 cents for every dollar of family net income above $35,000 and is fully phased out by at most $65,000. You can claim it on top of the regular medical expense credits for the same costs.",
+  "who": "Ontario residents at the end of 2026 who are 70 or older (or turn 70 in 2026), or whose spouse or common-law partner is, and whose family net income is below the phase-out. You need eligible medical expenses above 3% of net income.",
+  "amounts": [
+   {
+    "label": "Share of claimable medical expenses paid back",
+    "value": "25%",
+    "source": 1
+   },
+   {
+    "label": "Expenses the credit applies to, at most",
+    "value": "$6,000",
+    "source": 1
+   },
+   {
+    "label": "Maximum credit",
+    "value": "$1,500",
+    "source": 1
+   },
+   {
+    "label": "Family net income where the credit starts to shrink",
+    "value": "$35,000",
+    "source": 1
+   },
+   {
+    "label": "Reduction for each dollar over that income",
+    "value": "5%",
+    "source": 1
+   },
+   {
+    "label": "Family net income where it is fully phased out, at most",
+    "value": "$65,000",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 (June 15, 2027 if you or your spouse is self-employed; tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form ON479 lines 3 to 13 (box 63095), after you complete the medical expense lines on your T1 and Form ON428",
+   "t1_line": null,
+   "on_line": "ON479 lines 3 to 13 on the 2025 form",
+   "form": "ON479"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), s. 103.0.6",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Total your eligible medical expenses",
+    "detail": "Complete T1 lines 33099 to 33200 and Ontario lines 58689 to 58769 first. They feed this credit."
+   },
+   {
+    "step": "Complete Form ON479",
+    "detail": "Enter your claimable expenses on the seniors care at home lines, then the credit on line 13."
+   },
+   {
+    "step": "Check the family income test",
+    "detail": "Use family net income, which includes your spouse's or common-law partner's income."
+   },
+   {
+    "step": "Keep your receipts",
+    "detail": "You must keep receipts for any expenses you claim."
+   }
+  ],
+  "needs": [
+   "Receipts for medical expenses paid in 2026",
+   "Attendant care certification, if you claim attendant care",
+   "Your spouse's net income"
+  ],
+  "watch_outs": [
+   "Only expenses above 3% of net income are claimable, so a low expense total can leave no credit.",
+   "The test is family net income, so a spouse's income can shrink or end the credit.",
+   "Attendant care needs a certification, and only expenses allowed for the Ontario medical expense credit count.",
+   "The temporary Ontario seniors' home safety credit covered 2021 and 2022 only. It is not available for 2026."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are single, 70 or older, with $6,000 or more of claimable medical expenses (after the 3% threshold)",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 1500,
+     "slopes": [
+      {
+       "above": 35000,
+       "rate": 0.05
+      }
+     ]
+    }
+   ],
+   "note": "You can also claim the regular federal and Ontario medical expense credits for the same costs.",
+   "person": "a single senior aged 70 or older with modest income"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/page/ontario-seniors-care-home-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The credit provides up to 25% of claimable medical expenses up to $6,000, for a maximum credit of $1,500. This amount is reduced by 5% of family net income over $35,000 and fully phased out by at most $65,000.",
+    "figure": "$1,500",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/page/ontario-seniors-care-home-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "turned 70 years of age or older in the year, or have a spouse or common‐law partner who turned 70 years of age or older in the year ... are resident in Ontario at the end of the tax year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-seniors-care-home-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Your claimable medical expenses are the amount of eligible medical expenses over three per cent of net income.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tc/5006-tc-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Ontario seniors care at home tax credit Medical expenses from line 58769 of your Form ON428 3 ... Line 5 minus line 12 (if negative, enter \"0\") 63095",
+    "figure": "63095",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/page/ontario-seniors-care-home-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The credit can be claimed in addition to the non‐refundable federal and Ontario medical expense tax credits for the same eligible expenses.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses",
+   "ontario-seniors-public-transit",
+   "ontario-senior-homeowners-grant"
+  ]
+ },
+ {
+  "slug": "ontario-seniors-public-transit",
+  "name": "Ontario seniors' public transit tax credit",
+  "short": "Ontario seniors' transit credit",
+  "jurisdiction": "ontario",
+  "kind": "refundable credit",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you are 65 or older, Ontario refunds 15% of what you spent on public transit in the year, up to $450, with no income test.",
+  "answer": "The Ontario Seniors' Public Transit Tax Credit refunds 15% of what you pay for eligible public transit in the year, on up to $3,000 of fares, so the most is $450. It is refundable, so you get it even if you owe no tax, and it has no income test. It covers passes, electronic payment cards such as PRESTO and receipted single tickets on Ontario bus, subway, train and tram services, plus specialized transit for people with disabilities. Long-haul services such as Via Rail and FlixBus do not qualify.",
+  "who": "Ontario residents on December 31, 2026 who were 65 or older on December 31, 2025. You must have paid the fares yourself. Your spouse cannot claim your costs. Claim the senior fare, or the adult fare if the service has no senior fare for that type of pass or ticket.",
+  "amounts": [
+   {
+    "label": "Share of fares refunded",
+    "value": "15%",
+    "source": 3
+   },
+   {
+    "label": "Most fares you can claim",
+    "value": "$3,000",
+    "source": 1
+   },
+   {
+    "label": "Maximum credit",
+    "value": "$450",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 (June 15, 2027 if you or your spouse is self-employed; tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form ON479: enter your fares at box 63100 and 15% of that on line 14",
+   "t1_line": null,
+   "on_line": "ON479 line 14 on the 2025 form",
+   "form": "ON479"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), s. 103.0.1",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Gather proof of payment",
+    "detail": "Keep passes, PRESTO usage reports that show your name, and receipts for single tickets or tokens."
+   },
+   {
+    "step": "Total your eligible fares",
+    "detail": "Add what you paid for eligible Ontario services in 2026, up to $3,000."
+   },
+   {
+    "step": "Complete Form ON479",
+    "detail": "Enter the total at box 63100, then 15% of it on line 14."
+   },
+   {
+    "step": "Keep your records",
+    "detail": "Keep the documents in case the CRA asks. You do not need to send them with a paper return."
+   }
+  ],
+  "needs": [
+   "Transit passes or card usage reports showing your name",
+   "Receipts for single tickets or tokens",
+   "Receipts for specialized transit cash fares"
+  ],
+  "watch_outs": [
+   "The age test uses the end of the previous year. If you turn 65 in 2026, you can first claim on your 2027 return.",
+   "Reduce your fares by any reimbursement or assistance you receive, such as an employer or city subsidy.",
+   "A receipt without your name needs a bank or card statement in your name as backup.",
+   "A cash fare put in a fare box counts only for a single ride on specialized transit for people with disabilities.",
+   "Your spouse cannot claim your transit costs, and you cannot claim theirs."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are 66 and pay $3,000 or more in eligible Ontario transit fares",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 450
+    }
+   ],
+   "note": "The credit is refundable and has no income test, so it is the same at every income.",
+   "person": "a senior aged 66 who pays $3,000 or more in eligible Ontario transit fares"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/page/ontario-seniors-public-transit-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "You can claim up to $3,000 in eligible public transit expenses and receive up to $450 each year.",
+    "figure": "$450",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/page/ontario-seniors-public-transit-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "be 65 years old or older on the last day of the previous tax year that you're claiming the credit",
+    "figure": "65",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Enter on line 63100 the total amount of qualifying payments you made to use eligible public transit services in 2025, up to a maximum of $3,000. Next, enter 15% of this amount on line 14 of your Form ON479.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You must reduce the amount of your qualifying payments by the amount of any reimbursements, allowances, or any other form of assistance you received",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Only you can claim the cost of your public transit services. Your spouse or common-law partner cannot claim these expenses.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-seniors-care-at-home",
+   "ontario-senior-homeowners-grant"
+  ]
+ },
+ {
+  "slug": "ontario-senior-homeowners-grant",
+  "name": "Ontario senior homeowners' property tax grant",
+  "short": "Ontario senior homeowners' grant",
+  "jurisdiction": "ontario",
+  "kind": "benefit",
+  "topic": "Seniors",
+  "for": [
+   "senior",
+   "homeowner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Low- to moderate-income senior homeowners in Ontario can get up to $500 toward property tax, paid as a grant when they file their return.",
+  "answer": "The Ontario Senior Homeowners' Property Tax Grant pays the lesser of $500 and your property tax, to seniors who own and live in their home. You apply each year with your return, using Form ON-BEN. A single person gets the full grant at adjusted net income of $35,000 or less, and nothing at $50,000. A couple gets the full grant at $45,000 and nothing at $60,000. The reduction is 3.33% of income over the starting point. These are 2026 grant figures, applied for on the 2025 return. Figures for the 2027 grant, applied for on your 2026 return, are not published yet.",
+  "who": "Ontario residents who are at least 64 on December 31 of the return year (December 31, 2025 for the 2026 grant), who owned and lived in their principal residence (or hold a paid-up life lease or lease of 10 years or more) on that date and paid property tax for that year. In a couple, one spouse applies for both.",
+  "amounts": [
+   {
+    "label": "Maximum 2026 grant (or property tax paid, if less)",
+    "value": "$500",
+    "source": 1
+   },
+   {
+    "label": "Single: income where the grant starts to shrink (2026 grant)",
+    "value": "$35,000",
+    "source": 2
+   },
+   {
+    "label": "Single: income where the grant ends (2026 grant)",
+    "value": "$50,000",
+    "source": 2
+   },
+   {
+    "label": "Couple: income where the grant starts to shrink (2026 grant)",
+    "value": "$45,000",
+    "source": 3
+   },
+   {
+    "label": "Couple: income where the grant ends (2026 grant)",
+    "value": "$60,000",
+    "source": 3
+   },
+   {
+    "label": "Reduction for each dollar over the starting income",
+    "value": "3.33%",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Apply with the return for the year, due April 30 (June 15 if self-employed). The 2026 grant was applied for on the 2025 return. File your 2026 return by April 30, 2027 to apply for the 2027 grant",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form ON-BEN: tick box 61070 and enter your eligible property tax beside box 61120, then attach it to your return",
+   "t1_line": null,
+   "on_line": "ON-BEN box 61070 and line 61120 on the 2025 form",
+   "form": "ON-BEN"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), s. 104.1",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "File your return on time",
+    "detail": "The grant is applied for on your return. The CRA pays it for Ontario. Your 2026 return applies for the 2027 grant."
+   },
+   {
+    "step": "Complete Form ON-BEN",
+    "detail": "Tick box 61070 and enter the property tax paid for your principal residence in the return year beside box 61120."
+   },
+   {
+    "step": "Use the right spouse",
+    "detail": "One spouse applies for the grant, the energy and property tax credit and the northern energy credit. If only one spouse is a senior, that spouse applies."
+   },
+   {
+    "step": "Wait for the payment",
+    "detail": "Payment comes about four to eight weeks after your notice of assessment, by direct deposit or cheque."
+   }
+  ],
+  "needs": [
+   "Your property tax bill or proof of payment",
+   "Your spouse's net income",
+   "Form ON-BEN"
+  ],
+  "watch_outs": [
+   "The grant is not automatic. You must apply on your return every year.",
+   "Property tax must have been paid by you or on your behalf. Only your principal residence counts.",
+   "If both spouses tick box 61080 to apply as individuals, neither of you gets the grant.",
+   "The grant can reduce the property tax part of your Ontario energy and property tax credit, but only when the two together are more than the property tax you paid.",
+   "The 2027 grant figures have not been published yet. The thresholds shown are for the 2026 grant, which was based on 2025 income and 2025 property tax."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are single, at least 64, own your home and paid at least $500 of property tax. The 2026 grant at this income, set by your 2025 return.",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 500,
+     "slopes": [
+      {
+       "above": 35000,
+       "rate": 0.0333
+      }
+     ]
+    }
+   ],
+   "note": "Your 2026 return sets the grant paid in 2027, and its figures are not published yet. A couple would use a $45,000 starting point instead of $35,000.",
+   "person": "a single senior homeowner aged 64 or older who paid at least $500 of property tax"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-senior-homeowners-property-tax-grant-oshptg-questions-answers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum 2026 OSHPTG payment is the lesser of $500 and the eligible property tax paid by or for you for 2025.",
+    "figure": "$500",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-senior-homeowners-property-tax-grant-oshptg-questions-answers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you are single, separated, divorced, or widowed, your 2026 grant will be the maximum payment reduced by 3.33% of your adjusted net income over $35,000. If your adjusted net income is $50,000 or more, you are not entitled to a grant.",
+    "figure": "3.33%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-senior-homeowners-property-tax-grant-oshptg-questions-answers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you are married or living in a common-law relationship, your 2026 grant will be the maximum payment reduced by 3.33% of your adjusted family net income over $45,000. If your adjusted family net income is $60,000 or more, you are not entitled to a grant.",
+    "figure": "$60,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-senior-homeowners-property-tax-grant-oshptg-questions-answers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "were at least 64 years old on December 31, 2025; were a resident of Ontario on December 31, 2025;",
+    "figure": "64",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-senior-homeowners-property-tax-grant-oshptg-questions-answers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The OSHPTG is available to Ontario senior homeowners and seniors who have a life lease or a lease of 10 or more years that is paid in full, who pay property tax or property tax is paid on their behalf, and who have low or moderate incomes. ",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-seniors-care-at-home",
+   "ontario-energy-property-tax-credit",
+   "northern-ontario-energy-credit"
+  ]
+ },
+ {
+  "slug": "ontario-gains",
+  "name": "Ontario Guaranteed Annual Income System (GAINS)",
+  "short": "Ontario GAINS",
+  "jurisdiction": "ontario",
+  "kind": "benefit",
+  "topic": "Seniors",
+  "for": [
+   "senior",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you get OAS and GIS and have very little private income, Ontario adds up to $92 a month through GAINS ($184 for a couple), with no separate application.",
+  "answer": "The Guaranteed Annual Income System (GAINS) is a monthly, non-taxable Ontario payment for low-income seniors who already receive federal OAS and GIS. For the benefit year from July 1, 2026 to June 30, 2027, you can receive up to $92 a month if you had no private income in 2025. The payment shrinks as private income rises. You qualify only with private income of up to $4,416 a year if single, or $8,832 for a couple. You do not apply: the amount is set from federal records and your tax return.",
+  "who": "Ontario seniors who are 65 or older, have been Canadian residents for 10 years or more, have lived in Ontario for the past 12 months (or 20 years in total since 18), receive OAS and GIS, and have private income of up to $4,416 (single) or $8,832 (couple). Private income includes pensions, CPP and bank interest.",
+  "amounts": [
+   {
+    "label": "Maximum monthly payment, July 2026 to June 2027",
+    "value": "$92",
+    "source": 1
+   },
+   {
+    "label": "Private income limit, single senior",
+    "value": "$4,416",
+    "source": 2
+   },
+   {
+    "label": "Private income limit, senior couple",
+    "value": "$8,832",
+    "source": 2
+   },
+   {
+    "label": "Maximum monthly payment, senior couple, July 2026 to June 2027",
+    "value": "$184",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "No application if you get OAS and GIS. File your 2026 return by April 30, 2027 to keep payments coming from July 2027",
+   "type": "filing"
+  },
+  "done_by": "automatic",
+  "claim": {
+   "where": "Nothing to claim. Ontario sets your payment from federal records and your tax return.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Ontario Guaranteed Annual Income Act, s. 2",
+   "url": "https://www.ontario.ca/laws/statute/90o17"
+  },
+  "steps": [
+   {
+    "step": "Get OAS and GIS first",
+    "detail": "GAINS is paid on top of both. You need to receive them to qualify."
+   },
+   {
+    "step": "File your tax return every year",
+    "detail": "File by April 30 even if you have no income to report. Or send a GIS application to Service Canada."
+   },
+   {
+    "step": "Check your payment table",
+    "detail": "Pick the table on ontario.ca for your age and marital status to see your monthly amount."
+   },
+   {
+    "step": "Report changes",
+    "detail": "Your payment can change during the benefit year if your private income or marital status changes."
+   }
+  ],
+  "needs": [
+   "Your tax return, filed each year",
+   "Your OAS and GIS information"
+  ],
+  "watch_outs": [
+   "The private income limit is low ($4,416 single). CPP, workplace pensions and bank interest all count, so many GIS recipients are over it.",
+   "If you do not file your return or send a GIS application, your payments can stop.",
+   "Different income limits apply if your spouse is under 65 or does not receive OAS. Use the matching table on ontario.ca.",
+   "GAINS is non-taxable, but it is counted in net income with an offsetting deduction, so it still shows in income-tested credits and benefits."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "These are July 2026 to June 2027 payments, set by your 2025 return. Your 2026 return sets the payments from July 2027. GAINS tests private income only, such as a workplace pension, CPP and bank interest. OAS and GIS do not count as private income. With no private income, a single senior receives the maximum of $92 a month, which is $1,104 a year. A senior couple where both qualify receives up to $184 a month, which is $2,208 a year ($92 each). The payment falls as private income rises and stops at $4,416 a year for a single senior or $8,832 for a couple. A senior with $30,000 or more of private income gets nothing. A couple living only on OAS and GIS has no private income, so they can still get the full amount even though their total income is above $30,000."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Eligible seniors can receive up to $92 per month through GAINS for the 2026 benefit year, which runs from July 1, 2026 to June 30, 2027. If you had no private income in 2025, you'll receive the maximum amount.",
+    "figure": "$92",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "have an annual private income of up to $4,416 if you are a single senior or up to $8,832 if you are a senior couple",
+    "figure": "$4,416",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "file your income tax return every year by April 30, even if you don't have income to report, or complete a GIS application and send it to your nearest Service Canada office",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Social Assistance Benefits and Provincial Supplements - Social assistance benefits and provincial supplements such as the Ontario Guaranteed Annual Income System (GAINS) payments must be included in income. However, an offsetting deduction from net income is provided.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://data.ontario.ca/dataset/ontario-guaranteed-annual-income-system-benefit-rates",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "$92 monthly for single seniors (maximum monthly payment amount), your annual private income must be less than $4,416 ... $184 monthly for senior couples (maximum monthly payment amount), your annual private income must be less than $8,832",
+    "figure": "$184",
+    "primary": true
+   }
+  ],
+  "related": [
+   "gis-and-tfsa",
+   "ontario-seniors-care-at-home",
+   "ontario-senior-homeowners-grant"
+  ]
+ }
+]

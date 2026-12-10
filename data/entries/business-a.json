@@ -1,0 +1,1804 @@
+[
+ {
+  "slug": "business-use-of-home",
+  "name": "Business-use-of-home expenses",
+  "short": "Home business expenses",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Deduct the business share of your home costs when you work from home, up to your net business income. The claim cannot create or increase a loss.",
+  "answer": "If you run your business from a workspace in your home, you can deduct a reasonable share of costs such as heat, electricity, home insurance, property taxes, mortgage interest and maintenance, or rent if you rent. The space must be your main place of business, or used only for the business and used regularly to meet clients. The claim cannot be bigger than your net business income before this expense. Whatever you cannot use carries forward to next year.",
+  "who": "Self-employed people and partners who work from a space in the home where they live. These steps are for an unincorporated business on the personal return. A corporation claims the same kind of cost on its T2 return instead. The space must be your principal place of business, or used only for the business and used regularly to meet clients. Employees follow different rules.",
+  "amounts": [
+   {
+    "label": "Line on Form T2125 for this claim",
+    "value": "Line 9945",
+    "source": 2
+   },
+   {
+    "label": "Time-share rule for a room you also live in",
+    "value": "Hours used for business divided by 24",
+    "source": 3
+   },
+   {
+    "label": "Cap on the claim",
+    "value": "Your net business income before this expense",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-06-15",
+   "words": "June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T2125, Part 7, line 9945",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form T2125"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 18(12)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-18.html"
+  },
+  "steps": [
+   {
+    "step": "Check that the space qualifies",
+    "detail": "It must be your principal place of business, or used only for the business and used regularly and continuously to meet clients, customers or patients."
+   },
+   {
+    "step": "Work out the business share",
+    "detail": "Use a reasonable basis, such as workspace area divided by total home area. If you also live in the room, use hours used for business divided by 24, and cut the claim if you work only part of the week or year."
+   },
+   {
+    "step": "Add up the home costs",
+    "detail": "List heat, electricity, insurance, maintenance, mortgage interest, property taxes, rent and similar costs for the year in Part 7 of Form T2125."
+   },
+   {
+    "step": "Claim it on line 9945",
+    "detail": "Enter the allowed amount on line 9945. Do not claim the same cost anywhere else on the form."
+   },
+   {
+    "step": "Track what you could not use",
+    "detail": "Write down any amount above your net business income. You can use it next year if you still qualify."
+   }
+  ],
+  "needs": [
+   "Annual bills for utilities, insurance, property tax and mortgage interest or rent",
+   "Floor area of the workspace and of the whole home",
+   "Hours and days you use a shared room for business"
+  ],
+  "watch_outs": [
+   "You cannot use these costs to create or increase a business loss. The claim stops at your net business income before this expense.",
+   "If you claim capital cost allowance on the business part of your home, the capital gain and recapture rules apply when you sell it.",
+   "A room you use mostly for living and sometimes for work does not qualify unless it is your principal place of business.",
+   "No deduction is allowed for the rental value of the workspace in a home you own. Rent is deductible only if you rent the home.",
+   "An employee who works from home uses a different claim, covered in the employee home office entry."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are self-employed with no job income, and your net business income before this expense is the income shown. Your home costs $24,000 a year and 10% of it is a qualifying workspace, so you deduct $2,400",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 2400
+    }
+   ],
+   "note": "The claim cannot exceed your net business income before this expense. It also lowers the profit your CPP is based on, a saving this figure leaves out.",
+   "lift": false,
+   "person": "self-employed, no employment income"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/business-use-home-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "it is your principal place of business ... The amount you can deduct for business-use-of-home expenses cannot be more than your net income from the business before you deduct these expenses. In other words, you cannot use these expenses to increase or create a business loss.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/business-use-home-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To help calculate your business-use-of-home expenses, complete the \"Calculation of business-use-of-home expenses\" on Form T2125, Part 7. ... The expenses you claim on line 9945 cannot have been claimed elsewhere on Form T2125.",
+    "figure": "9945",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/business-use-home-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you use part of your home for both your business and personal living, calculate how many hours in the day you use the rooms for your business, and then divide that amount by 24 hours.",
+    "figure": "24",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-4-businesses/series-4-businesses-folio-2-deducting-business-expenses/income-tax-folio-s4-f2-c2-business-use-home-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "no deduction can be made for the rental value of the work space area in a home owned by an individual.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-18.html",
+    "publisher": "Justice Laws Website",
+    "quote": "no amount shall be deducted in respect of an otherwise deductible amount for any part (in this subsection referred to as the \"work space\") of a self-contained domestic establishment in which the individual resides, except to the extent that the work space is either",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "home-office-employee",
+   "vehicle-expenses",
+   "principal-residence-exemption",
+   "meals-and-entertainment"
+  ]
+ },
+ {
+  "slug": "vehicle-expenses",
+  "name": "Motor vehicle expenses and the luxury car limits",
+  "short": "Vehicle expenses and limits",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "For 2026 the vehicle limits in force are the ones in the regulations, and the higher $39,000 ceiling is only Finance's announcement. Bill C-43, the Budget 2026 bill, would let the Minister of Finance set the limits and rates. C-43 is not yet law: it is in House committee after second reading on December 7, 2026.",
+  "summary": "Deduct the business share of what it costs to run a vehicle, within caps on car cost, lease payments and loan interest. Finance announced higher 2026 caps.",
+  "answer": "You deduct the business share of fuel, insurance, licence fees, repairs, loan interest and lease payments, plus capital cost allowance on a vehicle you own. The business share is business kilometres divided by total kilometres, so you need a logbook. Passenger cars have caps. For 2026 the Department of Finance announced a $39,000 cost ceiling for capital cost allowance, $1,100 a month for leasing and $350 a month for loan interest.",
+  "who": "Self-employed people and partners who use a car, van or truck to earn business income. These steps are for an unincorporated business on the personal return. A corporation claims the same kind of cost on its T2 return instead. Employees claim vehicle costs differently, and only in limited cases.",
+  "amounts": [
+   {
+    "label": "2026 capital cost ceiling, Class 10.1 passenger vehicles (announced by Finance, before tax)",
+    "value": "$39,000",
+    "source": 1
+   },
+   {
+    "label": "Ceiling written in the regulation for vehicles acquired after 2024 (text current to November 12, 2026)",
+    "value": "$38,000",
+    "source": 4
+   },
+   {
+    "label": "Deductible leasing cost, new leases from January 1, 2026 (per month, before tax)",
+    "value": "$1,100",
+    "source": 2
+   },
+   {
+    "label": "Deductible loan interest, new loans from January 1, 2026 (per month)",
+    "value": "$350",
+    "source": 2
+   },
+   {
+    "label": "Ceiling for zero-emission passenger vehicles (Class 54, before tax)",
+    "value": "$61,000",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-06-15",
+   "words": "June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T2125, line 9281 for running costs (Charts A, B and C) and line 9936 for capital cost allowance",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form T2125"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 13(7)(g) and 67.2; Income Tax Regulations, s. 7307",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-13.html"
+  },
+  "steps": [
+   {
+    "step": "Keep a logbook",
+    "detail": "For each business trip record the date, destination, purpose and kilometres. Record the odometer reading at the start and end of the fiscal period."
+   },
+   {
+    "step": "Add up the running costs",
+    "detail": "Total fuel, insurance, licence, maintenance, loan interest and lease payments in Chart A of Form T2125."
+   },
+   {
+    "step": "Apply your business share",
+    "detail": "Deduct only the part that relates to earning business income. Parking fees and supplementary business insurance can be deducted in full."
+   },
+   {
+    "step": "Apply the passenger vehicle limits",
+    "detail": "Chart B limits loan interest and Chart C limits lease costs. A car you own goes in Class 10, or in Class 10.1 if it cost more than the ceiling."
+   },
+   {
+    "step": "Claim the amounts",
+    "detail": "Enter running costs on line 9281 and capital cost allowance on line 9936."
+   }
+  ],
+  "needs": [
+   "Logbook with business and total kilometres",
+   "Receipts for fuel, insurance, repairs, licence and lease or loan payments",
+   "Purchase or lease contract showing date and price"
+  ],
+  "watch_outs": [
+   "The $39,000 ceiling is Finance's January 14, 2026 announcement. The Income Tax Regulations, current to November 12, 2026, still say $38,000 for vehicles acquired after 2024, and CRA pages still show 2025 figures. Check before you file.",
+   "A car that cost more than the ceiling goes in Class 10.1. Your claim is based on the ceiling plus sales tax, not on what you paid.",
+   "Only business kilometres count, and CRA wants records to support them. Without a logbook a large claim is easy to lose.",
+   "The 73 cent and 67 cent per kilometre figures are limits on tax-free allowances an employer pays staff. A self-employed person deducts actual costs, not a per-kilometre rate.",
+   "Pickup trucks and vans can fall outside the passenger vehicle limits if they meet CRA's use tests, so check the vehicle type before you assume the cap applies."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes that the Minister of Finance, not the regulations, would set these limits and rates, starting with the 2026 calendar year.",
+   "status": "proposed",
+   "source": 6
+  },
+  "value": {
+   "scenario": "You are self-employed with no job income, and your net business income before this expense is the income shown. Your car costs $10,000 a year to run and 60% of the kilometres are for business, so you deduct $6,000",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 6000
+    }
+   ],
+   "note": "Capital cost allowance on a car you own comes on top and is limited by the cost ceiling. It also lowers the profit your CPP is based on, a saving this figure leaves out.",
+   "lift": false,
+   "person": "self-employed, no employment income"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/department-finance/news/2026/01/government-announces-the-2026-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The ceiling for capital cost allowances (CCA) for Class 10.1 passenger vehicles will increase from $38,000 to $39,000, before tax, in respect of vehicles (new and used) acquired on or after January 1, 2026.",
+    "figure": "$39,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/department-finance/news/2026/01/government-announces-the-2026-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Deductible leasing costs will remain at $1,100 per month, before tax, for new leases entered into on or after January 1, 2026. ... The maximum allowable interest deduction will remain the same at $350 per month for new automobile loans entered into on or after January 1, 2026.",
+    "figure": "$1,100",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/department-finance/news/2026/01/government-announces-the-2026-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The ceiling for CCA for Class 54 zero-emission passenger vehicles ($61,000, before tax, in respect of new and used vehicles) will remain the same for 2026.",
+    "figure": "$61,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7307.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(viii) after 2023 and before 2025, $37,000, and ... (ix) after 2024, $38,000, and",
+    "figure": "$38,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses/motor-vehicle-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can deduct motor vehicle expenses only when they are reasonable and you have receipts to support them. To get the full benefit of your claim for each vehicle, keep a record of the total kilometres you drive and the kilometres you drive to earn business income.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The limits and rates applicable to certain deductions and benefits in respect of the business use of an automobile would be designated by the Minister of Finance, as of the 2026 calendar year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/classes-depreciable-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Include your passenger vehicle in Class 10.1 if you bought it in 2025 and it cost more than $38,000 before tax.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/department-finance/news/2026/01/government-announces-the-2026-automobile-deduction-limits-and-expense-benefit-rates-for-businesses.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The limit on the deduction of tax-exempt allowances paid by employers to employees who use their personal vehicle for business purposes in the provinces will increase by one cent to 73 cents per kilometre for the first 5,000 kilometres driven, and to 67 cents for each additional kilometre.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "providing the Minister of Finance with the authority to designate the drought, flood and excessive moisture regions eligible for the livestock tax deferral and the authority to designate the limits and rates applicable to certain deductions and benefits in respect of the business use of an automobile",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "business-use-of-home",
+   "immediate-expensing",
+   "meals-and-entertainment",
+   "gst-hst-small-supplier"
+  ]
+ },
+ {
+  "slug": "immediate-expensing",
+  "name": "Faster write-off of equipment",
+  "short": "Faster equipment write-off",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "The enhanced first-year allowance and the 100% first-year write-off for Classes 44, 46 and 50 (property available for use before 2027) are law (Bill C-15, royal assent March 26, 2026). The permanent 100% write-off for most property is in Bill C-43, which is not yet law: it is in House committee after second reading on December 7, 2026. The 100% write-off for manufacturing or processing buildings is in Bill C-31, which is not yet law and is in the Senate.",
+  "summary": "Patents, network equipment and computers that are ready for use in 2026 can be written off in full in year one. A wider permanent write-off is only proposed.",
+  "answer": "Law passed in March 2026 lets you deduct the full cost of patents (Class 44), data network equipment (Class 46) and computers and systems software (Class 50) in the first year. You must acquire them after April 15, 2024 and have them available for use before 2027. Other new equipment gets an enhanced first-year allowance, called the reaccelerated investment incentive, which is larger than normal and short of the full cost. A permanent 100% write-off for most property, the Productivity Mega Deduction, is only proposed in Bill C-43, which has not passed.",
+  "who": "Self-employed people and partners who buy new depreciable property for the business. These steps are for an unincorporated business on the personal return. A corporation claims the same kind of cost on its T2 return instead. The proposed permanent write-off would exclude used property, most cars and most buildings, and individuals could not use it to create or increase a loss.",
+  "amounts": [
+   {
+    "label": "Law: first-year write-off for Class 44, 46 and 50 property",
+    "value": "100%",
+    "source": 11
+   },
+   {
+    "label": "Law: that property must be acquired after April 15, 2024 and available for use before",
+    "value": "2027",
+    "source": 11
+   },
+   {
+    "label": "Reaccelerated incentive: property must become available for use before",
+    "value": "2034",
+    "source": 1
+   },
+   {
+    "label": "Phase-out of the incentive begins for property available for use after",
+    "value": "2029",
+    "source": 7
+   },
+   {
+    "label": "Proposed permanent write-off applies to property acquired on or after",
+    "value": "September 15, 2026",
+    "source": 2
+   },
+   {
+    "label": "Where Bill C-43 stands on December 8, 2026",
+    "value": "Second reading and referral to committee, December 7, 2026",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "To claim it on your 2026 return (calendar fiscal year), the property must be acquired and available for use by December 31, 2026. The property must also be ready to use",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T2125, capital cost allowance chart (Area A), with the total on line 9936",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form T2125"
+  },
+  "law": {
+   "cite": "Income Tax Regulations, s. 1104(4.01) and s. 1100(2), as amended by the Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3)",
+   "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/section-106.html?wbdisable=true"
+  },
+  "steps": [
+   {
+    "step": "List what you bought",
+    "detail": "Note the date you bought each asset, the date it became available for use, and its CCA class."
+   },
+   {
+    "step": "Check each asset against the rules",
+    "detail": "For the 100% write-off, Class 44, 46 and 50 property must be acquired after April 15, 2024 and available for use before 2027. The property must also be ready to use. Other property needs to be acquired after 2024 and available for use before 2034 for the enhanced allowance. Property used or owned before, including by a related person, is mostly left out."
+   },
+   {
+    "step": "Enter additions on the CCA chart",
+    "detail": "Put each class on the Form T2125 capital cost allowance chart and apply the first-year rate for that class."
+   },
+   {
+    "step": "Watch Bill C-43",
+    "detail": "If the Productivity Mega Deduction becomes law, it would reach most property acquired on or after September 15, 2026. Keep the dates of your purchases."
+   }
+  ],
+  "needs": [
+   "Invoices showing the purchase date and price",
+   "Date each asset became available for use",
+   "CCA class for each asset"
+  ],
+  "watch_outs": [
+   "The 100% write-off for Classes 44, 46 and 50 is law, and the test is the date the property is available for use. The purchase date alone does not decide it. Property bought in December 2026 that you cannot use until 2027 does not qualify.",
+   "The permanent immediate write-off for most other property is a proposal. Finance announced it on September 15, 2026 and Bill C-43 only passed second reading on December 7, 2026. Do not assume it applies to 2026 until the bill passes.",
+   "Under the proposal, individuals and partnerships with individual members could not use the deduction to create or increase a loss. The write-off would be capped at income from the business.",
+   "The proposal leaves out most cars (certain Class 10 and 10.1 vehicles), buildings in Classes 1 and 3, and franchises and goodwill. Those would keep the enhanced first-year allowance. A 100% write-off for manufacturing or processing buildings sits in Bill C-31, which is in the Senate and has not passed.",
+   "A bigger deduction now means a smaller deduction later, and selling the asset can bring recapture. The saving is mostly timing."
+  ],
+  "in_2027": {
+   "line": "Under current law the 100% write-off for Classes 44, 46 and 50 ends for property available for use after 2026, and the proposed permanent Productivity Mega Deduction would cover property you buy in 2027 and later.",
+   "status": "proposed",
+   "source": 2
+  },
+  "value": {
+   "scenario": "You buy a $10,000 computer for your business and it is ready for use in December 2026. You deduct the full $10,000 on your 2026 return (Class 50).",
+   "person": "self-employed, with business income at this level before the deduction",
+   "lift": false,
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 10000
+    }
+   ],
+   "note": "This is the whole first-year deduction. The same $10,000 can be deducted only once, so the saving is mostly timing: without the 100% rule you would deduct part of the cost in 2026 and the rest in later years. The proposed Productivity Mega Deduction would widen this to most other equipment but is not law."
+  },
+  "finance_measure": "Accelerated Investment Incentive",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/section-106.html?wbdisable=true",
+    "publisher": "Justice Laws Website",
+    "quote": "reaccelerated investment incentive property means property of a taxpayer (other than property included in any of Classes 54 to 56) that ... (a) is acquired by the taxpayer after 2024 and becomes available for use before 2034",
+    "figure": "2034",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The government is proposing that immediate expensing be provided on a permanent basis for most depreciable property that is acquired on or after September 15, 2026.",
+    "figure": "September 15, 2026",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "In addition, rules will apply to restrict the ability of individuals, and partnerships with members who are individuals, to create or increase a loss, consistent with those that applied as part of the temporary immediate expensing measure for small businesses that was announced in 2021.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "House of Commons of Canada",
+    "quote": "(p) providing immediate expensing for most depreciable property on a permanent basis;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-43",
+    "publisher": "Parliament of Canada (LEGISinfo)",
+    "quote": "Second reading and referral to committee on Monday, December 7, 2026 (House of Commons)",
+    "figure": "December 7, 2026",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.canada.ca/2025/report-rapport/chap1-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Reinstatement of the Accelerated Investment Incentive, which provides an enhanced first-year write-off for most capital assets. ... Immediate expensing of productivity-enhancing assets, including patents, data network infrastructure, and computers.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4036/rental-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The RII has a four-year phase out for property that becomes available for use after 2029.",
+    "figure": "2029",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-15",
+    "publisher": "Parliament of Canada (LEGISinfo)",
+    "quote": "This bill received royal assent on Thursday, March 26, 2026",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/third-reading",
+    "publisher": "House of Commons of Canada",
+    "quote": "(a) providing temporary immediate expensing for eligible manufacturing or processing buildings;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+    "publisher": "Parliament of Canada (LEGISinfo)",
+    "quote": "At consideration in committee in the Senate",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Allowing businesses to immediately write off the full cost of classes 44, 46 and 50 assets that were acquired and became available for use by the business after April 15, 2024, and before 2027 ... A 100% first-year deduction applies for new additions of property that is acquired after April 15, 2024, and becomes available for use before 2027",
+    "figure": "100%",
+    "primary": true
+   }
+  ],
+  "related": [
+   "vehicle-expenses",
+   "business-use-of-home",
+   "small-business-deduction",
+   "sred-credits",
+   "productivity-mega-deduction"
+  ]
+ },
+ {
+  "slug": "meals-and-entertainment",
+  "name": "Meals and entertainment at 50%",
+  "short": "Meals at 50%",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Business meals and entertainment are deductible at 50% of a reasonable cost. Long-haul truckers get 80%, and some costs are fully deductible.",
+  "answer": "Food, drinks and entertainment you pay for in the business are deductible at 50% of the lesser of what you paid and a reasonable amount. On $4,000 of client meals you deduct $2,000. Long-haul truck drivers deduct 80% of meals on eligible trips. Some costs escape the limit, such as a meal you bill to a client with the cost shown on the bill, or up to six staff events a year open to all employees at a location.",
+  "who": "Self-employed people and partners who pay for meals, drinks or entertainment to earn business income, including meals while travelling. These steps are for an unincorporated business on the personal return. A corporation claims the same kind of cost on its T2 return instead, with the same 50% limit. The 80% rate is for long-haul truck drivers.",
+  "amounts": [
+   {
+    "label": "Share of meals and entertainment you can deduct",
+    "value": "50%",
+    "source": 1
+   },
+   {
+    "label": "Share for long-haul truck drivers on eligible travel periods",
+    "value": "80%",
+    "source": 2
+   },
+   {
+    "label": "Staff events a year with no 50% limit",
+    "value": "Six",
+    "source": 3
+   },
+   {
+    "label": "Daily amount to treat as food when a convention fee does not show it",
+    "value": "$50",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": "2027-06-15",
+   "words": "June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T2125, line 8523 (allowable part only)",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form T2125"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 67.1",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.1.html"
+  },
+  "steps": [
+   {
+    "step": "Record each meal",
+    "detail": "Keep the receipt and note who attended and the business reason."
+   },
+   {
+    "step": "Total the year's food, drink and entertainment",
+    "detail": "Include tickets, gratuities, cover charges and room rentals such as hospitality suites."
+   },
+   {
+    "step": "Remove costs that are not subject to the limit",
+    "detail": "Examples are meals you bill to a client with the cost shown on the bill, staff events for all employees at a location (six a year) and charity fundraisers."
+   },
+   {
+    "step": "Claim the allowable part",
+    "detail": "Enter 50% of the limited costs, plus any fully deductible costs, on line 8523."
+   }
+  ],
+  "needs": [
+   "Receipts for meals and entertainment",
+   "Notes on attendees and business purpose",
+   "Client invoices that show meal costs separately, if you rebill them"
+  ],
+  "watch_outs": [
+   "The 50% limit covers meals while you travel and at conventions and conferences, not only client lunches.",
+   "A convention fee that includes food but does not show it separately is split by treating $50 a day as food, and the 50% limit applies to that $50.",
+   "To skip the limit by rebilling a client, the meal cost must be shown on the bill you give the client.",
+   "The 80% rate needs a trip of at least 24 continuous hours that goes beyond 160 kilometres from where you live, and you must be a driver whose main work is driving a long-haul truck.",
+   "Entertainment is limited like meals. Sports tickets and hospitality suites are 50% deductible at best, and must be reasonable."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are self-employed with no job income, and your net business income before this expense is the income shown. You spend $4,000 on business meals, so the deductible part is $2,000",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 2000
+    }
+   ],
+   "note": "You can deduct only half of what you spend, so the real saving is smaller than the full cost of the meals. It also lowers the profit your CPP is based on, a saving this figure leaves out.",
+   "lift": false,
+   "person": "self-employed, no employment income"
+  },
+  "finance_measure": "Partial deduction of and partial input tax credits for meals and entertainment",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/line-8523-meals-entertainment-allowable-part-only.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum amount you can claim for food, beverages and entertainment expenses is 50% of the lesser of the following amounts:",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/line-8523-meals-entertainment-allowable-part-only.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Expenses for food and beverages consumed by a long-haul truck driver during an eligible travel period are deductible at 80%.",
+    "figure": "80%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/line-8523-meals-entertainment-allowable-part-only.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You incur meal and entertainment expenses for an office party or similar event, and you invite all your employees from a particular location. The limit is six such events per year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "an amount paid or payable in respect of the human consumption of food or beverages or the enjoyment of entertainment is deemed to be 50 per cent of the lesser of",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(e) 80 per cent, if the amount is paid or becomes payable after 2010.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The convention organizer may not show these amounts separately on your bill. In this case, subtract $50 from the total convention fee for each day the organizer provides food, beverages, or entertainment.",
+    "figure": "$50",
+    "primary": true
+   }
+  ],
+  "related": [
+   "vehicle-expenses",
+   "business-use-of-home",
+   "gst-hst-small-supplier",
+   "pay-family-a-salary"
+  ]
+ },
+ {
+  "slug": "cpp-self-employed-deduction",
+  "name": "Deduction for CPP on self-employment income",
+  "short": "CPP on self-employment",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "You pay both halves of CPP on your business profit. You deduct the employer half of base CPP and all enhanced CPP, and get a credit for the other half.",
+  "answer": "When you are self-employed you pay the employee and employer shares of CPP. You deduct the employer half of the base contribution and all of the enhanced contributions from your income, and claim a credit for the other half of the base. For 2026 the most you can owe is $8,460.90 on the first tier plus $832 on the second tier. That works out to a deduction of up to $5,773.45.",
+  "who": "Self-employed people under 70 who earn net self-employment income above the $3,500 basic exemption and are not already at the CPP maximum from employment. Partners in a business or in some partnerships also qualify.",
+  "amounts": [
+   {
+    "label": "Maximum 2026 CPP contribution on self-employment earnings, first tier",
+    "value": "$8,460.90",
+    "source": 1
+   },
+   {
+    "label": "Maximum 2026 CPP2 contribution on self-employment earnings",
+    "value": "$832",
+    "source": 2
+   },
+   {
+    "label": "2026 maximum pensionable earnings for the first tier",
+    "value": "$74,600",
+    "source": 1
+   },
+   {
+    "label": "2026 additional maximum pensionable earnings for CPP2",
+    "value": "$85,000",
+    "source": 2
+   },
+   {
+    "label": "Most you can deduct for 2026 on self-employment earnings",
+    "value": "$5,773.45",
+    "derived": true,
+    "calc": "Half of the base contribution: 4.95% x $71,100 = $3,519.45. Plus the first additional contribution: 2% x $71,100 = $1,422.00. Plus the second additional contribution: $832.00. Total $5,773.45. The 9.9%, 2% and 8% self-employed rates come from the 2025 Schedule 8, and the 2026 maximums come from the CRA tables."
+   }
+  ],
+  "deadline": {
+   "date": "2027-06-15",
+   "words": "June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 22200, with Schedule 8 (the credit for the other half of base CPP goes on line 31000)",
+   "t1_line": "22200",
+   "on_line": null,
+   "form": "Schedule 8"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 60(e)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html"
+  },
+  "steps": [
+   {
+    "step": "Finish your business income first",
+    "detail": "Your CPP is worked out on your net self-employment earnings from Form T2125, so complete that form before Schedule 8."
+   },
+   {
+    "step": "Complete Schedule 8",
+    "detail": "Part 4 of Schedule 8 calculates the contributions you owe on self-employment earnings and splits them into the deduction and the credit."
+   },
+   {
+    "step": "Enter the deduction on line 22200",
+    "detail": "Copy the deduction from Schedule 8 to line 22200 of your return."
+   },
+   {
+    "step": "Pay the contribution with your tax",
+    "detail": "The CPP you owe on self-employment earnings is added to your tax and paid when you pay your balance owing."
+   }
+  ],
+  "needs": [
+   "Net self-employment income from Form T2125",
+   "T4 slips if you also had a job, since CPP already paid on them counts",
+   "Schedule 8"
+  ],
+  "watch_outs": [
+   "The deduction is not the whole contribution. The other half of the base contribution earns a non-refundable credit instead, on line 31000.",
+   "If you also have a job, CPP already withheld on your T4 reduces what you owe on business profit, and you cannot use business losses to cut CPP paid on employment earnings.",
+   "CPP2 applies only to earnings between $74,600 and $85,000 in 2026. Self-employed people pay 8% on that band.",
+   "The CRA Schedule 8 and the line 22200 page for 2026 are not out yet. The rates here come from the 2025 schedule and the 2026 CRA maximums, so confirm when 2026 forms appear."
+  ],
+  "in_2027": {
+   "line": "The base CPP rate drops in 2027, so the first-tier maximum for the self-employed falls to $8,418.00 while the CPP2 maximum rises to $856.",
+   "status": "law",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You are self-employed with no job income. Your net self-employment income is the income shown, and you pay CPP on it, deducting the employer half of base CPP and all enhanced CPP",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": {
+      "by_income": [
+       2536.75,
+       4973.45,
+       5773.45,
+       5773.45,
+       5773.45
+      ]
+     }
+    }
+   ],
+   "note": "You have no employment income, so no CPP is withheld from a job. The other half of base CPP earns a separate credit that is not counted here.",
+   "lift": false,
+   "person": "self-employed, no employment income"
+  },
+  "finance_measure": "Tax treatment of Canada Pension Plan and Quebec Pension Plan contributions and benefits",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $74,600 | $3,500 | $71,100 | 5.95 | $4,230.45 | $8,460.90",
+    "figure": "$8,460.90",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $85,000 | 4% | $416 | $832",
+    "figure": "$832",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-s8/5000-s8-fill-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "amount from line 9 × 9.9% = (maximum $6,712.20) ... amount from line 9 × 2% = (maximum $1,356.00) ... amount from line 6 × 8% = (maximum $792.00)",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22200-deduction-cpp-qpp-contributions-on-self-employment-other-earnings.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Claim the CPP or QPP contributions that you: ... have to make on self-employment and limited or non-active partnership income",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| New 2027 | $76,700 | $3,500 | $73,200 | 5.75 | $4,209.00 | $8,418.00",
+    "figure": "$8,418.00",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/making-deductions/second-additional-cpp-contribution-rates-maximums.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| New 2027 | $87,400 | 4% | $428 | $856",
+    "figure": "$856",
+    "primary": true
+   }
+  ],
+  "related": [
+   "cpp-ei-credits",
+   "rrsp-deduction",
+   "business-use-of-home",
+   "self-employed-filing-deadline"
+  ]
+ },
+ {
+  "slug": "private-health-services-plan",
+  "name": "Private health services plan premiums for the self-employed",
+  "short": "Private health plan premiums",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Premiums for a private health or dental plan can come off your business income, up to $1,500 per adult and $750 per child if you have no staff.",
+  "answer": "If you run an unincorporated business, you can deduct premiums for a private health services plan that covers you, your spouse or common-law partner and your household. With no employees the yearly limit is $1,500 for you, $1,500 for your spouse and each adult in your household, and $750 for each child under 18. If you have qualifying employees, the limit is the cost of equivalent cover for them.",
+  "who": "Self-employed people actively engaged in their business, where self-employment income is over 50% of total income or other income is $10,000 or less, in the year or the year before. Plans must be held through an insurer, trust company, administrator or tax-exempt organization.",
+  "amounts": [
+   {
+    "label": "Yearly limit for you with no employees",
+    "value": "$1,500",
+    "source": 1
+   },
+   {
+    "label": "Yearly limit for your spouse and each adult in your household",
+    "value": "$1,500",
+    "source": 1
+   },
+   {
+    "label": "Yearly limit for each household member under 18",
+    "value": "$750",
+    "source": 1
+   },
+   {
+    "label": "Income test: other income up to",
+    "value": "$10,000",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-06-15",
+   "words": "June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T2125 as a business expense. CRA's Guide T4002 explains the claim under 'Premiums to a private health services plan' and does not name one T2125 line, so check before you file",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form T2125"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 20.01",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-20.01.html"
+  },
+  "steps": [
+   {
+    "step": "Check the income test",
+    "detail": "In 2026 or 2025, your net self-employment income must be more than 50% of your total income, or your other income must be $10,000 or less."
+   },
+   {
+    "step": "Confirm the plan qualifies",
+    "detail": "It must be a private health services plan held with an insurer, trust company, plan administrator or a tax-exempt organization you belong to."
+   },
+   {
+    "step": "Work out your limit",
+    "detail": "With no employees use the dollar limits, prorated for the days you were covered. With qualifying employees, use the cost of equivalent cover for them."
+   },
+   {
+    "step": "Claim it and keep the rest for medical expenses",
+    "detail": "Deduct up to your limit on Form T2125. Premiums you could not deduct may count as medical expenses if you did not deduct them."
+   }
+  ],
+  "needs": [
+   "Premium statements or receipts for the year",
+   "Plan contract showing who is covered and from what date",
+   "Number of days each person was covered"
+  ],
+  "watch_outs": [
+   "You cannot deduct premiums that another person deducted, or that you or anyone else claimed as a medical expense.",
+   "With a qualifying employee who has no coverage, you cannot deduct the premiums from business income. They may still count as medical expenses.",
+   "Limits are prorated by the days each person was insured, and they include applicable taxes.",
+   "If you have arm's length employees and insure less than half of the people in your business who qualify, your limit is the lesser of the dollar cap and the cost of equivalent cover.",
+   "A corporation owner follows other rules. This entry covers unincorporated self-employed people."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are self-employed with no job income, and your net business income before this expense is the income shown. You have no employees and pay $3,000 a year for a plan that covers you and your spouse",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 3000
+    }
+   ],
+   "max": {
+    "scenario": "A plan covering you, your spouse and two children under 18 with no employees, at the $4,500 limit",
+    "components": [
+     {
+      "kind": "deduction",
+      "amount": 4500
+     }
+    ]
+   },
+   "note": "The deduction lowers your business income. It also lowers the profit your CPP is based on, a saving this figure leaves out.",
+   "lift": false,
+   "person": "self-employed, no employment income"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "$1,500 for yourself ... $1,500 for your spouse or common-law partner and each household member that is 18 years of age or older at the start of the period they were insured ... $750 for each household member under the age of 18 at the start of the period",
+    "figure": "$1,500",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "(excluding losses and PHSP deductions) is more than 50% of your total income ... is $10,000 or less",
+    "figure": "$10,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-20.01.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) subject to paragraph (d), where an amount payable under a private health services plan relates to a particular period in the year, other than a period described in paragraph (b), the amount so deductible in relation to the particular period shall not exceed the amount determined by the formula",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot claim a deduction for PHSP premiums if another person deducted the amount, or if you or anyone else claimed the premiums as a medical expense.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses",
+   "business-use-of-home",
+   "cpp-self-employed-deduction",
+   "pay-family-a-salary"
+  ]
+ },
+ {
+  "slug": "pay-family-a-salary",
+  "name": "Pay a salary to a spouse or child who works in the business",
+  "short": "Salary to a spouse or child",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A reasonable salary for real work done by your spouse or child is a business expense, and it is taxed in their hands at lower rates.",
+  "answer": "If your spouse, common-law partner or child does real work your business needs, you can deduct the salary you pay them. They report it as income, often at a lower tax rate than yours. CRA allows the deduction when you pay the salary, the work is necessary to earn business income, and the amount is reasonable for the person's age and equals what you would pay someone else. Report it on a T4 slip like any other employee.",
+  "who": "Sole proprietors and partners who employ a spouse, common-law partner or child in the business. These steps are for an unincorporated business on the personal return. A corporation pays and deducts family wages on its T2 return instead. Partners in your own partnership are not employees, and their pay is not deductible as wages.",
+  "amounts": [
+   {
+    "label": "T4 slip due date for salaries paid in 2026",
+    "value": "Monday, March 1, 2027",
+    "derived": true,
+    "calc": "The last day of February 2027 is Sunday, February 28. The CRA treats a return received on the next business day as on time."
+   },
+   {
+    "label": "Federal spouse amount you lose, 2026 maximum",
+    "value": "$16,452",
+    "source": 6
+   },
+   {
+    "label": "Ontario spouse amount you lose, maximum",
+    "value": "$11,029",
+    "source": 7
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "Pay the wages by December 31, 2026 to deduct them for 2026. T4 slips are due the last day of February 2027, which is a Sunday, so Monday, March 1, 2027 is on time",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T2125, line 9060 (salaries, wages and benefits)",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form T2125"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 67",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.html"
+  },
+  "steps": [
+   {
+    "step": "Define the job",
+    "detail": "Write down the duties, hours and pay for the work your spouse or child does, and compare the pay with what you would offer an unrelated worker."
+   },
+   {
+    "step": "Pay the salary",
+    "detail": "Pay by cheque or bank transfer and keep the record. If you pay in cash, have them sign a receipt."
+   },
+   {
+    "step": "Run payroll",
+    "detail": "Withhold and remit CPP and income tax, and EI where it applies, as you would for any employee."
+   },
+   {
+    "step": "Issue a T4",
+    "detail": "Report the salary on a T4 slip by the last day of February 2027. February 28, 2027 is a Sunday, so the CRA treats Monday, March 1, 2027 as on time."
+   },
+   {
+    "step": "Deduct it",
+    "detail": "Claim the salary and your share of CPP, and of EI where it applies, on line 9060 of Form T2125."
+   }
+  ],
+  "needs": [
+   "Job description and record of hours worked",
+   "Proof of payment (cheque, transfer or signed receipt)",
+   "Payroll account with CRA",
+   "A comparison of the pay with the market rate"
+  ],
+  "watch_outs": [
+   "The pay must be reasonable. If it is more than you would pay someone else, CRA can limit the deduction to a reasonable amount.",
+   "The work must be necessary to earn business income. Pay for no real work, or a family allowance, is not deductible.",
+   "You cannot deduct the value of board and lodging you provide to your dependent children, spouse or common-law partner.",
+   "The salary is your spouse's taxable income, and payroll deductions apply. It also ends the spouse amount you could claim for them: about $2,860 of credits at $75,000 (federal $2,303 plus Ontario $557). The example figure already subtracts that loss, so the household saving is smaller than the tax on the amount. It also leaves out CPP contributions on the salary and, where it applies, EI.",
+   "You can pay a child with a product from the business. You then add the value of that product to your sales and the child reports it as income."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are self-employed with no job income, and your net business income before this salary is the income shown. You pay your spouse, who has no other income, a $20,000 salary for real bookkeeping work. Your spouse then earns too much for you to claim the spouse amount, so you lose it",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "other": "level",
+       "claims_spouse": true
+      },
+      {
+       "label": "Your spouse"
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "other": {
+        "level": 1,
+        "plus": -20000
+       },
+       "claims_spouse": true
+      },
+      {
+       "label": "Your spouse",
+       "employment": 20000
+      }
+     ],
+     "couple": true
+    }
+   ],
+   "note": "The figure is the household's tax before the salary minus its tax after. You lose the federal and Ontario spouse amounts. Your spouse gets Ontario's low-income workers credit (LIFT), about $108, only where family income allows it: at $40,000 and $75,000, and nil at $120,000 and above. The figure does not count CPP contributions on the salary or, where it applies, EI premiums, which reduce the gain.",
+   "person": "a self-employed person with no job income, and a spouse with no other income"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/line-9060-salaries-wages-benefits-including-employer-s-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you pay the salary ... the work your child does is necessary for earning business, professional, or fishing income ... the salary is reasonable when you consider your child's age, and the amount you pay is what you would pay someone else",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/line-9060-salaries-wages-benefits-including-employer-s-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can also deduct the salary you pay to your spouse or common-law partner. When you pay your spouse or common-law partner a salary, use the same rules that apply to paying your child.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+    "publisher": "Service Canada",
+    "quote": "File your T4, T4A, T4A-NR, T4PS and T4A-RCA information returns by the last day of February after the preceding calendar year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.html",
+    "publisher": "Justice Laws Website",
+    "quote": "In computing income, no deduction shall be made in respect of an outlay or expense in respect of which any amount is otherwise deductible under this Act, except to the extent that the outlay or expense was reasonable in the circumstances.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/completing-form-t2125/line-9060-salaries-wages-benefits-including-employer-s-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, you cannot claim as an expense the value of board and lodging you provide to your dependent children and your spouse or common-law partner.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Spouse or common-law partner amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins | $16,879 | $16,452",
+    "figure": "$16,452",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Government of Ontario",
+    "quote": "Spouse or Common-Law Partner Credit - Tax filers who are married or have a common-law partner may claim 5.05 per cent of $11,029 less the amount by which their spouse's or common-law partner's net income exceeds $1,103.",
+    "figure": "$11,029",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Note: When a due date falls on a Saturday, Sunday or public holiday recognized by the Canada Revenue Agency (CRA), your information and tax return are considered on time if the CRA receives it, or if it is postmarked, on or before the next business day.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "meals-and-entertainment",
+   "cpp-self-employed-deduction",
+   "salary-or-dividends",
+   "family-dividends-tosi"
+  ]
+ },
+ {
+  "slug": "gst-hst-small-supplier",
+  "name": "GST/HST small supplier threshold and the quick method",
+  "short": "GST/HST small supplier",
+  "jurisdiction": "federal",
+  "kind": "exemption",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "You do not have to register for GST/HST until your taxable sales pass $30,000. Once registered, the quick method can simplify remitting if you sell up to $400,000.",
+  "answer": "If your worldwide taxable sales are $30,000 or less in any single calendar quarter and in the last four quarters, you are a small supplier and do not have to register or charge GST/HST. Once you are registered, the quick method lets you remit a flat percentage of your sales, 8.8% for most Ontario service businesses, instead of tracking input tax credits. You can use it if your annual sales, tax included, are $400,000 or less.",
+  "who": "Self-employed people and small businesses selling taxable goods or services in Canada. The quick method needs a permanent establishment in Canada and a business that has run for 365 days. Accountants, bookkeepers, lawyers and similar professionals cannot use it.",
+  "amounts": [
+   {
+    "label": "Small supplier threshold, per calendar quarter and over four quarters",
+    "value": "$30,000",
+    "source": 1
+   },
+   {
+    "label": "Quick method sales limit (tax included)",
+    "value": "$400,000",
+    "source": 2
+   },
+   {
+    "label": "Quick method remittance rate for service businesses in Ontario, sales taxed at 13% HST",
+    "value": "8.8%",
+    "source": 3
+   },
+   {
+    "label": "Credit on the first $30,000 of eligible sales each fiscal year",
+    "value": "1%",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Register when you pass the threshold. To use the quick method, elect by the first day of your second fiscal quarter if you file annually",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Register for a GST/HST account through CRA My Business Account. Elect the quick method in My Business Account or on Form GST74",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form GST74"
+  },
+  "law": {
+   "cite": "Excise Tax Act, s. 148 (small suppliers)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-148.html"
+  },
+  "steps": [
+   {
+    "step": "Track your sales by quarter",
+    "detail": "Add up worldwide taxable sales, before expenses, for each calendar quarter and for the last four quarters, including your associates' sales."
+   },
+   {
+    "step": "Register when you pass $30,000",
+    "detail": "If one quarter goes over $30,000 you must charge GST/HST from that sale. If four quarters combined go over, you stop being a small supplier at the end of the month after the quarter."
+   },
+   {
+    "step": "Consider registering earlier",
+    "detail": "You may register voluntarily and claim input tax credits, but then you must charge HST."
+   },
+   {
+    "step": "Decide on the quick method",
+    "detail": "Compare remitting at the flat rate with claiming input tax credits on your actual costs. Elect through My Business Account or Form GST74."
+   }
+  ],
+  "needs": [
+   "Quarterly sales totals",
+   "Your annual taxable sales, tax included",
+   "Business number once registered"
+  ],
+  "watch_outs": [
+   "Taxi operators and commercial ride-sharing drivers must register and charge GST/HST from the first fare. The small supplier rule does not apply to them.",
+   "Your sales count before expenses and include associated businesses. Going over $30,000 in a single quarter means you must charge GST/HST on the sale that took you over.",
+   "Under the quick method you cannot claim input tax credits on most purchases. Whether it beats the regular method depends on your costs.",
+   "You need to have been in business for the full 365 days before the period, and you cannot use the quick method if you provide bookkeeping, tax, legal or accounting services.",
+   "If you revoke the election, you must wait at least one year before electing again."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "Staying under $30,000 means you do not collect 13% HST from customers, which can make you cheaper for buyers who cannot claim input tax credits. It does not change your income tax. Under the quick method you keep the gap between the HST you collect and the flat rate you remit, which can be positive when your costs carry little HST."
+  },
+  "finance_measure": "Small suppliers' threshold",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You do not exceed the $30,000 threshold ... You are a small supplier. | You do not have to register.",
+    "figure": "$30,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4058/quick-method-accounting-gst-hst.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your revenues (including the GST/HST) from annual worldwide taxable supplies, (including zero-rated supplies) and those of your associates, are not more than $400,000",
+    "figure": "$400,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4058/quick-method-accounting-gst-hst.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Supplies where HST at 13% applies | 10.5% | 8.8% | 8.6% | 8.4% |",
+    "figure": "8.8%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4058/quick-method-accounting-gst-hst.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you are entitled to a 1% credit on the first $30,000 of revenue from your eligible supplies (including the GST/HST)",
+    "figure": "1%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/when-register-charge.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A driver who supplies taxable commercial ride-sharing services is deemed to be a taxi business for GST/HST purposes and has to register and charge GST/HST on their fares in the same manner as taxi operators.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-148.html",
+    "publisher": "Justice Laws Website",
+    "quote": "148 (1) For the purposes of this Part, a person is a small supplier throughout a particular calendar quarter and the first month immediately following the particular calendar quarter if",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "meals-and-entertainment",
+   "vehicle-expenses",
+   "self-employed-filing-deadline",
+   "employee-gst-hst-rebate"
+  ]
+ },
+ {
+  "slug": "self-employed-filing-deadline",
+  "name": "June 15 filing deadline for the self-employed",
+  "short": "June 15 filing deadline",
+  "jurisdiction": "federal",
+  "kind": "deferral",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed"
+  ],
+  "status": "law",
+  "status_note": "The June 15 filing date for 2026 is law. A single May 15 filing and payment date from the 2027 tax year is a Budget 2026 proposal. It is not yet law and is not in a bill: Bill C-43, the Budget 2026 bill (in House committee), does not list it in its summary.",
+  "summary": "If you or your spouse ran a business in 2026, your return is due June 15, 2027. Any tax you owe is still due April 30, 2027.",
+  "answer": "Self-employed people, and people whose spouse or common-law partner is self-employed, have until June 15, 2027 to file their 2026 return. This extra time covers filing only. Any balance owing is still due April 30, 2027, and interest runs on what you owe after that date. Quarterly instalments, if you owe them, are due March 15, June 15, September 15 and December 15.",
+  "who": "Individuals who carried on a business in 2026, and their spouses or common-law partners. It does not apply if the business spending was mainly the cost of tax shelter investments, in which case the date stays April 30, 2027.",
+  "amounts": [
+   {
+    "label": "Filing deadline for 2026 returns if you or your spouse were self-employed",
+    "value": "June 15, 2027",
+    "source": 1
+   },
+   {
+    "label": "Deadline to pay any balance owing for 2026",
+    "value": "April 30, 2027",
+    "source": 1
+   },
+   {
+    "label": "Proposed single filing and payment date from the 2027 tax year",
+    "value": "May 15",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-06-15",
+   "words": "File by June 15, 2027. Pay any balance owing by April 30, 2027",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "No form to claim. File your T1 return, with Form T2125 for business income, by June 15, 2027",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 150(1)(d)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-150.html"
+  },
+  "steps": [
+   {
+    "step": "Estimate your tax owing by April 30",
+    "detail": "Use last year's return and this year's profit to estimate the balance, and pay it by April 30, 2027."
+   },
+   {
+    "step": "Gather business records",
+    "detail": "Collect income, expense and capital cost allowance records for the 2026 fiscal period."
+   },
+   {
+    "step": "File by June 15, 2027",
+    "detail": "Send your T1 return with Form T2125 by June 15, 2027. If June 15 falls on a weekend or holiday the next business day counts."
+   },
+   {
+    "step": "Check your instalments",
+    "detail": "If you owe instalments, pay on March 15, June 15, September 15 and December 15."
+   }
+  ],
+  "needs": [
+   "Income and expense records for the business",
+   "Last year's notice of assessment",
+   "Instalment reminders from CRA"
+  ],
+  "watch_outs": [
+   "June 15 only moves the filing date. Interest on tax you owe runs from May 1 if you have not paid by April 30.",
+   "A spouse of a self-employed person also gets June 15 to file, but still pays by April 30.",
+   "An annual GST/HST return for a December 31 fiscal year also has a June 15 filing date and an April 30 payment date for self-employed individuals.",
+   "Filing late can bring a penalty even if you owe nothing now, and late filing can delay benefit payments that depend on your return."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes to move the filing and balance-due dates to May 15 for all individuals, starting with the 2027 tax year, so your 2027 return would be due in 2028.",
+   "status": "proposed",
+   "source": 3
+  },
+  "value": {
+   "illustrative": "This does not cut your tax. It gives you until June 15, 2027 to file while the payment date stays April 30, 2027. The benefit is more time to finish your records, not more time to pay."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+    "publisher": "Service Canada",
+    "quote": "Deadline for Filing Income Tax and Benefit Returns: June 15, 2027 ... Payment Deadline: April 30, 2027, for balances owing",
+    "figure": "June 15, 2027",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-150.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(ii) the following June 15 by that person or, if the person is unable for any reason to file the return, by the person's guardian where the person is ... (A) an individual who carried on a business in the year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to change the T1 filing and balance-due dates to May 15 for all individuals, including self-employed individuals and their spouses or common-law partners.",
+    "figure": "May 15",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/services/taxes/resources-for-small-and-medium-businesses/2026-tax-deadlines-canadian-businesses-self-employed-individuals.html",
+    "publisher": "Service Canada",
+    "quote": "Instalment Payments: due on March 15, June 15, September 15, December 15 in 2027",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "cpp-self-employed-deduction",
+   "gst-hst-small-supplier",
+   "file-a-return-to-get-benefits",
+   "business-use-of-home"
+  ]
+ },
+ {
+  "slug": "apprenticeship-job-creation-credit",
+  "name": "Apprenticeship job creation tax credit",
+  "short": "Apprenticeship credit",
+  "jurisdiction": "federal",
+  "kind": "credit",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Hire an apprentice in a Red Seal trade and claim 10% of their wages, up to $2,000 a year for each apprentice, against your federal tax.",
+  "answer": "If you employ an apprentice in a Red Seal trade during the first two years of their registered apprenticeship, you can claim a non-refundable credit of 10% of their wages, to a maximum of $2,000 per apprentice per year. The credit comes off your federal tax. If you cannot use it all, you can carry it back 3 years or forward 20 years. The wage amount is reduced by any government assistance you receive for those wages. A sole proprietor claims it on the personal return. A corporation claims it on its T2 return.",
+  "who": "Employers of an eligible apprentice. A sole proprietor or partner claims on the personal return with Form T2038(IND). A corporation claims on its T2 return with Schedule 31. The apprentice must work in a prescribed trade (a Red Seal trade) in the first two years of a registered apprenticeship contract.",
+  "amounts": [
+   {
+    "label": "Credit rate on eligible wages",
+    "value": "10%",
+    "source": 1
+   },
+   {
+    "label": "Maximum credit per apprentice per year",
+    "value": "$2,000",
+    "source": 1
+   },
+   {
+    "label": "Wages counted per apprentice, at most",
+    "value": "$20,000",
+    "source": 3
+   },
+   {
+    "label": "Carry back (years)",
+    "value": "3 years",
+    "source": 1
+   },
+   {
+    "label": "Carry forward (years)",
+    "value": "20 years",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-06-15",
+   "words": "Sole proprietor or partner: file Form T2038(IND) with your return, due June 15, 2027 for the self-employed, and no later than 12 months after the return due date. A corporation files Schedule 31 with its T2 return",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Sole proprietor or partner: T1 line 41200, with Form T2038(IND). Corporation: T2 line 652, with parts 19 to 21 of Schedule 31",
+   "t1_line": "41200",
+   "on_line": null,
+   "form": "Form T2038(IND) for individuals, T2 Schedule 31 for corporations"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 127(9), 'apprenticeship expenditure'",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.html"
+  },
+  "steps": [
+   {
+    "step": "Check the apprentice",
+    "detail": "Confirm the trade is a Red Seal trade and the apprentice is in the first two years of a registered apprenticeship contract."
+   },
+   {
+    "step": "Total eligible wages",
+    "detail": "Use salary and wages payable in the year, up to $20,000 per apprentice, minus any government or other assistance."
+   },
+   {
+    "step": "Fill in the form for your case",
+    "detail": "Sole proprietor or partner: complete Parts A to D of Form T2038(IND) and enter the credit on line 41200. Corporation: complete parts 19 to 21 of Schedule 31, which feeds line 652 of the T2."
+   },
+   {
+    "step": "Carry unused credit",
+    "detail": "Sole proprietor or partner: use Part E to carry back up to 3 years, or Part F to carry forward up to 20 years. A corporation can also carry an unused credit back 3 years and forward 20 years."
+   }
+  ],
+  "needs": [
+   "Apprenticeship contract number",
+   "Wage records for the apprentice",
+   "Records of any government assistance for the wages",
+   "Form T2038(IND), or Schedule 31 if you run a corporation"
+  ],
+  "watch_outs": [
+   "The credit is non-refundable, so you need federal tax to use it. Unused credit is carried back or forward instead of paid out.",
+   "Only the first 24 months of the apprenticeship count, and the trade must be a Red Seal trade.",
+   "If the apprentice works for you and a related employer, all related employers must agree in writing that only one of you claims the credit for that apprentice.",
+   "Grants and other assistance for the same wages reduce the amount you can claim.",
+   "If you run a corporation, the same 10% credit and $2,000 cap apply, but you claim it on the T2 with Schedule 31 and not on a personal return. The example figure is for a sole proprietor."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are a sole proprietor and pay a first-year Red Seal apprentice $20,000 or more in the year, and claim the full credit on your personal return",
+   "components": [
+    {
+     "kind": "tax_credit",
+     "fed": 2000
+    }
+   ],
+   "note": "The credit is non-refundable, so it cannot take your federal tax below zero. Unused credit carries back 3 years or forward 20 years.",
+   "person": "self-employed, no employment income",
+   "lift": false
+  },
+  "finance_measure": "Apprenticeship Job Creation Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-41200-investment-tax-credit/apprenticeship-job-creation-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "equal to 10% of the eligible salaries and wages payable to eligible apprentices ... The maximum credit an employer can claim is $2,000 per year for each eligible apprentice. ... any unused credit may be carried back 3 years and carried forward 20 years.",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-41200-investment-tax-credit/apprenticeship-job-creation-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "An eligible apprentice is someone who is working in a prescribed trade in the first two years of their apprenticeship contract.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2038-ind/t2038-ind-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "year or $20,000.",
+    "figure": "$20,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-41200-investment-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You have to file your Form T2038(IND) no later than 12 months after your tax return's due date for the tax year the expenditure arises.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Line 652 - Investment tax credit ... A corporation can earn a non-refundable ITC equal to 10% of the eligible salaries and wages paid to eligible apprentices ... An unused credit can be carried back 3 years and carried forward 20 years. ... Complete parts 19 to 21 of Schedule 31 to calculate the credit.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-coop-education-credit",
+   "pay-family-a-salary",
+   "tradesperson-tools",
+   "sred-credits"
+  ]
+ },
+ {
+  "slug": "ontario-coop-education-credit",
+  "name": "Ontario co-operative education tax credit",
+  "short": "Ontario co-op credit",
+  "jurisdiction": "ontario",
+  "kind": "refundable credit",
+  "topic": "Self-employed",
+  "for": [
+   "self-employed",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Hire a co-op student for a work placement and get a refundable Ontario credit of 25% to 30% of their pay, up to $3,000 per placement.",
+  "answer": "If your business has a permanent establishment in Ontario and hires a post-secondary co-op student for a qualifying work placement, you can claim a refundable Ontario credit. The rate is 30% of eligible pay if last year's payroll was $400,000 or less, and 25% if it was $600,000 or more, with a blend between. The credit is capped at $3,000 per work placement. A sole proprietor claims it on Form ON479 with the personal return. A corporation claims it on Schedule 550 with its T2 return.",
+  "who": "Employers with an Ontario permanent establishment. An unincorporated business claims on the personal return. A corporation claims on its T2 return. The student must be in a qualifying co-op program, paid, and supervised, in a placement of at least 10 consecutive weeks.",
+  "amounts": [
+   {
+    "label": "Credit rate if last year's payroll was $400,000 or less",
+    "value": "30%",
+    "source": 1
+   },
+   {
+    "label": "Credit rate if last year's payroll was $600,000 or more",
+    "value": "25%",
+    "source": 1
+   },
+   {
+    "label": "Maximum credit per work placement",
+    "value": "$3,000",
+    "source": 5
+   },
+   {
+    "label": "Shortest qualifying placement",
+    "value": "10 consecutive weeks",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-06-15",
+   "words": "Sole proprietor: file with your 2026 return, due June 15, 2027 for the self-employed. A corporation files Schedule 550 with its T2 return",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Sole proprietor: Form ON479, line 20 on the 2025 form (the 2026 form is not out yet). Corporation: Schedule 550, filed with the T2",
+   "t1_line": null,
+   "on_line": "ON479 line 20 on the 2025 form",
+   "form": "Form ON479 (personal return), Schedule 550 (T2 return)"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), s. 88",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Confirm the program and placement",
+    "detail": "The placement must be developed or approved by the school, be at least 10 consecutive weeks, and be paid and supervised by you."
+   },
+   {
+    "step": "Total eligible pay",
+    "detail": "Use the student's salary and wages, including taxable benefits on the T4, and agency fees, minus any government assistance you received."
+   },
+   {
+    "step": "Find your rate",
+    "detail": "Use last year's total payroll: 30% at $400,000 or less, 25% at $600,000 or more, or the blended rate in between."
+   },
+   {
+    "step": "Claim it on the right form",
+    "detail": "Sole proprietor: use the ON479 worksheet and enter the total for all placements that ended in the year on line 20 of the 2025 form layout. Corporation: complete Schedule 550 and file it with the T2."
+   },
+   {
+    "step": "Report the credit as income",
+    "detail": "The credit is taxable. Report it as income in the year you receive it, on your personal return or your corporation's T2."
+   }
+  ],
+  "needs": [
+   "Letter or record from the school confirming the co-op program and placement dates",
+   "Student's pay records and T4",
+   "Last year's total payroll",
+   "Records of any government wage assistance"
+  ],
+  "watch_outs": [
+   "The credit is available for the tax year in which the placement ends, not the year it starts.",
+   "The full amount of the credit is taxable and must be reported as income in the year you receive it.",
+   "Government assistance for the placement reduces the pay that counts, and so reduces the credit.",
+   "A placement longer than four months can count as more than one placement, and each can earn a credit.",
+   "ON479 line numbers come from the 2025 form. Check the 2026 form when CRA publishes it in early 2027."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are a sole proprietor and hire a co-op student for 12 weeks at $950 a week, and your payroll last year was $400,000 or less, so you claim the $3,000 cap on your personal return",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 3000
+    }
+   ],
+   "note": "This is a refundable credit, paid to you in cash when it is more than your Ontario tax. It is taxable income when you receive it, so the net gain is lower. A corporation earns the same credit on Schedule 550.",
+   "person": "self-employed, no employment income",
+   "lift": false
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/page/co-operative-education-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "30% for employers with total payroll in the previous taxation year of $400,000 or less, ... 25% for employers with total payroll in the previous taxation year of $600,000 or more",
+    "figure": "$400,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/page/co-operative-education-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "at least 10 consecutive weeks for qualifying co-operative education programs other than an internship program",
+    "figure": "10",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/co-operative-education-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "Employers operating unincorporated businesses claim the credit on Form ON479, Ontario Credits, included in their Personal Income Tax Return.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/page/co-operative-education-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "The full amount of the credit is taxable and must be reported as income in the tax year in which the credit is received.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d1/5006-d1-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum credit is $3,000 per student per qualifying work placement that ended in 2025. Enter the total amount claimed for all qualifying work placements on line 20 of your Form ON479.",
+    "figure": "$3,000",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.ontario.ca/page/co-operative-education-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "Corporations claim the credit on Schedule 550 and file it with their T2 Corporation Income Tax Return.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "apprenticeship-job-creation-credit",
+   "pay-family-a-salary",
+   "ontario-employer-health-tax-exemption",
+   "ontario-regional-opportunities-credit"
+  ]
+ }
+]

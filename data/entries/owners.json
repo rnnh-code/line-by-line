@@ -1,0 +1,1404 @@
+[
+ {
+  "jurisdiction": "federal+ontario",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "finance_measure": null,
+  "slug": "shareholder-loans",
+  "name": "Borrow from your own company without it counting as income",
+  "short": "Shareholder loan",
+  "kind": "strategy",
+  "summary": "A loan from your company is not income if you repay it within a year after the end of the company's tax year of the loan, and the repayment is not part of a series.",
+  "answer": "A loan from your corporation is added to your personal income unless you repay it within one year after the end of the corporation's tax year in which you borrowed, and the repayment is not part of a series of loans and repayments. Used well, this lets you use company cash for a time without a personal tax bill. It is a timing tool only. If you miss the deadline, the full loan becomes income for the year you took it. A loan with little or no interest can also create a taxable interest benefit.",
+  "who": "Shareholders of a corporation, and people connected to a shareholder, such as a spouse. Loans to employees for a home, shares or a car, and loans made in a lender's ordinary money-lending business, have their own exceptions. A specified employee, which includes a specified shareholder, cannot use the general employee exception.",
+  "amounts": [
+   {
+    "label": "Time allowed to repay, counted from the corporation's year end",
+    "value": "one year",
+    "source": 1
+   },
+   {
+    "label": "Deduction when a loan taxed earlier is repaid",
+    "value": "Paragraph 20(1)(j)",
+    "source": 3
+   },
+   {
+    "label": "Time after your tax year end to pay interest so it cuts the deemed interest benefit",
+    "value": "30 days",
+    "source": 7
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "One year after the end of the corporation's tax year in which the loan was made",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "No line to claim. If section 15(2) applies, the loan is income on your return for the year you borrowed it. A later repayment is deducted under paragraph 20(1)(j). Ask a CPA to prepare the corporation's records.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 15(2) and 15(2.6)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-15.html"
+  },
+  "steps": [
+   {
+    "step": "Put the loan in writing",
+    "detail": "Record the amount, date, interest rate and repayment plan in a signed note and in the company's books."
+   },
+   {
+    "step": "Mark the deadline",
+    "detail": "Count one year after the end of the corporation's tax year in which you borrowed. A December 31 year end and a loan in March 2026 means repay by December 31, 2027."
+   },
+   {
+    "step": "Repay with real money or owed pay",
+    "detail": "You can repay in cash, by transferring property at its market value, or by applying a dividend, salary or bonus the company owes you."
+   },
+   {
+    "step": "Settle interest",
+    "detail": "A shareholder loan with low or no interest can create a taxable interest benefit under section 80.4(2), but only if section 15(2) does not apply to the loan. The benefit is interest at the CRA prescribed rate less interest you pay within 30 days after the end of your tax year. Ask your CPA what rate to charge."
+   },
+   {
+    "step": "Fix prior returns if needed",
+    "detail": "If you learn later that the deadline was missed, amend the return for the year of the loan."
+   }
+  ],
+  "needs": [
+   "Signed loan note",
+   "The corporation's year-end date",
+   "Bank records of each repayment",
+   "The corporation's general ledger showing the shareholder account"
+  ],
+  "watch_outs": [
+   "The series-of-loans rule is the usual failure. Repaying a loan with new borrowing, then borrowing again soon after, can make the repayment part of a series. Then section 15(2.6) does not apply, the loan is income, and you also lose the later deduction under paragraph 20(1)(j).",
+   "Repaying with a dividend, salary or bonus owed to you is not treated as part of a series, even if you borrow again afterward.",
+   "The CRA says a missed deadline means you amend the return for the year of the loan, and interest runs on the extra tax.",
+   "Even a loan that escapes section 15(2) can create a deemed interest benefit under section 80.4(2) if it carries less than the CRA prescribed rate. Interest you pay within 30 days after your year end reduces the benefit.",
+   "The employee exceptions have conditions. The loan must be made because of your job and not your shares, with real repayment terms within a reasonable time. A loan to your spouse or another connected person counts as a loan to you."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "A shareholder loan is a timing tool and does not lower your tax. Repaid on time, it adds nothing to your income. Missed, the whole loan is taxed as ordinary income in the year you borrowed it, with no dividend tax credit, so the cost rises with your bracket. Worked line, a deferral and not a saving: you borrow $50,000 from your corporation in 2026, and its tax year ends December 31. If you repay all of it by December 31, 2027, and the repayment is not part of a series of loans and repayments, nothing is added to your income. If you do not, the full $50,000 is added to your 2026 income, with no dividend tax credit, and the tax depends on your bracket. It ignores any interest benefit under section 80.4 and assumes no employee exception applies."
+  },
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-15.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(2.6) Subsection 15(2) does not apply to a loan or an indebtedness repaid within one year after the end of the taxation year of the lender or creditor in which the loan was made or the indebtedness arose, where it is established, by subsequent events or otherwise, that the repayment was not part of a series of loans",
+    "figure": "one year",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/folio-1-shares-shareholders-security-transactions/income-tax-folio-s3-f1-c1-shareholder-loans-debts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The purpose of the series of loans or other transactions and repayments rule in subsection 15(2.6) is to prevent a taxpayer from perpetually deferring tax by using new loans to repay existing loans.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/folio-1-shares-shareholders-security-transactions/income-tax-folio-s3-f1-c1-shareholder-loans-debts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, where a taxpayer repays all or part of a loan that was included in income in a prior year under subsection 15(2), the taxpayer can deduct the repayment under paragraph 20(1)(j). ... However, no deduction is allowed under paragraph 20(1)(j) if the repayment is made as part of a series of loans or other transactions and repayments",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/folio-1-shares-shareholders-security-transactions/income-tax-folio-s3-f1-c1-shareholder-loans-debts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Shareholder loan repayments that result from applying dividends, salaries or bonuses owed to the borrower are not considered part of a series of loans or other transactions and repayments for the purposes of subsection 15(2.6) and paragraph 20(1)(j). This is the case even where the repayment is followed by additional borrowings.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-15.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the amount of the loan or indebtedness is included in computing the income for the year of the person or partnership.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html",
+    "publisher": "Justice Laws Website",
+    "quote": "specified employee of a person means an employee of the person who is a specified shareholder of the person or who does not deal at arm's length with the person;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-80.4.html",
+    "publisher": "Justice Laws Website",
+    "quote": "by virtue of that shareholding that person or partnership received a loan from, or otherwise incurred a debt to, that corporation ... (i) the amount of interest for the year paid on all such loans and debts (other than loans deemed to have been made under subsection 15(2.17)) not later than 30 days after the end of the year",
+    "figure": "30 days",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-15.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(e) it is reasonable to conclude that the employee ... received the loan, or became indebted, because of the employee's employment and not because of any person's share-holdings, and ... (f) at the time the loan was made or the debt was incurred, bona fide arrangements were made for repayment of the loan or debt within a reasonable time.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "salary-or-dividends",
+   "keep-profits-in-the-company",
+   "accrue-a-bonus"
+  ]
+ },
+ {
+  "jurisdiction": "federal+ontario",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "finance_measure": null,
+  "slug": "accrue-a-bonus",
+  "name": "Accrue a bonus now and pay it within 180 days",
+  "short": "Year-end bonus accrual",
+  "kind": "deferral",
+  "summary": "Your company can deduct a bonus in the year it accrues if it pays the bonus within 180 days of its year end, and you report the income in the year you receive it.",
+  "answer": "If your corporation declares a bonus before its year end and pays it within 180 days after that year end, the company deducts it in the year it accrued. You report it as employment income in the year you are paid, which can be the next calendar year. The CRA accepts payment on day 180. Pay on day 181 and the deduction moves to the year of payment. This shifts timing and does not remove tax.",
+  "who": "Owner-managers whose corporation has a tax year end and pays them employment income. The rule covers amounts owed to arm's-length and non-arm's-length employees alike, so it applies to your own bonus.",
+  "amounts": [
+   {
+    "label": "Days after year end to pay the bonus",
+    "value": "180 days",
+    "source": 1
+   },
+   {
+    "label": "CRA treats a payment on this day as on time",
+    "value": "the 180th day",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "180 days after the end of the corporation's tax year in which the bonus accrued",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "Corporation: bonus expense on the T2 return for the year it accrues. You: employment income on your T1, line 10100, in the year you are paid.",
+   "t1_line": "10100",
+   "on_line": null,
+   "form": "T4 slip"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 78(4)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-78.html"
+  },
+  "steps": [
+   {
+    "step": "Pass a resolution before year end",
+    "detail": "The directors declare the bonus, name the person and set the amount, dated on or before the corporation's year end."
+   },
+   {
+    "step": "Record it as owed",
+    "detail": "Your CPA books the bonus as a liability in the year-end accounts so the expense belongs to that year."
+   },
+   {
+    "step": "Pay before the deadline",
+    "detail": "Pay within 180 days after the year end, and a few days early to be safe. Withhold CPP, income tax and, where it applies, EI when you pay, and remit by the due date for your remitter type. The smallest employers remit by the 15th of the next month."
+   },
+   {
+    "step": "Report it in the year paid",
+    "detail": "The company issues a T4 for the calendar year of payment, and you report it on line 10100."
+   }
+  ],
+  "needs": [
+   "The corporation's year-end date",
+   "Signed directors' resolution",
+   "Payroll records for the payment",
+   "The T4 for the year of payment"
+  ],
+  "watch_outs": [
+   "Paying late is the usual failure. Under section 78(4), a bonus unpaid 180 days after the year end is treated as not incurred in the accrual year and is deductible only in the year it is paid. The Act says unpaid on the 180th day. The CRA's day 180 view appears on its SR&ED salary page, so pay a few days early.",
+   "The rule covers arm's-length and non-arm's-length employees alike, so shareholders get no extra time. The bonus must also be a genuine liability of the company at year end, or no deduction is allowed.",
+   "This is a timing move. The tax moves into your next return, and the bonus is fully taxable to you when paid.",
+   "Payroll deductions come off the bonus when it is paid. CPP and income tax apply. A person who controls more than 40% of the corporation's voting shares pays no EI, according to the CRA special payments chart.",
+   "Amounts under a salary deferral arrangement fall outside section 78(4). Do not defer pay for years and expect the same result."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The corporation deducts the bonus in the year it accrues, and you pay personal tax in the year you receive it. This moves your personal tax bill into a later year and can bring company income down to the small business limit. It does not remove tax, and the saving depends on both tax rates."
+  },
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-78.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is unpaid on the day that is 180 days after the end of the taxation year in which the expense was incurred, ... the amount shall be deemed not to have been incurred as an expense in the year and shall be deemed to be incurred as an expense in the taxation year in which the amount is paid.",
+    "figure": "180 days",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/salary-wages-policy.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In applying these rules, the CRA considers a payment made on the 180th day to have been made within the time limit. These rules apply to both arm's length and non-arm's length transactions.",
+    "figure": "180th day",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it109r2/archived-unpaid-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In order for an expense that remains unpaid at the end of a taxation year to be deductible for tax purposes, it must constitute a genuine liability of the taxpayer.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/calculating-deductions/determining-tax-treatment/bonuses-retroactive-pay-increases-irregular-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You must report the payment as employment income on your employee's T4 slip in the year the bonuses, retroactive pay increases, or any other additional or unusual payments are received.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/special-payments/special-payments-chart.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Corporate employee who controls more than 40% of the corporation's voting shares receiving salary, wages, or other remuneration | Yes | No | Yes",
+    "figure": "40%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-remit-due-dates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Regular remitters Remitting frequency, periods and due dates Your remitting frequency is monthly Your remitting period is the calendar month Your remittance due date is the 15th day of the next month",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "salary-or-dividends",
+   "small-business-deduction",
+   "pay-family-a-salary",
+   "keep-profits-in-the-company"
+  ]
+ },
+ {
+  "jurisdiction": "federal+ontario",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "The holding company rules above are law for 2026. The tiered-corporation rule in the 2027 line is in Bill C-31 (Budget 2025 No. 2), which is not yet law: it is in the Senate. It would suspend the operating company's dividend refund when it pays an affiliated company with a later balance-due day, for tax years beginning on or after November 4, 2025.",
+  "finance_measure": null,
+  "slug": "holding-company",
+  "name": "Move profits to a holding company",
+  "short": "Holding company",
+  "kind": "strategy",
+  "summary": "A holding company can usually deduct dividends from your operating company, which defers personal tax. Part IV tax, section 55(2) and section 84.1 can undo the benefit.",
+  "answer": "Your operating company pays a dividend to a holding company that owns its shares. The holding company can deduct the dividend from its income, so it is not taxed again at that step. The cash then sits outside the operating company, where it can be invested. Tax on the money is deferred until the holding company pays you. Part IV tax and section 55(2) can undo the benefit.",
+  "who": "Owners of a corporation who want profits held in a second corporation. It works best when the holding company controls the operating company. Creditor protection and keeping the operating company clean for a later sale are common reasons among practitioners. No government page confirms them.",
+  "amounts": [
+   {
+    "label": "Part IV tax rate on dividends from companies not connected to the receiver",
+    "value": "38 1/3%",
+    "source": 2
+   },
+   {
+    "label": "Share of votes and value a corporation must own in a payer to be connected with it (or it must control the payer)",
+    "value": "more than 10%",
+    "source": 7
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Set up before the operating company pays the dividend",
+   "type": "rolling"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "The holding company claims the dividend deduction on its T2 return, Schedule 3 (Dividends Received, Taxable Dividends Paid, and Part IV Tax Calculation). Set-up needs a CPA and a lawyer.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2 Schedule 3"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 112(1) and s. 55(2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-112.html"
+  },
+  "steps": [
+   {
+    "step": "Decide the purpose",
+    "detail": "Write down why you want a holding company, for example creditor protection or a clean operating company. Your CPA and lawyer test the purpose against the rules."
+   },
+   {
+    "step": "Put the holding company above the operating company",
+    "detail": "The holding company usually owns the operating company's shares, often through a share exchange. See the section 85 entry."
+   },
+   {
+    "step": "Pay the dividend",
+    "detail": "The operating company declares a taxable dividend to the holding company, with records of how much was retained earnings."
+   },
+   {
+    "step": "File the schedule",
+    "detail": "The holding company reports the dividend and any Part IV tax on Schedule 3 of its T2 return. Ask your CPA to calculate safe income before any dividend that comes before a sale."
+   }
+  ],
+  "needs": [
+   "Corporate structure chart",
+   "Share ownership records",
+   "The operating company's retained earnings",
+   "Legal advice on creditor protection"
+  ],
+  "watch_outs": [
+   "Section 55(2) is the usual failure. A dividend between corporations becomes a gain for the receiving company if one purpose is a significant cut in a share's value or a significant rise in the cost of property, and the dividend exceeds the safe income of the shares. Safe income is income the company earned that built up the shares' value. A sale of the operating company is where this bites. Exceptions in 55(3) turn on whether an unrelated person joins the series.",
+   "Part IV tax can apply on dividends the holding company receives. It is 38 1/3% on dividends from companies it is not connected with. A payer is connected if the holding company controls it or owns more than 10% of its votes and value. For a connected payer, the tax follows the payer's dividend refund, so tax is shifted around and not erased.",
+   "Moving the operating company's shares into the holding company has its own trap. Section 84.1 deems you to receive a dividend when the paid-up capital of the new shares plus any cash or note you take back is more than the greater of the old shares' paid-up capital and your cost.",
+   "The holding company needs a real purpose and records. Section 55(2) turns on the purposes of the dividend, so keep notes of why each dividend was paid.",
+   "The structure does not cut total tax. It defers personal tax until you take the money out. Creditor protection depends on how dividends and guarantees are set up, and no government page promises it."
+  ],
+  "in_2027": {
+   "line": "Bill C-31, not yet law, would suspend the operating company's dividend refund when it pays an affiliated company whose balance-due day is later, for tax years beginning on or after Budget Day, November 4, 2025.",
+   "status": "proposed",
+   "source": 9
+  },
+  "value": {
+   "illustrative": "A holding company defers personal tax and keeps cash outside the operating company. It does not reduce the total tax, because Part IV tax can claw back the operating company's refund. Any benefit comes from investing the deferred tax dollars. Worked line, a deferral and not a saving: the operating company has a calendar 2026 tax year and earns $100,000 of active business income that qualifies for the small business rate. Ontario prorates its rate cut by days, so the combined rate is about 11.696% (federal 9% plus an Ontario rate of about 2.696%, from 181 days at 3.2% and 184 days at 2.2%). It pays about $11,696 of corporate tax and has about $88,304 left. It pays that $88,304 to the holding company as a dividend, and the holding company deducts it, so no corporate tax is charged at that step and the money can be invested there. Your personal tax on it is postponed until the holding company pays you. It assumes the holding company controls the operating company, no Part IV tax applies because the operating company gets no dividend refund, and section 55(2) does not apply."
+  },
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-112.html",
+    "publisher": "Justice Laws Website",
+    "quote": "Where a corporation in a taxation year has received a taxable dividend from (a) a taxable Canadian corporation, ... an amount equal to the dividend may be deducted from the income of the receiving corporation for the year for the purpose of computing its taxable income.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-186.html",
+    "publisher": "Justice Laws Website",
+    "quote": "38 1/3% of all assessable dividends received by the particular corporation in the year from corporations other than payer corporations connected with it",
+    "figure": "38 1/3%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-55.html",
+    "publisher": "Justice Laws Website",
+    "quote": "If this subsection applies to a taxable dividend received by a dividend recipient, notwithstanding any other provision of this Act, the amount of the dividend ... is deemed (a) not to be a dividend received by the dividend recipient;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-55.html",
+    "publisher": "Justice Laws Website",
+    "quote": "one of the purposes of the payment or receipt of the dividend ... is to effect a significant reduction in the portion of the capital gain that, but for the dividend, would have been realized on a disposition at fair market value of any share of capital stock immediately before the dividend",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-186.html",
+    "publisher": "Justice Laws Website",
+    "quote": "all amounts, each of which is an amount in respect of an assessable dividend received by the particular corporation in the year from a private corporation or a subject corporation that was a payer corporation connected with the particular corporation, equal to that proportion of the payer corporation's dividend refund",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-186.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) more than 10% of the issued share capital (having full voting rights under all circumstances) of the payer corporation, and (ii) shares of the capital stock of the payer corporation having a fair market value of more than 10% of the fair market value of all of the issued shares",
+    "figure": "10%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-55.html",
+    "publisher": "Justice Laws Website",
+    "quote": "one of the purposes of the payment or receipt of the dividend is to effect (A) a significant reduction in the fair market value of any share, or (B) a significant increase in the cost of property ... (c) the amount of the dividend exceeds the amount of the income earned or realized by any corporation",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "(d) limiting the deferral of tax on investment income resulting from the use of tiered corporate structures with mismatched year ends;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://budget.canada.ca/2025/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2025 proposes to limit the deferral of tax on investment income using tiered corporate structures with mismatched year ends.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-84.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "for the purposes of this Act, a dividend shall be deemed to be paid to the taxpayer by the purchaser corporation and received by the taxpayer from the purchaser corporation at the time of the disposition",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "After the general tax reduction, the net tax rate is 15% (7.5% for manufacturers of qualifying zero-emission technology). ... the net tax rate is 9% (4.5% for manufacturers of qualifying zero-emission technology).",
+    "figure": "9%",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Government of Ontario",
+    "quote": "Effective July 1, 2026, the lower rate of Ontario corporate income tax is reduced from 3.2 per cent to 2.2 per cent.",
+    "figure": "2.2 per cent",
+    "primary": true
+   },
+   {
+    "n": 14,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the rate changes during the tax year, you have to base your calculation on the number of days in the year that each rate is in effect.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "keep-profits-in-the-company",
+   "section-85-rollover",
+   "lifetime-capital-gains-exemption",
+   "capital-dividend-account",
+   "estate-freeze"
+  ]
+ },
+ {
+  "jurisdiction": "federal+ontario",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "finance_measure": null,
+  "slug": "section-85-rollover",
+  "name": "Transfer assets to your corporation tax-free (section 85)",
+  "short": "Section 85 rollover",
+  "kind": "deferral",
+  "summary": "A joint election lets you move property to your corporation for shares at a price between cost and market value, so the gain is deferred.",
+  "answer": "Under section 85 you and your corporation file a joint election on form T2057. You pick the transfer price, called the elected amount, within limits set by the Act, and take back at least one share. Picking cost avoids tax on the transfer, and the gain is deferred until you sell the shares. It is common when you incorporate a sole proprietorship. A late election is accepted within three years, with a penalty of up to $8,000.",
+  "who": "Individuals and trusts moving eligible property, such as business assets or shares, to a taxable Canadian corporation for shares of that corporation. Partnerships use form T2058. The corporation and the transferor both sign the election.",
+  "amounts": [
+   {
+    "label": "Late-filing penalty per month (the penalty is the lesser of this and a second test)",
+    "value": "$100",
+    "source": 3
+   },
+   {
+    "label": "Maximum late-filing penalty on this test",
+    "value": "$8,000",
+    "source": 3
+   },
+   {
+    "label": "Time after the due date that a late T2057 is accepted with a penalty",
+    "value": "three years",
+    "source": 7
+   },
+   {
+    "label": "Minimum share consideration the transferor must take back",
+    "value": "one share",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "The earliest date any party to the election has to file an income tax return for the year of the transfer",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "Form T2057, signed by you and the corporation, filed separately from any tax return. Any gain or income that results is reported on your own return for the year of the transfer. A CPA and a lawyer usually handle it.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2057"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 85(1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-85.html"
+  },
+  "steps": [
+   {
+    "step": "List what you are moving",
+    "detail": "Write down each asset, its cost and its fair market value. Get a valuation report when values are uncertain."
+   },
+   {
+    "step": "Choose the elected amount",
+    "detail": "The highest amount is fair market value. The lowest is any cash or note you take back and, for most capital property and inventory, the lesser of cost and fair market value. Depreciable property has its own floor. The usual choice is cost, which defers the gain."
+   },
+   {
+    "step": "Take back shares",
+    "detail": "At least one share must be part of what you receive. Any other payment above your cost creates a gain now."
+   },
+   {
+    "step": "File T2057 on time",
+    "detail": "File with the CRA by the earliest return due date of any party to the election for the year of the transfer. That is often your own due date, April 30, or June 15 if you or your spouse is self-employed, or the corporation's, whichever comes first."
+   }
+  ],
+  "needs": [
+   "Cost and fair market value of each asset",
+   "A written transfer agreement",
+   "A valuation report where values are unclear",
+   "The corporation's business number and year end"
+  ],
+  "watch_outs": [
+   "A missed or late T2057 is the usual failure. Without a valid election you are taxed on the transfer at fair market value. The CRA accepts a late T2057 within three years of the due date if you pay an estimated penalty. After three years it is at the CRA's discretion. The penalty is the lesser of $100 a month (to $8,000) and 1/4 of 1% a month of the gap between fair market value and the elected amount.",
+   "The elected amount has a floor and a ceiling. If you take cash or a note worth more than the elected amount, the law raises the elected amount to that value. An amount above fair market value is lowered to fair market value.",
+   "Transferring shares of one corporation to another you do not deal with at arm's length, such as your holding company, brings in section 84.1. A deemed dividend arises when the new shares' paid-up capital plus any cash or note you take back is more than the greater of the old shares' paid-up capital and your cost.",
+   "Keep your valuation work. The T2057 requires fair market values for the property and the non-share payment, and the CRA can ask to see the working papers.",
+   "Section 85 defers tax and does not remove it. The gain stays in the shares or the assets' cost base."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "A section 85 election defers the gain on the transfer, so the value is timing only. The deferral equals the tax you would have paid on the gain at your marginal rate. That tax is paid later when you sell the shares. Worked line, a deferral and not a saving: you transfer shares with a cost of $100,000 and a value of $600,000 to a corporation and elect $100,000. You report no gain on the transfer. The $500,000 gain stays in the new shares. If you sold them later, half of it, $250,000, would be the taxable capital gain, and the tax on that is the amount you deferred. The tax depends on your bracket in the year you sell. It assumes the property is capital property, you take back only shares, and section 84.1 does not apply."
+  },
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-85.html",
+    "publisher": "Justice Laws Website",
+    "quote": "Where a taxpayer has, in a taxation year, disposed of any of the taxpayer's property that was eligible property to a taxable Canadian corporation for consideration that includes shares of the capital stock of the corporation, if the taxpayer and the corporation have jointly elected in prescribed form",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic76-19/transfer-property-a-corporation-under-section-85.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Under section 85, the consideration that the transferor receives for the property transferred to the corporation has to include at least one share (or fraction of a share) of the capital stock of that corporation for the election to be valid.",
+    "figure": "one share",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-85.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) an amount, not exceeding $8,000, equal to the product obtained by multiplying $100 by the number of months each of which is a month all or part of which is during the period referred to in paragraph 85(8)(a).",
+    "figure": "$8,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2057/t2057-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "on or before the earliest date on which any party to the election has to file an income tax return for the tax year in which the transaction occurred (due date).",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-85.html",
+    "publisher": "Justice Laws Website",
+    "quote": "where the amount that the taxpayer and the corporation have agreed on in their election in respect of the property is less than the fair market value, at the time of the disposition, of the consideration therefor (other than any shares of the capital stock of the corporation or a right to receive any such shares) received by the taxpayer",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-85.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is greater than the fair market value, at the time of the disposition, of the property so disposed of, the amount so agreed on shall, irrespective of the amount actually so agreed on, be deemed to be an amount equal to that fair market value;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2057/t2057-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Form T2057 can be filed within three years after its due date if an estimate of the penalty is paid at the time of filing.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-85.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c.1) where the property was inventory, capital property (other than depreciable property of a prescribed class) ... is less than the lesser of (i) the fair market value of the property at the time of the disposition, and (ii) the cost amount to the taxpayer of the property at the time of the disposition",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-84.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "for the purposes of this Act, a dividend shall be deemed to be paid to the taxpayer by the purchaser corporation and received by the taxpayer from the purchaser corporation at the time of the disposition",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic76-19/transfer-property-a-corporation-under-section-85.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Forms T2057 and T2058 require you to disclose the fair market value of both the property disposed of and of the non-share consideration received. You should keep the working papers used to arrive at these values.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Deduction limit (since ½ of the capital gain is taxable) | $654,075 | $637,500 | $625,000 | Footnote 6",
+    "figure": "$637,500",
+    "primary": true
+   }
+  ],
+  "related": [
+   "holding-company",
+   "estate-freeze",
+   "lifetime-capital-gains-exemption",
+   "intergenerational-business-transfer"
+  ]
+ },
+ {
+  "jurisdiction": "federal+ontario",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "finance_measure": null,
+  "slug": "retirement-compensation-arrangement",
+  "name": "Retirement compensation arrangement (RCA)",
+  "short": "RCA",
+  "kind": "strategy",
+  "summary": "Your company can fund a pension-like trust for you beyond RRSP and pension limits and deduct the contributions. The CRA holds half of each contribution as refundable tax.",
+  "answer": "A retirement compensation arrangement is a trust your company funds to pay you at retirement, after leaving, or after a big change in your services. The company may deduct its contributions. It must also send 50% of each contribution to the CRA as refundable tax. The CRA refunds $1 of that tax for every $2 of benefits paid out. Benefits are taxable income when you receive them. It suits high earners who have used up RRSP and pension room.",
+  "who": "Owner-managers and executives whose employer wants to set aside retirement money beyond what RRSPs and registered pensions allow. The employer, a custodian and an RCA trust are all involved.",
+  "amounts": [
+   {
+    "label": "Refundable tax withheld from each employer contribution",
+    "value": "50%",
+    "source": 1
+   },
+   {
+    "label": "Employer's remittance of the tax",
+    "value": "15th day of the next month",
+    "source": 2
+   },
+   {
+    "label": "Slips and summary due",
+    "value": "last day of February",
+    "source": 3
+   },
+   {
+    "label": "Refund of refundable tax for each dollar of benefits paid out",
+    "value": "50%",
+    "source": 7
+   },
+   {
+    "label": "Custodian's T3-RCA return due after the trust's year end",
+    "value": "90 days",
+    "source": 9
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Refundable tax is due by the 15th of the month after it is withheld, the contribution slips by the last day of February, and the custodian's T3-RCA within 90 days after the trust's year end",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "Employer deducts the contribution under paragraph 20(1)(r) when calculating income from a business or property. Forms are T737-RCA slips and summary (employer), T3-RCA (custodian) and T4A-RCA (benefit slips). Set-up needs an actuary or CPA and a lawyer.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T737-RCA, T3-RCA, T4A-RCA"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 207.7 (RCA refundable tax)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-207.7.html"
+  },
+  "steps": [
+   {
+    "step": "Set up the plan and trust",
+    "detail": "A lawyer drafts the plan and names a custodian. An actuary or CPA sizes the contributions."
+   },
+   {
+    "step": "Contribute and withhold",
+    "detail": "The employer withholds 50% of each contribution and remits it to the CRA by the 15th of the next month, using the remittance voucher that comes with form T901B."
+   },
+   {
+    "step": "File the returns",
+    "detail": "The employer files T737-RCA slips and summary by the end of February. The custodian files a T3-RCA within 90 days after each year end."
+   },
+   {
+    "step": "Receive benefits",
+    "detail": "Distributions are taxable income to you, and the custodian gets refunds of the refundable tax as they are paid."
+   }
+  ],
+  "needs": [
+   "The plan text and the trust agreement",
+   "An actuary or CPA's contribution calculation",
+   "The employer and custodian CRA account numbers"
+  ],
+  "watch_outs": [
+   "Half of every contribution is held by the CRA as refundable tax until benefits are paid. Tax is deferred and the cash is locked in.",
+   "The CRA may deny the deduction if amounts are paid as a series of contributions and refunds of contributions under the RCA.",
+   "If the employer does not withhold the 50%, it must send the CRA the full contribution amount, and penalties can apply.",
+   "Every distribution from an RCA trust is taxable. The custodian withholds income tax and issues a T4A-RCA slip. The CRA says annuities bought by the custodian count as a full taxable distribution.",
+   "Half of the trust's investment income and capital gains, and of employee contributions, also goes to the CRA as refundable tax, so less stays invested until benefits are paid."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The CRA's own example: on a $5,000 contribution, $2,500 is withheld and $2,500 goes to the custodian. The company deducts the contribution now. You pay tax when benefits arrive. The result depends on your tax rate now compared with later, and on the cost of the locked-up half."
+  },
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/services/taxes/income-tax/trust-income-tax/retirement-compensation-arrangements-guide.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The withholding tax under income tax regulation 103(7) is equal to 50% of the amount of the contributions. The employer sends this tax to the Canada Revenue Agency (CRA) for the RCA trust. However, the tax is refundable to the custodian upon processing of the T3-RCA",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/services/taxes/income-tax/trust-income-tax/retirement-compensation-arrangements-guide.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The CRA has to receive the refundable tax on or before the 15th day of the month after the month in which it was withheld.",
+    "figure": "15th day",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/services/taxes/income-tax/trust-income-tax/retirement-compensation-arrangements-guide.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You have to file the slips and summary no later than the last day of February following the calendar year in which you made contributions to the custodian.",
+    "figure": "February",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/services/taxes/income-tax/trust-income-tax/retirement-compensation-arrangements-guide.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "As an employer, you may be able to deduct the amount of contributions in box 18 when you calculate income from a business or property. ... The CRA may deny the deduction if the amounts are paid as a series of contributions and refunds of contributions under the RCA.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/services/taxes/income-tax/trust-income-tax/retirement-compensation-arrangements-guide.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If an employer does not withhold the 50% refundable tax on contributions made to a custodian, the employer has to remit to the CRA an amount equal to the amount of the contribution made to the custodian.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-207.7.html",
+    "publisher": "Justice Laws Website",
+    "quote": "Every custodian of a retirement compensation arrangement shall pay a tax under this Part for each taxation year of an RCA trust under the arrangement equal to the amount, if any, by which the refundable tax of the arrangement at the end of the year exceeds the refundable tax",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-207.5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) 50% of all contributions (other than an excluded contribution made on or after March 28, 2023) made under the arrangement while it was a retirement compensation arrangement and before the end of the year, and ... (c) 50% of all amounts paid as distributions to one or more persons",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(r) amounts paid by the taxpayer in the year as contributions under a retirement compensation arrangement in respect of services rendered by an employee or former employee of the taxpayer",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/services/taxes/income-tax/trust-income-tax/retirement-compensation-arrangements-guide.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Send the completed T3-RCA tax return within 90 days after the end of the RCA's tax year.",
+    "figure": "90 days",
+    "primary": true
+   }
+  ],
+  "related": [
+   "individual-pension-plan",
+   "salary-or-dividends",
+   "keep-profits-in-the-company"
+  ]
+ },
+ {
+  "jurisdiction": "federal+ontario",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "The rules above are law for 2026. The Budget 2026 change to the capital dividend election in the 2027 line is a proposal and is not yet law. It is not in a bill: Bill C-43, the Budget 2026 bill (in House committee), does not list it in its summary.",
+  "finance_measure": null,
+  "slug": "corporate-owned-life-insurance",
+  "name": "Hold life insurance in your corporation",
+  "short": "Corporate life insurance",
+  "kind": "strategy",
+  "summary": "Your company pays the premiums and receives the death benefit tax-free. The part above the policy's adjusted cost basis can be paid out as a tax-free capital dividend.",
+  "answer": "Your corporation owns a life insurance policy on you and is the beneficiary. It pays premiums from company profit that has already been taxed at corporate rates, and not from your personal after-tax income. When you die, the benefit is not taxed in the company. The part above the policy's adjusted cost basis is added to the capital dividend account and can be paid to shareholders tax-free. Premiums are generally not deductible.",
+  "who": "Owners of a private corporation who need insurance to fund a buyout, cover estate tax or leave cash to heirs. The corporation must be a beneficiary or the policyholder for the capital dividend account to be credited. Keeping it as both is the usual practice.",
+  "amounts": [
+   {
+    "label": "Added to the capital dividend account",
+    "value": "Death benefit minus adjusted cost basis",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Set up before you need cover. The benefit flows when the insured person dies",
+   "type": "rolling"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "The corporation does not deduct the premiums, apart from a limited collateral case in paragraph 20(1)(e.2). After a death, the corporation's capital dividend account is increased and it files form T2054 before paying a capital dividend. This is done by a CPA and an insurance advisor.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2054"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 89(1), capital dividend account, para. (d); s. 83(2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-89.html"
+  },
+  "steps": [
+   {
+    "step": "Pick the owner and beneficiary",
+    "detail": "Have the company be the policyholder, the premium payer and the beneficiary. Premiums paid on a policy that benefits you or your family may create a taxable shareholder benefit. That is practitioners' reading of CRA views, not a canada.ca rule."
+   },
+   {
+    "step": "Get a policy and keep premium records",
+    "detail": "An insurance advisor quotes the policy. Your CPA records the premiums and the policy's adjusted cost basis."
+   },
+   {
+    "step": "After a death, claim the benefit",
+    "detail": "The company receives the proceeds and adds the net amount to its capital dividend account."
+   },
+   {
+    "step": "Elect, then pay a capital dividend",
+    "detail": "File form T2054 by the earlier of the day the dividend becomes payable and the day any part is paid. Elect no more than the account balance, or the excess faces a 60% tax."
+   }
+  ],
+  "needs": [
+   "The policy and its adjusted cost basis statement",
+   "Corporate minute book and year-end financials",
+   "The capital dividend account balance"
+  ],
+  "watch_outs": [
+   "Premiums are generally not deductible. A limited deduction exists only when an interest in the policy is assigned to a bank or similar lender as collateral the lender requires for a loan. It is capped at the least of the premiums, the net cost of pure insurance and the part tied to the loan.",
+   "Practitioners' understanding, with no canada.ca page: CRA technical interpretations and Tax Court cases treat premiums on a policy whose beneficiary is you or your family as a shareholder benefit under section 15(1). Section 15(1) itself only says a benefit conferred on a shareholder is income. Confirm with a CPA.",
+   "Only the amount above the policy's adjusted cost basis goes to the capital dividend account. A policy with a high cost basis credits less.",
+   "An election above the account balance is excessive. The corporation owes a 60% Part III tax on the excess, and shareholders who received the dividend share the liability.",
+   "Insurance is a purchase of cover first. Premiums come out of after-tax profit, so it only makes sense if you need the cover."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes to drop the requirement to file a certified copy of the directors' resolution with a capital dividend election. It is not yet law.",
+   "status": "proposed",
+   "source": 6
+  },
+  "value": {
+   "illustrative": "No single figure: the result depends on your age and health, the policy price, the policy's adjusted cost basis and your marginal rate. The company pays premiums from profit taxed at corporate rates, and the death benefit above the policy's adjusted cost basis leaves as a tax-free capital dividend. Whether that beats owning cover personally turns on those inputs."
+  },
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The amount included in the CDA is the amount by which the total of the amounts described in A and B exceeds C (the excess amount is referred to in this Chapter as the net proceeds) ... It is the adjusted cost basis (defined in subsection 148(9)), immediately before the death, of a policyholder's interest in the policy",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-89.html",
+    "publisher": "Justice Laws Website",
+    "quote": "all amounts each of which is the proceeds of a life insurance policy (other than an LIA policy) of which the corporation was not a beneficiary on or before June 28, 1982 received by the corporation in the period and after May 23, 1985 in consequence of the death of any person",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In most cases, you cannot deduct your life insurance premiums. However, if you use your life insurance policy as collateral for a loan related to your business, including a fishing business, you may be able to deduct a limited part of the premiums you paid.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-15.html",
+    "publisher": "Justice Laws Website",
+    "quote": "If, at any time, a benefit is conferred by a corporation on a shareholder of the corporation, on a member of a partnership that is a shareholder of the corporation or on a contemplated shareholder of the corporation, then the amount or value of the benefit is to be included in computing the income of the shareholder",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-83.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the dividend shall be deemed to be a capital dividend to the extent of the corporation's capital dividend account immediately before the particular time;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to eliminate the existing requirements for corporations to file a certified copy of a resolution or authorization when making certain elections or agreements. This measure would apply to elections and agreements made on or after the date of royal assent of the enacting legislation.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(e.2) the least of the following amounts in respect of a life insurance policy ... (i) the premiums payable by the taxpayer under the policy in respect of the year, if (A) an interest in the policy is assigned to a restricted financial institution in the course of a borrowing from the institution",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "An election to pay a capital dividend should be filed on Form T2054 by the earlier of:",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the corporation itself will be subject to an additional tax (called the Part III tax) that is 60% of the excess amount plus interest until the date of payment",
+    "figure": "60%",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-dividend-account",
+   "keep-profits-in-the-company",
+   "intergenerational-business-transfer"
+  ]
+ },
+ {
+  "jurisdiction": "federal+ontario",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "finance_measure": null,
+  "slug": "passive-income-limit",
+  "name": "Keep company investment income under $50,000",
+  "short": "Passive income limit",
+  "kind": "strategy",
+  "summary": "Your federal small business limit shrinks by $5 for each $1 of investment income over $50,000 and reaches zero at $150,000. Ontario does not apply this cut.",
+  "answer": "A Canadian-controlled private corporation gets a $500,000 federal small business limit. That limit is cut by $5 for every $1 of adjusted aggregate investment income above $50,000 and is zero at $150,000. The test uses the tax years that ended in the previous calendar year and adds in every associated corporation. Ontario does not follow this cut, so its reduced rate on the first $500,000 of active income stays available.",
+  "who": "Canadian-controlled private corporations with investment income, such as interest, rent and taxable capital gains, in the previous year. Associated corporations count together. A loan or transfer to a related corporation made to lower the total can make them associated.",
+  "amounts": [
+   {
+    "label": "Investment income where the federal limit starts to shrink",
+    "value": "$50,000",
+    "source": 1
+   },
+   {
+    "label": "Federal small business limit before any cut",
+    "value": "$500,000",
+    "source": 2
+   },
+   {
+    "label": "Investment income where the federal limit reaches zero",
+    "value": "$150,000",
+    "derived": true,
+    "calc": "$500,000 limit divided by 5 equals $100,000 of excess, plus the $50,000 threshold"
+   },
+   {
+    "label": "Ontario lower corporate rate from July 1, 2026",
+    "value": "2.2%",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "The test uses investment income of the tax year that ended in the previous calendar year, so act before the corporation's year end to affect next year's limit",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "The corporation reports aggregate investment income on T2 Schedule 7 and the reduced business limit on the T2. A CPA handles it.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2 Schedule 7"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 125(5.1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html"
+  },
+  "steps": [
+   {
+    "step": "Measure your investment income",
+    "detail": "Ask your CPA for adjusted aggregate investment income for the corporation and every associated corporation."
+   },
+   {
+    "step": "Compare to $50,000",
+    "detail": "If the total is above $50,000, calculate the federal cut using the formula in section 125(5.1)."
+   },
+   {
+    "step": "Consider your options",
+    "detail": "Practitioners mention spending profit in the business, paying yourself more, or using plans that hold investments outside the company. No government page covers these, and each has its own cost."
+   },
+   {
+    "step": "Plan for Ontario separately",
+    "detail": "Ontario computes its own limit and does not reduce it for passive income."
+   }
+  ],
+  "needs": [
+   "Investment income statements for each associated corporation",
+   "Prior-year T2 Schedule 7",
+   "Share structure showing which corporations are associated"
+  ],
+  "watch_outs": [
+   "Associated corporations are the usual failure. Section 125(5.1) adds the investment income of every associated corporation. Section 125(5.2) also treats related corporations as associated when a loan or transfer between them is made partly to lower the total, so a sister holding company does not avoid the cut.",
+   "The test uses investment income of the tax year that ended in the previous calendar year, so a large gain this year costs you next year's limit.",
+   "Federal and Ontario limits can differ. Ontario does not follow the federal passive income cut. Its own limit still shrinks when taxable capital is between $10 million and $50 million. The federal limit shrinks by the greater of the passive income cut and the taxable capital cut.",
+   "Taxable capital gains, interest and rent count. Gains on property used in your active business do not, and dividends from a connected corporation do not. Selling an investment can push you over $50,000 in one year.",
+   "Moving profit into plans outside the company can lower investment income. That has its own cost, so compare it with the lost small business rate."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The cost of crossing $50,000 is the gap between the general and small business rates on the active income that loses the federal limit. The limit falls $5 for each $1 over and is gone at $150,000. Ontario's rate on that income is unchanged. The dollar cost depends on your corporation's active income. Worked line: with $90,000 of adjusted aggregate investment income, the excess over $50,000 is $40,000. The federal limit is cut by 5 x $40,000 = $200,000, from $500,000 to $300,000. The $200,000 of active income that loses the limit is taxed federally at the 15% general net rate instead of the 9% small business rate, so federal tax rises by 6% x $200,000 = $12,000. Ontario's tax on that income does not change. It assumes the corporation earns at least $500,000 of active business income, has no associated corporations, and the taxable capital cut does not apply."
+  },
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html",
+    "publisher": "Justice Laws Website",
+    "quote": "D/$500,000 × 5(E − $50,000) where D is the amount determined for A in paragraph (a), and E is the total of all amounts each of which is the adjusted aggregate investment income of the corporation, or of any corporation with which it is associated at any time in the particular taxation year",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(2) For the purpose of this section, a corporation's business limit for a taxation year is $500,000 unless the corporation is associated in the taxation year with one or more other Canadian-controlled private corporations, in which case, except as otherwise provided in this section, its business limit is nil.",
+    "figure": "$500,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax/ontario-small-business-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The Ontario small business limit is not subject to the federal passive income business limit reduction. ... As such, eligible Ontario small businesses can receive the Ontario small business deduction regardless of the amount of passive income they earned.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Effective July 1, 2026, the lower rate of Ontario corporate income tax is reduced from 3.2 per cent to 2.2 per cent.",
+    "figure": "2.2",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Ontario does not parallel the federal government measure that phases out the $500,000 small business limit for corporations earning between $50,000 and $150,000 of passive investment income in a taxation year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-129.html",
+    "publisher": "Justice Laws Website",
+    "quote": "aggregate investment income of a corporation for a taxation year means the amount, if any, by which the total of all amounts, each of which is (a) the amount, if any, by which (i) the eligible portion of the corporation's taxable capital gains for the year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2sch7.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "This schedule is for the use of Canadian-controlled private corporations to calculate foreign investment income and aggregate investment income, income from an active business, and specified partnership income.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(5.2) A particular corporation and another corporation are deemed to be associated with each other at a particular time for the purposes of paragraph (5.1)(b) if (a) the particular corporation lends or transfers property at any time, either directly or indirectly, by means of a trust or by any other means whatever, to the other corporation",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) the eligible portion of the corporation's taxable capital gains (other than taxable capital gains from the disposition of property that is, at the time of disposition, an active asset of the corporation) for the year ... (iii) a dividend from a corporation connected with it",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Ontario parallels the federal SBD phase-out where a CCPC's (and associated groups of CCPCs) taxable capital is between $10 million and $50 million",
+    "figure": "$10 million",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "After the general tax reduction, the net tax rate is 15% (7.5% for manufacturers of qualifying zero-emission technology). ... the net tax rate is 9% (4.5% for manufacturers of qualifying zero-emission technology).",
+    "figure": "9%",
+    "primary": true
+   }
+  ],
+  "related": [
+   "small-business-deduction",
+   "keep-profits-in-the-company",
+   "individual-pension-plan",
+   "corporate-owned-life-insurance",
+   "holding-company"
+  ]
+ },
+ {
+  "jurisdiction": "federal+ontario",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "Estate freezes work under current law. The wider 21-year trust rule is in Bill C-31 (Budget 2025 No. 2), which is not yet law: it is in the Senate.",
+  "finance_measure": null,
+  "slug": "estate-freeze",
+  "name": "Freeze your company's value so future growth goes to your family",
+  "short": "Estate freeze",
+  "kind": "strategy",
+  "summary": "You swap your shares for fixed-value preferred shares. New shares for family or a trust take later growth, which caps the gain taxed at your death.",
+  "answer": "In an estate freeze you exchange your common shares for preferred shares worth today's value. New common shares go to family members or a family trust, and future growth belongs to them. Your taxable gain stops growing, and the new shareholders may be able to use their own lifetime capital gains exemption if the shares qualify. A valuation, a lawyer and a CPA are needed. Tax on split income, corporate attribution and the 21-year trust rule are the main traps.",
+  "who": "Owners of a private corporation who expect it to grow and want to pass later value to children or other family. Adult family members who get dividends need to meet an exclusion from tax on split income. Shares held through a trust do not count as excluded shares.",
+  "amounts": [
+   {
+    "label": "Trust deemed disposition of its property",
+    "value": "every 21 years",
+    "source": 3
+   },
+   {
+    "label": "Votes and value of shares an adult needs for excluded shares",
+    "value": "10%",
+    "source": 2
+   },
+   {
+    "label": "Age by year end for the excluded shares exemption",
+    "value": "25",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Set up before the company's value grows further",
+   "type": "rolling"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "Share exchange under section 86 (or section 85 with form T2057). No T1 line applies. Dividends to family go on their T1 returns, and tax on split income is reported on form T1206. A family trust files its own T3 return each year.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2057, T1206 or T3"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 86 (share exchange)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-86.html"
+  },
+  "steps": [
+   {
+    "step": "Value the company",
+    "detail": "An independent valuator sets the fair market value of your shares at the freeze date."
+   },
+   {
+    "step": "Exchange your shares",
+    "detail": "Your lawyer and CPA exchange your common shares for fixed-value preferred shares under section 86 or section 85."
+   },
+   {
+    "step": "Issue new common shares",
+    "detail": "New common shares go to family members or a trust, who pay a nominal amount. The trust's trustees decide how growth is shared."
+   },
+   {
+    "step": "Plan the dividends",
+    "detail": "Check the tax on split income exclusions for each family member before the company pays dividends. Excluded shares must be owned directly, so shares held through a family trust do not qualify."
+   },
+   {
+    "step": "Calendar the 21-year date and the trust return",
+    "detail": "If a trust holds the shares, it is deemed to sell its property every 21 years. Plan the distribution before that date. The trust also files a T3 return with Schedule 15 within 90 days after each year end."
+   }
+  ],
+  "needs": [
+   "An independent valuation",
+   "The corporate share structure",
+   "A family trust deed, if used",
+   "Each family member's age and role in the business"
+  ],
+  "watch_outs": [
+   "Tax on split income is the usual failure. Dividends to family who do not meet an exclusion are taxed at the top rate, which removes the saving, and that applies when the dividend arrives through a trust. Excluded shares must be owned directly by an adult aged 25 or older with 10% of votes and value, in a corporation that is not professional and earns less than 90% of its business income from services.",
+   "A family trust is deemed to dispose of its property every 21 years under section 104(4), which can trigger tax. Bill C-31, not yet law, would widen the rule against passing trust property to a new trust to dodge the 21-year date.",
+   "Section 74.4 can deem you to receive interest income when you transfer property to a corporation to benefit your spouse or a related person under 18. It does not apply when the corporation is a small business corporation. Ask your CPA if it touches your facts.",
+   "If trust property can revert to you, or you decide who gets it, or it cannot be sold without your consent, section 75(2) taxes the income and gains to you. The trust must also file a T3 return with Schedule 15 every year, even when nothing has changed.",
+   "The freeze caps growth and does not remove the tax on the value already built up. Multiplying the lifetime capital gains exemption depends on the shares qualifying when sold. See the exemption entry."
+  ],
+  "in_2027": {
+   "line": "Bill C-31, not yet law, would widen the 21-year anti-avoidance rule to indirect transfers of trust property to other trusts, for transfers on or after Budget Day, November 4, 2025.",
+   "status": "proposed",
+   "source": 9
+  },
+  "value": {
+   "illustrative": "There is no single saving. The frozen preferred shares keep today's value in your estate, and growth after the freeze belongs to family or a trust. The benefit depends on how much the company grows, each family member's tax rate, and whether tax on split income applies. Worked line, the reach of the exemption and not a tax saving: if the common shares given to two adult children qualify as small business shares when sold, you and each child could claim the 2026 limit of $1,275,000. That is 3 x $1,275,000 = $3,825,000 of gains that could be sheltered, against $1,275,000 for you alone. It assumes the growth happens, the shares qualify at the time of sale, each child owns the shares directly, and tax on split income does not apply."
+  },
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-86.html",
+    "publisher": "Justice Laws Website",
+    "quote": "86 (1) Where, at a particular time after May 6, 1974, in the course of a reorganization of the capital of a corporation, a taxpayer has disposed of capital property that was all the shares of any particular class of the capital stock of the corporation that were owned by the taxpayer",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults/excluded-shares.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The individual directly owns shares amounting to at least 10% of the fair market value of the issued and outstanding capital stock of the corporation and giving the individual 10% or more of the votes that could be cast at an annual meeting of the shareholders of the corporation.",
+    "figure": "10%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-104.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) the day that is 21 years after the latest of (i) January 1, 1972, (ii) the day on which the trust was created, and (iii) where applicable, the day determined under paragraph (a), (a.1) or (a.4)",
+    "figure": "21 years",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you were at least 25 years of age at the end of the year and you received any of the following: income or taxable capital gain from the disposition of excluded shares",
+    "figure": "25",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.4.html",
+    "publisher": "Justice Laws Website",
+    "quote": "Where an individual has transferred or lent property, either directly or indirectly, by means of a trust or by any other means whatever, to a corporation and one of the main purposes of the transfer or loan may reasonably be considered to be to reduce the income of the individual and to benefit",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.4.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) the corporation was not a small business corporation,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-75.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(ii) pass to persons to be determined by the person at a time subsequent to the creation of the trust, or (b) that, during the existence of the person, the property shall not be disposed of except with the person's consent or in accordance with the person's direction",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/t3-return/enhanced-reporting-rules-trusts-bare-trusts-faq.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "When required, Schedule 15 must be filed each taxation year with the T3 return even if there are no changes in respect of the reportable entities",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "(c) expanding the anti-avoidance rule for direct trust to-trust transfers to include indirect transfers of trust property to other trusts;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://budget.canada.ca/2025/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "This measure would apply in respect of transfers of property that occur on or after Budget Day.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults/excluded-shares.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Excluded shares are defined in subsection 120.4(1) of the Income Tax Act as shares of a corporation that are owned directly by an individual and that meet all of the following conditions when the income is received by the individual:",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "designated person, in respect of an individual, means a person (a) who is the spouse or common-law partner of the individual; or (b) who is under 18 years of age and who (i) does not deal with the individual at arm's length, or (ii) is the niece or nephew of the individual.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Exemption limit | $1,308,150 | $1,275,000 | $1,250,000 | Footnote 6",
+    "figure": "$1,275,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "family-dividends-tosi",
+   "lifetime-capital-gains-exemption",
+   "intergenerational-business-transfer",
+   "section-85-rollover",
+   "holding-company"
+  ]
+ }
+]

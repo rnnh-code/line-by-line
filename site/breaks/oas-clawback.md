@@ -1,0 +1,83 @@
+# Keep income under the OAS recovery tax threshold
+
+> If your 2026 net income is above $95,323, you repay 15 cents of OAS for each dollar over. Lowering net income below that line keeps more of your pension.
+
+- Status: law
+- Applies to: federal tax, tax year 2026
+- Kind: strategy (care label: routine)
+- For: senior
+- Deadline: Repayment is due with your 2026 return by April 30, 2027. You can ask in writing to reduce the monthly withholding at any time (claimed on the return due 2027-04-30)
+- Who does it: you
+- Where to claim: T1 lines 23500 and 42200 (repayment), using the Federal Worksheet. Form T1213(OAS) asks Service Canada to withhold less
+- Law: [Income Tax Act, s. 180.2](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-180.2.html)
+- KNOWN PROBLEM, NOT FIXED (K12, major): At $120,000 the gross OAS repayment falls by $1,500. The $680 is the residual after comparing the $4,561 combined improvement with a separate $3,881 RRSP illustration. Labelling $680 simply as tax saved conceals which quantity a reader can expect to retain. (source: https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html) Suggested fix: Show line 23400, the repayment, taxable income and income tax on both returns. Label $1,500 as pension repayment avoided and $680 as the incremental net effect against the specified RRSP comparison.
+
+Old Age Security is clawed back through a 15% recovery tax once your net income is above a yearly threshold: $95,323 for 2026. For each dollar over the line you repay 15 cents, up to the whole pension. You report the repayment on lines 23500 and 42200, and Service Canada also withholds it from your monthly OAS payments starting the following July. Lowering net income, for example with an RRSP deduction or pension splitting, reduces the repayment by 15 cents per dollar.
+
+## Who qualifies
+
+Anyone who receives OAS and whose net income before adjustments is above the threshold: $95,323 for 2026 income. OAS is fully repaid at higher incomes. For 2025 income that point is $152,062 at ages 65 to 74.
+
+## Key amounts
+
+- Threshold for 2026 income: $95,323 [1]
+- Share of each dollar over the threshold you repay: 15% [2]
+- Threshold for 2025 income (withheld July 2026 to June 2027): $93,454 [1]
+- Threshold for 2027 income: $97,801 [1]
+- Income where OAS ends, ages 65 to 74 (2025 income): $152,062 [5]
+- Maximum monthly OAS, ages 65 to 74 (October to December 2026): $762.50 [5]
+
+## What it is worth
+
+| Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| You are 66, get the full OAS pension and have no employment income. Your net income before adjustments is the level shown, and you cut it by $10,000 with an RRSP deduction. The figure is only the extra you keep from repaying less OAS above the $95,323 threshold, after counting that the repayment is itself deductible on line 23500. | $0 | $0 | $680 | $0 | $0 |
+
+What the figure is: tax saved. Example person: a single person aged 66 with the full OAS pension and no employment income.
+The figure is the extra from a smaller repayment. The RRSP's own tax saving comes on top and is in the RRSP deduction entry. At $120,000 the repayment falls by $1,500, but the line 23500 deduction shrinks by the same $1,500, so taxable income falls by $8,500 and not $10,000. The whole move is worth $4,561 there: $3,881 is the RRSP's own saving and $680 is this extra. The extra is $0 at $40,000 and $75,000 because no OAS is repaid, and at $180,000 and $300,000 because all of the OAS is repaid with or without the RRSP deduction.
+
+Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
+
+## How to claim it
+
+1. **Estimate your 2026 net income** Use line 23400 (net income before adjustments). Include RRIF withdrawals, CPP, pensions, interest and taxable gains.
+2. **Work out the repayment** Repayment = 15% x (net income before adjustments minus $95,323), up to the OAS you received.
+3. **Look for ways to lower net income** RRSP deductions (contribute by March 1, 2027), pension income splitting and moving savings to a TFSA all help.
+4. **Ask for lower withholding if income will drop** If your next year's income will be much lower, send Form T1213(OAS) so less is held back from July.
+
+## What to have ready
+
+- Your T4A(OAS) slip
+- An estimate of all 2026 income
+- Your notice of assessment
+
+## Watch out
+
+- The test is net income before adjustments (line 23400), so one-time income such as a large RRIF withdrawal or a capital gain can push you over for the year.
+- The repayment is based on the year's income, but Service Canada withholds it from the next 12 monthly payments starting in July.
+- Each extra dollar over the line costs 15 cents of OAS on top of your income tax. The repayment is deductible on line 23500, so at a 30% tax rate the combined cost is about 40 cents on the dollar.
+- Splitting income with a lower-income spouse helps only if the receiving spouse stays under the threshold.
+- Because the repayment is deductible, cutting net income by $10,000 lowers taxable income by less than $10,000. A smaller repayment means a smaller deduction on line 23500.
+
+## What changes in 2027
+
+Announced by the CRA under the indexation formula: the recovery tax threshold rises to $97,801 for 2027 income. (announced)
+
+## Related
+
+- [oas-deferral](oas-deferral.md)
+- [pension-income-splitting](pension-income-splitting.md)
+- [rrsp-deduction](rrsp-deduction.md)
+- [gis-and-tfsa](gis-and-tfsa.md)
+
+## Sources
+
+[1] Canada Revenue Agency: "| Description | 2027 | 2026 | 2025 | 2024 ... | Old age security repayment threshold | $97,801 | $95,323 | $93,454 | $90,997" https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html
+[2] Employment and Social Development Canada: "Your repayment calculation is based on the difference between your income and the threshold amount for the year. The first step is to figure out how much higher your income is than the threshold. You must repay 15% of that amount." https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html
+[3] Justice Laws Website: "(b) 15% of the amount, if any, by which the individual's adjusted income for the year exceeds $50,000" https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-180.2.html
+[4] Canada Revenue Agency: "If your net income was more than the 2025 threshold and your 2026 net income is expected to be substantially lower, you can request a waiver from the CRA to have Service Canada reduce your income tax withheld at source beginning in July 2026." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23500-social-benefits-repayment.html
+[5] Employment and Social Development Canada: "| 65 to 74 | $762.50 | Less than $152,062" https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/benefit-amount.html
+[6] Employment and Social Development Canada: "If you have to pay back part of your Old Age Security pension this year, an appropriate amount will be deducted from your future OAS pension payments as a recovery tax." https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html
+[7] Canada Revenue Agency: "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date." https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html
+
+General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

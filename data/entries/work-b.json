@@ -1,0 +1,1858 @@
+[
+ {
+  "slug": "stock-option-deduction",
+  "name": "Employee stock option deduction",
+  "short": "Stock option deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "When you cash in employee stock options, you can deduct half of the taxable benefit from your income, so it is taxed like a capital gain.",
+  "answer": "When you exercise employee stock options, the gain is added to your employment income. If the options qualify, you deduct half of that benefit on line 24900, which cuts your taxable income for both federal and Ontario tax. Your employer reports the deductible amount on your T4. Options from large employers are limited to $200,000 of share value a year for this deduction. If your employer is a Canadian-controlled private corporation, the benefit is taxed when you sell the shares.",
+  "who": "Employees who acquired shares under a stock option agreement and whose T4 shows an amount in box 39, 41, 91 or 92. Conditions in the Act decide whether your options qualify, so your employer's T4 is the starting point.",
+  "amounts": [
+   {
+    "label": "Share of the benefit you can deduct",
+    "value": "50%",
+    "source": 2
+   },
+   {
+    "label": "Annual vesting limit for options from large employers",
+    "value": "$200,000",
+    "source": 4
+   },
+   {
+    "label": "Holding period for Canadian-controlled private corporation shares",
+    "value": "two years",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 24900 (and line 24901 if you have an amount in box 91 or 92)",
+   "t1_line": "24900",
+   "on_line": null,
+   "form": "Form T1212 if you deferred a benefit"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110(1)(d) and (d.1), and s. 7",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html"
+  },
+  "steps": [
+   {
+    "step": "Check your T4",
+    "detail": "Look for amounts in boxes 39, 41, 91 and 92. Your employer reports the deduction there."
+   },
+   {
+    "step": "Report the benefit as income",
+    "detail": "The full benefit is already inside your T4 employment income. The deduction comes later in the return."
+   },
+   {
+    "step": "Claim line 24900",
+    "detail": "Enter the total of boxes 39, 41, 91 and 92 on line 24900. Use line 24901 for the extra amount from boxes 91 and 92."
+   },
+   {
+    "step": "Use Form T1212 if you deferred",
+    "detail": "If you deferred the benefit and sold the securities this year, complete Form T1212 and include 50% of line 2 on line 24900."
+   }
+  ],
+  "needs": [
+   "Your T4 slip with boxes 39, 41, 91 and 92",
+   "Form T1212 if you deferred a benefit in an earlier year"
+  ],
+  "watch_outs": [
+   "The deduction only applies if the options meet the Act's conditions. If the T4 boxes are blank, ask your employer why before you claim anything.",
+   "Options from large employers face a $200,000 per vesting year cap. Options over the cap are fully taxed and the employer must say which ones qualify.",
+   "Shares of a Canadian-controlled private corporation must be held for two years to get the deduction, and the benefit is taxed in the year you sell.",
+   "You owe tax on the full benefit in the year it is taxed, even if you have not sold the shares and have no cash. Plan for that bill."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "The income shown already includes a $20,000 taxable benefit from exercising options, as it appears on your T4. You deduct half, $10,000, on line 24900",
+   "components": [
+    {
+     "kind": "deduction_ti",
+     "amount": 10000
+    }
+   ],
+   "note": "This assumes your options qualify for the 50% deduction. The deduction lowers taxable income only. Your net income stays the same, so income-tested benefits and credits do not change."
+  },
+  "finance_measure": "Employee stock option deduction",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-24900-security-options-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you disposed of securities where you had previously deferred the taxable benefit (see line 10100), complete Form T1212, Statement of Deferred Security Options Benefits. ... Claim on line 24900 of your return the total of the amounts shown in box 39, 41, 91 and 92 of your T4 slips.",
+    "figure": "24900",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-24901-additional-security-options-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "so that only 1/2 (50%) of your taxable benefit is included in your income.",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(d) an amount equal to 1/2 of the amount of the benefit deemed by subsection 7(1) to have been received by the taxpayer in the year in respect of a security",
+    "figure": "1/2",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html",
+    "publisher": "Justice Laws Website",
+    "quote": "C + D − $200,000 ... (a) $200,000, and",
+    "figure": "$200,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(ii) has not disposed of the share (otherwise than as a consequence of the taxpayer's death) or exchanged the share within two years after the date the taxpayer acquired it, and",
+    "figure": "two years",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-gains-inclusion",
+   "employee-ownership-trust-exemption",
+   "donate-securities-in-kind"
+  ]
+ },
+ {
+  "slug": "personal-support-workers-credit",
+  "name": "Personal Support Workers Tax Credit",
+  "short": "Personal support workers credit",
+  "jurisdiction": "federal",
+  "kind": "refundable credit",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Personal support workers at eligible health care employers get a refundable credit of 5% of eligible earnings, up to $1,100 a year, for 2026 to 2030.",
+  "answer": "If you work as a personal support worker for an eligible health care employer, you can claim a refundable credit equal to 5% of your eligible earnings, up to $1,100 a year. It is available for the 2026 to 2030 tax years. Your employer certifies your eligible earnings on your T4 under code 96, and you must file a return to get it. Earnings for duties performed in British Columbia, Newfoundland and Labrador or the Northwest Territories do not count.",
+  "who": "Employees who ordinarily give one-on-one care and help with daily living for an eligible health care establishment such as a hospital, nursing home or home care provider, in Ontario or another eligible province or territory.",
+  "amounts": [
+   {
+    "label": "Credit rate on eligible earnings",
+    "value": "5%",
+    "source": 1
+   },
+   {
+    "label": "Maximum credit per year",
+    "value": "$1,100",
+    "source": 1
+   },
+   {
+    "label": "Years available",
+    "value": "2026 to 2030",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "2026 T1 return. The line number for this credit is not published yet. Your employer reports your eligible earnings under code 96 on your T4.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3), which implements the Personal Support Workers Tax Credit",
+   "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/page-1.html"
+  },
+  "steps": [
+   {
+    "step": "Check your 2026 T4",
+    "detail": "Look for code 96, Eligible PSW income, in the Other information area."
+   },
+   {
+    "step": "Ask your employer if it is missing",
+    "detail": "If you qualify and code 96 is blank, ask your employer or union to review it. You can also contact the CRA to start a review."
+   },
+   {
+    "step": "File your return",
+    "detail": "The credit is only paid if you file. Use your tax software's PSW credit field once the 2026 forms are out."
+   }
+  ],
+  "needs": [
+   "Your 2026 T4 with code 96",
+   "Your employer's name and the type of establishment"
+  ],
+  "watch_outs": [
+   "The T4 code 96 amount is what supports your claim. Without it you cannot just claim on your own.",
+   "Amounts earned in British Columbia, Newfoundland and Labrador or the Northwest Territories are not eligible.",
+   "Eligible earnings are only the pay you earned in the personal support worker role. Pay from other jobs does not count.",
+   "The line number on the 2026 return is not known yet. Do not rely on a 2025 line number for this credit."
+  ],
+  "in_2027": {
+   "line": "The credit continues for the 2027 tax year and every year through 2030.",
+   "status": "law",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You earn $22,000 or more of eligible earnings as a personal support worker, so you reach the $1,100 maximum",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 1100
+    }
+   ],
+   "note": "The credit is 5% of eligible earnings, so the $1,100 maximum is reached at $22,000 ($1,100 divided by 5%). Below $22,000 you get 5% of your earnings. The amount shown is the maximum.",
+   "person": "a personal support worker"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2025-cra-information-select-measures.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The PSWTC is a new refundable tax credit available for the 2026 to 2030 taxation years. The credit is equal to the lesser of $1,100 and 5% of the Eligible PSWs yearly eligible remuneration (eligible earnings).",
+    "figure": "$1,100",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2025-cra-information-select-measures.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "not be amounts for duties performed in British Columbia, Newfoundland and Labrador or the Northwest Territories",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/page-1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(j) implementing the Personal Support Workers Tax Credit;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/e-services/filing-information-returns-electronically-t4-t5-other-types-returns-overview/t619-2027/t4-2027.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Eligible PSW income - Other Income Amount - code 96 - Valid for tax year 2026 to 2030 only",
+    "figure": "96",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-employment-amount",
+   "employment-expenses",
+   "canada-workers-benefit"
+  ]
+ },
+ {
+  "slug": "volunteer-firefighter-search-rescue",
+  "name": "Volunteer firefighters' and search and rescue volunteers' amounts",
+  "short": "Volunteer firefighter credit",
+  "jurisdiction": "federal",
+  "kind": "credit",
+  "topic": "Work and employment",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Volunteer firefighters and search and rescue volunteers with 200 hours of service claim a 14% credit on $6,000, or take a $1,000 tax-free exemption instead.",
+  "answer": "If you volunteered at least 200 hours as a firefighter or search and rescue volunteer, you can claim a federal non-refundable credit on $6,000. At the 14% credit rate that is $840 off your federal tax. You can claim only one of the two credits, and you cannot claim either one if you take the $1,000 tax-free exemption on payments your employer reports in box 87 of your T4. Ontario has no matching credit.",
+  "who": "Volunteer firefighters, or search and rescue volunteers with a recognized organization, who completed at least 200 hours of eligible services in the year. Hours from both kinds of service can be combined. You cannot count hours if you did the same work as a paid employee of the same organization.",
+  "amounts": [
+   {
+    "label": "Amount the credit is based on",
+    "value": "$6,000",
+    "source": 3
+   },
+   {
+    "label": "Credit rate",
+    "value": "14%",
+    "source": 3
+   },
+   {
+    "label": "Hours of eligible service needed",
+    "value": "200 hours",
+    "source": 2
+   },
+   {
+    "label": "Tax-free exemption instead of the credit",
+    "value": "$1,000",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 31220 (firefighters) or line 31240 (search and rescue). Ontario has no matching line.",
+   "t1_line": "31220",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.06 and s. 118.07",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.06.html"
+  },
+  "steps": [
+   {
+    "step": "Add up your hours",
+    "detail": "Count calls, time on call, meetings and required training for the year. You need at least 200."
+   },
+   {
+    "step": "Choose the credit or the exemption",
+    "detail": "If your T4 shows a box 87 amount, report it on line 10105 to keep the $1,000 exemption, or add it to line 10100 and claim the credit. You cannot do both."
+   },
+   {
+    "step": "Enter $6,000",
+    "detail": "Put $6,000 on line 31220 for firefighting or line 31240 for search and rescue."
+   },
+   {
+    "step": "Keep proof",
+    "detail": "Keep a certificate from your department or organization showing your hours in case the CRA asks."
+   }
+  ],
+  "needs": [
+   "A record or certificate of your eligible hours",
+   "Your T4 slips, including any box 87 amount"
+  ],
+  "watch_outs": [
+   "You can claim the firefighters' amount or the search and rescue amount, but not both in the same year.",
+   "Claiming the credit means giving up the $1,000 exemption, and the other way round. Compare them: the credit is worth $840, the exemption is worth your marginal rate on $1,000.",
+   "If you claim the credit, include box 87 amounts on line 10100 so they are taxed.",
+   "A search and rescue organization must belong to one of the named national associations or be recognized by a provincial, municipal or public authority."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes to merge the two credits into one 14% credit on $6,000 from 2027. Hours from both kinds of service already count together toward the 200.",
+   "status": "proposed",
+   "source": 3
+  },
+  "value": {
+   "scenario": "You volunteer 200 or more hours and claim the $6,000 amount",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 6000
+    }
+   ],
+   "note": "The credit is non-refundable, so it only helps if you owe federal tax.",
+   "person": "a volunteer firefighter or search and rescue volunteer"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-10100-employment-income/tax-exempt-income-for-emergency-services-volunteers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you provided volunteer emergency services for more than one employer, you can claim the $1,000 exemption for each of your eligible employers.",
+    "figure": "$1,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31220-volunteer-firefighters-amount-line-31240-search-rescue-volunteers-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You completed at least 200 hours of eligible volunteer firefighting services or eligible search and rescue volunteer services in the year ... However, if you choose to claim this exemption, you cannot claim the VFA or SRVA.",
+    "figure": "200 hours",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The Volunteer Firefighters Tax Credit and the Search and Rescue Volunteers Tax Credit are each 14-per-cent non-refundable tax credits calculated on an amount of $6,000.",
+    "figure": "$6,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.06.html",
+    "publisher": "Justice Laws Website",
+    "quote": "there may be deducted the amount determined by multiplying $6,000 by the appropriate percentage for the taxation year if the individual",
+    "figure": "$6,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-employment-amount",
+   "charitable-donations"
+  ]
+ },
+ {
+  "slug": "educator-school-supply-credit",
+  "name": "Eligible educator school supply tax credit",
+  "short": "Educator school supply credit",
+  "jurisdiction": "federal",
+  "kind": "refundable credit",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Teachers and early childhood educators get a refundable credit of 25% on up to $1,000 of classroom supplies they paid for, so up to $250 back.",
+  "answer": "If you teach in a school or work as an early childhood educator and pay for classroom supplies yourself, you can claim a refundable credit equal to 25% of up to $1,000 of those supplies. The most you can get is $250. The credit is paid even if you owe no tax. You must hold a valid teaching or early childhood education certificate and have no right to be reimbursed for the cost.",
+  "who": "Teachers and early childhood educators employed in Canada at an elementary or secondary school or a regulated child care facility, with a valid recognized certificate, licence or diploma.",
+  "amounts": [
+   {
+    "label": "Maximum supplies you can claim",
+    "value": "$1,000",
+    "source": 2
+   },
+   {
+    "label": "Credit rate on those supplies",
+    "value": "25%",
+    "source": 2
+   },
+   {
+    "label": "Maximum credit (derived)",
+    "value": "$250",
+    "derived": true,
+    "calc": "25% x $1,000"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 46800 (supplies) and line 46900 (the credit)",
+   "t1_line": "46900",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.9",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.9.html"
+  },
+  "steps": [
+   {
+    "step": "Total your supplies",
+    "detail": "Add what you paid in 2026 for consumable supplies and the listed durable goods you used for teaching."
+   },
+   {
+    "step": "Get your employer's certificate",
+    "detail": "Ask your principal or manager for a written note that your expenses were eligible. The CRA may ask for it."
+   },
+   {
+    "step": "Enter the amounts",
+    "detail": "Put up to $1,000 on line 46800. Multiply it by 25% and put the result on line 46900."
+   }
+  ],
+  "needs": [
+   "Receipts for supplies",
+   "A written certificate from your employer or school principal",
+   "Your teaching or early childhood education certificate"
+  ],
+  "watch_outs": [
+   "You cannot claim anything your employer reimbursed or would reimburse, unless that help was added to your income.",
+   "Laptops, tablets and similar items do not qualify if your employer gave you one to use outside the classroom.",
+   "The same expense cannot also be deducted by you or anyone else.",
+   "The CRA page still shows 2025 wording. The $1,000 and 25% figures come from the Act, which sets them for every year."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You spend $1,000 of your own money on classroom supplies",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 250
+    }
+   ],
+   "person": "an eligible teacher or early childhood educator"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-46800-46900-eligible-educator-school-supply-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Enter the amount of your eligible supplies expenses on line 46800 of your return. Multiply the amount on line 46800 by 25% and enter the result on line 46900.",
+    "figure": "25%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.9.html",
+    "publisher": "Justice Laws Website",
+    "quote": "an amount equal to 25% of the least of ... (a) $1,000;",
+    "figure": "$1,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-46800-46900-eligible-educator-school-supply-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The CRA may ask you to provide a written certificate from your employer (or a delegated official, such as a school principal or child care facility manager) confirming your expenses were eligible.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "employment-expenses",
+   "canada-employment-amount"
+  ]
+ },
+ {
+  "slug": "employee-gst-hst-rebate",
+  "name": "Employee and partner GST/HST rebate",
+  "short": "Employee GST/HST rebate",
+  "jurisdiction": "federal",
+  "kind": "rebate",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you deduct employment expenses, you can get back the GST or HST you paid on them, which is 13/113 of the expense in Ontario.",
+  "answer": "If you deduct employment expenses such as a vehicle, supplies or union dues and your employer is a GST/HST registrant, you can claim a rebate of the GST or HST you paid on those costs. In Ontario the rebate is 13/113 of the eligible expenses, so about $460 on $4,000. You apply on Form GST370 with your return and enter the result on line 45700. The rebate is taxable income in the year you receive it.",
+  "who": "Employees who deducted employment expenses on their tax return and whose employer is a GST/HST registrant other than a listed financial institution, such as a bank. Partners in a registered partnership can also claim.",
+  "amounts": [
+   {
+    "label": "Rebate on expenses with 13% HST (Ontario)",
+    "value": "13/113",
+    "source": 1
+   },
+   {
+    "label": "Rebate on expenses with only 5% GST",
+    "value": "5/105",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 45700, with Form GST370",
+   "t1_line": "45700",
+   "on_line": null,
+   "form": "Form GST370"
+  },
+  "law": {
+   "cite": "Excise Tax Act, s. 253",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-253.html"
+  },
+  "steps": [
+   {
+    "step": "Claim your employment expenses first",
+    "detail": "Complete Form T777. The rebate only applies to expenses you deduct on your return."
+   },
+   {
+    "step": "Fill out Form GST370",
+    "detail": "Use Chart 1 and Chart 2 to find the eligible part of each expense, then multiply by 13/113 for Ontario HST."
+   },
+   {
+    "step": "Enter the result on line 45700",
+    "detail": "File Form GST370 with your return and keep a copy."
+   },
+   {
+    "step": "Report the rebate next year",
+    "detail": "Report any rebate you receive on line 10400 of the return for the year you get it."
+   }
+  ],
+  "needs": [
+   "Form T777 showing your employment expenses",
+   "Receipts showing the GST or HST paid",
+   "Your employer's GST/HST registration status"
+  ],
+  "watch_outs": [
+   "The rebate is added to your income in the year you receive it, so you keep less than the full amount.",
+   "If your employer is a listed financial institution, such as a bank or insurer, you do not qualify.",
+   "If the CRA pays the rebate in a later year than the return you claimed it on, report it as income in the year you receive it.",
+   "Only expenses you deduct on your return count. Expenses your employer reimbursed do not."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You deduct $4,000 of employment expenses that carried 13% Ontario HST",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 460
+    }
+   ],
+   "note": "The $460 is 13/113 of $4,000, rounded. It is taxable income in the year you receive it, so the net gain is smaller."
+  },
+  "finance_measure": "Rebate to employees and partners",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/employees-partners/calculate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim a rebate of 5/105 of the eligible expenses on which you paid the GST. The rebate amounts of the eligible expenses on which you paid the HST are: ... 13/113 for expenses on which you paid 13% HST",
+    "figure": "13/113",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45700-employee-partner-gst-hst-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your employer is a GST/HST registrant, other than a listed financial institution",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45700-employee-partner-gst-hst-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, report any GST/HST rebate received, on line 10400 of your return, in the year you received it.",
+    "figure": "10400",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-253.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the Minister shall, subject to subsections (2) and (3), pay a rebate in respect of the property or service to the individual for each calendar year equal to the amount determined by the formula",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "employment-expenses",
+   "union-professional-dues",
+   "home-office-employee",
+   "vehicle-expenses"
+  ]
+ },
+ {
+  "slug": "clergy-residence-deduction",
+  "name": "Clergy residence deduction",
+  "short": "Clergy residence deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Members of the clergy can deduct the value of employer-provided housing, or up to the lesser of their rent and a formula amount if they pay for their own home.",
+  "answer": "Members of the clergy, religious orders and regular ministers can deduct housing costs from income. If your employer gives you housing, you deduct its full value, including utilities. If you rent or own your home, you deduct the least of three amounts: the greater of $1,000 a month for up to ten months or one-third of your pay, your actual rent and utilities, and your pay from the position. Your employer certifies your claim on Form T1223.",
+  "who": "Clergy, members of a religious order and regular ministers who are in charge of or minister to a congregation, parish or diocese, or work full time in administration by appointment of a religious order or denomination.",
+  "amounts": [
+   {
+    "label": "Monthly amount in the owned or rented formula",
+    "value": "$1,000",
+    "source": 2
+   },
+   {
+    "label": "Maximum months in that formula",
+    "value": "ten",
+    "source": 2
+   },
+   {
+    "label": "Alternative share of your pay",
+    "value": "one-third",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 23100, with Form T1223",
+   "t1_line": "23100",
+   "on_line": null,
+   "form": "Form T1223"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 8(1)(c)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html"
+  },
+  "steps": [
+   {
+    "step": "Get Form T1223",
+    "detail": "Fill in Part A and Part C. Your employer completes and certifies Part B."
+   },
+   {
+    "step": "Pick your case",
+    "detail": "If your employer supplied the home, claim the T4 box 30 amount. If you rent or own, complete the calculation in Part C."
+   },
+   {
+    "step": "Enter the result",
+    "detail": "Put the Part C amount on line 23100. It cannot be more than your income from the qualifying job."
+   }
+  ],
+  "needs": [
+   "Form T1223 with Part B signed by your employer",
+   "Your T4 (box 30 if housing was provided)",
+   "Rent receipts or proof of utilities paid"
+  ],
+  "watch_outs": [
+   "You cannot also claim the same housing costs as a home office expense.",
+   "The deduction cannot exceed the income you earned from the qualifying position.",
+   "Your employer must certify Part B of Form T1223 before you can claim.",
+   "If you own your home, you use its fair rental value, including utilities, in the calculation."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes an optional flat $1,000 for each eligible month, up to $12,000 a year, instead of the detailed method.",
+   "status": "proposed",
+   "source": 3
+  },
+  "value": {
+   "scenario": "You rent your home and pay $18,000 a year in rent and utilities, and your ministry pay equals your income",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": {
+      "by_income": [
+       13333,
+       18000,
+       18000,
+       18000,
+       18000
+      ]
+     }
+    }
+   ],
+   "note": "The deduction is the least of $10,000 or one-third of pay (whichever is greater), your $18,000 of housing costs, and your pay. At $40,000 of pay, one-third is $13,333.",
+   "person": "a member of the clergy who rents their home"
+  },
+  "finance_measure": "Clergy Residence Deduction",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23100-clergy-residence-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you are a member of the clergy, use this line to claim a deduction for your residence. Your employer has to certify that you qualify for this deduction. Complete Form T1223, Clergy Residence Deduction, to find out what you can deduct.",
+    "figure": "T1223",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "the greater of a) $1,000 multiplied by the number of months (to a maximum of ten) in the year during which the individual would qualify for the deduction, and b) one-third of the individual's remuneration for the year from the office or employment;",
+    "figure": "$1,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to allow eligible individuals to deduct a flat amount in a year of $1,000 for each month in which they are eligible for the deduction, up to a maximum of $12,000 for a year",
+    "figure": "$12,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) is a member of the clergy or of a religious order or a regular minister of a religious denomination, and",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "employment-expenses",
+   "home-office-employee"
+  ]
+ },
+ {
+  "slug": "armed-forces-police-deduction",
+  "name": "Canadian Armed Forces and police deduction",
+  "short": "Armed Forces and police deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Armed Forces members and police officers on international operational missions deduct their mission pay, up to a Lieutenant-Colonel's rate.",
+  "answer": "If you were deployed outside Canada on an international operational mission as a member of the Canadian Armed Forces or as a police officer, you can deduct the employment income you earned on the mission. The deduction is capped at what you would have earned at the top rate of a Lieutenant-Colonel. Your employer shows the amount in box 43 of your T4, and you enter it on line 24400. It lowers both federal and Ontario tax.",
+  "who": "Members of the Canadian Armed Forces and police officers whose deployment was approved as an international operational mission by the Minister of National Defence, the Minister of Public Safety, or someone either Minister designates.",
+  "amounts": [
+   {
+    "label": "T4 box that shows the deduction",
+    "value": "box 43",
+    "source": 1
+   },
+   {
+    "label": "Pay cap for the deduction",
+    "value": "Lieutenant-Colonel (General Service Officers)",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 24400 (the total of T4 box 43)",
+   "t1_line": "24400",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110(1)(f)(v)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html"
+  },
+  "steps": [
+   {
+    "step": "Check your T4",
+    "detail": "Look for an amount in box 43. Your employer calculates it from your mission pay."
+   },
+   {
+    "step": "Enter it on line 24400",
+    "detail": "Claim the total of all box 43 amounts from all your T4 slips."
+   }
+  ],
+  "needs": [
+   "Your T4 slips with box 43",
+   "Your deployment records if you need to answer a CRA question"
+  ],
+  "watch_outs": [
+   "Only pay earned during a recognized deployed international operational mission qualifies, not all of your service pay.",
+   "The deduction is capped at the top rate of pay of a Lieutenant-Colonel (General Service Officers), so senior ranks can have taxable mission pay.",
+   "If box 43 looks wrong or is blank after a deployment, ask your unit pay office before you file."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your T4 shows $25,000 in box 43 for a deployed international mission",
+   "components": [
+    {
+     "kind": "deduction_ti",
+     "amount": 25000
+    }
+   ],
+   "person": "a Canadian Armed Forces member or police officer on a deployed international mission"
+  },
+  "finance_measure": "Non-taxation of income earned by military and police deployed to international operational missions",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-24400-canadian-forces-personnel-police-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A deduction may be claimed for certain members of the Canadian Armed Forces or Canadian police services if you were deployed outside Canada on an international operational mission. If this applies to you, an amount will be shown in box 43 of your T4 slip.",
+    "figure": "box 43",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the employment income that would have been so earned by the taxpayer if the taxpayer had been paid at the maximum rate of pay that applied, from time to time during the mission, to a Lieutenant-Colonel (General Service Officers) of the Canadian Forces",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "indian-act-exemption",
+   "canada-employment-amount"
+  ]
+ },
+ {
+  "slug": "tax-free-employer-benefits",
+  "name": "Tax-free benefits from an employer",
+  "short": "Tax-free employer benefits",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Some things your employer gives or pays for are not taxable income, including health and dental premiums, small gifts, job training and a work cell phone plan.",
+  "answer": "Certain benefits from your employer do not count as income. Employer contributions to a private health or dental plan are not taxable. Non-cash gifts and awards up to $500 a year are tax free, plus a $500 long-service award once every five years. Training mainly for your employer's benefit, a required work cell phone plan and some counselling services are also tax free. Cash and gift cards that work like cash are always taxable.",
+  "who": "Employees whose employer provides these benefits. Your employer decides how to report them, so the main step is knowing which benefits should stay off your T4.",
+  "amounts": [
+   {
+    "label": "Tax-free non-cash gifts and awards per year",
+    "value": "$500",
+    "source": 2
+   },
+   {
+    "label": "Long-service award, once every five years",
+    "value": "$500",
+    "source": 7
+   },
+   {
+    "label": "Share of premiums that must be for medical costs in a private health plan",
+    "value": "90%",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Nothing to file. Your employer should leave these benefits off your T4.",
+   "type": "none"
+  },
+  "done_by": "your employer",
+  "claim": {
+   "where": "Nothing to claim. Your employer leaves these benefits off your T4.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 6(1)(a) and s. 6(1)(b)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-6.html"
+  },
+  "steps": [
+   {
+    "step": "Check your T4",
+    "detail": "Your employer should leave tax-free benefits out of your taxable income on the T4. If one you expected to be free is included, ask payroll."
+   },
+   {
+    "step": "Keep records for gifts",
+    "detail": "Track the value of non-cash gifts and awards, including tax, so you stay under $500 in the year."
+   },
+   {
+    "step": "Ask for the benefit instead of cash",
+    "detail": "Ask your employer if a health plan, training or required phone plan is available instead of more taxable pay."
+   }
+  ],
+  "needs": [
+   "Your T4 slip",
+   "A record of gifts and awards received during the year"
+  ],
+  "watch_outs": [
+   "Cash and near-cash gifts, including most gift cards, are always taxable. Only the CRA's non-cash gift rules apply.",
+   "The $500 limit is a combined total for the year. Only the amount over $500 is taxable.",
+   "Tuition your employer pays for you is not taxable only when the course mainly benefits the employer. Then you cannot claim the tuition credit.",
+   "A cell phone allowance is always taxable. Only a phone or plan your employer provides, and requires for work, can be tax free.",
+   "Employer-paid premiums for disability or income-replacement plans can be taxable, even when health and dental premiums are not."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your employer pays $2,000 a year for your health and dental plan and gives you $500 in non-cash gifts, instead of paying you $2,500 more in wages",
+   "components": [
+    {
+     "kind": "exempt_income",
+     "amount": 2500
+    }
+   ],
+   "note": "The saving only applies if the benefits replace taxable pay. Employer-paid benefits you would not otherwise receive are a gain on their own."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you make contributions to a private health services plan (such as medical or dental plans) for employees, there is no taxable benefit for the employees.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/gifts-awards-social-events/gifts-awards-long-service-awards.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "It is an unlimited number of non-cash gifts or awards with a combined total fair market value of $500 or less (including taxes) in the year.",
+    "figure": "$500",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/benefits-allowances-chart/premiums-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "“All or substantially all” (90% or more) of the premiums paid relate to medical expenses that are eligible for the medical expense tax credit (METC)",
+    "figure": "90%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/educational-allowances-children.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the benefit is not taxable if you can clearly demonstrate that you are the primary beneficiary of the course or program.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/provided/cellular-phone-internet-services.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The CRA's administrative policy does not apply if you give your employees an allowance for cell phone and internet services. The benefit received is always taxable.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/counselling-services.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Certain benefits for counselling services in respect of the mental or physical health of your employee or a person related to the employee are not taxable under the ITA.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4130/employers-guide-taxable-benefits-allowances.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you can, once every five years, give your employee a non-cash long-service or anniversary award valued at $500 or less, tax free.",
+    "figure": "$500",
+    "primary": true
+   }
+  ],
+  "related": [
+   "private-health-services-plan",
+   "medical-expenses",
+   "group-rrsp-employer-match",
+   "tuition-tax-credit"
+  ]
+ },
+ {
+  "slug": "tuition-tax-credit",
+  "name": "Tuition tax credit",
+  "short": "Tuition tax credit",
+  "jurisdiction": "federal",
+  "kind": "credit",
+  "topic": "Education",
+  "for": [
+   "student"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Eligible tuition fees at a college, university or certified school earn a 14% federal credit, which you can use yourself, transfer or carry forward.",
+  "answer": "You can claim a federal non-refundable credit equal to 14% of eligible tuition fees paid to a Canadian university, college or certified skills school. Fees must be more than $100 from each school, and your school gives you a Form T2202 to prove them. The education and textbook credits ended in 2017, and Ontario ended its own tuition credit in 2017. You must file Schedule 11 even if you owe no tax, so unused amounts are recorded.",
+  "who": "Students who paid eligible tuition to a post-secondary school in Canada or a certified occupational skills school, and who were 16 or older for skills courses. Fees your employer paid and did not add to your income do not count.",
+  "amounts": [
+   {
+    "label": "Federal credit rate (the lowest tax rate)",
+    "value": "14%",
+    "source": 4
+   },
+   {
+    "label": "Minimum fees from each school",
+    "value": "$100",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 32300, with Schedule 11",
+   "t1_line": "32300",
+   "on_line": null,
+   "form": "Schedule 11"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.5",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.5.html"
+  },
+  "steps": [
+   {
+    "step": "Get your T2202",
+    "detail": "Download it from your school's portal. The tax year follows the calendar year the course was taken."
+   },
+   {
+    "step": "Complete Schedule 11",
+    "detail": "Enter your eligible fees. The schedule shows how much you use this year and how much is left."
+   },
+   {
+    "step": "Claim line 32300",
+    "detail": "Enter the tuition amount that Schedule 11 works out on line 32300."
+   },
+   {
+    "step": "Decide on the rest",
+    "detail": "Keep unused tuition to carry forward, or transfer up to $5,000 of this year's amount to a parent, grandparent or spouse."
+   }
+  ],
+  "needs": [
+   "Form T2202 or an official tax receipt from each school",
+   "Last year's notice of assessment showing unused tuition"
+  ],
+  "watch_outs": [
+   "File Schedule 11 even if you owe no tax. If you skip a year, the CRA may lose track of unused amounts.",
+   "Fees your employer paid for you are not eligible unless your employer added them to your income.",
+   "If you claim the Canada training credit, your tuition credit is reduced by 14% of that credit.",
+   "Ontario has no current-year tuition credit. Only unused Ontario amounts from before 2018 can be claimed."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You pay $8,000 of eligible tuition and have enough tax to use the full credit",
+   "person": "a student with employment income",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 8000
+    }
+   ],
+   "note": "Any part you cannot use against your tax can be carried forward or transferred, so the credit does not disappear."
+  },
+  "finance_measure": "Tuition Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "an amount equal to the product obtained when the appropriate percentage for the year is multiplied by the amount of any fees for the individual's tuition paid in respect of the year to the educational institution",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32300-your-tuition-education-textbook-amounts/eligible-tuition-fees.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To qualify, the fees you paid to attend each educational institution must be more than $100.",
+    "figure": "$100",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32300-your-tuition-education-textbook-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The federal education and textbook tax credits were eliminated in 2017.",
+    "figure": "2017",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-2-students/income-tax-folio-s1-f2-c2-tuition-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The amount of the tuition tax credit is determined by multiplying the lowest tax rate percentage referred to in subsection 117(2) by the total of:",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Tuition and education tax credits were discontinued in September 2017.",
+    "figure": "2017",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tuition-transfer-carryforward",
+   "canada-training-credit",
+   "student-loan-interest",
+   "scholarship-exemption",
+   "resp-cesg"
+  ]
+ },
+ {
+  "slug": "tuition-transfer-carryforward",
+  "name": "Transfer or carry forward unused tuition",
+  "short": "Tuition transfer or carryforward",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Education",
+  "for": [
+   "student",
+   "parent"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A student who cannot use all of their tuition credit can transfer up to $5,000 to a parent, grandparent or spouse, or save the rest for later.",
+  "answer": "If your tuition credit is bigger than the tax you owe, you can pass up to $5,000 of this year's tuition amount, minus what you used, to your spouse, a parent or a grandparent. Only the current year's amount can be transferred. Anything you keep is carried forward and can only be used by you, in a year you owe tax. Ontario has no current-year transfer, but unused Ontario amounts from before 2018 can still be claimed.",
+  "who": "Students with unused current-year tuition amounts, and their spouse, parent or grandparent (or the spouse's parent or grandparent). Only one person can claim the transferred amount for a student in a year.",
+  "amounts": [
+   {
+    "label": "Maximum transfer of current-year tuition",
+    "value": "$5,000",
+    "source": 1
+   },
+   {
+    "label": "Federal credit rate on the transferred amount",
+    "value": "14%",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Student: Schedule 11, field 32700. Parent, grandparent or spouse: T1 line 32400 (parent or grandparent) or line 32600 (spouse). Ontario carryforward: line 58560 on the 2025 form.",
+   "t1_line": "32400",
+   "on_line": "ON428 line 58560 on the 2025 form",
+   "form": "Schedule 11 and Schedule ON(S11)"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.9 and s. 118.61",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.9.html"
+  },
+  "steps": [
+   {
+    "step": "Student claims first",
+    "detail": "The student uses enough tuition on their own return to bring their federal tax to zero."
+   },
+   {
+    "step": "Designate a person",
+    "detail": "The student writes the amount and the person on the back of Form T2202 and in field 32700 of Schedule 11."
+   },
+   {
+    "step": "The other person claims it",
+    "detail": "A parent or grandparent enters the amount on line 32400. A spouse uses line 32600 and Schedule 2."
+   },
+   {
+    "step": "Carry forward the rest",
+    "detail": "File Schedule 11 every year so the CRA tracks what is left. Use the balance when you start paying tax."
+   }
+  ],
+  "needs": [
+   "Form T2202 with the transfer section filled out",
+   "Schedule 11 from the student's return",
+   "Your last notice of assessment showing unused tuition"
+  ],
+  "watch_outs": [
+   "Do not transfer more than the other person can use. Anything transferred is gone from the student's carry-forward.",
+   "Only the current year's amount can be transferred. Carried-forward amounts stay with the student.",
+   "You cannot transfer to a parent or grandparent if the student's spouse claims the spouse amount or a transfer for the student.",
+   "If you skip a year of filing, the carryforward may not be updated."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your child transfers $5,000 of unused 2026 tuition to you",
+   "person": "a parent who receives a tuition amount from a child",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 5000
+    }
+   ],
+   "max": {
+    "scenario": "A student transfers the $5,000 maximum",
+    "person": "a parent who receives a tuition amount from a child",
+    "components": [
+     {
+      "kind": "credit",
+      "fed": 5000
+     }
+    ]
+   },
+   "note": "The transfer only helps if you have enough federal tax to use it. Ontario has no current-year tuition credit."
+  },
+  "finance_measure": "Tuition Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32300-your-tuition-education-textbook-amounts/transferring-carrying-forward-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may transfer a maximum of $5,000 of the current year’s federal tuition amount",
+    "figure": "$5,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32400-tuition-education-textbook-amounts-transferred-a-child.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Only current-year amounts can be transferred. Amounts carried forward from a previous year cannot be transferred.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Tax filers who were resident in Ontario on December 31, 2017, may be able to claim unused tuition and education tax credits carried forward from previous years.",
+    "figure": "2017",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your unused tuition and education amounts (attach Schedule ON(S11)) 58560",
+    "figure": "58560",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tuition-tax-credit",
+   "canada-training-credit",
+   "student-loan-interest",
+   "resp-cesg"
+  ]
+ },
+ {
+  "slug": "student-loan-interest",
+  "name": "Interest paid on student loans",
+  "short": "Student loan interest credit",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Education",
+  "for": [
+   "student"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Interest you paid on a government student loan earns a federal and Ontario credit, and you can claim it in the year paid or any of the next five years.",
+  "answer": "If you paid interest on a government student loan, you can claim a credit for it. The federal credit is 14% of the interest and the Ontario credit is 5.05%, so about 19 cents per dollar. You can claim interest paid this year or in any of the previous five years. Canada Student Loans no longer charge interest, but the Ontario part of an integrated loan still does, and that interest is what you can claim.",
+  "who": "The borrower named on a student loan under the Canada Student Loans Act, the Canada Student Financial Assistance Act, the Apprentice Loans Act or a similar provincial law. Someone else can pay the interest, but the loan must be in your name.",
+  "amounts": [
+   {
+    "label": "Ontario credit rate on interest paid",
+    "value": "5.05%",
+    "source": 2
+   },
+   {
+    "label": "Years you can carry forward unused interest",
+    "value": "five",
+    "source": 1
+   },
+   {
+    "label": "Maximum federal claim",
+    "value": "no fixed maximum",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 31900, and line 58520 on the 2025 Ontario Form ON428",
+   "t1_line": "31900",
+   "on_line": "ON428 line 58520 on the 2025 form",
+   "form": "Form ON428"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.62",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.62.html"
+  },
+  "steps": [
+   {
+    "step": "Get your interest total",
+    "detail": "Find the interest you paid from your lender or the National Student Loans Service Centre."
+   },
+   {
+    "step": "Claim it on line 31900",
+    "detail": "Add the interest from this year and any unused amounts from the past five years."
+   },
+   {
+    "step": "Claim the Ontario amount",
+    "detail": "Enter the same amount on line 58520 of Form ON428."
+   },
+   {
+    "step": "Track your carry-forward",
+    "detail": "The CRA does not track unused interest. Keep your own record, and use the oldest amounts first."
+   }
+  ],
+  "needs": [
+   "Interest paid statements for each year",
+   "Your own record of unused interest from past years"
+  ],
+  "watch_outs": [
+   "Interest on loans combined, renegotiated or reconsolidated with another loan does not qualify.",
+   "Interest on private bank loans and lines of credit does not qualify. Only government student loans count.",
+   "Interest paid because of a court judgment for not paying a loan does not qualify.",
+   "Federal Canada Student Loans have no interest, so most of your claim may come from the Ontario portion or from older interest paid when Canada Student Loans still charged it."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You paid $600 of interest on the Ontario part of your student loan",
+   "person": "a student or recent graduate with employment income",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 600,
+     "on": 600
+    }
+   ]
+  },
+  "finance_measure": "Student Loan Interest Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31900-interest-paid-on-your-student-loans.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim the total amount of interest actually paid on the qualifying student loan in the current year or any of the previous five years.",
+    "figure": "five",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "A tax filer who takes out an eligible student loan may claim a credit of 5.05 per cent of the amount of interest paid on that loan in the year the interest is paid or in any of the subsequent five years.",
+    "figure": "5.05",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.csnpe-nslsc.canada.ca/en/glossary",
+    "publisher": "National Student Loans Service Centre",
+    "quote": "If you have a Canada-Ontario Integrated Student Loan, no interest is charged on your Canada Student Loan. A floating interest* of Prime Rate plus 1.0% is charged for the Ontario portion of your loan.",
+    "figure": "1.0%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.62.html",
+    "publisher": "Justice Laws Website",
+    "quote": "Credit for interest on student loan",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tuition-tax-credit",
+   "tuition-transfer-carryforward",
+   "canada-training-credit"
+  ]
+ },
+ {
+  "slug": "scholarship-exemption",
+  "name": "Scholarship, fellowship and bursary exemption",
+  "short": "Scholarship exemption",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Education",
+  "for": [
+   "student"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Scholarships, fellowships and bursaries are tax free for full-time students, and part-time students can exempt tuition, program materials and $500.",
+  "answer": "Scholarships, fellowships and bursaries for a post-secondary program are generally fully exempt if you are a full-time qualifying student. Part-time students can exempt their tuition fees and required program materials, plus a basic $500. If you are not a qualifying student, only the part above $500 is taxable. You still get a T4A with the full amount in box 105, and you only report the taxable part on line 13010.",
+  "who": "Students enrolled in a qualifying program, which lasts at least three consecutive weeks with at least 10 hours of instruction or work a week, at a designated school. The exemption is limited to the part meant to support your enrolment.",
+  "amounts": [
+   {
+    "label": "Basic exemption for part-time students",
+    "value": "$500",
+    "source": 2
+   },
+   {
+    "label": "Report only the amount over this if you are not a qualifying student",
+    "value": "$500",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 13010 (report only the taxable part). The T4A box 105 total is the starting point.",
+   "t1_line": "13010",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 56(1)(n) and s. 56(3)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-56.html"
+  },
+  "steps": [
+   {
+    "step": "Add up your T4A box 105 amounts",
+    "detail": "That is the total of scholarships, fellowships and bursaries you received."
+   },
+   {
+    "step": "Confirm you were a qualifying student",
+    "detail": "Your school's T2202 shows whether you were full-time or part-time."
+   },
+   {
+    "step": "Work out the taxable part",
+    "detail": "Full-time qualifying students generally report nothing. Part-time students use the CRA chart to find the taxable part."
+   },
+   {
+    "step": "Report the taxable part on line 13010",
+    "detail": "If the result is zero, nothing is reported."
+   }
+  ],
+  "needs": [
+   "T4A slips with box 105 amounts",
+   "Form T2202 showing your enrolment",
+   "Receipts for part-time tuition and required program materials"
+  ],
+  "watch_outs": [
+   "Your school's T4A shows the full amount even if it is fully exempt. It is your job to work out the exemption.",
+   "A research program only qualifies if it leads to a college or CEGEP diploma, or a bachelor's, master's or doctoral degree.",
+   "The exemption is limited to the part of the award meant to support your enrolment in the program.",
+   "A scholarship you receive as pay for a job is not covered."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes that employer or other arm's-length help with a program would no longer stop the program from qualifying for the exemption.",
+   "status": "proposed",
+   "source": 3
+  },
+  "value": {
+   "scenario": "You are a full-time qualifying student and receive a $5,000 scholarship",
+   "person": "a full-time student",
+   "components": [
+    {
+     "kind": "exempt_income",
+     "amount": 5000
+    }
+   ]
+  },
+  "finance_measure": "Exemption of scholarship, fellowship and bursary income",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-13000-other-income/line-13010-scholarships-fellowships-bursaries-artists-project-grants-awards.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you received an amount in box 105 of a T4A slip and you were not considered a qualifying student, you generally report only the part of the total of all such amounts you received in the year that is more than $500.",
+    "figure": "$500",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-13000-other-income/scholarship-exemption-part-time-enrolment.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Basic scholarship exemption ... $500.00",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to allow a program to qualify even where a student received financial assistance from an arm's-length person.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-13000-other-income/line-13010-scholarships-fellowships-bursaries-artists-project-grants-awards.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Post-secondary school scholarships, fellowships, and bursaries are generally not taxable if you received them for your enrolment in a program for which you are considered a full-time qualifying student",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tuition-tax-credit",
+   "resp-cesg",
+   "student-loan-interest"
+  ]
+ },
+ {
+  "slug": "canada-training-credit",
+  "name": "Canada training credit",
+  "short": "Canada training credit",
+  "jurisdiction": "federal",
+  "kind": "refundable credit",
+  "topic": "Education",
+  "for": [
+   "student",
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Workers aged 26 to 65 build $250 a year of room, up to $5,000, toward a refundable credit for half of eligible training fees.",
+  "answer": "Each year you file a return and meet the income tests, you add $250 of Canada training credit room, up to $5,000 in a lifetime. When you pay eligible tuition or exam fees, you can claim a refundable credit equal to the lesser of your room and 50% of those fees. You must be 26 to 65 at the end of the year. Your room is on your notice of assessment. The fees it pays for no longer count for the tuition credit. In an example, a $750 refund is paid to you, your federal tuition credit falls by $105, and your net gain is $645.",
+  "who": "Canadian residents aged 26 to 65 at year end with credit room above zero, who paid eligible tuition or fees for a course taken in the year. Room only grows in years when you had enough working income and your net income was below the cap.",
+  "amounts": [
+   {
+    "label": "Room added each year, up to a lifetime limit",
+    "value": "$250 a year, up to $5,000",
+    "source": 1
+   },
+   {
+    "label": "Share of fees the credit can cover",
+    "value": "50%",
+    "source": 2
+   },
+   {
+    "label": "Minimum working income to add room (2026 column of CRA table)",
+    "value": "$12,058",
+    "source": 3
+   },
+   {
+    "label": "Example: refundable credit paid to you (room of $750, eligible fees of $2,000)",
+    "value": "$750",
+    "derived": true,
+    "calc": "The lesser of room ($750) and 50% of $2,000 of fees ($1,000)"
+   },
+   {
+    "label": "Example: federal tuition credit you give up on the same fees",
+    "value": "$105",
+    "derived": true,
+    "calc": "14% x $750"
+   },
+   {
+    "label": "Example: net gain",
+    "value": "$645",
+    "derived": true,
+    "calc": "$750 refund less $105 of tuition credit"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 return (June 15, 2027 if you or your spouse are self-employed; any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 45350, with Schedule 11",
+   "t1_line": "45350",
+   "on_line": null,
+   "form": "Schedule 11"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.91",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.91.html"
+  },
+  "steps": [
+   {
+    "step": "Find your room",
+    "detail": "Check your latest notice of assessment or CRA My Account for your Canada training credit limit."
+   },
+   {
+    "step": "Collect your tuition certificate",
+    "detail": "Use Form T2202 or receipts for the courses you took."
+   },
+   {
+    "step": "Complete Schedule 11",
+    "detail": "The schedule works out the lesser of your room and 50% of fees."
+   },
+   {
+    "step": "Enter line 5 of Schedule 11 on line 45350",
+    "detail": "The credit is refundable, so you get it even if you owe no tax."
+   }
+  ],
+  "needs": [
+   "Your credit limit from your notice of assessment",
+   "Form T2202 or tuition receipts",
+   "Schedule 11"
+  ],
+  "watch_outs": [
+   "Claiming the credit cuts your tuition tax credit by 14% of the amount you claim. On a $750 credit that is $105, so the net gain is $645.",
+   "Room only builds in years you file a return and meet the working income and net income tests.",
+   "The room is spent when you claim, and the credit lowers next year's limit.",
+   "You must be at least 26 and under 66 at the end of the year."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You have $750 of credit room and pay $2,000 in eligible tuition. The credit pays you $750 and cuts your tuition credit for the same fees by $105 (14% of $750), so the net gain is $645",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 750
+    },
+    {
+     "kind": "credit",
+     "fed": -750
+    }
+   ],
+   "note": "The $750 is paid to you in cash. The fees it covers no longer count for the tuition credit, which costs you $105 federally, so you keep $645. Ontario has no current-year tuition credit. This assumes you have enough tax to use the tuition credit."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45350-canada-training-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the Canada Revenue Agency will review the criteria and increase your CTCL by $250 if you qualify, up to a maximum of $5,000 in a lifetime.",
+    "figure": "$5,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45350-canada-training-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The amount you can claim for the CTC is is the lesser of: Your CTCL for the tax year 50% of the fees claimed on line 32000 of your Schedule 11",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Minimum working income threshold | $12,371 | $12,058 | $11,821 | $11,511",
+    "figure": "$12,058",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.91.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the lesser of (a) the training amount limit of the individual for the taxation year, and (b) 50% of the amount that would be deductible under paragraph 118.5(1)(a) or (d)",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "The amount that may be deducted for a taxation year by an individual under subsection (1) is to be reduced by the amount determined by the formula",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tuition-tax-credit",
+   "lifelong-learning-plan",
+   "tuition-transfer-carryforward"
+  ]
+ },
+ {
+  "slug": "lifelong-learning-plan",
+  "name": "Lifelong Learning Plan RRSP withdrawal",
+  "short": "Lifelong Learning Plan",
+  "jurisdiction": "federal+ontario",
+  "kind": "registered plan",
+  "topic": "Education",
+  "for": [
+   "student"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "You can take up to $10,000 a year, to $20,000 in total, out of your RRSP for full-time study with no tax, then repay it over about 10 years.",
+  "answer": "The Lifelong Learning Plan lets you withdraw up to $10,000 from your RRSPs in a calendar year, to a total of $20,000, to pay for full-time education or training for you or your spouse. You do not pay tax on the withdrawal. You repay it to your RRSP, generally in 10 equal yearly parts. Any part you miss is added to your income that year. Repayments are not deductible.",
+  "who": "Canadian residents with an RRSP who, or whose spouse or common-law partner, are enrolled or have an offer to enrol full-time in a qualifying program at a designated school. A student with a qualifying disability can study part time. The student must be you or your spouse or common-law partner.",
+  "amounts": [
+   {
+    "label": "Maximum withdrawal in a calendar year",
+    "value": "$10,000",
+    "source": 1
+   },
+   {
+    "label": "Maximum total for each time you take part",
+    "value": "$20,000",
+    "source": 1
+   },
+   {
+    "label": "Repayment period",
+    "value": "10 years",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Withdraw any time you meet the conditions. Repay in the repayment year or in the first 60 days of the next year.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form RC96 to withdraw. Report repayments on Schedule 7 (RRSP, PRPP and SPP Contributions and Transfers, and HBP and LLP Activities).",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form RC96 and Schedule 7"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.01",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.01.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm the student is eligible",
+    "detail": "They must be enrolled or have an offer to enrol full-time at a designated school before March of the next year."
+   },
+   {
+    "step": "File Form RC96",
+    "detail": "Complete Form RC96 for each withdrawal and give it to your RRSP issuer."
+   },
+   {
+    "step": "Plan your repayment start",
+    "detail": "Your repayment period starts no later than the fifth year after your first withdrawal."
+   },
+   {
+    "step": "Repay and report it",
+    "detail": "Contribute to your RRSP in the repayment year or the first 60 days of the next, and designate it on Schedule 7."
+   }
+  ],
+  "needs": [
+   "Form RC96",
+   "Proof of enrolment or an offer to enrol",
+   "Your LLP Statement of Account from your notice of assessment"
+  ],
+  "watch_outs": [
+   "Any repayment you miss is added to your income for that year, even if you cannot afford the tax.",
+   "Repayments are not RRSP contributions, so they give you no deduction. You must make them even if your RRSP room is zero.",
+   "Withdrawals above $10,000 in a year are taxable, and they do not reduce your $20,000 total.",
+   "You cannot use locked-in RRSPs.",
+   "Once you take part, you must file a return every year until you have repaid everything or included it in income, even if you owe no tax."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The plan does not cut tax. It lets you use up to $20,000 of RRSP savings for school without the usual withholding tax or income inclusion, as long as you repay it on time."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/participate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you can withdraw up to $10,000 from your RRSPs in a calendar year ... You cannot withdraw more than $20,000 each time you participate in the LLP.",
+    "figure": "$20,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Over a period of 10 years, you must repay your registered retirement savings plan (RRSP), pooled registered pension plan (PRPP) or specified pension plan (SPP) the amounts you withdrew under the lifelong learning plan (LLP).",
+    "figure": "10 years",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The CRA does not consider an amount you designate as a repayment under the LLP to be an RRSP contribution. Therefore, you cannot claim a deduction for this amount on your income tax and benefit return.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/participate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To make an LLP withdrawal, use Form RC96, Lifelong Learning Plan (LLP) Request to Withdraw Funds from an RRSP.",
+    "figure": "RC96",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "home-buyers-plan",
+   "canada-training-credit",
+   "tuition-tax-credit"
+  ]
+ }
+]

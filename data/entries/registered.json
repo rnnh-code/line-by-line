@@ -1,0 +1,2068 @@
+[
+ {
+  "slug": "spousal-rrsp",
+  "name": "Spousal RRSP contributions",
+  "short": "Spousal RRSP",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "employee",
+   "self-employed",
+   "senior",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "You deduct money you put into your spouse's or partner's RRSP, and your partner pays the tax later, often at a lower rate.",
+  "answer": "A spousal RRSP lets you contribute to an RRSP owned by your spouse or common-law partner and deduct the contribution on your own return. It uses your deduction limit, not theirs. The aim is to build retirement income in the lower earner's name so it is taxed at a lower rate later. If your partner withdraws in the year you contribute or in either of the two calendar years after, the withdrawal, up to what you contributed in that year and the two before it, is taxed to you.",
+  "who": "Anyone with RRSP deduction room who has a spouse or common-law partner. You can contribute until December of the year your partner turns 71, even if you are older. It works best when your partner expects lower income in retirement.",
+  "amounts": [
+   {
+    "label": "Shared 2026 RRSP dollar limit (your own plus spousal contributions)",
+    "value": "$33,810",
+    "source": 4
+   },
+   {
+    "label": "Last year you can contribute, by your partner's age",
+    "value": "71",
+    "source": 2
+   },
+   {
+    "label": "Window when a partner withdrawal can be taxed to you",
+    "value": "The year you contribute and the 2 calendar years after",
+    "derived": true,
+    "calc": "s. 146(8.3): the withdrawal is taxed to you up to premiums you paid in the withdrawal year and the two immediately preceding taxation years"
+   }
+  ],
+  "deadline": {
+   "date": "2027-03-01",
+   "words": "March 1, 2027 for the 2026 tax year",
+   "type": "rrsp"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 20800, with Schedule 7",
+   "t1_line": "20800",
+   "on_line": null,
+   "form": "Schedule 7"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146(5.1) and s. 146(8.3)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html"
+  },
+  "steps": [
+   {
+    "step": "Ask your partner to open a spousal RRSP",
+    "detail": "Your partner is the plan owner (the annuitant). You are the contributor. A bank or broker can set it up as a spousal plan."
+   },
+   {
+    "step": "Check your own deduction limit",
+    "detail": "Spousal contributions use your RRSP deduction limit, shown on your notice of assessment."
+   },
+   {
+    "step": "Contribute by March 1, 2027",
+    "detail": "Contributions made from March 3, 2026 to March 1, 2027 can be deducted on your 2026 return."
+   },
+   {
+    "step": "Claim it on your return",
+    "detail": "Enter your own and spousal contributions on Schedule 7, then claim the total on line 20800."
+   }
+  ],
+  "needs": [
+   "Receipt for the contribution to your partner's RRSP",
+   "Your RRSP deduction limit from your notice of assessment",
+   "A record of your spousal contributions for each of the last three calendar years, to check against any withdrawal"
+  ],
+  "watch_outs": [
+   "This is the same deduction as your own RRSP, not an extra one. If your partner withdraws in the year you contribute or in either of the two calendar years after, the withdrawal, up to what you contributed in that year and the two before it, is taxed to you. Wait out the window before withdrawals.",
+   "Your spousal contribution uses up your own RRSP room. The total deduction for your plan and your partner's plan cannot be more than your limit.",
+   "A spousal RRSP only saves tax overall if your partner's tax rate in retirement is lower than yours is now.",
+   "The same window blocks moving spousal RRSP money to your partner's FHSA if you contributed to a spousal RRSP in the year of the transfer or in either of the two calendar years before it."
+  ],
+  "in_2027": {
+   "line": "The RRSP dollar limit rises to $35,390 for 2027.",
+   "status": "announced",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You contribute and deduct $5,000 in your spouse's RRSP",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 5000
+    }
+   ],
+   "max": {
+    "scenario": "You contribute 18% of your income, up to the $33,810 limit, to a spousal RRSP. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions",
+    "components": [
+     {
+      "kind": "deduction",
+      "amount": {
+       "pct_income": 0.18,
+       "cap": 33810
+      }
+     }
+    ]
+   },
+   "note": "This is tax put off until your partner withdraws, not tax saved. The deduction is the same as for your own RRSP. The extra gain comes later, when your partner withdraws at a lower tax rate.",
+   "person": "an Ontario employee who contributes to a spouse's RRSP, priced on the contributor's own return"
+  },
+  "finance_measure": "Registered Retirement Savings Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributing-your-spouse-s-common-law-partner-s-rrsps.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Contributions you make to a spousal or common-law partner RRSP reduce your RRSP deduction limit. The total amount you can deduct for contributions you make to your RRSP or your spouse's or common-law partner's RRSP cannot be more than your RRSP deduction limit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributing-your-spouse-s-common-law-partner-s-rrsps.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Although you cannot contribute to your RRSP after December of the year you turn 71 years old, you can still contribute to your spouse's or common-law partner's RRSP until the December of the year that they turn 71.",
+    "figure": "71",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/withdrawing-spousal-common-law-partner-rrsps.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "make sure you have not contributed to any of your spouse's or common-law partner's RRSPs in the year your spouse or common-law partner withdraws the funds, or in either of the two preceding years. Otherwise, you (the contributor) will probably have to include in your income the funds your spouse or common-law partner (the annuitant) withdraws.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $35,390 | $3,932.22 | $33,810 | $17,695 | $74,600 | $85,000",
+    "figure": "$33,810",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $36,390 | $4,043.33 | $35,390 | $18,195 | $76,700 | $87,400",
+    "figure": "$35,390",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(5.1) There may be deducted in computing a taxpayer's income for a taxation year such amount as the taxpayer claims not exceeding the lesser of",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/transfers-into-your-fhsas.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you are not permitted to make a transfer from your spousal or common-law partner RRSP to your FHSAs if your spouse or common-law partner contributed any amounts to any spousal or common-law partner RRSP in the same year as the transfer or in the two previous calendar years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) the total of all amounts each of which is a premium paid by the taxpayer in the year or in one of the two immediately preceding taxation years to a registered retirement savings plan under which the taxpayer's spouse or common-law partner was the annuitant at the time the premium was paid, and",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "rrsp-deduct-later",
+   "pension-income-splitting",
+   "rrsp-to-fhsa-transfer",
+   "tfsa"
+  ],
+  "figure_not_additional": true
+ },
+ {
+  "slug": "rrsp-deduct-later",
+  "name": "Contribute to an RRSP now, deduct in a higher-income year",
+  "short": "Save RRSP deduction for later",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "employee",
+   "self-employed"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Contribute now, claim only part of the deduction, and carry the rest forward to a year when your income and tax rate are higher.",
+  "answer": "You do not have to deduct an RRSP contribution in the year you make it. Contribute now so the money starts growing inside the plan, report the contribution on Schedule 7, and claim the deduction in a later year. A deduction saves more tax when your income is higher, so waiting can pay off if you expect a raise, a bonus, or a business sale. The unclaimed amount carries forward and can be deducted up to your limit in that later year.",
+  "who": "Anyone with RRSP room who expects higher taxable income in a future year, such as after a promotion, a large bonus, a sale of property, or a return from a low-income year. You pay tax now on any income you choose not to deduct.",
+  "amounts": [
+   {
+    "label": "Contribution window for your 2026 return",
+    "value": "March 3, 2026 to March 1, 2027",
+    "source": 2
+   },
+   {
+    "label": "2026 RRSP dollar limit",
+    "value": "$33,810",
+    "source": 4
+   },
+   {
+    "label": "Cushion over your limit before the 1% monthly tax applies",
+    "value": "$2,000",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2027-03-01",
+   "words": "March 1, 2027 to contribute for the 2026 tax year. You can claim the deduction in any later year.",
+   "type": "rrsp"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 20800, with Schedule 7 (report contributions you are not deducting)",
+   "t1_line": "20800",
+   "on_line": null,
+   "form": "Schedule 7"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146(5)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html"
+  },
+  "steps": [
+   {
+    "step": "Contribute by March 1, 2027",
+    "detail": "Contributions made from March 3, 2026 to March 1, 2027 are reported on your 2026 Schedule 7."
+   },
+   {
+    "step": "Choose how much to deduct for 2026",
+    "detail": "Enter all contributions on Schedule 7, then claim on line 20800 only the amount you want to use this year, up to your limit."
+   },
+   {
+    "step": "Keep track of the unused amount",
+    "detail": "Your notice of assessment shows unused RRSP contributions available to deduct next year."
+   },
+   {
+    "step": "Claim it in the better year",
+    "detail": "In the later year, deduct the carried-forward amount on line 20800, up to your RRSP deduction limit for that year."
+   }
+  ],
+  "needs": [
+   "RRSP contribution receipts",
+   "Your latest notice of assessment showing unused contributions",
+   "A forecast of next year's income"
+  ],
+  "watch_outs": [
+   "Report every contribution on Schedule 7 even if you are not deducting it. If you leave it off, the CRA may reduce or disallow the later claim.",
+   "You pay tax this year on the income you do not deduct. Waiting only helps if your tax rate is higher in the year you claim.",
+   "Contributions more than $2,000 over your RRSP deduction limit are taxed at 1% a month, even if you meant to deduct them later.",
+   "You can still deduct unused contributions after you turn 71 and can no longer contribute, up to your limit."
+  ],
+  "in_2027": {
+   "line": "The RRSP dollar limit rises to $35,390 for 2027.",
+   "status": "announced",
+   "source": 6
+  },
+  "value": {
+   "scenario": "You deduct $10,000 of saved-up contributions in a year when your income is the level shown",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 10000
+    }
+   ],
+   "note": "This is tax put off until you withdraw, and the figure is the tax cut from the deduction in the year you claim it. Compare the columns: the same $10,000 deduction saves more tax the higher your income is in the year you claim it. Waiting from a $75,000 year to a $120,000 year gains about $766 more, not the whole $3,881."
+  },
+  "finance_measure": "Registered Retirement Savings Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If your taxable income is expected to increase in future years, it may be more beneficial for you to claim only part of your contributions for the 2026 tax year. ... The contributions you do not claim for 2026 may be carried forward and claimed for future years when you may be subject to a higher tax rate.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/what-unused-rrsp-prpp-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Fill out Schedule 7 for contributions made from March 3, 2026 to March 1, 2027.",
+    "figure": "March 3, 2026",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Include on these lines all contributions you made from March 3, 2026, to March 1, 2027, even if you are not deducting or designating them on your income tax and benefit return for 2026. Otherwise, the CRA may reduce or disallow your claim for these contributions on your income tax and benefit return for a future year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $35,390 | $3,932.22 | $33,810 | $17,695 | $74,600 | $85,000",
+    "figure": "$33,810",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, you have to pay a tax of 1 percent per month on your contributions that exceed your RRSP deduction limit by more than $2,000.",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $36,390 | $4,043.33 | $35,390 | $18,195 | $76,700 | $87,400",
+    "figure": "$35,390",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+    "publisher": "Justice Laws Website",
+    "quote": "There may be deducted in computing a taxpayer's income for a taxation year such amount as the taxpayer claims not exceeding the lesser of",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "spousal-rrsp",
+   "tfsa",
+   "fhsa"
+  ],
+  "figure_not_additional": true
+ },
+ {
+  "slug": "rpp-deduction",
+  "name": "Workplace pension plan (RPP) contributions",
+  "short": "RPP contributions deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Money you pay into your employer's registered pension plan comes off your taxable income. The amount is on your T4 slip in box 20.",
+  "answer": "If you contribute to a workplace registered pension plan, you deduct those contributions on line 20700 of your return. The amount is printed in box 20 of your T4 slip, so the claim is usually a copy of one number. Your plan also reports a pension adjustment in box 52, which is not income or a deduction but reduces your RRSP room for the next year. Buying back service from before 1990 follows special limits.",
+  "who": "Employees who belong to a registered pension plan and pay contributions through payroll or by receipt. Contributions your employer pays for you are not taxed to you and you do not deduct them.",
+  "amounts": [
+   {
+    "label": "Yearly deduction cap for pre-1990 past service bought while not a contributor",
+    "value": "$3,500",
+    "source": 2
+   },
+   {
+    "label": "2026 defined benefit limit, per year of service",
+    "value": "$3,932.22",
+    "source": 4
+   },
+   {
+    "label": "2026 money purchase limit",
+    "value": "$35,390",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Report on your 2026 return, due April 30, 2027",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 20700 (also enter the pension adjustment from box 52 on line 20600)",
+   "t1_line": "20700",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 8(1)(m)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html"
+  },
+  "steps": [
+   {
+    "step": "Find box 20 on your T4",
+    "detail": "Add the amounts in box 20 of every T4, box 032 of any T4A, and any union or plan receipts."
+   },
+   {
+    "step": "Enter the total on line 20700",
+    "detail": "Tax software fills this in when you key in the T4. Past service for 1989 or earlier needs Guide T4040 if you paid more than $3,500."
+   },
+   {
+    "step": "Enter the pension adjustment on line 20600",
+    "detail": "Copy box 52 of your T4. The CRA uses it to set your RRSP deduction limit for next year."
+   }
+  ],
+  "needs": [
+   "T4 slips (box 20 and box 52)",
+   "Plan or union receipts if contributions are not on the T4",
+   "Past service receipts if you bought back service"
+  ],
+  "watch_outs": [
+   "Your pension adjustment lowers next year's RRSP room, so a member of a good plan often has little room left to contribute to an RRSP.",
+   "If your T4 shows an amount in box 74 or 75, part of box 20 is past service for 1989 or earlier and follows different deduction rules."
+  ],
+  "in_2027": {
+   "line": "The defined benefit limit rises to $4,043.33 per year of service for 2027.",
+   "status": "announced",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You contribute $4,000 to your workplace pension plan in the year",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 4000
+    }
+   ],
+   "note": "This is tax put off: pension income is taxed when you receive it, so the deduction only delays the tax."
+  },
+  "finance_measure": "Registered Pension Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-20700-registered-pension-plan-rpp-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, you can deduct the total of all amounts from box 20 of your T4 slips, box 032 of your T4A slips, and your union or RPP receipts.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can deduct a maximum of $3,500 for 2026 for past service contributions made for 1989 or earlier years for service while not a contributor to an RPP.",
+    "figure": "$3,500",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-20600-pension-adjustment.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, the PA reduces your registered retirement savings plan (RRSP) deduction limit for the following year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $35,390 | $3,932.22 | $33,810 | $17,695 | $74,600 | $85,000",
+    "figure": "$3,932.22",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $36,390 | $4,043.33 | $35,390 | $18,195 | $76,700 | $87,400",
+    "figure": "$4,043.33",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(m) the amount in respect of contributions to registered pension plans that, by reason of subsection 147.2(4), is deductible in computing the taxpayer's income for the year;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/benefits-allowances-chart/saving-pensions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you make contributions to the following plans for your employee, the contributions are not considered a taxable benefit: ... Registered pension plan (RPP)",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "group-rrsp-employer-match",
+   "prpp",
+   "pension-income-amount"
+  ]
+ },
+ {
+  "slug": "group-rrsp-employer-match",
+  "name": "Employer matching in a group RRSP or profit-sharing plan (DPSP)",
+  "short": "Employer match: group RRSP, DPSP",
+  "jurisdiction": "federal+ontario",
+  "kind": "deferral",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Money your employer adds to a group RRSP is deductible, and employer money in a DPSP is not taxed to you until you take it out.",
+  "answer": "Employer contributions to a group RRSP show up as income on your T4, but you get an RRSP receipt and deduct the same amount on line 20800, so you owe no tax on the match now. A deferred profit sharing plan works differently. Only your employer pays in, you are not taxed on the contribution, and tax comes when money leaves the plan. Both use up retirement room. The employer DPSP limit is $17,695 for 2026.",
+  "who": "Employees whose employer offers a group RRSP match or a profit sharing DPSP. A DPSP accepts only employer money. Specified shareholders and people related to the employer cannot join one.",
+  "amounts": [
+   {
+    "label": "2026 DPSP employer contribution limit (half the money purchase limit)",
+    "value": "$17,695",
+    "source": 5
+   },
+   {
+    "label": "Share of pay that also caps employer DPSP contributions",
+    "value": "18%",
+    "source": 4
+   },
+   {
+    "label": "2027 DPSP limit",
+    "value": "$18,195",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim the group RRSP deduction on your 2026 return, due April 30, 2027",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 20800 for group RRSP receipts (a DPSP shows only as a pension adjustment on line 20600)",
+   "t1_line": "20800",
+   "on_line": null,
+   "form": "Schedule 7"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 147 (deferred profit sharing plans)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-147.html"
+  },
+  "steps": [
+   {
+    "step": "Find out which plan you have",
+    "detail": "Ask your employer if the match goes to a group RRSP or a DPSP, and what the vesting rules are."
+   },
+   {
+    "step": "Look for code 40 on your T4",
+    "detail": "A group RRSP match is in box 14 and in the Other information area under code 40. A DPSP contribution does not appear as income."
+   },
+   {
+    "step": "Claim the group RRSP receipt",
+    "detail": "Include the employer amount on Schedule 7 and deduct it on line 20800, up to your RRSP deduction limit."
+   },
+   {
+    "step": "Enter your pension adjustment",
+    "detail": "Copy box 52 of your T4 onto line 20600. A DPSP contribution reduces your RRSP room for next year."
+   }
+  ],
+  "needs": [
+   "Group RRSP receipt showing employer and employee amounts",
+   "T4 slip (box 14, code 40, box 52)",
+   "Plan booklet showing vesting and withdrawal rules"
+  ],
+  "watch_outs": [
+   "A group RRSP match is taxable income on your T4. If you forget the line 20800 deduction you pay tax on money that was meant to be sheltered.",
+   "The match counts against your RRSP deduction limit. Your own contributions plus the employer's cannot go past it.",
+   "DPSP contributions vest after two years of membership, or earlier if the plan says so. If you leave sooner, unvested amounts are forfeited.",
+   "Some group RRSPs do not allow withdrawals, which rules out the Home Buyers' Plan for that money.",
+   "A DPSP pension adjustment lowers next year's RRSP room, and DPSP withdrawals are taxed as income."
+  ],
+  "in_2027": {
+   "line": "The DPSP limit rises to $18,195 for 2027.",
+   "status": "announced",
+   "source": 6
+  },
+  "value": {
+   "scenario": "Your employer puts $2,000 into your group RRSP or DPSP on top of your salary, and your salary is the level shown. The figure is the income tax you put off, compared with being paid the same $2,000 as extra cash.",
+   "components": [
+    {
+     "kind": "exempt_income",
+     "amount": 2000
+    }
+   ],
+   "max": {
+    "scenario": "Your employer puts the DPSP maximum, 18% of pay up to $17,695, into a DPSP on top of your salary. The figure is the income tax you put off, compared with being paid the same amount as extra cash.",
+    "components": [
+     {
+      "kind": "exempt_income",
+      "amount": {
+       "pct_income": 0.18,
+       "cap": 17695
+      }
+     }
+    ]
+   },
+   "note": "This is tax put off, not tax saved: the money and its growth are taxed when you take them out. For a group RRSP, the match is added to your income and you deduct it, so you owe no tax on it now. For a DPSP, the match is not taxed when it is paid in. The gain over cash pay is the deferral, and a DPSP match can be lost if you leave before it vests."
+  },
+  "finance_measure": "Deferred Profit-Sharing Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4120/employers-guide-filing-t4-slip-summary.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your RRSP or FHSA contribution is a taxable benefit to the employee. Enter code 40 in the \"Other information\" area and the corresponding amount in the box. Also include this amount in box 14.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-20800-rrsp-deduction/questions-answers-about-line-20800-rrsp-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you have received any contribution receipts, you may claim these as a deduction at line 20800 of your income tax and benefit return up to your RRSP deduction limit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/deferred-profit-sharing-plans/register-overview.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Employees do not pay tax on the contributions that are made to a DPSP for their benefit. The contributions and investment earnings accumulate tax-free while they are in a DPSP, but are included in income for tax purposes when withdrawn.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/deferred-profit-sharing-plans/contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Employer contributions and any forfeited amounts allocated to an employee during the year cannot exceed the lesser of 18% of an employee's compensation for the year or a dollar limit equal to half of the money purchase limit.",
+    "figure": "18%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $35,390 | $3,932.22 | $33,810 | $17,695 | $74,600 | $85,000",
+    "figure": "$17,695",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $36,390 | $4,043.33 | $35,390 | $18,195 | $76,700 | $87,400",
+    "figure": "$18,195",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/participate-home-buyers-plan.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Some RRSPs, such as locked-in or group RRSPs, do not allow you to make a withdrawal from them.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "rpp-deduction",
+   "prpp",
+   "home-buyers-plan"
+  ]
+ },
+ {
+  "slug": "prpp",
+  "name": "Pooled registered pension plan (PRPP)",
+  "short": "PRPP",
+  "jurisdiction": "federal+ontario",
+  "kind": "registered plan",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "employee",
+   "self-employed"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A PRPP is a retirement plan for people without a workplace pension. Your own contributions are deductible and share your RRSP limit.",
+  "answer": "A pooled registered pension plan is a registered retirement plan open to employees whose employer offers one and to self-employed people. Your own contributions are deducted on line 20800. You and your employer share one limit, your RRSP deduction limit, so employer contributions leave less room for you. You report employer contributions on line 20810. They are not taxed to you and you cannot deduct them. You can contribute from January 1 until 60 days into the next year.",
+  "who": "Employees whose employer offers a PRPP, and self-employed people. You can contribute until the end of the year you turn 71. You cannot contribute to your spouse's PRPP, unlike an RRSP.",
+  "amounts": [
+   {
+    "label": "2026 RRSP dollar limit, shared by PRPP and RRSP",
+    "value": "$33,810",
+    "source": 5
+   },
+   {
+    "label": "Deadline to contribute for 2026 (60 days into next year)",
+    "value": "March 1, 2027",
+    "source": 4
+   },
+   {
+    "label": "Last year you can contribute",
+    "value": "71",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-03-01",
+   "words": "March 1, 2027 for the 2026 tax year",
+   "type": "rrsp"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 20800 for your own contributions, and line 20810 for employer contributions (information only)",
+   "t1_line": "20800",
+   "on_line": null,
+   "form": "Schedule 7"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 147.5 (pooled registered pension plans)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-147.5.html"
+  },
+  "steps": [
+   {
+    "step": "Join a PRPP",
+    "detail": "Ask your employer if it offers one, or find a registered PRPP administrator if you are self-employed."
+   },
+   {
+    "step": "Check your combined limit",
+    "detail": "Your RRSP deduction limit on your notice of assessment covers your PRPP, RRSP and employer contributions."
+   },
+   {
+    "step": "Contribute by March 1, 2027",
+    "detail": "You can contribute between January 1 and 60 days into the next year."
+   },
+   {
+    "step": "Claim your own share",
+    "detail": "Deduct your contributions on line 20800 and enter employer contributions from your PRPP receipt on line 20810."
+   }
+  ],
+  "needs": [
+   "PRPP contribution receipt showing member and employer amounts",
+   "Your RRSP deduction limit from your notice of assessment"
+  ],
+  "watch_outs": [
+   "Your deduction cannot be more than your RRSP limit minus your employer's PRPP contributions, because they share the limit.",
+   "Combined contributions over your RRSP deduction limit may face a tax of 1% per month while left in the account.",
+   "Unlike a group RRSP match, employer PRPP contributions are not taxable income to you, and you must not deduct them.",
+   "A PRPP is not an RRSP. You cannot contribute to your spouse's PRPP."
+  ],
+  "in_2027": {
+   "line": "The RRSP dollar limit that caps PRPP contributions rises to $35,390 for 2027.",
+   "status": "announced",
+   "source": 6
+  },
+  "value": {
+   "scenario": "You contribute and deduct $5,000 to a PRPP",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 5000
+    }
+   ],
+   "max": {
+    "scenario": "You contribute 18% of your income, up to the $33,810 limit, with no employer contributions. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions",
+    "components": [
+     {
+      "kind": "deduction",
+      "amount": {
+       "pct_income": 0.18,
+       "cap": 33810
+      }
+     }
+    ]
+   },
+   "note": "This is tax put off until you withdraw, not tax saved. Employer PRPP contributions use part of the same limit."
+  },
+  "finance_measure": "Pooled Registered Pension Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pooled-registered-pension-plan-prpp-information-individuals/contributions-a-prpp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Similar to RRSPs, the maximum amount that you and your employer can both contribute to a PRPP in a given tax year without tax implications is determined by your RRSP deduction limit",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/pooled-registered-pension-plan-prpp-information-individuals/contributions-a-prpp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can make voluntary contributions to your PRPP between January 1 in a given year and 60 days into the following year, up until the end of the year in which you turn 71.",
+    "figure": "71",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-205-pooled-registered-pension-plan-prpp-employer-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Enter on line 20810 the total of all amounts shown in the designated \"employer contribution amount\" box of your PRPP receipts. Do not report this amount as income, and do not deduct it on your income tax and benefit return.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can also deduct contributions you made to your PRPP from January 1, 2013, to March 1, 2027 (do not include your employer's contributions).",
+    "figure": "March 1, 2027",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $35,390 | $3,932.22 | $33,810 | $17,695 | $74,600 | $85,000",
+    "figure": "$33,810",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $36,390 | $4,043.33 | $35,390 | $18,195 | $76,700 | $87,400",
+    "figure": "$35,390",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pooled-registered-pension-plans-prpps/frequently-asked-questions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "These employer contributions to the PRPP are not considered as taxable income to the employee. In a group RRSP, amounts that employers designate as a contribution are taxable income to the employee, and the employer does not receive a tax deduction.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "rpp-deduction",
+   "group-rrsp-employer-match"
+  ],
+  "figure_not_additional": true
+ },
+ {
+  "slug": "tfsa",
+  "name": "Tax-Free Savings Account (TFSA)",
+  "short": "TFSA",
+  "jurisdiction": "federal+ontario",
+  "kind": "registered plan",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "everyone",
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Interest, dividends and gains in a TFSA are tax-free, even when you withdraw. The 2026 limit is $7,000, plus any room you have not used.",
+  "answer": "A tax-free savings account holds cash or investments where interest, dividends and capital gains are generally tax-free, even when you take the money out. You get no deduction for contributing. Your room is the 2026 dollar limit of $7,000 plus unused room from earlier years. Someone who was 18 or older and resident since 2009 and never contributed has $109,000 of room. Withdrawals are added back to your room on January 1 of the next year.",
+  "who": "Residents of Canada who are 18 or older with a valid social insurance number. Room starts building at 18 and carries forward. Your contribution room is the total across all your TFSAs.",
+  "amounts": [
+   {
+    "label": "2026 TFSA dollar limit",
+    "value": "$7,000",
+    "source": 2
+   },
+   {
+    "label": "Total room for someone eligible since 2009 who never contributed",
+    "value": "$109,000",
+    "derived": true,
+    "calc": "Sum of CRA annual limits 2009 to 2026: 5,000 x 4 + 5,500 x 2 + 10,000 + 5,500 x 3 + 6,000 x 4 + 6,500 + 7,000 x 3"
+   },
+   {
+    "label": "2027 TFSA dollar limit",
+    "value": "$7,500",
+    "source": 5
+   },
+   {
+    "label": "Tax on over-contributions",
+    "value": "1% per month",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any time. Each year's limit is added on January 1 and unused room carries forward.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "No line on your tax return. Track your room with your own records and the CRA calculator.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.2",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.2.html"
+  },
+  "steps": [
+   {
+    "step": "Work out your room",
+    "detail": "Use your own records and the CRA worksheet (Form RC343). Your CRA account is updated only once a year."
+   },
+   {
+    "step": "Open a TFSA",
+    "detail": "A bank, credit union or broker can open one. You can have more than one, and your room is shared across all of them."
+   },
+   {
+    "step": "Contribute up to your room",
+    "detail": "Contributions reduce your room right away."
+   },
+   {
+    "step": "Withdraw when you need to",
+    "detail": "Withdrawals are tax-free and are added back to your room on January 1 of the next year."
+   }
+  ],
+  "needs": [
+   "Statements from every TFSA issuer",
+   "The CRA room worksheet (Form RC343) or your CRA account figure to compare"
+  ],
+  "watch_outs": [
+   "Contributing more than your room costs 1% a month on the excess, and the CRA account can be out of date, so rely on your own records.",
+   "Do not put a withdrawal back in the same year unless you still have room. The withdrawal only restores room on January 1.",
+   "Contributions are not deductible, so a TFSA lowers no tax in the year you contribute. The gain is on the growth, and the account does not affect OAS, GIS, EI, the Canada child benefit, the Canada workers benefit or the GST credit.",
+   "If you are a US citizen or green-card holder, or you may leave Canada, check the US and non-resident rules first. The US does not treat this account the way Canada does.",
+   "Day trading with the frequency and experience of a professional may get the account deregistered and the income taxed as business income."
+  ],
+  "in_2027": {
+   "line": "The TFSA dollar limit rises to $7,500 for 2027.",
+   "status": "announced",
+   "source": 5
+  },
+  "value": {
+   "scenario": "Your $7,000 TFSA earns 5% a year ($350) that would have been taxable interest outside the account",
+   "components": [
+    {
+     "kind": "exempt_income",
+     "amount": 350
+    }
+   ],
+   "max": {
+    "scenario": "A fully used $109,000 TFSA earns 5% a year ($5,450) that would have been taxable interest outside the account",
+    "components": [
+     {
+      "kind": "exempt_income",
+      "amount": 5450
+     }
+    ]
+   },
+   "note": "The 5% return is an example. The saving grows with your balance and your tax rate."
+  },
+  "finance_measure": "Tax-Free Savings Account",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Any contribution you make to your TFSA and any income you earn through interest, dividends or capital gains are generally tax-free, even when you make a withdrawal. However, unlike a registered retirement savings plan (RRSP), contributions you make to a TFSA are not tax deductible.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The TFSA dollar limit for 2026 is $7,000. The dollar limit is added to your contribution room on January 1, 2026.",
+    "figure": "$7,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you contribute more than your available contribution room, it is an over-contribution and is taxable at a rate of 1% per month.",
+    "figure": "1% per month",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2009 to 2012 | $ 5,000 ... | 2013 and 2014 | $ 5,500 ... | 2015 | $10,000 ... | 2016 to 2018 | $ 5,500 ... | 2019 to 2022 | $ 6,000 ... | 2023 | $ 6,500 ... | 2024 to 2026 | $ 7,000",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $7,500 | $190,000",
+    "figure": "$7,500",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/tax-free-savings-account-tfsa/about-tax-free-savings-account-tfsa.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The TFSA allows Canadian residents who are 18 years of age or older with a valid Canadian social insurance number to set money aside tax-free during their lifetime.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/what.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "TFSAs have no effect on the following federal benefits: ... Old Age Security (OAS)",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "fhsa",
+   "gis-and-tfsa",
+   "asset-location"
+  ]
+ },
+ {
+  "slug": "fhsa",
+  "name": "First Home Savings Account (FHSA) deduction",
+  "short": "FHSA deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "registered plan",
+  "topic": "Home and housing",
+  "for": [
+   "home buyer"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Contribute up to $8,000 a year to a first home account, deduct it, and withdraw tax-free to buy a home. The lifetime deduction limit is $40,000.",
+  "answer": "A first home savings account gives you an RRSP-style deduction going in and a tax-free withdrawal coming out. You can contribute up to $8,000 a year, and you can carry forward up to $8,000 of unused contribution room. Deductions are a separate matter: contributions you make but do not deduct yet carry forward to later years, even after the account closes. Over your lifetime the most you can deduct is $40,000. Withdrawals to buy a qualifying first home are not taxed and need not be repaid.",
+  "who": "Residents of Canada who are 18 or older and no older than 71 on December 31 of the year they open the account, and who are first-time home buyers: no owned home lived in as a main residence this calendar year or the previous four, by you or your spouse.",
+  "amounts": [
+   {
+    "label": "Participation room in the year you open your first FHSA",
+    "value": "$8,000",
+    "source": 2
+   },
+   {
+    "label": "Lifetime deduction limit",
+    "value": "$40,000",
+    "source": 1
+   },
+   {
+    "label": "Room the year after opening, if you contribute nothing in year one",
+    "value": "$16,000",
+    "source": 2
+   },
+   {
+    "label": "Longest period you can hold an FHSA, from opening",
+    "value": "15 years",
+    "source": 6
+   },
+   {
+    "label": "Most unused participation room you can carry forward",
+    "value": "$8,000",
+    "source": 8
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "December 31, 2026 to deduct on your 2026 return. FHSA contributions have no 60 day grace period.",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 20805, with Schedule 15",
+   "t1_line": "20805",
+   "on_line": null,
+   "form": "Schedule 15"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.6",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.6.html"
+  },
+  "steps": [
+   {
+    "step": "Open an FHSA",
+    "detail": "A bank, credit union or other authorized issuer opens it. Open it in a year you want the room to start building."
+   },
+   {
+    "step": "Contribute by December 31",
+    "detail": "The FHSA contribution period is January 1 to December 31. There is no extra 60 days."
+   },
+   {
+    "step": "File Schedule 15",
+    "detail": "Fill it out for the year you open your first FHSA, even if you did not contribute, so the CRA records your room."
+   },
+   {
+    "step": "Claim the deduction on line 20805",
+    "detail": "Deduct up to your annual limit. Keep any unused contributions to deduct in a later year."
+   },
+   {
+    "step": "Withdraw for your home",
+    "detail": "Give your issuer Form RC725 to make a tax-free qualifying withdrawal."
+   }
+  ],
+  "needs": [
+   "FHSA receipts or T4FHSA slip",
+   "FHSA participation room statement from your notice of assessment",
+   "A written agreement to buy or build, for withdrawal"
+  ],
+  "watch_outs": [
+   "Contributing or transferring more than your participation room creates an excess amount taxed at 1% a month. Transfers from your RRSP are not deductible and still use up your participation room.",
+   "Your FHSA participation period ends on December 31 of the earliest of: the 15th anniversary of opening your first FHSA, the year you turn 71, or the year after your first qualifying withdrawal.",
+   "A withdrawal that is not a qualifying withdrawal is taxed as income.",
+   "If you are a US citizen or green-card holder, or you may leave Canada, check the US and non-resident rules first. The US does not treat this account the way Canada does.",
+   "You must file Schedule 15 the year you open your first FHSA, even with nothing in it."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You contribute and deduct $8,000 to your FHSA",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 8000
+    }
+   ],
+   "max": {
+    "scenario": "You contribute and deduct $16,000 in one year ($8,000 this year plus $8,000 carried forward)",
+    "components": [
+     {
+      "kind": "deduction",
+      "amount": 16000
+     }
+    ]
+   },
+   "note": "Lifetime deductions stop at $40,000. Qualifying withdrawals for a first home are tax-free."
+  },
+  "finance_measure": "Tax-Free First Home Savings Account",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/tax-deductions-fhsa-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Over your lifetime, the most you can deduct from your income as an FHSA deduction is $40,000. Transfers that you make from your RRSPs to your FHSAs will reduce the amount that can be deducted over your lifetime.",
+    "figure": "$40,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your FHSA participation room in the year you open your first FHSA is $8,000. ... her FHSA participation room for 2027 was $16,000",
+    "figure": "$8,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/tax-deductions-fhsa-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The contribution period for FHSAs is from January 1 to December 31 of the same year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/opening-your-fhsas.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You are 18 years of age or older ... You are 71 years or younger as of December 31 of the year you open your FHSA ... You are a resident of Canada",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you meet all of the qualifying withdrawal conditions, you can withdraw all of the property from your FHSAs tax-free. You can do this either in a single withdrawal or a series of withdrawals. ... You do not need to repay the qualifying withdrawals that you make from your FHSAs.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/important-dates-rrsp-rrif-rdsp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your maximum participation period begins when you open your first FHSA and ends on December 31 of the year in which the earliest of the following events occur: ... The 15th anniversary of opening your first FHSA",
+    "figure": "15",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may still be subject to a tax of 1% on the highest excess FHSA amount in the month, for each month the excess remains, potentially indefinitely.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "in the subsequent years after you open your FHSA, the lesser of: a) $8,000",
+    "figure": "$8,000",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/tax-deductions-fhsa-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, the amounts that you contributed to your FHSAs but could not or decided not to claim as an FHSA deduction on your income tax and benefit return can be carried forward, even beyond the closure of your FHSAs.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-to-fhsa-transfer",
+   "home-buyers-plan",
+   "rrsp-deduction",
+   "tfsa",
+   "home-buyers-amount"
+  ]
+ },
+ {
+  "slug": "rrsp-to-fhsa-transfer",
+  "name": "Move RRSP money into an FHSA",
+  "short": "RRSP to FHSA transfer",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Home and housing",
+  "for": [
+   "home buyer"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Transfer RRSP savings straight into your FHSA with no tax, then withdraw them tax-free for a first home. The transfer itself earns no deduction.",
+  "answer": "You can move RRSP money directly into your FHSA without tax, as long as the amount fits within your unused FHSA participation room, which is $8,000 in your first FHSA year. You already took the deduction when you contributed to the RRSP, and the transfer gives no new one. The money can later come out of the FHSA tax-free for a qualifying first home, without repayment. Taking it out yourself and contributing it instead is taxed.",
+  "who": "First-time home buyers who hold an FHSA and have RRSP savings. You must meet the FHSA eligibility conditions and have unused participation room at the time of the transfer.",
+  "amounts": [
+   {
+    "label": "FHSA participation room in the year you open your first FHSA",
+    "value": "$8,000",
+    "source": 3
+   },
+   {
+    "label": "Lifetime FHSA deduction limit that RRSP transfers reduce",
+    "value": "$40,000",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any time you have unused FHSA room. Transfers made by December 31, 2026 count against your 2026 room.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "No deduction. Give Form RC720 to your financial institution and report the account on Schedule 15.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form RC720"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.6",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.6.html"
+  },
+  "steps": [
+   {
+    "step": "Check your FHSA room",
+    "detail": "Look at your FHSA participation room statement. The transfer cannot be more than your unused room."
+   },
+   {
+    "step": "Fill out Form RC720",
+    "detail": "Give it to your financial institution so the transfer is completed directly between the two plans."
+   },
+   {
+    "step": "Keep the T4FHSA slip",
+    "detail": "The FHSA issuer reports the transfer on a T4FHSA slip. You cannot deduct it."
+   },
+   {
+    "step": "Withdraw for your home",
+    "detail": "Use Form RC725 to make a tax-free qualifying withdrawal when you buy."
+   }
+  ],
+  "needs": [
+   "Form RC720",
+   "FHSA participation room statement",
+   "Your FHSA and RRSP account details"
+  ],
+  "watch_outs": [
+   "It must be a direct transfer. If you withdraw RRSP money yourself and deposit it, the RRSP withdrawal is taxable income, though the deposit may be deductible as an FHSA contribution.",
+   "The transfer uses up participation room and lowers the amount you can deduct over your lifetime.",
+   "The transfer does not restore your unused RRSP deduction room, and it does not fix RRSP over-contributions.",
+   "From a spousal RRSP, the transfer is blocked if your spouse or partner contributed to any spousal RRSP in the year of the transfer or in either of the two calendar years before it.",
+   "You can use an RRSP Home Buyers' Plan withdrawal and an FHSA withdrawal for the same home, but only the HBP money must be repaid."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You move $8,000 from your RRSP into your FHSA and later withdraw it tax-free for a first home, instead of taking it out of the RRSP as taxable income",
+   "components": [
+    {
+     "kind": "exempt_income",
+     "amount": 8000
+    }
+   ],
+   "note": "No tax is saved on the day of the transfer. The saving is the tax you avoid on an RRSP withdrawal."
+  },
+  "finance_measure": "Tax-Free First Home Savings Account",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/transfers-into-your-fhsas.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Transfers from your RRSPs to your FHSAs must not exceed your unused FHSA participation room at the time of the transfer. ... The transfer of property from your RRSPs to your FHSAs will not restore your unused RRSP deduction room.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/tax-deductions-fhsa-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Over your lifetime, the most you can deduct from your income as an FHSA deduction is $40,000. Transfers that you make from your RRSPs to your FHSAs will reduce the amount that can be deducted over your lifetime.",
+    "figure": "$40,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your FHSA participation room in the year you open your first FHSA is $8,000.",
+    "figure": "$8,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/transfers-into-your-fhsas.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Instead, he made a $6,000 withdrawal from his RRSP and contributed the same amount to his FHSA on the same day.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/transfers-into-your-fhsas.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you are not permitted to make a transfer from your spousal or common-law partner RRSP to your FHSAs if your spouse or common-law partner contributed any amounts to any spousal or common-law partner RRSP in the same year as the transfer or in the two previous calendar years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can withdraw amounts from your RRSP under the HBP and make a qualifying withdrawal from your first home savings account (FHSA) for the same qualifying home, as long as you meet all of the conditions at the time of each withdrawal.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "fhsa",
+   "home-buyers-plan",
+   "rrsp-deduction",
+   "spousal-rrsp"
+  ],
+  "figure_not_additional": true
+ },
+ {
+  "slug": "home-buyers-plan",
+  "name": "Home Buyers' Plan RRSP withdrawal",
+  "short": "Home Buyers' Plan",
+  "jurisdiction": "federal+ontario",
+  "kind": "deferral",
+  "topic": "Home and housing",
+  "for": [
+   "home buyer"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Withdraw up to $60,000 from your RRSP to buy a first home without it being taxed, then repay it to your RRSP over 15 years.",
+  "answer": "The Home Buyers' Plan lets you withdraw up to $60,000 from your RRSP to buy or build a qualifying home without that money being taxed. You repay it to your RRSP over up to 15 years. If your first withdrawal is between January 1, 2026 and December 31, 2028, repayments start in the fifth year after the year of the withdrawal, so a 2026 withdrawal means your first repayment is for 2031. Any year you repay less than the minimum, the shortfall is taxed as income.",
+  "who": "First-time home buyers who live in Canada and have a written agreement to buy or build a home. First-time means you did not live in a home you or your current spouse owned this calendar year before the withdrawal (not counting the 30 days just before it) or in the four years before. Buying for a specified disabled person waives that test.",
+  "amounts": [
+   {
+    "label": "Withdrawal limit",
+    "value": "$60,000",
+    "source": 1
+   },
+   {
+    "label": "Repayment period",
+    "value": "15 years",
+    "source": 2
+   },
+   {
+    "label": "First repayment year for a 2026 first withdrawal",
+    "value": "2031",
+    "source": 1
+   },
+   {
+    "label": "Days before withdrawal when RRSP contributions may not be deductible",
+    "value": "89 days",
+    "source": 7
+   },
+   {
+    "label": "Latest withdrawal after you take ownership of the home",
+    "value": "30 days",
+    "source": 8
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Withdraw once you have a written agreement to buy or build, and no later than 30 days after you take ownership of the home. The home must be acquired before October 1 of the year after your first withdrawal.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T1036 to your RRSP issuer to withdraw. Report repayments on Schedule 7, line 24600.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form T1036"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.01",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.01.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm you qualify",
+    "detail": "You need a written agreement to buy or build, first-time buyer status, and the intent to live in the home within one year."
+   },
+   {
+    "step": "Fill out Form T1036",
+    "detail": "Give it to your RRSP issuer. Fill out one form for each withdrawal."
+   },
+   {
+    "step": "Withdraw within the allowed window",
+    "detail": "Make all withdrawals in the same calendar year as your first, or in January of the next year."
+   },
+   {
+    "step": "Repay on a schedule",
+    "detail": "Contribute to your RRSP in the repayment year or the first 60 days of the next, then designate it as a repayment on Schedule 7."
+   }
+  ],
+  "needs": [
+   "Written agreement to buy or build",
+   "Form T1036",
+   "Your annual HBP statement of account from the CRA"
+  ],
+  "watch_outs": [
+   "Withdraw too late and the plan does not apply. You cannot have owned the home for more than 30 days when you withdraw, or the whole withdrawal is taxed as income.",
+   "RRSP contributions made in the 89 days before your withdrawal may not be deductible, so do not make a fresh contribution just before you withdraw.",
+   "If you repay less than the yearly minimum, you must include the shortfall as RRSP income on line 12900.",
+   "Some RRSPs, such as locked-in or group RRSPs, do not allow withdrawals.",
+   "You cannot withdraw more than $60,000 in total. Any excess is taxed as income and the issuer withholds tax. You can use the HBP and an FHSA qualifying withdrawal for the same home, but only the HBP money must be repaid."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The Home Buyers' Plan is a loan from your own RRSP. A $60,000 withdrawal would normally add $60,000 to your taxable income. Under the plan it adds nothing. You repay about $4,000 a year over 15 years, and any yearly shortfall is taxed in that year."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Currently, the HBP withdrawal limit is $60,000. ... if you made your first HBP withdrawal in 2026, your first repayment year will be 2031.",
+    "figure": "$60,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/repay-funds-withdrawn-rrsp-s-under-home-buyers-plan.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You have up to 15 years to repay to your registered retirement savings plan (RRSP), pooled registered pension plan (PRPP) or specified pension plan (SPP) the amounts you withdrew from your RRSP under the Home Buyers' Plan (HBP).",
+    "figure": "15 years",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/repay-funds-withdrawn-rrsp-s-under-home-buyers-plan.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you repay less than the required minimum annual repayment for a particular year, you have to include the difference between your designated HBP repayments for the year and the minimum required repayment for that year as RRSP income on line 12900",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/withdraw-funds-rrsp-s-under-home-buyers-plan.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot withdraw more than $60,000 in total under the HBP.",
+    "figure": "$60,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/participate-home-buyers-plan.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You will be considered to be a first-time home buyer if you did not, at any time in the current calendar year before the withdrawal (except the 30 days immediately before the withdrawal) or at any time in the preceding four calendar years, live in a home as your principal place of residence that either you owned or jointly-owned",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/page-144.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(h) the total of the amount and all other eligible amounts received by the individual in the calendar year that includes the particular time does not exceed $60,000, and",
+    "figure": "$60,000",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/withdraw-funds-rrsp-s-under-home-buyers-plan.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you participate in the HBP, certain rules limit the deduction of your RRSP contributions made during the 89-day period before you made a withdrawal under the HBP.",
+    "figure": "89-day",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/participate-home-buyers-plan.html",
+    "title": "CRA: How to participate in the Home Buyers' Plan",
+    "quote": "The existing rule that individuals may not acquire the home more than 30 days before making the HBP withdrawal will also be waived in this circumstance.",
+    "publisher": "Canada Revenue Agency",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "fhsa",
+   "rrsp-to-fhsa-transfer",
+   "rrsp-deduction",
+   "home-buyers-amount",
+   "first-time-buyers-gst-rebate"
+  ]
+ },
+ {
+  "slug": "resp-cesg",
+  "name": "RESP and the Canada Education Savings Grant",
+  "short": "RESP and CESG",
+  "jurisdiction": "federal",
+  "kind": "benefit",
+  "topic": "Education",
+  "for": [
+   "parent"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "The government adds 20% to the first $2,500 you put into a child's RESP each year, up to $500 a year and $7,200 per child.",
+  "answer": "A registered education savings plan grows tax-free, and the Canada Education Savings Grant adds 20% of your contributions: up to $500 a year on $2,500, or up to $1,000 a year if you have unused grant room from earlier years. Lower and middle family incomes get an extra $100 or $50 on the first $500 contributed. The grant stops at $7,200 per child and ends after the year the child turns 17. Contributions are not deductible and are limited to $50,000 per child over a lifetime.",
+  "who": "Anyone can open an RESP for a child who is a Canadian resident with a social insurance number. The grant is paid on contributions until the end of the year the child turns 17, with extra conditions at 16 and 17. The extra grant depends on adjusted family net income.",
+  "amounts": [
+   {
+    "label": "Basic grant on yearly contributions",
+    "value": "20%",
+    "source": 1
+   },
+   {
+    "label": "Lifetime grant maximum per child",
+    "value": "$7,200",
+    "source": 1
+   },
+   {
+    "label": "Lifetime RESP contribution limit per child",
+    "value": "$50,000",
+    "source": 3
+   },
+   {
+    "label": "Extra $100 grant income limit (family net income under)",
+    "value": "$58,523",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "December 31, 2026. Contributions are counted by calendar year.",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "No line on your tax return. Contributions are not deductible. The grant is paid into the RESP.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Canada Education Savings Act, s. 5",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-5.html"
+  },
+  "steps": [
+   {
+    "step": "Open an RESP",
+    "detail": "Use a bank, dealer or other provider. You will need the child's social insurance number."
+   },
+   {
+    "step": "Contribute during the calendar year",
+    "detail": "$2,500 earns the full yearly basic grant of $500. With unused room, up to $5,000 earns $1,000."
+   },
+   {
+    "step": "Check the grant arrived",
+    "detail": "Look for the grant on your RESP statement and ask the provider to request any grant that is missing."
+   },
+   {
+    "step": "Keep an eye on age 15",
+    "detail": "Beneficiaries aged 16 and 17 need earlier savings in the plan to qualify."
+   }
+  ],
+  "needs": [
+   "Child's social insurance number",
+   "Your adjusted family income (line 23600 of the return, plus your spouse's)",
+   "RESP provider statements"
+  ],
+  "watch_outs": [
+   "Unused grant room carries forward, but the maximum paid in one year is $1,000 in basic grant.",
+   "To receive grant at 16 or 17, at least $2,000 must have been contributed by the end of the year the child turned 15, or at least $100 a year in four of those years.",
+   "If the child does not pursue post-secondary education, the grant is returned to the government. Withdrawing contributions when no beneficiary can take an education payment may also trigger repayment of the grant.",
+   "If you are a US citizen or green-card holder, or you may leave Canada, check the US and non-resident rules first. The US does not treat this account the way Canada does.",
+   "Contributions over the $50,000 lifetime limit are taxed at 1% per month on the excess."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You contribute $2,500 for a child, and your family net income is the figure shown",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": {
+      "by_income": [
+       600,
+       550,
+       500,
+       500,
+       500
+      ]
+     }
+    }
+   ],
+   "max": {
+    "scenario": "You contribute $5,000 with unused grant room, and your family net income is the figure shown",
+    "components": [
+     {
+      "kind": "fixed",
+      "amount": {
+       "by_income": [
+        1100,
+        1050,
+        1000,
+        1000,
+        1000
+       ]
+      }
+     }
+    ]
+   },
+   "note": "The grant is paid into the RESP, not to you. It is taxed to the student when paid out as an education payment.",
+   "person": "a parent saving for one child, with family net income at the level shown"
+  },
+  "finance_measure": "Registered Education Savings Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "basic CESG) of 20% of annual personal contributions you make to all eligible RESPs for a qualifying beneficiary to a maximum CESG of $500 in respect of each beneficiary ($1,000 in CESG if there is unused grant room from a previous year), and a lifetime limit of $7,200.",
+    "figure": "$7,200",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "| Adjusted family net income for 2026 | Less than $58,523 | Between $58,523 and $117,045 | More than $117,045 ... | Additional amount of the CESG on the first $500 of annual RESP contribution | 20% = $100 | 10% = $50 | Beneficiary is not eligible",
+    "figure": "$58,523",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/resp-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "RESP contributions cannot be deducted from your income. ... For 2007 and later years, there is no annual limit for contributions to RESPs. However, the lifetime limit on the amounts that can be contributed to all RESPs for a beneficiary is $50,000.",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "a minimum of $2,000 was contributed to (and not withdrawn from) the RESP of the child before the end of the calendar year the beneficiary turned 15",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the beneficiary does not pursue post-secondary education, the CESG is returned to the government.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "The CESG is available until the end of the calendar year that a child turns 17. A contribution must be made to the RESP to receive the CESG.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) 20% of the contribution, and",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-learning-bond",
+   "resp-withdrawal-planning",
+   "tuition-tax-credit",
+   "canada-child-benefit"
+  ]
+ },
+ {
+  "slug": "canada-learning-bond",
+  "name": "Canada Learning Bond",
+  "short": "Canada Learning Bond",
+  "jurisdiction": "federal",
+  "kind": "benefit",
+  "topic": "Education",
+  "for": [
+   "parent",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Low-income families get $500, then $100 a year, up to $2,000, paid into a child's RESP with no contribution needed.",
+  "answer": "The Canada Learning Bond adds up to $2,000 to a child's RESP when family income is low enough. The first eligible year pays $500, then $100 for each later eligible year up to and including age 15. You do not have to put in any money, and past years you missed can be claimed later. For July 2026 to June 2027, the income limit for one to three children is adjusted family income of $58,523 or less.",
+  "who": "A child born in 2004 or later who is a Canadian resident with a social insurance number, is named in an RESP, and belongs to a low-income family. Children in care qualify. A youth can request it from age 18 until the day before turning 21.",
+  "amounts": [
+   {
+    "label": "First eligible year",
+    "value": "$500",
+    "source": 1
+   },
+   {
+    "label": "Each later eligible year to age 15",
+    "value": "$100",
+    "source": 1
+   },
+   {
+    "label": "Lifetime maximum",
+    "value": "$2,000",
+    "source": 1
+   },
+   {
+    "label": "Income limit for 1 to 3 children, July 2026 to June 2027",
+    "value": "$58,523",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "A primary caregiver can request it until the day before the child turns 18. The child can then request it until the day before turning 21.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "No line on your tax return. You must file returns and be eligible for the Canada child benefit. Request it through an RESP.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Canada Education Savings Act, s. 6",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-6.html"
+  },
+  "steps": [
+   {
+    "step": "Make sure you get the Canada child benefit",
+    "detail": "The primary caregiver must be eligible for it and must have filed income tax returns for each year being claimed."
+   },
+   {
+    "step": "Open an RESP for the child",
+    "detail": "You need an RESP to receive the bond, but you do not have to put any money in it."
+   },
+   {
+    "step": "Request the bond",
+    "detail": "Ask your RESP provider to request the Canada Learning Bond for each eligible year, including past ones."
+   },
+   {
+    "step": "Keep filing every year",
+    "detail": "Eligibility is checked from your adjusted family income each year."
+   }
+  ],
+  "needs": [
+   "Child's social insurance number",
+   "Your tax returns filed for the years you are claiming",
+   "An open RESP"
+  ],
+  "watch_outs": [
+   "The test uses adjusted family income, so a raise can stop the payments. The limit is below $66,036 for four children and below $73,577 for five.",
+   "If the child does not pursue post-secondary education, the bond is returned to the government.",
+   "Years you missed can be claimed later, but only until the day before the child turns 21.",
+   "For children born after 2023, the Act has the government notify the primary caregiver and open an RESP, unless the caregiver refuses.",
+   "The bond does not count toward the $50,000 lifetime RESP contribution limit."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your family income is the level shown, you have one to three children, and the child's first eligible year is this year ($500 paid into the child's RESP)",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": {
+      "by_income": [
+       500,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "max": {
+    "scenario": "A family that qualified in every year from the child's birth to age 15 collects the $2,000 lifetime maximum, paid into the child's RESP over those years. It does not depend on your income today.",
+    "components": [
+     {
+      "kind": "fixed",
+      "amount": {
+       "by_income": [
+        2000,
+        2000,
+        2000,
+        2000,
+        2000
+       ]
+      }
+     }
+    ]
+   },
+   "note": "The bond is paid into the child's RESP, not to you. In the first row, only the $40,000 column is under the 2026 to 2027 income limit of $58,523 for one to three children. The second row is a lifetime total, so it is the same at every income. Each year's amount is earned in a year the family qualified, and a missed year can be claimed later.",
+   "person": "a parent of one to three children, with family net income at the level shown"
+  },
+  "finance_measure": "Registered Education Savings Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-learning-bond.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The CLB is available for eligible children from low-income families born in 2004 or later and provides an initial payment of $500 for the first year the child is eligible, plus $100 for each additional year of eligibility, up to age 15, for a maximum of $2,000. Personal contributions are not required to receive the CLB.",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "| 1 to 3 | Less than or equal to $58,523 | 4 | Less than $66,036 | 5 | Less than $73,577",
+    "figure": "$58,523",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "A primary caregiver can request the CLB for an eligible child until the day before they turn 18",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-learning-bond.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the beneficiary does not pursue post-secondary education, the CLB is returned to the government.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-6.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) $100 in respect of any subsequent benefit year in which the beneficiary is a person less than 15 years of age at the beginning of the month immediately before the benefit year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/resp-contributions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Payments made to a RESP under the Canada Education Savings Act or under a designated provincial program are not included when determining if the lifetime limit has been exceeded.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "resp-cesg",
+   "resp-withdrawal-planning",
+   "canada-child-benefit",
+   "lower-income-for-ccb"
+  ]
+ },
+ {
+  "slug": "resp-withdrawal-planning",
+  "name": "Take RESP money out in the student's low-income years",
+  "short": "RESP withdrawal planning",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Education",
+  "for": [
+   "student",
+   "parent"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "RESP grants and growth are taxed to the student, who often owes little or nothing. Your own contributions come back tax-free.",
+  "answer": "RESP money leaves the plan in two ways. Your own contributions can be returned tax-free. The grants and growth leave as education payments, which the student reports as income, usually at little or no tax. Planning means taking the taxable payments in school years when the student has little other income. For full-time study, the first 13 consecutive weeks are capped at $8,000 of education payments, then no cap applies.",
+  "who": "RESP subscribers and students in a qualifying program: post-secondary level, at least three consecutive weeks, and at least 10 hours a week. Part-time students in a specified program can also get payments. Payments can continue for up to six months after studies end.",
+  "amounts": [
+   {
+    "label": "Education payment cap, first 13 consecutive weeks of full-time study",
+    "value": "$8,000",
+    "source": 1
+   },
+   {
+    "label": "Education payment cap, part-time, per 13 week period",
+    "value": "$4,000",
+    "source": 1
+   },
+   {
+    "label": "Extra tax on accumulated income payments to the subscriber",
+    "value": "20%",
+    "source": 3
+   },
+   {
+    "label": "Lifetime RRSP offset available on accumulated income payments",
+    "value": "$50,000",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "Payments count in the year the student receives them, so December 31 ends the 2026 tax year.",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "The student reports T4A box 042 on line 13000. Contributions returned to you are not reported.",
+   "t1_line": "13000",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.1",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.1.html"
+  },
+  "steps": [
+   {
+    "step": "Estimate the student's other income",
+    "detail": "Summer jobs and scholarships matter. A student with low income pays little tax on education payments."
+   },
+   {
+    "step": "Ask your provider for education payments first",
+    "detail": "The promoter pays them to or for the student. They carry the grants and growth."
+   },
+   {
+    "step": "Mix in contributions as needed",
+    "detail": "The promoter can pay a portion of your contributions to the student tax-free alongside the taxable payments."
+   },
+   {
+    "step": "Student files the T4A",
+    "detail": "The student reports the amount in box 042 on line 13000 of their own return."
+   }
+  ],
+  "needs": [
+   "RESP statement showing contributions, grants and growth",
+   "Student's enrolment proof",
+   "T4A slip with box 042 for the student"
+  ],
+  "watch_outs": [
+   "Education payments above the cap in the first 13 weeks of full-time study need approval from ESDC, case by case.",
+   "If the beneficiary does not go on to study, growth paid to you as an accumulated income payment is taxed at your rate plus an extra 20%.",
+   "Pulling out contributions when no beneficiary can take an education payment may trigger repayment of the grant.",
+   "A student whose education payments push their income above the basic personal amount can start paying tax. Spread the payments over school years if you can."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "$10,000 of RESP growth and grants is paid to a student as an education payment. The student also earns $5,000 from a part-time job and claims no tuition credit. The figure compares the student's tax on it with a parent, who earns the income shown from a job, paying tax on the same $10,000 of ordinary investment income.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "The parent",
+       "employment": "level",
+       "other": 10000
+      },
+      {
+       "label": "The student",
+       "employment": 5000
+      }
+     ],
+     "after": [
+      {
+       "label": "The parent",
+       "employment": "level"
+      },
+      {
+       "label": "The student",
+       "employment": 5000,
+       "other": 10000
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "The figure is the parent's tax avoided because the student pays none on $15,000. Taking the growth out to the subscriber instead, as an accumulated income payment, is a different case with an extra 20% tax. The model counts only the student's basic personal amount. Tuition credits can shrink the student's tax further.",
+   "person": "a parent with job income and a student who earns $5,000 from a part-time job"
+  },
+  "finance_measure": "Registered Education Savings Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/payments-resp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "for studies in a qualifying educational program - $8,000, for the first 13 consecutive weeks in such a program. ... for studies in a specified educational program - $4,000, for the 13-week period ending at the time of payment",
+    "figure": "$8,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/payments-resp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The promoter reports EAPs in box 042 on a T4A slip and sends a copy to the student. The student includes the EAPs as income on their income tax and benefit return for the year the student receives them.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/payments-resp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "An AIP is subject to two different taxes: the regular income tax and an additional tax of 20% (12% for residents of Quebec). ... a lifetime maximum of $50,000",
+    "figure": "20%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/services/benefits/education/education-savings/paying-education.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "EAPs are considered income for the beneficiary and are taxed when taken from the RESP. However, beneficiaries may not have much income during their studies, so it is possible that the beneficiary pays little to no tax when receiving an EAP.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/payments-resp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Subject to the terms and conditions of the RESP, the promoter can return your contributions to you tax free when the contract ends or at any time before.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/infocapsules/withdrawals.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "If contributions are withdrawn when no beneficiary in the RESP is eligible for an EAP, it may trigger the repayment of the CESG and the SAGES as these incentives are paid based on contributions.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-13000-other-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "registered education savings plan (RESP) payments (box 040 or box 042 of your T4A slip)(see line 41800)",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "resp-cesg",
+   "canada-learning-bond",
+   "tuition-tax-credit",
+   "tuition-transfer-carryforward"
+  ]
+ }
+]

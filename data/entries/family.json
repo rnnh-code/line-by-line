@@ -1,0 +1,2497 @@
+[
+ {
+  "slug": "canada-child-benefit",
+  "name": "Canada Child Benefit",
+  "short": "Canada Child Benefit",
+  "jurisdiction": "federal",
+  "kind": "benefit",
+  "topic": "Family and children",
+  "for": [
+   "parent",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Tax-free monthly payments for children under 18. Your 2026 return sets July 2027 to June 2028, up to $8,369 a year for a child under 6 (announced).",
+  "answer": "The Canada child benefit is a tax-free monthly payment for families raising children under 18. Your 2026 return sets the payments from July 2027 to June 2028: up to $8,369 a year for each child under 6 and $7,062 for ages 6 to 17, as announced in the CRA's indexation table. Until June 2027 the maximums are $8,157 and $6,883, based on your 2025 return. The reduction starts at adjusted family net income of $39,231 from July 2027 ($38,237 now). You apply once, and you and your partner each file every year.",
+  "who": "A parent who lives with a child under 18, is primarily responsible for the child's care and upbringing, and is a resident of Canada for tax purposes. Permanent residents and some temporary residents qualify. When both parents live together, only one of them gets the payment.",
+  "amounts": [
+   {
+    "label": "Maximum per child under 6, July 2027 to June 2028 (set by your 2026 return)",
+    "value": "$8,369",
+    "source": 6
+   },
+   {
+    "label": "Maximum per child aged 6 to 17, July 2027 to June 2028 (set by your 2026 return)",
+    "value": "$7,062",
+    "source": 6
+   },
+   {
+    "label": "Maximum per child under 6, July 2026 to June 2027 (set by your 2025 return)",
+    "value": "$8,157",
+    "source": 1
+   },
+   {
+    "label": "Maximum per child aged 6 to 17, July 2026 to June 2027 (set by your 2025 return)",
+    "value": "$6,883",
+    "source": 1
+   },
+   {
+    "label": "Reduction starts when adjusted family net income passes, July 2027 to June 2028",
+    "value": "$39,231",
+    "source": 9
+   },
+   {
+    "label": "Reduction starts when adjusted family net income passes, July 2026 to June 2027",
+    "value": "$38,237",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "File your 2026 return by April 30, 2027 to keep payments coming from July 2027",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Not claimed on the return. Apply once in CRA My Account or with Form RC66. The CRA recalculates each July from your filed return.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "RC66"
+  },
+  "law": {
+   "cite": "Income Tax Act, ss. 122.6 and 122.61",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.61.html"
+  },
+  "steps": [
+   {
+    "step": "Apply when a child is born or moves in",
+    "detail": "Apply as soon as you meet the conditions, in CRA My Account, through birth registration where it is offered, or by mailing Form RC66."
+   },
+   {
+    "step": "Send proof of birth if asked",
+    "detail": "You need proof of birth if the CRA has never paid benefits for the child and you apply online or by mail."
+   },
+   {
+    "step": "File a return every year",
+    "detail": "You and your spouse or common-law partner each file a return, even with no income. The CRA recalculates payments every July."
+   },
+   {
+    "step": "Tell the CRA about changes",
+    "detail": "Apply again or update your file when a child starts living with you, custody changes, or a shared custody arrangement begins or ends."
+   }
+  ],
+  "needs": [
+   "Your child's proof of birth, such as a birth certificate",
+   "Your and your spouse's or partner's net income from line 23600 of last year's return"
+  ],
+  "watch_outs": [
+   "Payments from July 2026 to June 2027 use your 2025 income. Your 2026 return does not change this year's payments. It sets July 2027 to June 2028.",
+   "If you or your partner skip filing, the benefit stops, even when neither of you had income.",
+   "The reduction is steeper with more children: 13.5% for two, 19% for three and 23% for four or more, on income over $38,237 until June 2027. The CRA's July 2027 threshold is $39,231, and the rates are taken as unchanged.",
+   "Only one payment goes to a household. The CRA presumes the female parent is primarily responsible. The other parent can apply with a signed letter from her.",
+   "The payments are not taxable and are not reported on your return."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: from July 2027 the benefit is $8,369 for a child under 6 and $7,062 for ages 6 to 17.",
+   "status": "announced",
+   "source": 6
+  },
+  "value": {
+   "scenario": "A single parent of one child under 6, at this family net income. July 2027 to June 2028 payments, set by your 2026 return.",
+   "person": "a single parent with one child under 6",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 8369,
+     "slopes": [
+      {
+       "above": 39231,
+       "rate": 0.07,
+       "to": 85001
+      },
+      {
+       "above": 85001,
+       "rate": 0.032
+      }
+     ]
+    }
+   ],
+   "note": "Every figure here is for July 2027 to June 2028 payments, the ones your 2026 return sets. These are the CRA's indexed amounts for July 2027 ($8,369, reduction from $39,231, second step at $85,001). The 7% and 3.2% reduction rates are taken as unchanged, because the table lists dollar amounts only. A couple's family net income adds both partners. More children raise the maximum and the reduction rates."
+  },
+  "finance_measure": "Canada Child Benefit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "under 6 years of age: $8,157 per year ($679.75 per month) ... 6 to 17 years of age: $6,883 per year ($573.58 per month)",
+    "figure": "$8,157",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your total payment is reduced by 7% of your income greater than $38,237. ... Your total payment is reduced by $3,123 + 3.2% of your income greater than $82,847.",
+    "figure": "7%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The Canada Revenue Agency (CRA) determines if you are entitled to CCB payments each year when you file your tax return. As family net income levels increase, the benefit amount is reduced. ... The Canada child benefit (CCB) payments are not taxable and benefit amounts do not have to be reported on your tax return.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/who-apply.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You live with a child who is under 18 years old ... You are primarily responsible for the care and upbringing of the child ... You are a resident of Canada for tax purposes",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To continue getting the CCB, you and your spouse or common-law partner each have to file tax returns every year, even if you have not received income in the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| CCB (base benefit, child under age 6) | $8,369 | $8,157 | $7,997 | $7,787 ... | CCB (base benefit, child aged 6 to 17) | $7,062 | $6,883 | $6,748 | $6,570",
+    "figure": "$8,369",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "reduced by 13.5% of your income greater than $38,237 ... reduced by 19% of your income greater than $38,237 ... reduced by 23% of your income greater than $38,237",
+    "figure": "13.5%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.61.html",
+    "publisher": "Justice Laws Website",
+    "quote": "If a person and, if the Minister so demands, the person's cohabiting spouse or common-law partner at the end of a taxation year have filed a return of income for the year, an overpayment on account of the person's liability under this Part for the year is deemed to have arisen",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Adjusted family net income at which phase out begins | $39,231 | $38,237 ... | Second phase out threshold | $85,001 | $82,847 ... | Base phase out amount for one eligible child | $3,204 | $3,123",
+    "figure": "$39,231",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lower-income-for-ccb",
+   "child-disability-benefit",
+   "ontario-child-benefit",
+   "groceries-and-essentials-benefit",
+   "file-a-return-to-get-benefits"
+  ]
+ },
+ {
+  "slug": "lower-income-for-ccb",
+  "name": "Use RRSP and other deductions to raise your Canada Child Benefit",
+  "short": "Deductions that lift your CCB",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Family and children",
+  "for": [
+   "parent",
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Deductions lower the family net income the CRA uses, so each dollar deducted can bring back 7 to 23 cents of Canada Child Benefit on top of the tax saved.",
+  "answer": "The Canada child benefit shrinks as your adjusted family net income rises, and that income is measured after deductions. So an RRSP contribution or a child care deduction cuts your tax and also raises next year's benefit. Between $39,231 and $85,001 of family income, every $1,000 you deduct brings back $70 with one child, $135 with two, $190 with three and $230 with four or more. These are the July 2027 to June 2028 amounts, the payments your 2026 deductions change. Until June 2027 the range is $38,237 to $82,847.",
+  "who": "Parents who get the Canada child benefit and have adjusted family net income above $39,231 (from July 2027), with room to contribute to an RRSP or child care costs to claim.",
+  "amounts": [
+   {
+    "label": "CCB reduction starts when adjusted family net income passes (July 2027 to June 2028, set by your 2026 return)",
+    "value": "$39,231",
+    "source": 5
+   },
+   {
+    "label": "Same starting point for July 2026 to June 2027 (set by your 2025 return)",
+    "value": "$38,237",
+    "source": 2
+   },
+   {
+    "label": "Rate on income over that, one child",
+    "value": "7%",
+    "source": 2
+   },
+   {
+    "label": "Rate on income over that, two children",
+    "value": "13.5%",
+    "source": 2
+   },
+   {
+    "label": "Rate on income over that, four or more children",
+    "value": "23%",
+    "source": 2
+   },
+   {
+    "label": "Benefit back per $1,000 deducted, one child, income $39,231 to $85,001 (July 2027 to June 2028)",
+    "value": "$70",
+    "derived": true,
+    "calc": "7% of $1,000"
+   }
+  ],
+  "deadline": {
+   "date": "2027-03-01",
+   "words": "RRSP contributions for the 2026 tax year are due March 1, 2027. File your 2026 return by April 30, 2027 to keep payments coming from July 2027",
+   "type": "rrsp"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 20800 for an RRSP deduction, line 21400 for child care. The benefit change follows automatically from line 23600.",
+   "t1_line": "20800",
+   "on_line": null,
+   "form": "Schedule 7"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.61",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.61.html"
+  },
+  "steps": [
+   {
+    "step": "Work out your family net income",
+    "detail": "Add line 23600 from your return and your partner's, then subtract any UCCB and RDSP income received."
+   },
+   {
+    "step": "Compare it to $39,231",
+    "detail": "Above that figure each extra dollar of income cuts the payment by 7% to 23%, depending on how many children you have. The figure was $38,237 for payments until June 2027."
+   },
+   {
+    "step": "Deduct before you file",
+    "detail": "Contribute to an RRSP by March 1, 2027, and claim child care expenses if you paid for care. Both lower line 23600. Different partners may claim each one, so read the watch-outs."
+   },
+   {
+    "step": "Check the effect",
+    "detail": "The CRA's child and family benefits calculator shows the payment at different income levels."
+   }
+  ],
+  "needs": [
+   "Both partners' net income from line 23600",
+   "Your RRSP deduction limit from your notice of assessment",
+   "Child care receipts"
+  ],
+  "watch_outs": [
+   "The effect arrives a year later. Your 2026 return changes payments from July 2027 to June 2028, not the payments you get now.",
+   "Above $85,001 the rate for one child drops to 3.2%, so the extra benefit is much smaller. The 3.2% is the CRA's current rate, taken as unchanged for July 2027.",
+   "Family net income adds both partners' line 23600, so the benefit gain is the same whichever partner makes the deduction.",
+   "You can choose which partner makes the RRSP deduction. The partner who contributes deducts it, within their own limit, so the higher earner can take it for the bigger tax saving. You cannot choose for child care. The partner with the lower net income generally must claim it. The higher earner can claim only in set cases, such as the lower earner being in school, ill, in prison or separated, and then the two of you can split the claim.",
+   "Do not contribute to an RRSP only for the benefit if you may need the money soon. Withdrawals are taxed later and raise your income in that year."
+  ],
+  "in_2027": {
+   "line": "The reduction is announced by the CRA under the indexation formula to start at $39,231 from July 2027.",
+   "status": "announced",
+   "source": 5
+  },
+  "value": {
+   "scenario": "A single parent of one child under 6, with family net income at the level shown, deducts a $10,000 RRSP contribution. The figure is only the extra Canada child benefit that the lower net income earns, for July 2027 to June 2028.",
+   "person": "a single parent with one child under 6",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": {
+      "by_income": [
+       54,
+       700,
+       320,
+       320,
+       0
+      ]
+     }
+    }
+   ],
+   "note": "The figure is only the extra Canada child benefit, a one-child estimate worked from the CRA's July 2027 amounts ($8,369, reduction from $39,231, second step at $85,001). The $10,000 RRSP deduction also defers income tax. That deferral is shown on the RRSP deduction entry and is not counted here, and the tax is due when the money comes out. Ontario Child Benefit gains are not counted. A couple would choose who deducts the RRSP, but child care usually goes to the lower earner.",
+   "nature": "paid"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "your family net income (line 23600 of your tax return, plus line 23600 of your spouse's or common-law partner's tax return, if applicable) ... minus any Universal Child Care Benefit (UCCB) and registered disability savings plan (RDSP) income received",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your total payment is reduced by 7% of your income greater than $38,237. ... Your total payment is reduced by 13.5% of your income greater than $38,237. ... Your total payment is reduced by 23% of your income greater than $38,237.",
+    "figure": "7%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your total payment is reduced by $3,123 + 3.2% of your income greater than $82,847.",
+    "figure": "3.2%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following amounts are for the payment period from July 2026 to June 2027 and are based on your AFNI from 2025.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Adjusted family net income at which phase out begins | $39,231 | $38,237 | $37,487 | $36,502",
+    "figure": "$39,231",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-20800-rrsp-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "March 1, 2027, is the deadline for contributing to your RRSP for amounts you want to deduct on your 2026 income tax and benefit return.",
+    "figure": "March 1, 2027",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Adjusted family net income at which phase out begins | $39,231 | $38,237 ... | Second phase out threshold | $85,001 | $82,847 ... | Base phase out amount for one eligible child | $3,204 | $3,123",
+    "figure": "$85,001",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributing-your-spouse-s-common-law-partner-s-rrsps.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The total amount you can deduct for contributions you make to your RRSP or your spouse's or common-law partner's RRSP cannot be more than your RRSP deduction limit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-claim-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, the person with the lower net income (including zero income) must claim the child care expenses.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-child-benefit",
+   "rrsp-deduction",
+   "child-care-expenses",
+   "ontario-child-benefit"
+  ]
+ },
+ {
+  "slug": "child-disability-benefit",
+  "name": "Child Disability Benefit",
+  "short": "Child Disability Benefit",
+  "jurisdiction": "federal",
+  "kind": "benefit",
+  "topic": "Family and children",
+  "for": [
+   "parent",
+   "disability",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A tax-free top-up to your CCB for each child with the DTC: up to $3,480 a year to June 2027, then $3,570 from July 2027, set by your 2026 return.",
+  "answer": "The child disability benefit is a tax-free monthly top-up paid with your Canada child benefit. Your 2026 return sets the payments from July 2027 to June 2028, up to $3,570 a year for each child who qualifies for the disability tax credit (CRA indexation table, announced). From July 2026 to June 2027 it pays up to $3,480 a year ($290.00 a month). It stays at the full amount until adjusted family net income passes $85,001 from July 2027 ($82,847 now). If you already get the CCB for a child with an approved certificate, it arrives automatically.",
+  "who": "Families who get the Canada child benefit for a child under 18 with a severe and prolonged impairment, where a medical practitioner certifies Form T2201 and the CRA approves the child for the disability tax credit.",
+  "amounts": [
+   {
+    "label": "Maximum per eligible child, July 2027 to June 2028 (set by your 2026 return)",
+    "value": "$3,570",
+    "source": 5
+   },
+   {
+    "label": "Maximum per eligible child, July 2026 to June 2027 (set by your 2025 return)",
+    "value": "$3,480",
+    "source": 1
+   },
+   {
+    "label": "Reduction starts when adjusted family net income passes, July 2027 to June 2028",
+    "value": "$85,001",
+    "source": 6
+   },
+   {
+    "label": "Reduction starts when adjusted family net income passes, July 2026 to June 2027",
+    "value": "$82,847",
+    "source": 2
+   },
+   {
+    "label": "Reduction rate, one eligible child (July 2026 to June 2027 rate, taken as unchanged)",
+    "value": "3.2%",
+    "source": 2
+   },
+   {
+    "label": "Reduction rate, two or more eligible children (same basis)",
+    "value": "5.7%",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Send Form T2201 any time. First-time payments are worked out for the current and two previous benefit years. File your 2026 return by April 30, 2027 to keep payments coming from July 2027.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Not claimed on the return. Get your child approved for the disability tax credit on Form T2201 and the CRA adds the benefit to your CCB.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2201"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.61",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.61.html"
+  },
+  "steps": [
+   {
+    "step": "Get the DTC certificate completed",
+    "detail": "A medical practitioner certifies Form T2201 and you send it to the CRA. You can send it at any time in the year."
+   },
+   {
+    "step": "Get the CCB",
+    "detail": "You must be eligible for the Canada child benefit. If you already get it, you do not apply for the child disability benefit."
+   },
+   {
+    "step": "Wait for the CRA to add it",
+    "detail": "Once the child is approved, the CRA calculates the benefit and pays it with your CCB."
+   },
+   {
+    "step": "Keep filing every year",
+    "detail": "You must stay eligible for the CCB and your child must stay eligible for the DTC."
+   }
+  ],
+  "needs": [
+   "Form T2201, Disability Tax Credit Certificate, completed by a medical practitioner",
+   "Your CCB account details"
+  ],
+  "watch_outs": [
+   "No DTC approval means no benefit. The child must be approved by the CRA, not just diagnosed.",
+   "The reduction starts at $82,847 until June 2027 and at $85,001 from July 2027. It is 3.2% of income over that for one eligible child and 5.7% for two or more.",
+   "If this is the first time you get it, the CRA backdates it for the current and two previous benefit years. For earlier years you must send a written request.",
+   "The payments are tax-free."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: from July 2027 the maximum rises to $3,570.",
+   "status": "announced",
+   "source": 5
+  },
+  "value": {
+   "scenario": "A family with one child under 18 who qualifies for the DTC, at this family net income. July 2027 to June 2028 payments, set by your 2026 return.",
+   "person": "a family with a child who has an approved disability tax credit",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 3570,
+     "slopes": [
+      {
+       "above": 85001,
+       "rate": 0.032
+      }
+     ]
+    }
+   ],
+   "max": {
+    "scenario": "A family with two children who both qualify for the DTC. July 2027 to June 2028 payments, set by your 2026 return.",
+    "person": "a family with a child who has an approved disability tax credit",
+    "components": [
+     {
+      "kind": "refundable",
+      "amount": 7140,
+      "slopes": [
+       {
+        "above": 85001,
+        "rate": 0.057
+       }
+      ]
+     }
+    ]
+   },
+   "note": "Every figure here is for July 2027 to June 2028 payments, the ones your 2026 return sets. They sit on top of the Canada child benefit. The CRA's 2027 table lists the $3,570 maximum and the $85,001 threshold only, so the 3.2% and 5.7% rates are taken as unchanged."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC.",
+    "figure": "$3,480",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The benefit starts being reduced when the adjusted family net income is greater than $82,847. ... the reduction is 3.2% of the amount of adjusted family net income greater than $82,847. ... the reduction is 5.7% of the amount of adjusted family net income greater than $82,847.",
+    "figure": "$82,847",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You must be eligible for the Canada child benefit (CCB) ... Your child must be eligible for the disability tax credit (DTC) ... If you are already getting the CCB for your child who is eligible for the DTC, you do not need to apply for the CDB. You will get it automatically.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If this is the first time you're getting the CDB, the CRA will automatically calculate your payments for the current and two previous benefit years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Maximum benefit | $3,570 | $3,480 | $3,411 | $3,322",
+    "figure": "$3,570",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Maximum benefit | $3,570 | $3,480 ... | Family net income threshold for phase out | $85,001 | $82,847",
+    "figure": "$85,001",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-child-benefit",
+   "disability-tax-credit",
+   "rdsp",
+   "ontario-child-benefit"
+  ]
+ },
+ {
+  "slug": "child-care-expenses",
+  "name": "Child care expenses deduction",
+  "short": "Child care expenses deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Family and children",
+  "for": [
+   "parent",
+   "employee",
+   "self-employed",
+   "student"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Deduct what you pay for child care so you can work or study, up to $8,000 for a child under 7, $5,000 for ages 7 to 16 and $11,000 for a child with a DTC.",
+  "answer": "If you pay someone to look after your child so you can earn income, go to school or do funded research, you can deduct the cost. The yearly limit per child is $8,000 under age 7, $5,000 for other children, and $11,000 for a child who qualifies for the disability tax credit. Your total claim cannot top two thirds of your earned income. In most couples the partner with the lower net income must claim it, and the deduction also cuts Ontario tax.",
+  "who": "Parents who paid for child care in 2026 for an eligible child to work, study or carry out research under a grant. The child is generally under 16, or older with an infirmity and dependent on you. The lower-income partner generally claims.",
+  "amounts": [
+   {
+    "label": "Limit per child under 7 at year end",
+    "value": "$8,000",
+    "source": 3
+   },
+   {
+    "label": "Limit per child, other children",
+    "value": "$5,000",
+    "source": 3
+   },
+   {
+    "label": "Limit per child who qualifies for the DTC",
+    "value": "$11,000",
+    "source": 3
+   },
+   {
+    "label": "Overall cap as a share of your earned income",
+    "value": "2/3",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 21400, with Form T778",
+   "t1_line": "21400",
+   "on_line": null,
+   "form": "T778"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 63",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-63.html"
+  },
+  "steps": [
+   {
+    "step": "Collect receipts",
+    "detail": "The person or organization who looked after the child must give you a receipt showing the services. For an individual, the receipt must show their social insurance number."
+   },
+   {
+    "step": "Decide who claims",
+    "detail": "The partner with the lower net income, including zero, generally must claim the expenses."
+   },
+   {
+    "step": "Fill out Form T778",
+    "detail": "Complete Parts A and B. Complete Part C only if you are the higher-income partner and a listed situation applied, and Part D if you were in school."
+   },
+   {
+    "step": "Enter the result on line 21400",
+    "detail": "The deduction lowers your net income, which also helps income-tested benefits."
+   }
+  ],
+  "needs": [
+   "Receipts from each caregiver, camp or centre",
+   "Social insurance number of any individual caregiver",
+   "Both partners' net incomes"
+  ],
+  "watch_outs": [
+   "You cannot carry unclaimed expenses forward to another year.",
+   "The lower-income partner generally claims. The higher earner can claim only in narrow cases such as a partner in school, in hospital or infirm.",
+   "You cannot claim costs for care provided by a related person under 18.",
+   "The claim cannot exceed two thirds of your earned income or the per-child limits, whichever total is smaller.",
+   "Ontario's CARE credit is worked out from this deduction. See that entry for the extra refund."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "A single parent with one child under 7 earns the income shown from a job and claims $8,000 of child care. The parent already claims the eligible dependant amount and the child's amount in Ontario's tax reduction, with or without the child care claim.",
+   "person": "a single parent with job income who claims the eligible dependant amount for the child",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1,
+       "eligible_dependant": 0
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1,
+       "eligible_dependant": 0,
+       "deduction": 8000
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "max": {
+    "scenario": "A single parent with one child who qualifies for the disability tax credit claims $11,000 of child care. The parent claims the eligible dependant amount and both of the child's Ontario tax reduction amounts, with or without the child care claim.",
+    "person": "a single parent with job income who claims the eligible dependant amount for the child",
+    "components": [
+     {
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "employment": "level",
+        "dependants": 2,
+        "eligible_dependant": 0
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "employment": "level",
+        "dependants": 2,
+        "eligible_dependant": 0,
+        "deduction": 11000
+       }
+      ],
+      "couple": false
+     }
+    ]
+   },
+   "note": "This is the tax the deduction saves. At $40,000 the saving is held down by the tax left to cut, so the $11,000 claim adds nothing over the $8,000 claim. Ontario's CARE credit is extra, on top of it, and comes from the same $8,000 of fees, so the two figures add up for those fees."
+  },
+  "finance_measure": "Child Care Expense Deduction",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Child care expenses are amounts you or another person paid to have someone else look after an eligible child so you could earn income, go to school, or carry on research under a grant.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/who-claim-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, the person with the lower net income (including zero income) must claim the child care expenses.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-63.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) $11,000, if the child is a person in respect of whom an amount may be deducted under section 118.3 in computing a taxpayer's tax payable under this Part for the year, and ... (i) $8,000, if the child is under 7 years of age at the end of the year, and ... (ii) $5,000, in any other case",
+    "figure": "$8,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-63.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(e) the lesser of (i) 2/3 of the taxpayer's earned income for the year, and (ii) the total of all amounts each of which is the annual child care expense amount in respect of an eligible child of the taxpayer for the year",
+    "figure": "2/3",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/how-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot carry forward unclaimed expenses to another year. ... The individual or organization who provided the child care services must give you a receipt indicating the services provided. ... If an individual provided these services, make sure the receipt shows the individual's social insurance number.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21400-child-care-expenses/expenses-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Since the child care services are being provided by a person under 18 years of age who is related to you, you are not entitled to make a claim for child care expenses.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The maximum deduction is $8,000 for each child under age seven, $5,000 for each child aged seven to 16 ... and $11,000 for each child of any age with a severe and prolonged disability (i.e., eligible for the disability credit). Generally, the deduction must be claimed by the spouse or common-law partner with the lower income.",
+    "figure": "$8,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-care-credit",
+   "lower-income-for-ccb",
+   "canada-child-benefit",
+   "disability-tax-credit"
+  ]
+ },
+ {
+  "slug": "spouse-amount",
+  "name": "Spouse or common-law partner amount",
+  "short": "Spouse or partner amount",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Family and children",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A tax credit for supporting a spouse or partner with little income: up to $16,452 federally and $11,029 in Ontario for 2026, shrinking as their income rises.",
+  "answer": "If you support a spouse or common-law partner who has little or no income, you can claim a credit for them. For 2026 the federal amount is up to $16,452, less your partner's net income, and it earns a 14% credit. Ontario has its own amount of up to $11,029, less your partner's net income above $1,103. The credit ends once your partner's net income reaches your basic personal amount, and only one of you can claim it.",
+  "who": "Married or common-law partners where you supported your spouse or partner during the year and their net income was below your basic personal amount. The amount is lower if your own net income is very high. Only one partner can claim.",
+  "amounts": [
+   {
+    "label": "Federal maximum for 2026",
+    "value": "$16,452",
+    "source": 1
+   },
+   {
+    "label": "Federal maximum when your net income is at the top bracket",
+    "value": "$14,829",
+    "source": 2
+   },
+   {
+    "label": "Ontario maximum for 2026",
+    "value": "$11,029",
+    "source": 5
+   },
+   {
+    "label": "Ontario: reduced by partner's net income above",
+    "value": "$1,103",
+    "source": 5
+   },
+   {
+    "label": "Ontario: nil when partner's net income reaches",
+    "value": "$12,132",
+    "source": 5
+   },
+   {
+    "label": "Federal credit rate",
+    "value": "14%",
+    "source": 8
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 30300, with Schedule 5; Ontario line 58120 on the 2025 form",
+   "t1_line": "30300",
+   "on_line": "ON428 line 58120",
+   "form": "Schedule 5"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118(1)(a)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html"
+  },
+  "steps": [
+   {
+    "step": "Find your spouse's net income",
+    "detail": "Use line 23600 of their return, or an estimate if they do not file."
+   },
+   {
+    "step": "Complete Schedule 5",
+    "detail": "Schedule 5 works out the federal amount. Enter the result on line 30300."
+   },
+   {
+    "step": "Complete your Ontario form",
+    "detail": "Complete the calculation for line 58120 on Form ON428 to get the Ontario amount."
+   },
+   {
+    "step": "Check that only one of you claims it",
+    "detail": "Only one spouse or common-law partner may claim the amount in any given year."
+   }
+  ],
+  "needs": [
+   "Your spouse's or partner's net income for the full year",
+   "Date of any marriage, separation or reconciliation in 2026"
+  ],
+  "watch_outs": [
+   "If you paid support to your spouse and were separated for part of the year, you can claim the better of the spouse amount or your deductible support payments, not both.",
+   "Use your spouse's net income for the full year if you married, became common-law partners, or separated and got back together in the year.",
+   "If you separated and were not back together on December 31, reduce your claim by your spouse's net income from before the separation.",
+   "If your spouse is infirm and dependent on you, the Canada caregiver amount can raise your claim. See that entry.",
+   "A spouse with income above your basic personal amount gives you no claim."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the federal maximum rises to $16,879 for 2027.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You earn the income shown from a job and your spouse has no income during 2026.",
+   "person": "someone with job income supporting a spouse or partner who has no income",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level"
+      },
+      {
+       "label": "Your spouse"
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "claims_spouse": true
+      },
+      {
+       "label": "Your spouse"
+      }
+     ],
+     "couple": true
+    }
+   ],
+   "note": "Federally, every dollar of your spouse's net income reduces the amount by a dollar. Ontario reduces its amount only by net income above $1,103."
+  },
+  "finance_measure": "Spouse or Common-Law Partner Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Spouse or common-law partner amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins | $16,879 | $16,452 | $16,129 | $15,705",
+    "figure": "$16,452",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Spouse or common-law partner amount (maximum) for individuals whose net income for the year is greater than the amount at which the 33% tax bracket begins | $15,214 | $14,829 | $14,538 | $14,156",
+    "figure": "$14,829",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your spouse's or common-law partner's net income (line 23600 of their return or an estimate if they are not filing) was less than either: ... your basic personal amount (line 30000) ... Only one spouse or common-law partner may claim the amount in any given year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "in the case of an individual who at any time in the year is a married person or a person who is in a common-law partnership who supports the individual's spouse or common-law partner and is not living separate and apart",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "| Spouse or Common-Law Partner Credit, the maximum claim Reduced by the spouse's or common-law partner's net income above $1,103 Fully phased out when the spouse's or common-law partner's net income reaches $12,132 | $11,029",
+    "figure": "$11,029",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| line 30300 | line 58120",
+    "figure": "58120",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30300-spouse-common-law-partner-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you can claim whichever amount is better for you: the deductible support payments amount (line 22000) the spouse or common-law partner amount (line 30300)",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Spouse or Common-Law Partner Credit - Tax filers who are married or have a common-law partner may claim 5.05 per cent of $11,029 less the amount by which their spouse's or common-law partner's net income exceeds $1,103.",
+    "figure": "5.05 per cent",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "eligible-dependant",
+   "canada-caregiver-amount",
+   "support-payments",
+   "basic-personal-amount"
+  ]
+ },
+ {
+  "slug": "eligible-dependant",
+  "name": "Amount for an eligible dependant",
+  "short": "Eligible dependant amount",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Family and children",
+  "for": [
+   "parent",
+   "caregiver"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A credit for single parents and others supporting a relative at home: up to $16,452 federally and $11,029 in Ontario for 2026.",
+  "answer": "If you are single, divorced, separated or widowed and support a relative who lives with you in a home you maintain, you can claim a credit for that person. For 2026 the federal amount is up to $16,452, reduced by every dollar of the dependant's net income. Ontario's is up to $11,029, reduced only by net income above $1,103. It is usually claimed for a child under 18, but a parent, grandparent or infirm adult relative can qualify. Each household gets one claim, even with several dependants.",
+  "who": "A person with no spouse or partner living with and supporting them, who supported a related dependant living in a home they maintained: a child, grandchild, brother or sister under 18, an infirm adult relative, or a parent or grandparent.",
+  "amounts": [
+   {
+    "label": "Federal maximum for 2026",
+    "value": "$16,452",
+    "source": 1
+   },
+   {
+    "label": "Ontario maximum for 2026",
+    "value": "$11,029",
+    "source": 4
+   },
+   {
+    "label": "Ontario: reduced by dependant's net income above",
+    "value": "$1,103",
+    "source": 4
+   },
+   {
+    "label": "Ontario: nil when dependant's net income reaches",
+    "value": "$12,132",
+    "source": 4
+   },
+   {
+    "label": "Federal credit rate",
+    "value": "14%",
+    "source": 7
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 30400, with Schedule 5; Ontario line 58160 on the 2025 form",
+   "t1_line": "30400",
+   "on_line": "ON428 line 58160",
+   "form": "Schedule 5"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118(1)(b)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm you qualify",
+    "detail": "You were single, divorced, separated or widowed, did not claim the spouse amount, and supported the dependant in a home you maintained."
+   },
+   {
+    "step": "Check the dependant's net income",
+    "detail": "Use line 23600 of their return, or an estimate. Their income reduces your amount."
+   },
+   {
+    "step": "Complete Schedule 5",
+    "detail": "Schedule 5 calculates the federal amount for line 30400."
+   },
+   {
+    "step": "Complete the Ontario calculation",
+    "detail": "Complete the calculation for line 58160 on Form ON428."
+   }
+  ],
+  "needs": [
+   "The dependant's net income",
+   "Proof the dependant lived with you in a home you maintained",
+   "Any support payment order or agreement"
+  ],
+  "watch_outs": [
+   "Each household is allowed one claim for this amount, even if there is more than one dependant in the household.",
+   "If you paid child support for the child, you generally cannot claim this amount. You can choose it or your deductible support payments in some separation cases.",
+   "With shared custody, if you and the other person both qualify and cannot agree on who claims, neither of you can claim.",
+   "You cannot split the amount. Once it is claimed for a dependant 18 or older, no one else can claim it for that person.",
+   "An infirm dependant may also bring the Canada caregiver amount."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the federal maximum rises to $16,879 for 2027.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You are a single parent with job income, supporting one child under 18 who has no income. You claim the child's amount in Ontario's tax reduction with or without this credit.",
+   "person": "a single parent with job income",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1,
+       "eligible_dependant": 0
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "Federally, every dollar of the dependant's net income reduces the amount by a dollar. Ontario reduces its amount only by net income above $1,103."
+  },
+  "finance_measure": "Eligible Dependant Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Amount for an eligible dependant (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins | $16,879 | $16,452 | $16,129 | $15,705",
+    "figure": "$16,452",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, you can claim the amount for an eligible dependant if you meet all of the following conditions: ... You did not claim the spouse or common-law partner amount (line 30300) on your tax return for the year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Another person in your household is claiming the amount (only one claim per household) ... Someone else is claiming the amount at line 30400 for the same dependant (if two people are eligible and cannot agree, neither person can claim the amount) ... You paid child support for the dependant in the year, except if:",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "| Eligible Dependant Credit, the maximum claim Reduced by dependant's net income above $1,103 Fully phased out when dependant's net income reaches $12,132 | $11,029",
+    "figure": "$11,029",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| line 30400 | line 58160",
+    "figure": "58160",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30400-amount-eligible-dependant.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The eligible dependant must be related to you by blood, marriage, common-law partnership, or adoption. ... Your child, grandchild, brother, or sister under 18 years of age",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "in the case of an individual who does not claim a deduction for the year because of paragraph 118(1)(a) and who, at any time in the year,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "spouse-amount",
+   "canada-caregiver-amount",
+   "support-payments",
+   "ontario-tax-reduction"
+  ]
+ },
+ {
+  "slug": "canada-caregiver-amount",
+  "name": "Canada caregiver amount",
+  "short": "Canada caregiver amount",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Family and children",
+  "for": [
+   "caregiver",
+   "parent",
+   "disability"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A credit for supporting an infirm relative: up to $8,773 federally for an adult relative and $2,740 for an infirm child, plus Ontario's $6,122.",
+  "answer": "If you support a family member with a physical or mental infirmity, you may claim a caregiver amount. For 2026 the federal amount is up to $8,773 for an infirm adult relative such as a parent, grandchild or sibling, reduced by their net income above $20,601. A $2,740 amount applies to an infirm child under 18, an infirm spouse or an infirm eligible dependant. Ontario adds up to $6,122 for an adult relative.",
+  "who": "People who support a spouse, partner, child or other relative with a mental or physical infirmity that makes them dependent for a long period. A temporary illness or injury does not count. An adult relative's net income must be low enough for the amount to apply.",
+  "amounts": [
+   {
+    "label": "Federal, infirm adult relative (line 30450), 2026",
+    "value": "$8,773",
+    "source": 2
+   },
+   {
+    "label": "Federal, infirm child under 18, infirm spouse or dependant (top-up), 2026",
+    "value": "$2,740",
+    "source": 1
+   },
+   {
+    "label": "Reduced by dependant's net income above",
+    "value": "$20,601",
+    "source": 3
+   },
+   {
+    "label": "Ontario maximum per dependant",
+    "value": "$6,122",
+    "source": 7
+   },
+   {
+    "label": "Ontario: reduced by dependant's net income above",
+    "value": "$20,944",
+    "source": 7
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 lines 30425, 30450 or 30500, with Schedule 5; Ontario line 58185 on the 2025 form",
+   "t1_line": "30450",
+   "on_line": "ON428 line 58185",
+   "form": "Schedule 5"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118(1)(d)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html"
+  },
+  "steps": [
+   {
+    "step": "Pick the right line",
+    "detail": "Line 30425 tops up the spouse or eligible dependant amount, line 30450 covers other infirm adults, and line 30500 covers infirm children under 18."
+   },
+   {
+    "step": "Check the dependant's net income",
+    "detail": "For adults, the amount is reduced once their net income passes $20,601."
+   },
+   {
+    "step": "Complete Schedule 5",
+    "detail": "Schedule 5 calculates the federal claim for each line."
+   },
+   {
+    "step": "Work out the Ontario claim",
+    "detail": "For an adult relative, complete the Ontario caregiver calculation for line 58185 on Form ON428."
+   }
+  ],
+  "needs": [
+   "The dependant's net income for the year",
+   "Medical information showing the infirmity and long-term dependency",
+   "Your relationship to the dependant"
+  ],
+  "watch_outs": [
+   "The dependency must be solely due to the infirmity. A temporary illness or injury is not an infirmity for this credit.",
+   "For adults, no one else may claim an amount for the same person on line 30300 or 30400 if you are using line 30450.",
+   "There is no income test for an infirm child under 18.",
+   "The credit is non-refundable, so it only helps if you owe tax."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes to make the credit refundable from 2027, so you could get it with little or no tax payable.",
+   "status": "proposed",
+   "source": 9
+  },
+  "value": {
+   "scenario": "You have job income and support a parent with an infirmity whose net income is $15,000. You already claim their amount in Ontario's tax reduction, and no other credit for them.",
+   "person": "someone with job income supporting an infirm parent",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1,
+       "credit_fed": 8773,
+       "credit_on": 6122
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "The parent's $15,000 net income is below the $20,601 federal and $20,944 Ontario thresholds, so both full amounts apply. A dependant's net income above the threshold reduces the amount dollar for dollar."
+  },
+  "finance_measure": "Canada Caregiver Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Canada caregiver amount for children under age 18, a dependant spouse or common-law partner, an eligible dependant | $2,812 | $2,740 | $2,687 | $2,616",
+    "figure": "$2,740",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Canada caregiver amount for other infirm dependants age 18 or older (maximum amount) | $9,001 | $8,773 | $8,601 | $8,375",
+    "figure": "$8,773",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Net income threshold for Canada caregiver amount | $21,136 | $20,601 | $20,197 | $19,666",
+    "figure": "$20,601",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30450-caregiver-infirm-dependant.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the dependency must be solely due to that infirmity ... A temporary illness or injury is not considered to be an infirmity for the purpose of the Canada caregiver amount.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30499-30500-canada-caregiver-infirm-children-under-18-years.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The child had a mental or physical infirmity that will make them dependent on others for a long, continuous period of indefinite duration",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30425-caregiver-spouse-dependant.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You supported your spouse or common-law partner (line 30300) or another eligible dependant who is 18 years of age or older (line 30400) ... That person had a mental or physical infirmity",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Ontario Caregiver Credit - Tax filers with a dependent adult relative with an infirmity may claim a credit equal to 5.05 per cent of $6,122, less the amount by which the dependant's net income for the year exceeds $20,944.",
+    "figure": "$6,122",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Line 58185 - Ontario caregiver amount You may be able to claim this amount for an eligible relative who was dependent on you because of a mental or physical impairment at any time in the year.",
+    "figure": "58185",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to make the CCC refundable to ensure that eligible caregivers can receive the full amount even if they have little or no tax liability. ... This measure would apply to the 2027 and subsequent taxation years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The credit amount is reduced dollar-for-dollar by the dependant's net income above a specific threshold ($21,136 in 2027). No income test applies in respect of an infirm child under age 18.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the dependent person is, at the end of the taxation year, 18 years of age or older and is, at any time in the year, dependent on the individual by reason of mental or physical infirmity, or",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "spouse-amount",
+   "eligible-dependant",
+   "medical-expenses",
+   "disability-tax-credit"
+  ]
+ },
+ {
+  "slug": "adoption-expenses",
+  "name": "Adoption expenses credit",
+  "short": "Adoption expenses credit",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Family and children",
+  "for": [
+   "parent"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A credit on adoption costs in the year the adoption is finalized: up to $19,972 of expenses federally and $15,846 in Ontario, per child.",
+  "answer": "When you adopt a child under 18, you can claim a credit on the costs of the adoption. For 2026 the federal credit covers up to $19,972 of eligible expenses for each child, and Ontario's covers up to $15,846. You claim all the expenses for the whole adoption period in one year, the tax year in which the adoption period ends, even if the process took longer than a year. Reimbursements and other assistance reduce what you can claim.",
+  "who": "Adoptive parents of a child who was under 18 when the adoption order was issued or recognized by a government in Canada. Two adoptive parents can share the claim for one child.",
+  "amounts": [
+   {
+    "label": "Federal maximum eligible expenses per child, 2026",
+    "value": "$19,972",
+    "source": 4
+   },
+   {
+    "label": "Ontario maximum eligible expenses per child, 2026",
+    "value": "$15,846",
+    "source": 5
+   },
+   {
+    "label": "Federal credit rate",
+    "value": "14%",
+    "source": 8
+   },
+   {
+    "label": "Ontario credit rate",
+    "value": "5.05 per cent",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 31300; Ontario line 58330 on the 2025 form",
+   "t1_line": "31300",
+   "on_line": "ON428 line 58330",
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.01",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.01.html"
+  },
+  "steps": [
+   {
+    "step": "Find the adoption period",
+    "detail": "It ends when the adoption order is issued or recognized, or when the child first lives with you permanently, whichever is later."
+   },
+   {
+    "step": "Total the eligible expenses",
+    "detail": "Add agency fees, court and legal costs, reasonable travel and living costs, translation fees and mandatory foreign institution fees."
+   },
+   {
+    "step": "Subtract any reimbursement",
+    "detail": "Take off any reimbursement or other assistance you or anyone else received or can receive."
+   },
+   {
+    "step": "Claim it in the year the period ends",
+    "detail": "Enter the result on line 31300 and complete the Ontario claim for line 58330."
+   }
+  ],
+  "needs": [
+   "Receipts for agency, court, legal, travel and translation costs",
+   "The adoption order or proof it was recognized",
+   "Details of any reimbursements"
+  ],
+  "watch_outs": [
+   "You must claim in the tax year that includes the end of the adoption period, even if the process spanned more than one year.",
+   "Two adoptive parents can split the amount, but the combined claim for each child cannot exceed one maximum.",
+   "The credit is non-refundable, so it only helps if you owe tax.",
+   "Reimbursements, such as employer or government help, reduce your claim."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes an optional flat amount of $1,200 per adopted child instead of actual expenses.",
+   "status": "proposed",
+   "source": 7
+  },
+  "value": {
+   "scenario": "You are a single adoptive parent with job income. You finalize an adoption in 2026 and pay $15,000 of eligible expenses. You already claim the eligible dependant amount and the child's amount in Ontario's tax reduction.",
+   "person": "a single adoptive parent with job income who claims the eligible dependant amount for the child",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1,
+       "eligible_dependant": 0
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1,
+       "eligible_dependant": 0,
+       "credit_fed": 15000,
+       "credit_on": 15000
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "max": {
+    "scenario": "The same single parent has eligible expenses at the 2026 maximum for one child ($19,972 federally and $15,846 in Ontario)",
+    "person": "an adoptive parent",
+    "components": [
+     {
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "employment": "level",
+        "dependants": 1,
+        "eligible_dependant": 0
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "employment": "level",
+        "dependants": 1,
+        "eligible_dependant": 0,
+        "credit_fed": 19972,
+        "credit_on": 15846
+       }
+      ],
+      "couple": false
+     }
+    ]
+   },
+   "note": "The credit is non-refundable, so it cannot reduce tax below zero."
+  },
+  "finance_measure": "Adoption Expense Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31300-adoption-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "An eligible child is a child under 18 years of age at the time that an adoption order is issued or recognized by a government in Canada.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31300-adoption-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "your claim must be made for the tax year that includes the end of the adoption period for the eligible child, even if the adoption process took more than one year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31300-adoption-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim the total amount of eligible adoption expenses for the entire adoption period, minus any reimbursements or other forms of assistance that you or anyone else received, or is entitled to receive, up to the maximum claim amounts for each eligible child.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The Adoption Expense Tax Credit allows adoptive parents to claim up to $19,972 in eligible adoption expenses in 2026 relating to the adoption of a child under the age of 18.",
+    "figure": "$19,972",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Adoption Expense Credit - Tax filers may claim eligible expenses incurred to adopt a child under 18 years of age. The credit is equal to 5.05 per cent of eligible adoption expenses up to $15,846 for each child.",
+    "figure": "$15,846",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Line 58330 - Adoption expenses You can claim this amount if the rules are met for claiming the amount on line 31300 of your return. ... Two adoptive parents can split the amount if the total combined claim for eligible expenses for each child is not more than the amount before the split.",
+    "figure": "58330",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to allow eligible adoptive parents to calculate the Adoption Expense Tax Credit using an optional flat expense amount of $1,200 per adopted child in the year an adoption is completed, instead of their actual eligible adoption expenses. ... These measures, described below, would apply to the 2027 and subsequent taxation years.",
+    "figure": "$1,200",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31300-adoption-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "fees paid to an adoption agency licensed by a provincial or territorial government ... court costs and legal and administrative expenses related to an adoption order for the child ... reasonable and necessary travel and living expenses of the child and the adoptive parents",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "eligible-dependant",
+   "child-care-expenses",
+   "canada-child-benefit"
+  ]
+ },
+ {
+  "slug": "support-payments",
+  "name": "Spousal support payments deduction",
+  "short": "Spousal support deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Family and children",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Spousal or partner support you pay under a court order or written agreement comes off your income. Child support does not.",
+  "answer": "If you pay support to a current or former spouse or common-law partner under a court order or written agreement, the deductible part comes off your income, which also cuts your Ontario tax. Child support is not deductible. You report the total support paid on line 21999 and only the deductible part on line 22000. In the CRA's example, $18,000 of payments included $6,000 of spousal support, so $6,000 was deductible. Register the order or agreement with the CRA.",
+  "who": "A person who paid support after 1996 to a spouse or partner they were living separate and apart from, under a court order or written agreement. Amounts above what the order or agreement requires, such as gifts, do not count.",
+  "amounts": [
+   {
+    "label": "Deduction cap for spousal or partner support",
+    "value": "No dollar cap",
+    "source": 3
+   },
+   {
+    "label": "Deductible part in the CRA's example of $18,000 paid",
+    "value": "$6,000",
+    "source": 2
+   },
+   {
+    "label": "Child support amounts deductible",
+    "value": "None",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "Only support paid by December 31, 2026 counts for 2026. Claim on your return due April 30, 2027.",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 21999 (total paid) and line 22000 (deductible part)",
+   "t1_line": "22000",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 60(b)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html"
+  },
+  "steps": [
+   {
+    "step": "Split your payments",
+    "detail": "Separate spousal or partner support from child support, using your court order or agreement."
+   },
+   {
+    "step": "Register the order or agreement",
+    "detail": "You also have to register your court order or written agreement with the CRA."
+   },
+   {
+    "step": "Enter the totals",
+    "detail": "Put the total of all support paid on line 21999 and the deductible part on line 22000."
+   },
+   {
+    "step": "Keep the documents",
+    "detail": "Keep the order or agreement and your payment records in case the CRA asks."
+   }
+  ],
+  "needs": [
+   "The court order or written agreement",
+   "Records of every payment made in 2026",
+   "Proof the order or agreement is registered with the CRA"
+  ],
+  "watch_outs": [
+   "Child support is not deductible, even when it sits in the same order as spousal support. Line 21999 includes it and line 22000 does not.",
+   "Do not include amounts above what the order or agreement says, such as pocket money or gifts sent to your children.",
+   "In most cases you cannot also claim the spouse or dependant credit for the person you pay support to if you deduct the support or lived apart all year.",
+   "Fill out both line 21999 and line 22000 correctly or your claim can be delayed or denied."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You pay $500 a month of spousal support under a written agreement",
+   "person": "someone paying spousal support to a former partner",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 6000
+    }
+   ],
+   "note": "The person receiving spousal support generally reports it as income."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-21999-22000-support-payments-made.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you are claiming deductible support payments, enter on line 21999 of your tax return the total amount of support payments you paid under a court orders or written agreements. This includes any non-deductible child support payments you made.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-21999-22000-support-payments-made.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Gene enters the total support payments amount of $18,000 on line 21999 of his 2025 tax return. On line 22000 of his 2025 tax return, he enters $6,000. This is the spousal support amount, which is the deductible part of his support payments.",
+    "figure": "$6,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is the total of all amounts each of which is a support amount paid after 1996 and before the end of the year by the taxpayer to a particular person, where the taxpayer and the particular person were living separate and apart at the time the amount was paid,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is the total of all amounts each of which is a child support amount that became payable by the taxpayer to the particular person under an agreement or order on or after its commencement day and before the end of the year in respect of a period that began on or after its commencement day, and",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-21999-22000-support-payments-made.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You also have to register your court order or written agreement with the Canada Revenue Agency (CRA). ... Make sure that both line 21999 and line 22000 are filled out correctly to avoid your claim being delayed or denied.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-21999-22000-support-payments-made.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In most circumstances, you cannot claim a personal tax credit(s) for a particular person (spouse or common-law partner or child) if you had to make support payments for that person to your current or former spouse or common law partner.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-21999-22000-support-payments-made.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Do not include amounts you paid that are more than the amounts specified in the order or agreement, such as pocket money or gifts that you sent directly to your children.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "spouse-amount",
+   "eligible-dependant",
+   "canada-child-benefit"
+  ]
+ },
+ {
+  "slug": "ontario-child-benefit",
+  "name": "Ontario Child Benefit",
+  "short": "Ontario Child Benefit",
+  "jurisdiction": "ontario",
+  "kind": "benefit",
+  "topic": "Family and children",
+  "for": [
+   "parent",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Up to $1,760 a year per child under 18, paid tax-free with your Canada Child Benefit if your family income is low to moderate.",
+  "answer": "The Ontario Child Benefit pays up to $1,760 a year for each child under 18, which is $146.66 a month from July 2026 to June 2027. It is paid by the CRA in the same deposit as your Canada child benefit, and there is no separate application. You get the full amount at an adjusted family net income of $26,865 or less. Above that, the amount shrinks as your family income rises. Your 2026 return sets payments from July 2027, and Ontario has not published those amounts.",
+  "who": "Ontario residents who get the Canada child benefit for a child under 18, whose adjusted family net income is low to moderate. You and your partner must file a return every year, even with no income.",
+  "amounts": [
+   {
+    "label": "Maximum per child, July 2026 to June 2027",
+    "value": "$1,760",
+    "source": 1
+   },
+   {
+    "label": "Monthly maximum per child",
+    "value": "$146.66",
+    "source": 2
+   },
+   {
+    "label": "Full amount until adjusted family net income passes",
+    "value": "$26,865",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "File your 2026 return by April 30, 2027 to keep payments coming from July 2027",
+   "type": "filing"
+  },
+  "done_by": "automatic",
+  "claim": {
+   "where": "Not claimed on the return. Apply for the Canada child benefit and the CRA assesses you for the OCB automatically.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "RC66"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), s. 104",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Apply for the Canada child benefit",
+    "detail": "When you apply for the Canada child benefit you are automatically assessed for the OCB. There is no separate application."
+   },
+   {
+    "step": "File your return every year",
+    "detail": "You must file taxes every year to qualify, even if you have no income to declare."
+   },
+   {
+    "step": "Watch your monthly deposit",
+    "detail": "The CRA pays the OCB together with the CCB in a single monthly payment."
+   }
+  ],
+  "needs": [
+   "Your Canada child benefit account",
+   "Last year's net income for you and your partner"
+  ],
+  "watch_outs": [
+   "Payments from July 2026 to June 2027 use your 2025 return. Your 2026 return sets payments from July 2027.",
+   "The $1,760 is a maximum for each child under 18, so more children raise your family's maximum.",
+   "Deductions that lower your family net income, such as RRSP contributions, can raise the benefit.",
+   "If a child lives with you part of the time in a shared custody arrangement, the CRA pays each household half the amount it would otherwise pay for that child."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "A single parent of one child under 18, at this family net income. July 2026 to June 2027 payments, set by your 2025 return.",
+   "person": "a single parent",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 1760,
+     "slopes": [
+      {
+       "above": 26865,
+       "rate": 0.08
+      }
+     ]
+    }
+   ],
+   "max": {
+    "scenario": "A single parent of two children under 18. July 2026 to June 2027 payments, set by your 2025 return.",
+    "person": "a single parent",
+    "components": [
+     {
+      "kind": "refundable",
+      "amount": 3520,
+      "slopes": [
+       {
+        "above": 26865,
+        "rate": 0.08
+       }
+      ]
+     }
+    ]
+   },
+   "note": "Your 2026 return sets the payments from July 2027, and those amounts are not published yet. The benefit shrinks as income rises. The 8% reduction rate and $26,865 start come from Ontario's published 2026 rates table (data.ontario.ca)."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/page/ontario-child-benefit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Low-income to moderate-income families can get up to $1,760 per child each year through the Ontario Child Benefit (OCB).",
+    "figure": "$1,760",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you may be eligible to receive up to $146.66 per month for each child under 18 years of age. If your adjusted family net income is above $26,865, you may receive a partial benefit.",
+    "figure": "$146.66",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-child-benefit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "When you apply for the Canada Child Benefit, you are automatically assessed for the Ontario Child Benefit - there is no separate application. ... You must file your taxes every year to qualify even if you have no income to declare.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The Ontario child benefit (OCB) is a tax-free amount paid to help low- to moderate-income families provide for their children. ... OCB payments are delivered with the Canada child benefit in a single monthly payment.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you share the custody of a child, you will get 50% of the provincial or territorial payment that you would have received if the child lived with you all of the time.",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following amounts are for the payment period from July 2026 to June 2027 and are based on your AFNI from 2025.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-child-benefit",
+   "lower-income-for-ccb",
+   "child-disability-benefit",
+   "ontario-care-credit"
+  ]
+ },
+ {
+  "slug": "ontario-care-credit",
+  "name": "Ontario child care (CARE) tax credit",
+  "short": "Ontario CARE child care credit",
+  "jurisdiction": "ontario",
+  "kind": "refundable credit",
+  "topic": "Family and children",
+  "for": [
+   "parent",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A refundable Ontario credit worth up to 75% of your child care deduction, falling to 1% at $150,000 of family income and zero above that.",
+  "answer": "Ontario's CARE credit pays you back a share of the child care expenses you deduct federally. The share is 75% at family income up to $20,000 and drops in steps to 0% above $150,000. That means up to $6,000 for a child under 7, $3,750 for a child aged 7 to 16 and $8,250 for a child with a severe disability. It is refundable, so you get it even if you owe no tax. You must be able to claim the child care expenses deduction.",
+  "who": "Ontario residents on the last day of the year who can claim the child care expenses deduction and have family income of $150,000 or less. Family income counts you and the other partner who is a supporting person of the child.",
+  "amounts": [
+   {
+    "label": "Top credit rate (family income up to $20,000)",
+    "value": "75%",
+    "source": 1
+   },
+   {
+    "label": "Maximum per child under 7",
+    "value": "$6,000",
+    "source": 2
+   },
+   {
+    "label": "Maximum per child aged 7 to 16",
+    "value": "$3,750",
+    "source": 2
+   },
+   {
+    "label": "Maximum per child with a severe disability",
+    "value": "$8,250",
+    "source": 2
+   },
+   {
+    "label": "Credit ends at family income above",
+    "value": "$150,000",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form ON479 line 2 (box 63050) with Schedule ON479-A, on the 2025 form",
+   "t1_line": null,
+   "on_line": "ON479 line 63050",
+   "form": "Schedule ON479-A"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), s. 103.0.2",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Claim the child care expenses deduction",
+    "detail": "Complete Form T778 and enter the deduction on line 21400 first. The CARE credit is a share of that deduction."
+   },
+   {
+    "step": "Work out family adjusted income",
+    "detail": "Add the adjusted income of you and any supporting person. Adjusted income is net income plus the child care deduction and social benefits repayments."
+   },
+   {
+    "step": "Complete Schedule ON479-A",
+    "detail": "Find the rate for your family adjusted income in the table and multiply it by your child care deduction."
+   },
+   {
+    "step": "Enter it on Form ON479",
+    "detail": "Put the result on line 63050 of Form ON479."
+   }
+  ],
+  "needs": [
+   "Your child care receipts",
+   "Your Form T778 result",
+   "Net income of the other partner or supporting person"
+  ],
+  "watch_outs": [
+   "The rate drops as family income rises: 75% up to $20,000, 51% at $60,000, 1% at exactly $150,000 and 0% above $150,000.",
+   "You must be eligible to claim the child care expenses deduction. Expenses that fail that test do not earn the credit.",
+   "Keep your receipts for the expenses incurred during the year.",
+   "Child care services provided by the child's parent or by a related person under 18 are not eligible."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "A single parent with one child under 7 claims $8,000 of child care, with this income (CARE credit only)",
+   "person": "a single parent",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": {
+      "by_income": [
+       4720,
+       3280,
+       1360,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "max": {
+    "scenario": "One child who qualifies for the disability tax credit, with $11,000 of child care",
+    "person": "a single parent",
+    "components": [
+     {
+      "kind": "refundable",
+      "amount": {
+       "by_income": [
+        6490,
+        4510,
+        1870,
+        0,
+        0
+       ]
+      }
+     }
+    ]
+   },
+   "note": "The CARE credit is extra, on top of the child care deduction. Both come from the same $8,000 of fees, so the tax saved in the child care expenses entry and this credit add up for those fees."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/page/ontario-child-care-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Eligible families can claim up to 75% of their eligible child care expenses, including services provided by child care centres, homes and camps.",
+    "figure": "75%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/page/ontario-child-care-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "$6,000 per child under the age of seven ... $3,750 per child between the ages of seven and 16 ... $8,250 per child with a severe disability",
+    "figure": "$6,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-child-care-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "be eligible to claim the Child Care Expense Deduction ... have a family income less than or equal to $150,000 ... be an Ontario resident at the end of the tax year",
+    "figure": "$150,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "$0 $20,000 75% $60,000 $63,600 49% $106,800 $110,400 23%",
+    "figure": "75%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "$50,000 $55,000 53% $99,600 $103,200 27% $146,400 $150,000 1% $55,000 $60,000 51% $103,200 $106,800 25% $150,000 0%",
+    "figure": "$150,000",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Child care expenses deduction from line 21400 of the return + 63045 + 2",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.ontario.ca/page/ontario-child-care-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "child care services provided by the eligible child's parent or a person under 18 years of age who is connected by a blood relationship (such as a sibling)",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "child-care-expenses",
+   "canada-child-benefit",
+   "ontario-child-benefit"
+  ]
+ },
+ {
+  "slug": "ontario-fertility-credit",
+  "name": "Ontario fertility treatment tax credit",
+  "short": "Ontario fertility credit",
+  "jurisdiction": "ontario",
+  "kind": "refundable credit",
+  "topic": "Health and disability",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A refundable Ontario credit of 25% of fertility treatment costs paid in Canada, up to $5,000 a year on $20,000 of expenses.",
+  "answer": "Ontario refunds 25% of eligible fertility treatment and surrogacy expenses, on up to $20,000 of costs a year, for a credit of up to $5,000. It applies to expenses paid on or after January 1, 2025 for goods and services provided entirely in Canada. The credit is refundable, so you receive it even if you owe no Ontario tax. You must also claim the same expenses for the Ontario medical expense credit, and only one partner can claim.",
+  "who": "People who were Ontario residents on the last day of the year and not bankrupt in the year, who or whose partner paid eligible fertility treatment or surrogacy expenses in Canada. If you have a spouse or common-law partner, only one of you can claim.",
+  "amounts": [
+   {
+    "label": "Credit rate",
+    "value": "25%",
+    "source": 1
+   },
+   {
+    "label": "Most eligible expenses per year",
+    "value": "$20,000",
+    "source": 1
+   },
+   {
+    "label": "Biggest credit per year",
+    "value": "$5,000",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form ON479 line 1 (box 61268), after claiming the same expenses on ON428 line 58689 (2025 form numbers)",
+   "t1_line": null,
+   "on_line": "ON479 line 61268",
+   "form": "ON479"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), s. 103.0.7",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Claim the medical expense credit first",
+    "detail": "Include the fertility expenses in your Ontario medical expenses on Form ON428 line 58689."
+   },
+   {
+    "step": "Pick the 12-month period",
+    "detail": "Use the same 12-month period as your medical expense claim, ending in the tax year you are filing for."
+   },
+   {
+    "step": "Enter the expenses on ON479",
+    "detail": "Enter the eligible amount at field 61268 on Form ON479."
+   },
+   {
+    "step": "Work out the credit",
+    "detail": "On line 1 of Form ON479, enter 25% of the expenses or $5,000, whichever is less."
+   }
+  ],
+  "needs": [
+   "Receipts for fertility treatment, medication, storage or surrogacy medical costs",
+   "Details of any benefits plan reimbursement"
+  ],
+  "watch_outs": [
+   "Only goods and services provided entirely in Canada count. Costs for services outside Canada are left out.",
+   "If you have a spouse or common-law partner on the last day of the year, only one of you can claim. You cannot split the claim.",
+   "Expenses that were or will be reimbursed, for example by a workplace plan, are not eligible.",
+   "The same expenses must also be claimed for the Ontario medical expense credit on the same return.",
+   "The credit applies only to expenses paid on or after January 1, 2025."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You pay $12,000 of eligible fertility treatment in Canada and claim the credit",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 3000
+    }
+   ],
+   "max": {
+    "scenario": "You pay $20,000 or more of eligible fertility treatment in Canada",
+    "components": [
+     {
+      "kind": "fixed",
+      "amount": 5000
+     }
+    ]
+   },
+   "note": "The Ontario and federal medical expense credits on the same costs are extra."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/page/ontario-fertility-treatment-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "You can get back 25% of eligible expenses. The most eligible expenses you can claim each year is $20,000 and the biggest credit you can get is $5,000 each year.",
+    "figure": "$5,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/page/ontario-fertility-treatment-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "If you have a spouse or common-law partner on the last day of the tax year, only one of you can claim the credit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-fertility-treatment-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The eligible expenses that you are claiming for the OFTTC must also be claimed for the OMETC on your tax return for the same tax year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Enter your eligible medical expenses for fertility treatment on line 61268 of your Form ON479. The amount of the credit you can claim on line 1 is 25% of these expenses or $5,000, whichever is less",
+    "figure": "$5,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/page/ontario-fertility-treatment-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The OFTTC is a refundable personal income tax credit. If you are eligible, you can get this tax credit even if you do not owe any Ontario personal income tax for the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.ontario.ca/page/ontario-fertility-treatment-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "you or your cohabiting spouse or common-law partner paid for them starting January 1, 2025 or later ... they were for goods and services provided entirely in Canada",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses",
+   "ontario-care-credit"
+  ]
+ },
+ {
+  "slug": "ontario-tax-reduction",
+  "name": "Ontario tax reduction",
+  "short": "Ontario tax reduction",
+  "jurisdiction": "ontario",
+  "kind": "credit",
+  "topic": "Family and children",
+  "for": [
+   "parent",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Ontario cuts or wipes out your provincial tax if it is small: $300 plus $554 for each dependent child, all doubled, minus your tax.",
+  "answer": "The Ontario tax reduction removes or trims provincial tax for low-income filers and families. For 2026 you get $300 plus $554 for each dependent child aged 18 or under and each dependant with an impairment, and $554 more for a child with an impairment. The total is doubled and your Ontario tax is subtracted from it. If the result is positive, that is your reduction. A parent with two children can owe no Ontario tax at about $40,000 of income.",
+  "who": "Ontario residents at year end who owe little Ontario tax. Only one person can claim the amounts for a child or an impaired dependant. When there is a spouse, the one with the higher net income claims them. You cannot claim it if you pay Ontario additional tax for minimum tax purposes.",
+  "amounts": [
+   {
+    "label": "Basic amount for 2026",
+    "value": "$300",
+    "source": 1
+   },
+   {
+    "label": "Per dependent child aged 18 or under, or dependant with an impairment",
+    "value": "$554",
+    "source": 1
+   },
+   {
+    "label": "Total is multiplied by",
+    "value": "2",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form ON428 lines 74 to 80, with number of children at box 60969 and impaired dependants at box 60970 (2025 form)",
+   "t1_line": null,
+   "on_line": "ON428 line 80",
+   "form": "ON428"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), s. 20",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Count your dependants",
+    "detail": "Count children who were 18 or under and dependants with a mental or physical impairment, and note who claims them."
+   },
+   {
+    "step": "Complete lines 74 to 80 of Form ON428",
+    "detail": "Add the basic amount and the child and impairment amounts, double the total, then subtract your Ontario tax."
+   },
+   {
+    "step": "Do not skip it when tax is small",
+    "detail": "The form tells you to enter zero on line 80 in some cases, such as when your Ontario tax is zero."
+   }
+  ],
+  "needs": [
+   "Birth dates of your dependent children",
+   "Your calculated Ontario tax on Form ON428",
+   "Which partner has the higher net income"
+  ],
+  "watch_outs": [
+   "If you have a spouse, only the partner with the higher net income can claim the child and impairment amounts.",
+   "You cannot claim the reduction if you were subject to Ontario additional tax for minimum tax purposes, or if you were bankrupt in the year.",
+   "The reduction fades as Ontario tax rises. Higher earners get nothing from it.",
+   "CRA's payroll tables (T4032-ON) print $575 where the Ontario ministry and other CRA material say $554. This entry uses $554."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "A parent with two dependent children under 19 and no other credits, at this income",
+   "person": "a parent with two dependent children",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": {
+      "by_income": [
+       864,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "note": "Worked from the Ontario tax and LIFT credit in the model. It helps most at the lowest incomes and fades out."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "Ontario tax filers may claim a basic exemption of $300 plus a supplementary amount of $554 for each dependent child aged 18 or under and each dependant with a disability or infirmity, where the $554 supplementary amount may be claimed twice for a child with a disability or infirmity.",
+    "figure": "$554",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Add lines 74 to 76. = 77 Amount from line 77 above × 2 = 78 Amount from line 73 above - 79 Line 78 minus line 79 (if negative, enter \"0\") Ontario tax reduction",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you had a spouse or common-law partner on December 31, 2025, only the spouse or common-law partner with the higher net income from line 23600 of their return can claim the amounts on lines 75 and 76.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot claim the tax reduction if you were subject to the Ontario additional tax for minimum tax purposes.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Amount for each dependant under age 18......................................................... $575",
+    "figure": "$575",
+    "primary": true
+   }
+  ],
+  "related": [
+   "eligible-dependant",
+   "ontario-child-benefit",
+   "ontario-lift-credit"
+  ]
+ }
+]

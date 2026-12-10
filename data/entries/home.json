@@ -1,0 +1,1662 @@
+[
+ {
+  "slug": "principal-residence-exemption",
+  "name": "Principal residence exemption",
+  "short": "Principal residence exemption",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Home and housing",
+  "for": [
+   "homeowner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "The gain on selling your home is tax free when it was your principal residence for every year you owned it, but you must report the sale.",
+  "answer": "If your home was your principal residence for every year you owned it, you owe no tax on the gain when you sell. You still have to report the sale on Schedule 3 and designate the home on Form T2091(IND), or the CRA will not allow the exemption. Only one home per family can be designated for each year. A home you owned for less than 365 days is generally taxed as business income.",
+  "who": "Anyone who sells, or is treated as selling, a house, condo, cottage, apartment or similar unit in Canada that they own, alone or jointly, and that they, a spouse or common-law partner, or a child lived in at some time in each year they designate.",
+  "amounts": [
+   {
+    "label": "Days you must own a home before a sale is treated as a flip",
+    "value": "365 consecutive days",
+    "source": 3
+   },
+   {
+    "label": "Land that normally counts as part of the residence",
+    "value": "1.24 acres",
+    "source": 4
+   },
+   {
+    "label": "Homes per family you can designate for a year",
+    "value": "One home",
+    "source": 5
+   },
+   {
+    "label": "Extra year of exemption when you sell one home and buy another in the same year",
+    "value": "plus 1 year",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Report a 2026 sale on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Schedule 3 (Part 1 and Part 2) and Form T2091(IND), with capital gains on T1 line 12700",
+   "t1_line": "12700",
+   "on_line": null,
+   "form": "Schedule 3 and Form T2091(IND)"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 40(2)(b)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html"
+  },
+  "steps": [
+   {
+    "step": "Check that the home qualifies",
+    "detail": "It must be a housing unit you own, and you, your spouse or common-law partner, or a child must have lived in it at some time during each year you count."
+   },
+   {
+    "step": "Decide which years to designate",
+    "detail": "You can designate the home for every year you owned it. If you owned another home in some of those years, only one home per family can be designated for any one year."
+   },
+   {
+    "step": "Report the sale on Schedule 3",
+    "detail": "Report the sale in the year you sell, even if no tax is due. Tick the principal residence box in Part 1 if the home was your principal residence for every year."
+   },
+   {
+    "step": "Complete Form T2091(IND) if needed",
+    "detail": "Fill in page 1 only if the home was your principal residence for all the years you owned it. Otherwise complete the rest of the form to work out the taxable part of the gain."
+   },
+   {
+    "step": "Keep your records",
+    "detail": "Keep the purchase and sale documents and a written note of the years you designated, especially when you sell two homes in the same year."
+   }
+  ],
+  "needs": [
+   "Purchase and sale statements and closing costs",
+   "The dates you owned the home and who lived in it each year",
+   "Records of any rental or business use of part of the home"
+  ],
+  "watch_outs": [
+   "If you do not report the sale and designation on your return, the CRA will not allow the exemption. A late designation is accepted in some cases, and a penalty may apply.",
+   "A home you owned or held for less than 365 consecutive days is generally treated as business income, with limited exceptions for life events, so the exemption does not help on a quick flip.",
+   "Only one home per family can be designated as the principal residence for each year. A couple with a city home and a cottage has to choose.",
+   "If you rent out or run a business from part of the home, you may have to split the sale price and cost between the parts. Claiming capital cost allowance on that part can change the result.",
+   "The extra \"plus 1\" year is only available if you were a resident of Canada in the year you bought the home."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You sell a home that was your principal residence every year, with a $300,000 gain",
+   "components": [
+    {
+     "kind": "exempt_gain",
+     "amount": 300000
+    }
+   ],
+   "note": "The saving is the tax you would otherwise pay on the taxable part of the gain."
+  },
+  "finance_measure": "Non-taxation of capital gains on principal residences",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the property was solely your principal residence for every year you owned it, you do not have to pay tax on the gain.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Effective 2016 and later tax years, the CRA will only allow the principal residence exemption if you report the disposition and designation of your principal residence on your income tax and benefit return.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "that you owned or held for less than 365 consecutive days before its disposition is deemed to be business income and not a capital gain, unless the property was already considered inventory or the disposition occurred due to, or in anticipation of certain life events.",
+    "figure": "365",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Usually, the amount of land that you can consider as part of your principal residence is limited to half of a hectare (1.24 acres) ... You can only designate one home as your family's principal residence for each year.",
+    "figure": "1.24 acres",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can only designate one home as your family's principal residence for each year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "There is a special rule (the \"plus 1\" rule) that allows a taxpayer to treat both properties as eligible for the principal residence exemption for a year when one residence is sold and another is purchased in the same year",
+    "figure": "plus 1",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html",
+    "publisher": "Justice Laws Website",
+    "quote": "where the taxpayer is an individual, the taxpayer's gain for a taxation year from the disposition of a property that was the taxpayer's principal residence at any time after the date",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you forget to make this designation in the year of the disposition, it is very important to ask the CRA to amend your income tax and benefit return for that year. The CRA will accept a late designation in certain circumstances, but a penalty may apply.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "change-in-use-election",
+   "rental-property-expenses",
+   "home-buyers-amount",
+   "capital-gains-inclusion"
+  ]
+ },
+ {
+  "slug": "change-in-use-election",
+  "name": "Keep the principal residence exemption while renting out or moving",
+  "short": "Change-in-use election",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Home and housing",
+  "for": [
+   "homeowner",
+   "landlord"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A signed letter lets you rent out your home and still designate it as your principal residence for up to four years, with no tax on the change.",
+  "answer": "When you stop living in your home and start renting it out, the CRA normally treats the change as a sale even though you did not sell. A signed letter under subsection 45(2) of the Income Tax Act cancels that. You report no gain at the change, and you can still designate the home as your principal residence for up to four years while you live elsewhere. The price is that you cannot claim capital cost allowance on it.",
+  "who": "Owners who move out and rent the home or use it in a business, and who do not designate another property as their principal residence for those years. You must be a resident or deemed resident of Canada. Employer relocations can extend the four years.",
+  "amounts": [
+   {
+    "label": "Years you can keep designating a rented home",
+    "value": "Up to four years",
+    "source": 1
+   },
+   {
+    "label": "Extra distance for the employer relocation extension",
+    "value": "40 kilometres",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Attach the letter to the return for the year you start renting (April 30, 2027 if that year is 2026)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "A signed letter attached to your T1 return for the year of the change. There is no line number.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 45(2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-45.html"
+  },
+  "steps": [
+   {
+    "step": "Check you have not designated another home",
+    "detail": "During the election years you cannot designate any other property as your principal residence, and you must be a resident or deemed resident of Canada."
+   },
+   {
+    "step": "Write the election letter",
+    "detail": "Describe the property and state that you want subsection 45(2) of the Income Tax Act to apply. Sign it."
+   },
+   {
+    "step": "Attach it to your return",
+    "detail": "Attach the signed letter to your return for the year the use changes."
+   },
+   {
+    "step": "Report the rental income",
+    "detail": "Report the rent and expenses on Form T776 (see Guide T4036). Do not claim capital cost allowance while the election is in effect."
+   },
+   {
+    "step": "Designate the years when you sell",
+    "detail": "When you sell, report the sale on Schedule 3 and Form T2091(IND) and designate the home for the years the election allows."
+   }
+  ],
+  "needs": [
+   "A copy of your signed election letter",
+   "Rent and expense records for the rental years",
+   "The dates you moved out and moved back"
+  ],
+  "watch_outs": [
+   "You cannot claim capital cost allowance on the property while the election is in effect. Rental income net of expenses is still taxable.",
+   "The designation covers up to four years of absence. The limit can be extended only in a work relocation where your original home is at least 40 kilometres farther than your temporary home from the new workplace, and you return under set conditions.",
+   "If you change the use again and do not make the election again, any gain on the later sale may be taxed.",
+   "Going the other way (rental to principal residence) uses subsection 45(3), and that election is not available if you or your spouse claimed capital cost allowance on the property after 1984.",
+   "Renting only a small part of your home with no structural changes and no capital cost allowance usually does not count as a change in use."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You bought a home and lived in it for 6 years, then rented it out for 4 years and sold it. It gained $40,000 in value while rented. With the election you designate all 10 years, so that $40,000 gain is exempt. The figure prices only that $40,000.",
+   "person": "An Ontario employee who owned and lived in the home, moved out and rented it",
+   "components": [
+    {
+     "kind": "exempt_gain",
+     "amount": 40000
+    }
+   ],
+   "note": "The growth before you moved out is exempt with or without the election, so it is left out. Without the election, the figure assumes none of the rental-year gain is sheltered. Rental income stays taxable, and you give up capital cost allowance while the election applies."
+  },
+  "finance_measure": "Non-taxation of capital gains on principal residences",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "While your election is in effect, you can designate the property as your principal residence for up to four years, even if you do not use your property as your principal residence.",
+    "figure": "four years",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To make this election, attach a letter signed by you to your income tax and benefit return of the year in which the change of use occurs. Describe the property and state that you want subsection 45(2) of the Income Tax Act to apply.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you make this election, you cannot claim capital cost allowance (CCA) on the property.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your original home is at least 40 kilometres (by the shortest public route) farther than your temporary residence from your, or your spouse's or common-law partner's, new place of employment",
+    "figure": "40 kilometres",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-45.html",
+    "publisher": "Justice Laws Website",
+    "quote": "For the purposes of this Subdivision and section 13, if a taxpayer elects in respect of any property of the taxpayer in the taxpayer's return of income for a taxation year under this Part,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, if you change the use of the property again and do not make this election again, any gain you have from selling the property may be subject to tax.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, you cannot make this election if you, your spouse or common-law partner, or a trust under which you or your spouse or common-law partner is a beneficiary has deducted CCA on the property for any tax year after 1984, and on or before the day you change its use.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "principal-residence-exemption",
+   "rental-property-expenses"
+  ]
+ },
+ {
+  "slug": "home-buyers-amount",
+  "name": "First-time home buyers' amount",
+  "short": "Home buyers' amount",
+  "jurisdiction": "federal",
+  "kind": "credit",
+  "topic": "Home and housing",
+  "for": [
+   "home buyer"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Buy a qualifying first home in 2026 and claim a $10,000 amount that cuts your federal tax by $1,400.",
+  "answer": "If you buy a qualifying home in 2026 and have not lived in a home you or your spouse owned in the year of purchase or the four years before, you can claim up to $10,000 on line 31270. The law multiplies that $10,000 by the lowest federal rate, which is 14% for 2026, so the credit is worth up to $1,400 off your federal tax. It is non-refundable and there is no Ontario version.",
+  "who": "Buyers (or their spouse or common-law partner) who acquired a registered qualifying home in Canada and did not live in another home they owned in the year of purchase or the four years before. People who are eligible for the disability tax credit skip the first-time test.",
+  "amounts": [
+   {
+    "label": "Amount you can claim (CRA page shows 2025; the law sets the same $10,000)",
+    "value": "$10,000",
+    "source": 1
+   },
+   {
+    "label": "Credit rate for 2026 (lowest federal rate)",
+    "value": "14%",
+    "source": 3
+   },
+   {
+    "label": "Federal tax saved at the maximum",
+    "value": "$1,400",
+    "derived": true,
+    "calc": "$10,000 x 14%"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim it on your 2026 return, due April 30, 2027 (June 15, 2027 if self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 31270",
+   "t1_line": "31270",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.05",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.05.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm the home qualifies",
+    "detail": "It must be registered in your name or your spouse's or common-law partner's name and be located in Canada. Existing homes and homes under construction both count."
+   },
+   {
+    "step": "Confirm you pass the first-time test",
+    "detail": "You did not live in another home that you or your spouse owned in the year of purchase or the four years before, unless you qualify for the disability tax credit."
+   },
+   {
+    "step": "Check the move-in plan",
+    "detail": "You must intend to occupy the home as your principal place of residence no later than one year after you acquire it."
+   },
+   {
+    "step": "Enter the amount",
+    "detail": "Enter up to $10,000 on line 31270 of your 2026 return, or your share if you split it with a spouse or co-buyer."
+   }
+  ],
+  "needs": [
+   "Purchase agreement and closing documents showing the registration date",
+   "Address history for the past five calendar years",
+   "Your spouse's or common-law partner's home ownership history"
+  ],
+  "watch_outs": [
+   "The credit is non-refundable. If you have no federal tax payable, you get no refund.",
+   "If more than one eligible person buys the same home, the total claimed by all of you cannot be more than $10,000.",
+   "The credit cannot be split between spouses unless both are eligible. If only one qualifies, only that person claims the full amount.",
+   "This is a separate break from the Home Buyers' Plan and the First Home Savings Account.",
+   "The CRA page still shows 2025. The law sets $10,000 and the 2026 rate is 14%, but the CRA has not yet posted a 2026 version of the page."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You buy your first home in 2026 and claim the full $10,000 amount",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 10000
+    }
+   ],
+   "note": "Worth $1,400 federal tax when you owe at least that much."
+  },
+  "finance_measure": "First-Time Home Buyers' Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim up to $10,000 for the purchase of a qualifying home in 2025.",
+    "figure": "$10,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.05.html",
+    "publisher": "Justice Laws Website",
+    "quote": "In computing the tax payable under this Part by an individual for a taxation year in which a qualifying home in respect of the individual is acquired, there may be deducted the amount determined by multiplying $10,000 by the appropriate percentage for the taxation year.",
+    "figure": "$10,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html",
+    "publisher": "Justice Laws Website",
+    "quote": "appropriate percentage, for a taxation year, means the lowest percentage referred to in subsection 117(2) for the taxation year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You did not live in another home inside or outside Canada that you (or your spouse or common-law partner) owned in the year of acquisition or in any of the four preceding years (first-time home buyer) unless you are a person with a disability",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, the total of the amounts claimed by all eligible persons for the same home cannot be more than the maximum credit for the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31270-home-buyers-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Provincial or territorial: Not applicable",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "first-time-buyers-gst-rebate",
+   "fhsa",
+   "home-buyers-plan",
+   "ontario-land-transfer-tax-refund"
+  ]
+ },
+ {
+  "slug": "first-time-buyers-gst-rebate",
+  "name": "First-time home buyers' GST/HST rebate on a new home",
+  "short": "First-time buyers' GST/HST rebate",
+  "jurisdiction": "federal+ontario",
+  "kind": "rebate",
+  "topic": "Home and housing",
+  "for": [
+   "home buyer"
+  ],
+  "status": "law",
+  "status_note": "The federal rebate is law. Ontario's matching rebate of the 8% provincial part is in effect and is claimed through the CRA. Ontario announced it on October 28, 2025.",
+  "summary": "First-time buyers of a new home can get back up to $50,000 of the GST, or the federal part of the HST. Ontario has its own first-time buyers' rebate for its 8% part.",
+  "answer": "If you buy or build your first home, new or substantially renovated, the federal rebate returns up to 100% of the GST (or the federal 5% part of the HST), up to $50,000. It is full for homes valued at $1 million or less, shrinks between $1 million and $1.5 million and is zero at $1.5 million or more. Ontario's own first-time buyers' rebate covers up to $80,000 of the 8% provincial part. It follows the same eligibility conditions.",
+  "who": "Individuals aged 18 or older who are citizens or permanent residents, who did not live in a home they or their spouse or common-law partner owned in the calendar year or the four before, and who buy or build a new or substantially renovated home as their primary residence under an agreement signed after March 19, 2025 and before 2031.",
+  "amounts": [
+   {
+    "label": "Maximum federal rebate",
+    "value": "$50,000",
+    "source": 1
+   },
+   {
+    "label": "Home value for the full rebate",
+    "value": "$1 million or less",
+    "source": 2
+   },
+   {
+    "label": "Ontario first-time buyers' rebate, maximum of the 8% provincial part (in effect)",
+    "value": "Up to $80,000",
+    "source": 11
+   },
+   {
+    "label": "Home value with no rebate",
+    "value": "$1.5 million",
+    "source": 2
+   },
+   {
+    "label": "Agreements of purchase and sale covered",
+    "value": "March 20, 2025 to before 2031",
+    "source": 3
+   },
+   {
+    "label": "Time to apply after ownership transfers",
+    "value": "2 years",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Apply within 2 years of the date ownership of the home is transferred to you",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form GST190 (home bought from a builder) or Form GST191 (owner-built home). The builder can credit the rebate at closing.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "GST190 or GST191, with the Ontario rebate schedule"
+  },
+  "law": {
+   "cite": "Excise Tax Act, s. 254(2.1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-254.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm you are a first-time buyer",
+    "detail": "The test is applied at the time ownership of the home is transferred to you. Your spouse or common-law partner's home ownership counts too."
+   },
+   {
+    "step": "Ask the builder to credit it",
+    "detail": "Builders can credit the rebate against the price at closing, the same way they handle the existing new housing rebate."
+   },
+   {
+    "step": "Apply yourself if it is not credited",
+    "detail": "Use your CRA account or mail Form GST190. For a home you built yourself, use Form GST191. Include the Ontario schedule to claim the provincial part."
+   },
+   {
+    "step": "File within the time limit",
+    "detail": "You have up to 2 years from the date ownership was transferred to you."
+   }
+  ],
+  "needs": [
+   "Agreement of purchase and sale",
+   "Statement of adjustments from closing",
+   "Proof of citizenship or permanent residence",
+   "Your address history for the calendar year of purchase and the four years before"
+  ],
+  "watch_outs": [
+   "The rebate is only for a new or substantially renovated home. Resale homes do not qualify.",
+   "You must use the home as your primary place of residence. For a home built under an agreement, construction must begin before 2031 and be substantially completed before 2036.",
+   "Between $1 million and $1.5 million the rebate shrinks. CRA's example: a $1.25 million home gets half of the maximum, which is $25,000.",
+   "Ontario's new home affordability payment is reduced by this rebate. Claim this one first.",
+   "This entry covers first-time buyers only, with a $1 million ceiling for the Ontario relief and for the full federal rebate. The new housing rebate entry covers all buyers of new homes and is the broader program, with Ontario's enhanced rebate reaching homes up to $1.85 million. The CRA says the first-time buyers' GST/HST rebate works together with the new housing rebate. If you qualify for both Ontario rebates, you can claim either or both, up to the lesser of $80,000 and the provincial HST payable."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You buy your first new home from a builder for $800,000, with $40,000 of GST (the 5% federal part of the HST). Only the federal rebate is counted.",
+   "person": "A first-time buyer of a new home",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 40000
+    }
+   ],
+   "max": {
+    "scenario": "You buy a new home valued at $1 million, with $50,000 of GST (the 5% federal part of the HST)",
+    "components": [
+     {
+      "kind": "fixed",
+      "amount": 50000
+     }
+    ]
+   },
+   "note": "Only the federal rebate is in the figure. It is a refund paid to you or credited by the builder. Ontario's first-time buyers' rebate of the 8% provincial part is in effect and shares the $80,000 cap with the enhanced rebate in the new housing rebate entry."
+  },
+  "finance_measure": "First-Time Home Buyers' GST Rebate",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/what-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Depending on the value of the home, the individual could recover up to 100% of the GST (or federal portion of the HST) paid, up to $50,000.",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/what-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "At or below $1 million, the rebate is up to 100% (up to a maximum rebate of $50,000) ... Between $1 million and $1.5 million, the maximum rebate is gradually reduced ... At or above $1.5 million, there is no rebate",
+    "figure": "$1.5 million",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/news122/news122-excise-gst-hst-news-no-122.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "entered into an agreement of purchase and sale with a builder for a new or substantially renovated residential complex on or after March 20, 2025, and before 2031",
+    "figure": "March 20, 2025",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/how-apply/home-purchased-from-builder.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You have up to 2 years from the date ownership was transferred to you to claim your rebate.",
+    "figure": "2 years",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/department-finance/news/2026/03/legislation-to-make-life-more-affordable-receives-royal-assent.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Bill C-4, the Making Life More Affordable for Canadians Act, today received Royal Assent.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-254.html",
+    "publisher": "Justice Laws Website",
+    "quote": "if the total consideration, within the meaning of paragraph (2)(c), in respect of the residential complex is not more than $1,000,000, the amount determined by the formula",
+    "figure": "$1,000,000",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.ontario.ca/2026/fallstatement/chapter-1b-costs.html",
+    "publisher": "Government of Ontario",
+    "quote": "Ontario announced that it would remove the full 8 per cent provincial portion of the HST for first-time home buyers of new homes valued up to $1 million. ... The Ontario First-Time Home Buyers' Rebate is now in effect, and eligible buyers can start applying to the CRA.",
+    "figure": "8 per cent",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/gst190/gst190-10-26e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You have not lived in a home as your primary place of residence, whether in or outside of Canada, that you owned or jointly owned at any time in the calendar year (that includes the particular time) or in the preceding four calendar years",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "they can choose to claim either or both of these rebates. However, the total amount of all rebates for the 8% provincial part of the HST cannot exceed the lesser of $80,000 and the provincial part of the HST payable for the purchase or construction of the home.",
+    "figure": "$80,000",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/news122/news122-excise-gst-hst-news-no-122.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Together with the GST/HST new housing rebate, the FTHB GST/HST rebate provides a rebate to a first-time home buyer of 100% of the GST or federal part of the HST on a newly constructed or substantially renovated residential complex that is a single unit residential complex or residential condominium unit valued up to $1 million.",
+    "figure": "$1 million",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The Ontario first-time home buyers’ (ON FTHB) rebate provides a rebate of up to $80,000 of the provincial part of the HST to individuals in Ontario who are buying, building or substantially renovating their first home. The ON FTHB rebate follows the eligibility conditions for the federal FTHB GST/HST rebate.",
+    "figure": "$80,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "gst-hst-new-housing-rebate",
+   "home-buyers-amount",
+   "ontario-land-transfer-tax-refund",
+   "fhsa",
+   "home-buyers-plan"
+  ]
+ },
+ {
+  "slug": "gst-hst-new-housing-rebate",
+  "name": "GST/HST new housing rebate and Ontario HST relief",
+  "short": "New housing rebate (GST/HST)",
+  "jurisdiction": "federal+ontario",
+  "kind": "rebate",
+  "topic": "Home and housing",
+  "for": [
+   "home buyer",
+   "homeowner"
+  ],
+  "status": "law",
+  "status_note": "The federal rebate, Ontario's rebates and the Ontario new home affordability payment are all law. The payment is set by Ontario Regulation 196/26, in force as of April 1, 2026. Ontario expects to start issuing the payments in early 2027.",
+  "summary": "A new home bought from a builder in Ontario can get back up to $130,000 of the 13% HST: up to $80,000 in rebates plus a payment of up to $50,000. All of it is law.",
+  "answer": "On a new or substantially renovated home that is your or a relation's main residence, the federal rebate returns 36% of the GST or federal part of the HST, up to $6,300, and fades out between $350,000 and $450,000. Ontario's rebates return up to $80,000 of the 8% provincial part. The Ontario new home affordability payment then returns the federal part, up to $50,000, less any federal rebate you can claim. The Ontario relief needs an agreement signed April 1, 2026 to March 31, 2027, with construction started by December 31, 2028 and substantially complete by December 31, 2031.",
+  "who": "Individuals who buy or build a new or substantially renovated home in Ontario as their own or a relation's primary residence. You do not need to be a first-time buyer. Ontario's enhanced rebate and payment need an agreement signed April 1, 2026 to March 31, 2027 and a price below $1.85 million. The federal rebate needs a price under $450,000.",
+  "amounts": [
+   {
+    "label": "Law today: Ontario rebates, combined cap on the provincial part",
+    "value": "Up to $80,000",
+    "source": 3
+   },
+   {
+    "label": "Law today: federal rebate, share of GST and cap",
+    "value": "36%, up to $6,300",
+    "source": 1
+   },
+   {
+    "label": "Law today: Ontario new housing rebate (part of the $80,000)",
+    "value": "75% of the provincial HST on the first $400,000, up to $24,000",
+    "source": 2
+   },
+   {
+    "label": "Law today: Ontario new home affordability payment, maximum (separate from the $80,000)",
+    "value": "Up to $50,000",
+    "source": 13
+   },
+   {
+    "label": "Law today: the payment is cut by any federal rebate you can claim",
+    "value": "Reduced by the amount of the federal rebate",
+    "source": 14
+   },
+   {
+    "label": "Payment on a $700,000 home with no federal rebate (5% federal part)",
+    "value": "$35,000",
+    "source": 15,
+    "derived": true,
+    "calc": "5% x $700,000 = $35,000, which is 5/8 of the $56,000 Ontario rebate (8% x $700,000)"
+   }
+  ],
+  "deadline": {
+   "date": "2027-03-31",
+   "words": "For the enhanced Ontario rebate, sign the agreement of purchase and sale on or after April 1, 2026 and by March 31, 2027",
+   "type": "fixed-date"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form GST190 and Form RC7190-ON (home bought from a builder), or Form GST191 and Form RC7191-ON (owner-built). The builder can credit it at closing.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "GST190 and RC7190-ON, or GST191 and RC7191-ON"
+  },
+  "law": {
+   "cite": "Excise Tax Act, s. 254(2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-254.html"
+  },
+  "steps": [
+   {
+    "step": "Check the dates and the price",
+    "detail": "For a home bought from a builder, the agreement must be signed April 1, 2026 to March 31, 2027. Construction must begin by December 31, 2028 and be substantially complete by December 31, 2031. The HST must become payable by December 31, 2032, and the price must be below $1.85 million. For an owner-built home, construction must begin April 1, 2026 to March 31, 2027 and be substantially complete before 2030."
+   },
+   {
+    "step": "Ask the builder what they will credit",
+    "detail": "Builders can pay or credit the rebates and the Ontario payment at closing. Ontario issues the payment itself, so it can arrive separately."
+   },
+   {
+    "step": "Apply for anything not credited",
+    "detail": "File Form GST190 with Form RC7190-ON, or Form GST191 with Form RC7191-ON for an owner-built home."
+   },
+   {
+    "step": "Consent to share your details for the Ontario payment",
+    "detail": "Fill in the consent section on the form so the CRA can pass your information to Ontario. No separate Ontario application is needed."
+   }
+  ],
+  "needs": [
+   "Agreement of purchase and sale with the date signed",
+   "Statement of adjustments",
+   "Proof the home is for your primary residence",
+   "Banking details for direct deposit"
+  ],
+  "watch_outs": [
+   "The federal rebate is gone once the price reaches $450,000, so on most new Ontario homes the savings come from the Ontario rebates and the Ontario payment.",
+   "If you were not eligible and the builder credited a rebate to you, you owe it back to the CRA.",
+   "Ontario's new housing rebate is being eliminated for agreements signed on or after April 1, 2027. Sign by March 31, 2027 to keep it.",
+   "The Ontario payment is law, but Ontario expects to start issuing payments in early 2027. It is cut by any federal rebate you can claim. A first-time buyer of a $700,000 home gets the $35,000 from the federal first-time buyers' rebate instead, so the payment is $0.",
+   "This entry covers all buyers of new homes. The first-time buyers' rebate entry covers first-time buyers only. If you qualify for both Ontario rebates, you can claim either or both, and the total of all rebates of the provincial part cannot exceed the lesser of $80,000 and the provincial HST payable."
+  ],
+  "in_2027": {
+   "line": "Ontario plans to end its new housing rebate for new purchases and transactions that begin on or after April 1, 2027, when the temporary enhanced rebate also ends.",
+   "status": "announced",
+   "source": 6
+  },
+  "value": {
+   "scenario": "You are not a first-time buyer. You sign an agreement with a builder on or after April 1, 2026 (and by March 31, 2027) for a new $700,000 Ontario home to live in. Construction starts by December 31, 2028, is substantially complete by December 31, 2031, and the HST becomes payable by December 31, 2032. The HST is $91,000. The Ontario rebates return the 8% provincial part ($56,000). The Ontario payment returns the 5% federal part ($35,000). No federal rebate applies at this price.",
+   "person": "A buyer who is not a first-time buyer, buying a new home from a builder to live in",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 56000
+    },
+    {
+     "kind": "fixed",
+     "amount": 35000
+    }
+   ],
+   "max": {
+    "scenario": "A new $1.25 million home: the Ontario rebates cap at $80,000 and the Ontario payment caps at $50,000",
+    "components": [
+     {
+      "kind": "fixed",
+      "amount": 80000
+     },
+     {
+      "kind": "fixed",
+      "amount": 50000
+     }
+    ]
+   },
+   "note": "These are refunds paid to you, or credited by the builder at closing. The $35,000 and $50,000 payments come from Ontario, which expects to start issuing them in early 2027. A first-time buyer of the $700,000 home gets the $35,000 from the federal first-time buyers' rebate instead, so the total is the same."
+  },
+  "finance_measure": "Rebate for new housing",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/news122/news122-excise-gst-hst-news-no-122.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The GST/HST new housing rebate is generally 36% of the GST or federal part of the HST paid, or deemed paid, on the acquisition, or deemed acquisition, of a single unit residential complex or residential condominium unit. The maximum GST/HST new housing rebate amount is $6,300.",
+    "figure": "$6,300",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2026/fallstatement/annex.html",
+    "publisher": "Government of Ontario",
+    "quote": "The NHR and NRRPR currently provide rebates of 75 per cent of the provincial portion of the HST on the first $400,000 in value of a new home or rental unit, up to a maximum rebate of $24,000.",
+    "figure": "$24,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The Ontario enhanced new housing rebate (ENHR), together with the Ontario new housing rebate, provides eligible individuals with combined relief of up to $80,000 of the 8% provincial part of the HST paid on the purchase or construction of a new or substantially renovated home valued up to $1,850,000.",
+    "figure": "$80,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/page/ontario-new-home-affordability-payment",
+    "publisher": "Government of Ontario",
+    "quote": "This provides top-up relief of up to $50,000, equivalent to up to 100% of the 5% federal portion of HST on a new or substantially renovated home.",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/page/ontario-new-home-affordability-payment",
+    "publisher": "Government of Ontario",
+    "quote": "Eligible buyers could save up to $130,000 through our temporary expanded Harmonized Sales Tax (HST) relief on new or substantially renovated homes.",
+    "figure": "$130,000",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.ontario.ca/2026/fallstatement/annex.html",
+    "publisher": "Government of Ontario",
+    "quote": "The NHR and NRRPR will generally become unavailable for new purchases and transactions that begin on or after April 1, 2027, which generally coincides with the end of the eligibility period for the ENHR and the ENRRPR.",
+    "figure": "April 1, 2027",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "This rebate is generally available for the purchase of a home from a builder where the agreement of purchase and sale was entered into on or after April 1, 2026, and on or before March 31, 2027.",
+    "figure": "March 31, 2027",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-254.html",
+    "publisher": "Justice Laws Website",
+    "quote": "where the total consideration is not more than $350,000, an amount equal to the lesser of $6,300 and 36% of the total tax paid by the particular individual, and",
+    "figure": "$350,000",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.ontario.ca/page/ontario-new-home-affordability-payment",
+    "publisher": "Government of Ontario",
+    "quote": "Your ONHAP payment is reduced by the federal portion of any HST rebate that you may be entitled to claim, including the federal HST first-time home buyers' rebate.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "they can choose to claim either or both of these rebates. However, the total amount of all rebates for the 8% provincial part of the HST cannot exceed the lesser of $80,000 and the provincial part of the HST payable for the purchase or construction of the home.",
+    "figure": "$80,000",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/news122/news122-excise-gst-hst-news-no-122.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Together with the GST/HST new housing rebate, the FTHB GST/HST rebate provides a rebate to a first-time home buyer of 100% of the GST or federal part of the HST on a newly constructed or substantially renovated residential complex that is a single unit residential complex or residential condominium unit valued up to $1 million.",
+    "figure": "$1 million",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.ontario.ca/laws/regulation/r26196",
+    "publisher": "Government of Ontario (e-Laws)",
+    "quote": "A person who is eligible for and has received an additional rebate is entitled to a payment.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.ontario.ca/laws/regulation/r26196",
+    "publisher": "Government of Ontario (e-Laws)",
+    "quote": "If the amount of a payment calculated in accordance with this section exceeds $50,000, the amount of the payment shall be reduced to $50,000.",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 14,
+    "url": "https://www.ontario.ca/laws/regulation/r26196",
+    "publisher": "Government of Ontario (e-Laws)",
+    "quote": "If a person is entitled to claim a federal rebate with respect to a transaction for which the person is entitled to the additional rebate, the amount of a payment to which the person is entitled shall be reduced by the amount of the federal rebate",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 15,
+    "url": "https://www.ontario.ca/laws/regulation/r26196",
+    "publisher": "Government of Ontario (e-Laws)",
+    "quote": "If the total consideration for the supply of the residential complex in respect of which the person is entitled to claim the additional rebate is not more than $1,500,000, the amount of the payment is determined using the formula, X × 5 / 8",
+    "figure": "$1,500,000",
+    "primary": true
+   },
+   {
+    "n": 16,
+    "url": "https://www.ontario.ca/laws/regulation/r26196",
+    "publisher": "Government of Ontario (e-Laws)",
+    "quote": "This Regulation is deemed to have come into force on April 1, 2026.",
+    "figure": "April 1, 2026",
+    "primary": true
+   },
+   {
+    "n": 17,
+    "url": "https://www.ontario.ca/laws/statute/90r31",
+    "publisher": "Government of Ontario (e-Laws)",
+    "quote": "The Minister may, by regulation, provide for credits and payments to be made to a person in respect of all or part of the federal component of the tax that is paid or payable under Part IX of the Federal Act in respect of residential property.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 18,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The Ontario new home affordability payment (ONHAP), administered by the Province of Ontario, provides up to $50,000 to individuals who are also entitled to the Ontario ENHR.",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 19,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The construction or substantial renovation of the residential complex must begin on or before December 31, 2028, and be substantially completed on or before December 31, 2031 ... The GST/HST in respect of the supply of the residential complex to the individual becomes payable on or before December 31, 2032",
+    "figure": "December 31, 2031",
+    "primary": true
+   },
+   {
+    "n": 20,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/notice346/ontario-enhanced-new-housing-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the Ontario ENHR may be available if the construction or substantial renovation of the residential complex begins on or after April 1, 2026, and on or before March 31, 2027 ... The construction or substantial renovation of the residential complex must be substantially completed before 2030",
+    "figure": "2030",
+    "primary": true
+   }
+  ],
+  "related": [
+   "first-time-buyers-gst-rebate",
+   "ontario-land-transfer-tax-refund",
+   "home-buyers-amount"
+  ]
+ },
+ {
+  "slug": "ontario-land-transfer-tax-refund",
+  "name": "Ontario land transfer tax refund for first-time buyers",
+  "short": "First-time buyer LTT refund",
+  "jurisdiction": "ontario",
+  "kind": "rebate",
+  "topic": "Home and housing",
+  "for": [
+   "home buyer"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Ontario refunds up to $4,000 of land transfer tax to first-time buyers, which removes the tax on the first $368,000 of the price.",
+  "answer": "If you have never owned a home anywhere in the world, Ontario refunds up to $4,000 of the land transfer tax you pay on an eligible home. That means no tax on the first $368,000 of the price, and a flat $4,000 off on pricier homes. You can claim it at closing through your lawyer, or apply to the Ministry of Finance within 18 months of registration. Toronto buyers can also claim a separate city refund.",
+  "who": "Canadian citizens and permanent residents aged 18 or older who have never owned an eligible home or an interest in one anywhere in the world, and whose spouse has not owned one while your spouse. You must move in within nine months of the transfer.",
+  "amounts": [
+   {
+    "label": "Maximum Ontario refund",
+    "value": "$4,000",
+    "source": 1
+   },
+   {
+    "label": "Price covered with no tax payable",
+    "value": "$368,000",
+    "source": 2
+   },
+   {
+    "label": "Time to move in",
+    "value": "Nine months",
+    "source": 3
+   },
+   {
+    "label": "Time to apply after registration",
+    "value": "18 months",
+    "source": 4
+   },
+   {
+    "label": "Toronto municipal refund, maximum",
+    "value": "$4,475",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Claim at closing, or apply within 18 months after the transfer is registered",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "On the land transfer tax affidavit at closing, or with the Ministry of Finance online portal afterwards. It is not claimed on your tax return.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Land transfer tax refund affidavit for first-time purchasers"
+  },
+  "law": {
+   "cite": "Land Transfer Tax Act, s. 9.2",
+   "url": "https://www.ontario.ca/laws/statute/90l06"
+  },
+  "steps": [
+   {
+    "step": "Check you qualify",
+    "detail": "You and your spouse must have never owned an eligible home anywhere in the world while spouses, and you must be a citizen or permanent resident."
+   },
+   {
+    "step": "Claim it at closing",
+    "detail": "Your lawyer completes the first-time purchaser statements on the electronic land transfer tax affidavit, which reduces the tax payable on the day."
+   },
+   {
+    "step": "Or apply afterwards",
+    "detail": "If it was not claimed at closing, pay the tax and apply to the Ministry of Finance within 18 months of registration."
+   },
+   {
+    "step": "Move in within nine months",
+    "detail": "You must occupy the home as your principal residence within nine months of the transfer."
+   }
+  ],
+  "needs": [
+   "Registered transfer and agreement of purchase and sale",
+   "Proof of citizenship or permanent residence",
+   "Proof you moved in within nine months",
+   "Your spouse's home ownership history"
+  ],
+  "watch_outs": [
+   "If your spouse owned a home while you were spouses, neither of you qualifies, even if you did not live together there.",
+   "The refund applies to eligible homes. If you buy with someone who is not a first-time buyer, the refund is reduced to your share.",
+   "No interest is paid on a refund claimed after closing, and the Ministry can audit claims.",
+   "Toronto charges its own municipal land transfer tax and has a separate first-time buyer rebate of up to $4,475, claimed separately.",
+   "A foreign national who becomes a citizen or permanent resident within 18 months of the transfer can still apply."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You buy your first home for $600,000 and claim the refund",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 4000
+    }
+   ],
+   "note": "Toronto buyers can add a separate municipal refund."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
+    "publisher": "Government of Ontario",
+    "quote": "Beginning January 1, 2017, the maximum amount of the refund is $4,000.",
+    "figure": "$4,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
+    "publisher": "Government of Ontario",
+    "quote": "no land transfer tax would be payable by qualifying first-time purchasers on the first $368,000 of the value of the consideration for eligible homes.",
+    "figure": "$368,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
+    "publisher": "Government of Ontario",
+    "quote": "The purchaser must occupy the home as their principal residence within nine months of the date of transfer.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
+    "publisher": "Government of Ontario",
+    "quote": "A qualifying purchaser must apply for the refund within 18 months after the date of registration of the conveyance or the date the unregistered disposition occurs.",
+    "figure": "18 months",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rebate-opportunities/",
+    "publisher": "City of Toronto",
+    "quote": "For conveyances and dispositions of beneficial interest in land of an eligible home and a rebate of up to $4,475.00.",
+    "figure": "$4,475",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
+    "publisher": "Government of Ontario",
+    "quote": "To claim a refund, you must be at least 18 years of age, you cannot have owned a home or an interest in a home anywhere in the world, and your spouse cannot have owned a home or interest in a home, anywhere in the world while he or she was your spouse.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.ontario.ca/document/land-transfer-tax/land-transfer-tax-refunds-first-time-homebuyers",
+    "publisher": "Government of Ontario",
+    "quote": "If the refund is claimed at the time of registration, it may offset the land transfer tax that would be payable. If the refund is not claimed at registration, the tax must be paid, and a claim for the refund may be submitted to the Ministry of Finance. No interest is paid on this refund.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "first-time-buyers-gst-rebate",
+   "gst-hst-new-housing-rebate",
+   "home-buyers-amount",
+   "nrst-rebate"
+  ]
+ },
+ {
+  "slug": "nrst-rebate",
+  "name": "Ontario non-resident speculation tax rebate",
+  "short": "NRST permanent resident rebate",
+  "jurisdiction": "ontario",
+  "kind": "rebate",
+  "topic": "Home and housing",
+  "for": [
+   "home buyer"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Only for foreign nationals who paid Ontario's 25% speculation tax: if you become a permanent resident within four years, you can get all of it back.",
+  "answer": "Ontario charges a 25% non-resident speculation tax (NRST) when foreign nationals buy residential property anywhere in the province. If you paid it and then become a permanent resident of Canada within four years, you can get all of the tax back. You must hold the home alone or only with your spouse, live in it as your main home, and apply within 180 days of becoming a permanent resident.",
+  "who": "Foreign nationals (not Canadian citizens or permanent residents) who paid NRST on a registered purchase of Ontario residential land, become permanent residents within four years, hold the home alone or only with their spouse, and live in it as their principal residence starting within 60 days of registration.",
+  "amounts": [
+   {
+    "label": "NRST rate",
+    "value": "25%",
+    "source": 1
+   },
+   {
+    "label": "Time to become a permanent resident",
+    "value": "Within four years",
+    "source": 2
+   },
+   {
+    "label": "Move-in deadline after registration",
+    "value": "60 days",
+    "source": 3
+   },
+   {
+    "label": "Time to apply after becoming a permanent resident",
+    "value": "180 days",
+    "source": 4
+   },
+   {
+    "label": "Amount of tax returned",
+    "value": "All of the NRST paid",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Apply within 180 days of becoming a permanent resident, not when the card arrives",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Ministry of Finance online services portal, with Form 9996 and supporting documents. It is not claimed on your tax return.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form 9996, Land Transfer Tax Refund / Rebate Affidavit"
+  },
+  "law": {
+   "cite": "O. Reg. 182/17 under the Land Transfer Tax Act, s. 5",
+   "url": "https://www.ontario.ca/laws/regulation/r17182"
+  },
+  "steps": [
+   {
+    "step": "Confirm the conditions",
+    "detail": "You paid NRST on a registered transfer, you hold the home alone or only with your spouse, and you moved in within 60 days of registration."
+   },
+   {
+    "step": "Note the date you become a permanent resident",
+    "detail": "Use the date on your confirmation of permanent residence, not the date the card is issued."
+   },
+   {
+    "step": "Gather the documents",
+    "detail": "Include the registered transfer, the agreement of purchase and sale, the statement of adjustments, proof of occupancy and proof of permanent resident status."
+   },
+   {
+    "step": "Apply online",
+    "detail": "Submit the application and Form 9996 through the Ministry of Finance portal within 180 days."
+   }
+  ],
+  "needs": [
+   "Registered transfer",
+   "Agreement of purchase and sale with schedules",
+   "Statement of adjustments",
+   "Proof of occupancy such as driver's licence or bank statement",
+   "Confirmation of permanent residence"
+  ],
+  "watch_outs": [
+   "The 180-day clock starts when you become a permanent resident, not when the permanent resident card arrives. Waiting for the card can make you miss it.",
+   "If you buy with anyone other than your spouse, the rebate does not apply. Becoming spouses after closing does not fix this.",
+   "Utility bills, property tax bills and home insurance are not accepted as proof that you moved in.",
+   "Pay the NRST at registration. Registrants who fail to pay can be assessed tax, penalty and interest even if they later qualify for a rebate.",
+   "Apply as soon as you have your permanent resident status rather than using up the full 180 days."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "A foreign national pays 25% NRST on an $800,000 Ontario home, then becomes a permanent resident within four years and claims the rebate",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 200000
+    }
+   ],
+   "note": "Applies only to people who paid NRST. It is a refund of that tax, not income tax relief.",
+   "person": "A foreign national who later becomes a permanent resident"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/document/land-transfer-tax/non-resident-speculation-tax",
+    "publisher": "Government of Ontario",
+    "quote": "Effective October 25, 2022, the NRST rate is 25%.",
+    "figure": "25%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/document/non-resident-speculation-tax/non-resident-speculation-tax-rebates-and-refunds",
+    "publisher": "Government of Ontario",
+    "quote": "become a permanent resident of Canada within four years from the date of the purchase or acquisition",
+    "figure": "four years",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/document/non-resident-speculation-tax/non-resident-speculation-tax-rebates-and-refunds",
+    "publisher": "Government of Ontario",
+    "quote": "occupy the property, along with their spouse, if applicable, as their principal residence for the duration of the period that begins within 60 days after the date the conveyance is registered and ends when they make an application for the rebate or the rebate conditions have been met, whichever is later",
+    "figure": "60 days",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/document/non-resident-speculation-tax/non-resident-speculation-tax-rebates-and-refunds",
+    "publisher": "Government of Ontario",
+    "quote": "Applications for the rebate must be received by the ministry within 180 days of becoming a permanent resident of Canada.",
+    "figure": "180 days",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/document/non-resident-speculation-tax/non-resident-speculation-tax-rebates-and-refunds",
+    "publisher": "Government of Ontario",
+    "quote": "If a rebate application is successful, the entire NRST paid on the purchase of the land will be rebated.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.ontario.ca/document/non-resident-speculation-tax/non-resident-speculation-tax-rebates-and-refunds",
+    "publisher": "Government of Ontario",
+    "quote": "hold the property alone or with their spouse only",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.ontario.ca/document/non-resident-speculation-tax/non-resident-speculation-tax-rebates-and-refunds",
+    "publisher": "Government of Ontario",
+    "quote": "Utility bills, property tax bills and home insurance are not acceptable proof of occupancy.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.ontario.ca/document/land-transfer-tax/non-resident-speculation-tax",
+    "publisher": "Government of Ontario",
+    "quote": "by individuals who are foreign nationals (individuals who are not Canadian citizens, permanent residents of Canada or registered as an Indian under the Indian Act (Canada))",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.ontario.ca/document/non-resident-speculation-tax/non-resident-speculation-tax-rebates-and-refunds",
+    "publisher": "Government of Ontario",
+    "quote": "A rebate of NRST may be available for a foreign national who becomes a permanent resident of Canada.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-land-transfer-tax-refund",
+   "first-time-buyers-gst-rebate"
+  ]
+ },
+ {
+  "slug": "rental-property-expenses",
+  "name": "Rental property expenses and capital cost allowance",
+  "short": "Rental expenses and CCA",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Home and housing",
+  "for": [
+   "landlord"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "You pay tax on rental profit, not rent. Deduct current expenses in full and write off the building over time with capital cost allowance.",
+  "answer": "You are taxed on net rental income, so you deduct what it costs to earn the rent. Current expenses, such as repairs that keep the property as it was, come off in the year you pay them. Capital costs, such as buying or improving the property, are deducted over several years as capital cost allowance (CCA). CCA cannot create or increase a rental loss, and when you sell you may have to add back recaptured CCA.",
+  "who": "Anyone who earns rent from real estate in Canada, including co-owners and partners. Rented-out parts of your own home count too. Rent charged to family below market value is treated differently.",
+  "amounts": [
+   {
+    "label": "CCA in the year you buy a rental property",
+    "value": "One-half of net additions to a class",
+    "source": 4
+   },
+   {
+    "label": "Where the net rental income goes on your return",
+    "value": "Line 12600",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T776, Statement of Real Estate Rentals. The net amount goes on T1 line 12600.",
+   "t1_line": "12600",
+   "on_line": null,
+   "form": "T776"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 20(1)(a)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html"
+  },
+  "steps": [
+   {
+    "step": "Track rent and expenses",
+    "detail": "Keep records of all rent received and every expense, and separate any personal use."
+   },
+   {
+    "step": "Sort expenses into current and capital",
+    "detail": "Repairs that keep the property in the same condition are current. Costs to buy or improve it are capital."
+   },
+   {
+    "step": "Fill in Form T776",
+    "detail": "Enter gross rents and your current expenses in Part 4, then work out your net income or loss on line 9946."
+   },
+   {
+    "step": "Decide on CCA",
+    "detail": "CCA is optional. You can claim less than the maximum, and you cannot use it to create or increase a rental loss."
+   },
+   {
+    "step": "Report the result",
+    "detail": "Enter the amount from line 9946 on line 12600 of your return."
+   }
+  ],
+  "needs": [
+   "Records of rent received",
+   "Receipts for repairs, interest, property tax and insurance",
+   "Purchase price of the building and land, split between the two",
+   "Prior-year CCA schedule"
+  ],
+  "watch_outs": [
+   "CCA cannot create or increase a rental loss, so a claim is limited to your net rental income.",
+   "Claiming CCA can come back as recapture when you sell the building for more than its remaining tax value.",
+   "Land is not depreciable. Split the purchase price between building and land and claim CCA only on the building.",
+   "If you rent to someone you know for less than market rent, the CRA may deny a loss, and cost-sharing with family is not a rental operation.",
+   "Short-term rentals that do not follow local licence or registration rules lose some deductions. See the short-term rental entry."
+  ],
+  "in_2027": {
+   "line": "Bill C-43 would allow immediate expensing of most depreciable property on a permanent basis. It has not passed, so the half-year rule above still applies.",
+   "status": "proposed",
+   "source": 9
+  },
+  "value": {
+   "scenario": "You rent out a condo and deduct $12,000 of current expenses against your rent",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 12000
+    }
+   ],
+   "note": "These deductions only lower tax when your rent is more than your expenses or you have other income to offset a loss.",
+   "person": "An employee who also rents out a condo"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4036/t4036-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Current expenses are recurring expenses that provide a short-term benefit. For example, a current expense is the cost of repairs you make to keep a rental property in the same condition as it was when you acquired it. You can deduct current expenses from your gross rental income in the year you incur them.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4036/t4036-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot use CCA to create or increase a rental loss.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4036/t4036-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Enter the amount from line 9946 on line 12600 of your income tax return.",
+    "figure": "12600",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4036/t4036-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In the year you acquire rental property, you can usually claim CCA only on one-half of your net additions to a class.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4036/t4036-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A recapture of CCA can happen if the proceeds from the sale of depreciable rental property are more than the total of the following amounts:",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4036/t4036-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, land is not a depreciable property. Therefore, you cannot claim CCA on its cost.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html",
+    "publisher": "Justice Laws Website",
+    "quote": "such part of the capital cost to the taxpayer of property, or such amount in respect of the capital cost to the taxpayer of property, if any, as is allowed by regulation;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4036/t4036-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You have a rental loss if your rental expenses are more than your gross rental income. If you incur the expenses to earn income, you can deduct your rental loss against your other sources of income.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "(p) providing immediate expensing for most depreciable property on a permanent basis;",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "secondary-suite-and-short-term-rental-rules",
+   "change-in-use-election",
+   "principal-residence-exemption"
+  ]
+ },
+ {
+  "slug": "secondary-suite-and-short-term-rental-rules",
+  "name": "Short-term rental expense denial: stay compliant to keep deductions",
+  "short": "Short-term rental compliance",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Home and housing",
+  "for": [
+   "landlord",
+   "homeowner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Expenses on a short-term rental are not deductible for the days it breaks local licence or permit rules, so register before you take bookings.",
+  "answer": "If you rent a home out for stays under 90 consecutive days, such as on Airbnb, you cannot deduct expenses for the days the rental was not allowed or was missing a required registration, licence or permit. This covers all expenses, including capital cost allowance. The denied share is your total expenses times the non-compliant days divided by the total short-term rental days.",
+  "who": "Anyone who rents or offers a house, apartment, condo, cottage, secondary suite or part of one for periods under 90 consecutive days, in a province or municipality that bans the rental or requires registration, a licence or a permit.",
+  "amounts": [
+   {
+    "label": "Rental period that counts as short-term",
+    "value": "Less than 90 consecutive days",
+    "source": 1
+   },
+   {
+    "label": "Denied share of expenses",
+    "value": "A x B / C (see the formula in the rules)",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Each day counts. Get any licence or registration before the first booking.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T776: short-term rental portion on line 9365, Chart A and line 9366 for expenses, Chart B and line 9367 for CCA",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T776"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 67.7",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.7.html"
+  },
+  "steps": [
+   {
+    "step": "Check your local rules",
+    "detail": "Find out whether your province or municipality permits short-term rentals at your address and whether it requires registration, a licence or a permit."
+   },
+   {
+    "step": "Register before you rent",
+    "detail": "Get every required licence or permit in place before the first booking, and keep a record of the date."
+   },
+   {
+    "step": "Keep records",
+    "detail": "Keep proof that the rental was permitted and met all registration, licence and permit requirements for each day you rented."
+   },
+   {
+    "step": "Complete the T776 charts",
+    "detail": "Enter the short-term rental portion of each expense on line 9365, fill in Chart A for expenses and Chart B for CCA, and enter the non-compliant amounts on lines 9366 and 9367."
+   }
+  ],
+  "needs": [
+   "Licence, registration or permit number and start date",
+   "Booking calendar showing the days rented",
+   "Expense records split between short-term and other rental use"
+  ],
+  "watch_outs": [
+   "A 2024 transition rule treated a rental as compliant for all of 2024 if it was compliant by December 31, 2024. That relief was for 2024 only and does not apply to 2026.",
+   "The rule applies to every expense, including interest and capital cost allowance, not just licence fees.",
+   "It applies by day. A licence obtained halfway through a rental period leaves the earlier days non-compliant.",
+   "Rental periods of 90 consecutive days or longer are not short-term, so long-term tenants and most secondary suites are outside this rule.",
+   "The CRA can audit your records to confirm the property was permitted and licensed. Rules differ by city, so check yours."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You rent a condo on Airbnb and have $10,000 of expenses. Staying compliant keeps all of it deductible",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 10000
+    }
+   ],
+   "note": "If the rental were non-compliant all year, none of the $10,000 would be deductible.",
+   "person": "An employee who also rents out a condo on a short-term basis"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A short-term rental is a residential property that is rented or offered for rent for a period of less than 90 consecutive days.",
+    "figure": "90",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For tax years after 2023, if a short-term rental is non-compliant for any portion of the tax year, the non-compliant amount for that year is determined by multiplying (A) by (B), and then dividing that total by (C).",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.7.html",
+    "publisher": "Justice Laws Website",
+    "quote": "Notwithstanding any other provision of this Act, no amount is deductible in computing income in respect of a short-term rental for a taxation year, to the extent the amount is a non-compliant amount for the taxation year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If a short-term rental is compliant with all applicable provincial or municipal registration, licensing and permit requirements for operating a short-term rental by December 31, 2024, the short-term rental is deemed compliant for the entire 2024 tax year. This exception only applies to persons (including corporations) and partnerships for the 2024 tax year.",
+    "figure": "2024",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4036/t4036-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You cannot deduct the non-compliant amount of expenses related to non-compliant short-term rentals",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "This includes documentation confirming that the residential property was located in a province or municipality that permits the operation of short-term rentals and that the rental of the property complied with all provincial and municipal registration, licensing and permit requirements for operating the short-term rental.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rental-property-expenses",
+   "principal-residence-exemption"
+  ]
+ }
+]

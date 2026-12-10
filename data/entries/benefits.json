@@ -1,0 +1,1888 @@
+[
+ {
+  "slug": "basic-personal-amount",
+  "name": "Basic personal amount",
+  "short": "Basic personal amount",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Benefits and low income",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Every resident gets a base credit that shields the first slice of income from tax: up to $16,452 federal and $12,989 Ontario for 2026.",
+  "answer": "The basic personal amount is a credit every resident of Canada can claim without receipts. For 2026 the federal amount is up to $16,452, which cuts federal tax by up to $2,303 at the 14% credit rate. Ontario adds a credit of 5.05% of $12,989, worth up to $656. High earners get less federal amount: it falls toward $14,829 once net income passes $181,440.",
+  "who": "Anyone who was a resident of Canada, or deemed resident, for the year. If you moved to or from Canada or were bankrupt during the year, special rules apply, so ask the CRA. Your net income sets the federal amount.",
+  "amounts": [
+   {
+    "label": "Federal amount, net income up to $181,440",
+    "value": "$16,452",
+    "source": 1
+   },
+   {
+    "label": "Federal amount at the highest incomes",
+    "value": "$14,829",
+    "source": 2
+   },
+   {
+    "label": "Net income where the federal amount starts to shrink",
+    "value": "$181,440",
+    "source": 3
+   },
+   {
+    "label": "Ontario basic personal amount",
+    "value": "$12,989",
+    "source": 4
+   },
+   {
+    "label": "Most federal tax it can cancel",
+    "value": "$2,303",
+    "derived": true,
+    "calc": "$16,452 x 14% credit rate = $2,303"
+   },
+   {
+    "label": "Most Ontario tax it can cancel",
+    "value": "$656",
+    "derived": true,
+    "calc": "$12,989 x 5.05% = $656"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 30000 (federal) and ON428 line 58040 on the 2025 form (Ontario)",
+   "t1_line": "30000",
+   "on_line": "ON428 line 58040",
+   "form": "Federal Worksheet and Form ON428"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118(1)(c); Taxation Act, 2007 (Ontario)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html"
+  },
+  "steps": [
+   {
+    "step": "Let your software fill it in",
+    "detail": "Tax software puts the federal amount on line 30000 based on your net income from line 23600."
+   },
+   {
+    "step": "Check the amount if you earn a lot",
+    "detail": "If your net income is above $181,440, use the Federal Worksheet. The result falls between $16,452 and $14,829."
+   },
+   {
+    "step": "Claim the Ontario amount",
+    "detail": "Ontario's credit goes on ON428, line 58040 on the 2025 form. The 2026 form is not out yet."
+   }
+  ],
+  "needs": [],
+  "watch_outs": [
+   "It is non-refundable. It cuts your tax owing to zero but never pays you cash.",
+   "The federal amount shrinks for net income above $181,440 and bottoms out at $14,829.",
+   "The CRA line 30000 page still shows 2025 figures. Use the 2026 amounts above.",
+   "Ontario's 2026 amount is $12,989. The 2025 form shows a lower figure, so do not copy last year's number."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the federal maximum rises to $16,879 and the minimum to $15,214 for 2027, after indexation of 2.6%.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You claim the basic personal amount (a single Ontario employee, income at each level)",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": {
+      "by_income": [
+       2959,
+       2959,
+       3327,
+       3327,
+       3099
+      ]
+     }
+    }
+   ],
+   "note": "Dollars shown are the federal and Ontario tax this credit removes, including its effect on Ontario surtax; you get it automatically."
+  },
+  "finance_measure": "Credit for the Basic Personal Amount",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Basic personal amount (maximum) for individuals whose net income for the year is less than or equal to the amount at which the 29% tax bracket begins | $16,879 | $16,452",
+    "figure": "$16,452",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Basic personal amount for individuals whose net income for the year is greater than or equal to the amount at which the 33% tax bracket begins | $15,214 | $14,829",
+    "figure": "$14,829",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "The BPA is composed of a minimum amount ($14,829 in 2026) that is available to all taxfilers, and a supplement ($1,623 in 2026) that begins to phase out once an individual's income reaches the fourth tax bracket ($181,440 in 2026)",
+    "figure": "$181,440",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Government of Ontario",
+    "quote": "Tax filers are entitled to claim a basic personal credit of 5.05 per cent of $12,989.",
+    "figure": "$12,989",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) except in the case of an individual entitled to a deduction because of paragraph (a) or (b), the basic personal amount of the individual for the year,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-30000-basic-personal-amount.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The basic personal amount is a non-refundable tax credit that allows you to earn a minimum amount of income before having to pay federal income tax.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lowest-rate-cut",
+   "top-up-tax-credit",
+   "file-a-return-to-get-benefits"
+  ]
+ },
+ {
+  "slug": "lowest-rate-cut",
+  "name": "Lowest federal tax rate cut to 14%",
+  "short": "Lowest federal rate cut to 14%",
+  "jurisdiction": "federal",
+  "kind": "rate",
+  "topic": "Work and employment",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "The lowest federal rate is 14% on your first $58,523 for 2026. Finance's up to $420 example is against the old 15%, and about half of it arrived on 2025 returns.",
+  "answer": "Bill C-4 cut the lowest federal tax rate from 15% to 14.5% for 2025 and to 14% from 2026. For 2026 it applies to the first $58,523 of taxable income. Finance Canada says the cut saves an individual up to $420 and a two-income family up to $840 in 2026. Those figures compare 2026 with the old 15% rate. 2025 returns already used 14.5%, so about half, or $210, already arrived last year. You do nothing: payroll deductions and tax software apply it. Federal credits are also worth 14% now, so the saving is smaller than 1% of income.",
+  "who": "Every person who pays federal income tax. The saving is largest for people with taxable income of $58,523 or more. Lower earners save less because the cut applies only to income they have.",
+  "amounts": [
+   {
+    "label": "Lowest federal rate, 2026",
+    "value": "14%",
+    "source": 1
+   },
+   {
+    "label": "Taxable income taxed at 14%, 2026",
+    "value": "$58,523",
+    "source": 1
+   },
+   {
+    "label": "Rate for 2025",
+    "value": "14.5%",
+    "source": 2
+   },
+   {
+    "label": "Finance Canada's example saving in 2026: $60,000 income, only the $16,452 basic personal amount, 14% against the old 15%",
+    "value": "$420",
+    "source": 3
+   },
+   {
+    "label": "Most a two-income family saves in 2026, against the old 15% rate",
+    "value": "$840",
+    "source": 3
+   },
+   {
+    "label": "Part of that saving already received on 2025 returns (about half, an approximation)",
+    "value": "$210",
+    "derived": true,
+    "calc": "$420 x 0.5. The 2025 rate was 14.5%, half of the one-point cut from 15% to 14%. It is not a rebuilt 2025 return: 2025 brackets and credit amounts were lower."
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Automatic. Applies to the whole 2026 tax year.",
+   "type": "none"
+  },
+  "done_by": "automatic",
+  "claim": {
+   "where": "Nothing to claim. Tax software and payroll tables apply the 14% rate.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 117(2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.html"
+  },
+  "steps": [
+   {
+    "step": "Check your pay stubs",
+    "detail": "Your employer's payroll tables already use the lower rate, so you may see it in smaller deductions."
+   },
+   {
+    "step": "File as usual",
+    "detail": "Your 2026 return applies the 14% rate to the first $58,523 of taxable income. There is no line to fill in."
+   }
+  ],
+  "needs": [],
+  "watch_outs": [
+   "Credits fell with the rate. The basic personal amount, tuition, medical and most other credits are now worth 14% of the amount, down from 15%.",
+   "A few people with unusually large credits can come out behind. The top-up tax credit covers them.",
+   "2025 returns used a blended 14.5%. 2026 is the first full year at 14%.",
+   "This is a federal cut only. Ontario tax is figured separately on your Ontario forms."
+  ],
+  "in_2027": {
+   "line": "The 14% rate continues. The 20.5% bracket starts at $60,044 for 2027, an amount announced by the CRA under the indexation formula (2.6% indexation).",
+   "status": "announced",
+   "source": 4
+  },
+  "value": {
+   "illustrative": "Finance Canada's $420 compares 2026 at 14% with 2026 at the old 15%, for a person with $60,000 of income who claims only the $16,452 basic personal amount. The saving is 1% of the $58,523 taxed at the lowest rate, less 1% of the $16,452 credit: 1% x ($58,523 - $16,452) = $420.71, which Finance shows as $420. A person whose basic personal amount is the $14,829 minimum, such as the $300,000 column on this site, saves 1% x ($58,523 - $14,829) = $436.94, so $420 is Finance's example. It is not a ceiling. 2025 returns used 14.5%, half a point below 15%, so about half of the 2026 saving, roughly $210, already showed on 2025 returns. That halving is an approximation, because 2025 returns had lower brackets and credit amounts."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "Bill C-4 reduced the lowest marginal personal income tax rate from 15 per cent to 14.5 per cent for the 2025 taxation year and to 14 per cent for the 2026 and subsequent taxation years.",
+    "figure": "14.5 per cent",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "tax cut is anticipated to save individuals up to $420 and a two-income family up to $840 in 2026",
+    "figure": "$420",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Taxable income above which the 20.5% bracket begins | $60,044 | $58,523 | $57,375 | $55,867",
+    "figure": "$60,044",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) 14% of the amount taxable, if the amount taxable is equal to or less than the amount determined for the taxation year in respect of $57,375;",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-4",
+    "publisher": "Parliament of Canada",
+    "quote": "This bill received royal assent on Thursday, March 12, 2026",
+    "figure": "March 12, 2026",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "The table below illustrates how reducing the lowest personal income tax rate from 15% to 14% affects an individual earning $60,000 in 2026, assuming they claim only the Basic Personal Amount (BPA).",
+    "figure": "$60,000",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "allowing individuals to earn up to $16,452 (in 2026) before owing federal income tax. ... The BPA is composed of a minimum amount ($14,829 in 2026) that is available to all taxfilers",
+    "figure": "$16,452",
+    "primary": true
+   }
+  ],
+  "related": [
+   "top-up-tax-credit",
+   "basic-personal-amount"
+  ]
+ },
+ {
+  "slug": "top-up-tax-credit",
+  "name": "Top-up tax credit",
+  "short": "Top-up tax credit",
+  "jurisdiction": "federal",
+  "kind": "credit",
+  "topic": "Filing and fixing",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A temporary federal credit for 2025 to 2030 that stops very large credit claims from costing you more under the 14% rate. Most people get nothing.",
+  "answer": "The lower 14% rate also cut the value of federal credits from 15%. For nearly everyone the rate cut saves more than the credits lose. The top-up tax credit covers the rare case where your claimed credit amounts go past the first bracket threshold, $58,523 for 2026. It keeps a 15% rate on the amounts above that line. You do not apply. You complete the chart on your Federal Worksheet, and tax software does the maths.",
+  "who": "People whose non-refundable credit amounts and taxable income both exceed $58,523, often because of a large one-time claim such as tuition or medical expenses. Finance Canada estimates fewer than 0.3% of filers.",
+  "amounts": [
+   {
+    "label": "First bracket threshold, 2026",
+    "value": "$58,523",
+    "source": 1
+   },
+   {
+    "label": "Credit rate it protects on amounts above that line",
+    "value": "15%",
+    "source": 1
+   },
+   {
+    "label": "Share of filers who may be affected",
+    "value": "0.3%",
+    "source": 3
+   },
+   {
+    "label": "Years it applies",
+    "value": "2025 to 2030",
+    "source": 5
+   },
+   {
+    "label": "Multiplier in the formula, 2026 to 2030",
+    "value": "7.14%",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 34990, using the Federal Worksheet",
+   "t1_line": "34990",
+   "on_line": null,
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118(11)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html"
+  },
+  "steps": [
+   {
+    "step": "Add up your credits",
+    "detail": "The worksheet totals your non-refundable credit amounts, including carried-forward amounts you claim this year."
+   },
+   {
+    "step": "Complete the chart for line 34990",
+    "detail": "The Federal Worksheet has a chart that works out the credit. Enter the result on line 34990, if there is one."
+   },
+   {
+    "step": "Let software check it",
+    "detail": "Most tax software fills line 34990 for you when your credits are large enough."
+   }
+  ],
+  "needs": [
+   "Your Federal Worksheet",
+   "A list of the credits you are claiming, including carryforwards"
+  ],
+  "watch_outs": [
+   "It is rare. If your credit amounts are below $58,523, the chart gives zero.",
+   "It is a non-refundable credit. It cannot reduce your tax below zero.",
+   "It covers 2025 to 2030 only, then it ends unless Parliament extends it.",
+   "The CRA's line 34990 page still shows the 2025 first bracket figure of $57,375. Use $58,523 for 2026."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The credit is 7.14% of the dollar value of your credits above $8,193 (14% of $58,523). For example, credits worth $10,000 in federal tax would earn a top-up of about $129. Most filers claim far less and get nothing."
+  },
+  "finance_measure": "Top-Up Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "In cases where individuals have non-refundable tax credit amounts and taxable income that exceed the first bracket threshold ($58,523 in 2026), the Top-Up Tax Credit will effectively maintain the 15-per-cent rate for non-refundable tax credit amounts that exceed the first income tax bracket threshold.",
+    "figure": "$58,523",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(11) For the purpose of computing the tax payable under this Part by an individual for a taxation year that is after 2024 and before 2031, there may be deducted the amount determined by the formula ... (b) in any other case, 7.14%.",
+    "figure": "7.14%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "It is estimated that less than 0.3 per cent of tax filers would be in this situation.",
+    "figure": "0.3 per cent",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34990-top-up-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The top-up tax credit (TTC) effectively maintains a 15% rate for certain non-refundable tax credits claimed on amounts over the first income tax bracket threshold of $57,375 for 2025.",
+    "figure": "$57,375",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "the government introduced a Top-Up Tax Credit for the 2025 to 2030 taxation years through Bill C-15, which received Royal Assent on March 26, 2026.",
+    "figure": "2025 to 2030",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lowest-rate-cut",
+   "basic-personal-amount"
+  ]
+ },
+ {
+  "slug": "groceries-and-essentials-benefit",
+  "name": "Canada Groceries and Essentials Benefit (CGEB)",
+  "short": "Groceries and Essentials Benefit",
+  "jurisdiction": "federal",
+  "kind": "benefit",
+  "topic": "Benefits and low income",
+  "for": [
+   "low income",
+   "parent"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A tax-free quarterly payment for low and modest incomes: up to $679 for a single adult from July 2026 to June 2027, and $445 at very low income.",
+  "answer": "The Canada Groceries and Essentials Benefit replaced the GST/HST credit in July 2026, with a 25% increase that lasts five years. For July 2026 to June 2027 the single adult maximum is $679 ($445 plus a $234 supplement), $890 with a spouse or partner, and $234 for each child under 19. A single adult with income under $11,564 gets $445, and the supplement builds up above that. It shrinks by 5% of family income above $46,432. You get it once you file. A one-time top-up, equal to a 50% increase in the 2025-26 GST credit, was paid on June 5, 2026.",
+  "who": "Residents of Canada aged 19 or older, or younger with a spouse or partner or a child. You need a social insurance number and a filed return, even with no income. You are not eligible if confined to prison for 90 days or more.",
+  "amounts": [
+   {
+    "label": "Maximum, single adult (July 2026 to June 2027)",
+    "value": "$679",
+    "source": 1
+   },
+   {
+    "label": "Maximum, with a spouse or partner",
+    "value": "$890",
+    "source": 1
+   },
+   {
+    "label": "Maximum per child under 19",
+    "value": "$234",
+    "source": 1
+   },
+   {
+    "label": "Family income where it starts to shrink (2025 base year)",
+    "value": "$46,432",
+    "source": 2
+   },
+   {
+    "label": "Reduction rate above that income",
+    "value": "5%",
+    "source": 2
+   },
+   {
+    "label": "Single adult with income under $11,564 (the supplement builds up above that)",
+    "value": "$445",
+    "source": 9
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "File your 2026 return by April 30, 2027 to keep payments coming from July 2027 (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "automatic",
+  "claim": {
+   "where": "No line to claim. File your return and the CRA works it out. The 2026 return sets payments from July 2027.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.5; Canada Groceries and Essentials Benefit Act (Bill C-19)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.5.html"
+  },
+  "steps": [
+   {
+    "step": "File your 2026 return by April 30, 2027",
+    "detail": "The CRA works out the July 2027 to June 2028 payments from it. You file even if you had no income."
+   },
+   {
+    "step": "Put your spouse or partner's net income on your return",
+    "detail": "Enter their SIN and net income, even if it is zero. Missing details can delay your payments."
+   },
+   {
+    "step": "Register children",
+    "detail": "A child is registered automatically if you get the Canada child benefit. Otherwise register through the CRA."
+   },
+   {
+    "step": "Keep your details current",
+    "detail": "Tell the CRA about changes in marital status or children so payments stay correct."
+   }
+  ],
+  "needs": [
+   "Social insurance number",
+   "Spouse or partner's net income and SIN",
+   "Children's details"
+  ],
+  "watch_outs": [
+   "You must file a return to get it, even with no income. A missing return means no payment.",
+   "Payments from July 2026 to June 2027 come from your 2025 return. Your 2026 return sets the next benefit year.",
+   "If your July payment would be under $50 a quarter, the CRA pays the whole year in July 2026.",
+   "Income counts for both spouses. A new partner's income can cut your payment.",
+   "The CRA payment dates page lists July 3 and October 5, 2026 for this benefit. It does not yet list the January and April 2027 dates, so check that page before you count on a day."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes a one-time supplement in early 2027 of up to $223 per adult, $117 per child and $117 for the single supplement. It is not yet in a bill.",
+   "status": "proposed",
+   "source": 4
+  },
+  "value": {
+   "scenario": "A single adult with no children, at this income. July 2027 to June 2028 payments, set by your 2026 return.",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 697,
+     "slopes": [
+      {
+       "above": 47639,
+       "rate": 0.05
+      }
+     ]
+    }
+   ],
+   "note": "Amounts are the CRA's indexed figures for July 2027: $457 adult plus $240 single supplement (derived: $697). A couple with two children could get up to $1,394 (derived: $914 plus two times $240), shrinking by the same 5% above $47,639. The 5% rate is taken as unchanged.",
+   "person": "A single adult with no children"
+  },
+  "finance_measure": "Goods and Services Tax/Harmonized Sales Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For the 2025 base year (payment period from July 2026 to June 2027), you could get up to: $679 if you are single $890 if you are married or have a common-law partner $234 for each child under 19 years of age",
+    "figure": "$679",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "the CGEB is subject to a five-per-cent phase-out rate based on the portion of 2025 adjusted family net income above $46,432;",
+    "figure": "$46,432",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In July 2026, there was a 25% increase to the benefit amount which will remain for 5 years from 2026 to 2031.",
+    "figure": "25%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The maximum amounts of this supplement would be $223 per adult, $117 per child and $117 for the single supplement.",
+    "figure": "$223",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Canada Groceries and Essentials Benefit (formerly the GST/HST credit) ... July 3, 2026 ... October 5, 2026",
+    "figure": "July 3, 2026",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-19",
+    "publisher": "Parliament of Canada",
+    "quote": "This bill received royal assent on Thursday, February 12, 2026",
+    "figure": "February 12, 2026",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Adult maximum | $457 | $445 ... | Child maximum | $240 | $234 ... | Single supplement | $240 | $234 ... | Family net income at which credit begins to phase out | $47,639 | $46,432",
+    "figure": "$47,639",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/department-finance/news/2026/07/following-junes-one-time-payment-canadians-to-start-receiving-first-enriched-quarterly-canada-groceries-and-essentials-benefit-payment-today.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "On June 5, eligible Canadians received a one-time top-up payment-equal to a 50 per cent increase in the annual 2025-26 value of the GST Credit.",
+    "figure": "June 5",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much/payments-chart.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Under $11,564 | $445.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00 ... | $25,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+    "figure": "$445",
+    "primary": true
+   }
+  ],
+  "related": [
+   "file-a-return-to-get-benefits",
+   "canada-workers-benefit",
+   "ontario-sales-tax-credit"
+  ]
+ },
+ {
+  "slug": "canada-workers-benefit",
+  "name": "Canada Workers Benefit",
+  "short": "Canada Workers Benefit",
+  "jurisdiction": "federal",
+  "kind": "refundable credit",
+  "topic": "Benefits and low income",
+  "for": [
+   "employee",
+   "self-employed",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A refundable credit that tops up pay for low-income workers: up to $1,665 for a single person and $2,869 for a family for 2026.",
+  "answer": "The Canada Workers Benefit pays cash to people who work and earn a low income, even if they owe no tax. For 2026 the most is $1,665 for a single person with no children and $2,869 for a family. It starts to shrink at adjusted net income of $27,392 for a single person and $31,251 for a family, by 15 cents per dollar. You claim it on Schedule 6, and up to 50% can come early as advance payments.",
+  "who": "Residents of Canada for the whole year with working income of more than $3,000, aged 19 or older (or living with a spouse or child). Full-time students for more than 13 weeks do not qualify unless they have an eligible dependant.",
+  "amounts": [
+   {
+    "label": "Maximum, single with no children",
+    "value": "$1,665",
+    "source": 1
+   },
+   {
+    "label": "Maximum, family",
+    "value": "$2,869",
+    "source": 1
+   },
+   {
+    "label": "Shrinking starts, single (adjusted net income)",
+    "value": "$27,392",
+    "source": 2
+   },
+   {
+    "label": "Shrinking starts, family (adjusted family net income)",
+    "value": "$31,251",
+    "source": 2
+   },
+   {
+    "label": "Reduction rate",
+    "value": "15 cents per dollar",
+    "source": 3
+   },
+   {
+    "label": "Single benefit ends near",
+    "value": "$38,492",
+    "derived": true,
+    "calc": "$27,392 + $1,665 / 0.15 = $38,492"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 45300, with Schedule 6 (advance payments are reported on line 41500)",
+   "t1_line": "45300",
+   "on_line": null,
+   "form": "Schedule 6"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.7",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.7.html"
+  },
+  "steps": [
+   {
+    "step": "Make sure your working income is over $3,000",
+    "detail": "Working income means employment and self-employment income."
+   },
+   {
+    "step": "Complete Schedule 6",
+    "detail": "The schedule works out the phase-in and phase-out. Tax software does it for you."
+   },
+   {
+    "step": "Enter the result on line 45300",
+    "detail": "Report any advance payments you received on line 41500 from your RC210 slips."
+   },
+   {
+    "step": "One spouse claims it",
+    "detail": "A couple claims one basic amount between them. Adjusted family net income uses both incomes."
+   }
+  ],
+  "needs": [
+   "Working income details",
+   "Your spouse or partner's net income",
+   "RC210 slip if you got advance payments"
+  ],
+  "watch_outs": [
+   "A family can lose the benefit when a second earner's pay raises family net income past the phase-out.",
+   "Advance payments are based on last year's return, but you do not repay any excess.",
+   "Full-time students for more than 13 weeks are excluded unless they have an eligible dependant.",
+   "The CRA's line 45300 pages still show 2025 figures. The 2026 amounts above come from the CRA indexation page."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes the Build Canada Workers Benefit for 2027: a $500 phase-in threshold and maximums of $1,859 for singles and $3,143 for families. It is not yet law.",
+   "status": "proposed",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You are a one-earner couple with one child, all income is working income, and family net income is at this level",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 2869,
+     "slopes": [
+      {
+       "above": 31251,
+       "rate": 0.15
+      }
+     ]
+    }
+   ],
+   "note": "A single worker with no children gets nothing at any of these five incomes, because the single benefit ends near $38,500.",
+   "person": "A one-earner couple with one child"
+  },
+  "finance_measure": "Canada Workers Benefit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Maximum benefit for single individuals with no children | $1,709 | $1,665 ... | Maximum benefit for families | $2,943 | $2,869",
+    "figure": "$1,665",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Adjusted net income at which the benefit begins to phase out for single individuals with no children | $28,104 | $27,392 ... | Adjusted family net income at which the benefit begins to phase out for families | $32,064 | $31,251",
+    "figure": "$27,392",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The benefit is reduced by 15 cents for every dollar of adjusted net income above a phase-out threshold of $28,104 for single individuals without children or $32,064 for families.",
+    "figure": "15 cents",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45300-canada-workers-benefit-cwb/who-is-eligible.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Are 19 years of age or older on December 31, or you live with your spouse or common-law partner or your child ... Are enrolled as a full-time student at a designated educational institution for more than 13 weeks in the year unless, on December 31, you have an eligible dependant",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "reduce the phase-in threshold to $500; ... increase the maximum benefit amounts to $1,859 for single individuals without children and to $3,143 for families",
+    "figure": "$1,859",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45300-canada-workers-benefit-cwb/how-much-you-can-get.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you are entitled to receive the CWB, you will get up to 50% of your CWB in advanced payments under what is referred to as the Advanced Canada workers benefit (ACWB).",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Minimum working income threshold | $3,000 | $3,000 | $3,000 | $3,000",
+    "figure": "$3,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "cwb-disability-supplement",
+   "groceries-and-essentials-benefit",
+   "ontario-lift-credit"
+  ]
+ },
+ {
+  "slug": "cwb-disability-supplement",
+  "name": "Canada Workers Benefit disability supplement",
+  "short": "CWB disability supplement",
+  "jurisdiction": "federal",
+  "kind": "refundable credit",
+  "topic": "Health and disability",
+  "for": [
+   "disability",
+   "low income",
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "An extra refundable credit of up to $860 for 2026 for low-income workers who qualify for the disability tax credit.",
+  "answer": "If you work on a low income and have an approved disability tax credit certificate, the Canada Workers Benefit adds a disability supplement of up to $860 for 2026. You need at least $1,150 of working income. The supplement starts to shrink at adjusted net income of $38,495 for a single person and $50,377 for a family. It is refundable, so you get it even if you owe no tax.",
+  "who": "People eligible for the disability tax credit with an approved Form T2201 on file, who earned working income of more than $1,150 and have net income below the cutoff. Where both spouses qualify, each claims their own supplement.",
+  "amounts": [
+   {
+    "label": "Maximum supplement, 2026",
+    "value": "$860",
+    "source": 1
+   },
+   {
+    "label": "Minimum working income",
+    "value": "$1,150",
+    "source": 1
+   },
+   {
+    "label": "Shrinking starts, single",
+    "value": "$38,495",
+    "source": 2
+   },
+   {
+    "label": "Shrinking starts, family",
+    "value": "$50,377",
+    "source": 2
+   },
+   {
+    "label": "Single supplement ends near",
+    "value": "$44,228",
+    "derived": true,
+    "calc": "$38,495 + $860 / 0.15 = $44,228 (15% rate derived from the CRA's 2025 figures: $843 over $37,740 to $43,360)"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 45300, on Schedule 6",
+   "t1_line": "45300",
+   "on_line": null,
+   "form": "Schedule 6"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.7",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.7.html"
+  },
+  "steps": [
+   {
+    "step": "Get the disability tax credit approved",
+    "detail": "The CRA must have an approved Form T2201 on file for you."
+   },
+   {
+    "step": "Complete Schedule 6",
+    "detail": "The disability supplement is part of the same schedule as the basic benefit."
+   },
+   {
+    "step": "Enter the total on line 45300",
+    "detail": "The supplement and basic amount are added together on the same line."
+   }
+  ],
+  "needs": [
+   "Approved disability tax credit certificate (T2201) on file",
+   "Working income details"
+  ],
+  "watch_outs": [
+   "You need the approved T2201 on file. Without it you get no supplement even if you are disabled.",
+   "It is separate from the basic amount, so you can get the supplement when your income is too high for the basic benefit.",
+   "The supplement ends at a lower income than many people expect, near $44,200 for a single person.",
+   "The 15 cents rate is worked out from the CRA's 2025 figures. Schedule 6 gives your exact amount."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the maximum supplement rises to $882 for 2027.",
+   "status": "announced",
+   "source": 3
+  },
+  "value": {
+   "scenario": "You are a single worker with a disability tax credit certificate, and your net income is at this level",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 860,
+     "slopes": [
+      {
+       "above": 38495,
+       "rate": 0.15
+      }
+     ]
+    }
+   ],
+   "note": "The phase-out rate of 15% is derived from the CRA's 2025 figures.",
+   "person": "A single worker with a disability tax credit certificate"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Maximum supplement | $882 | $860 | $843 | $821 ... | Minimum working income threshold | $1,150 | $1,150 | $1,150 | $1,150",
+    "figure": "$860",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Adjusted net income at which the supplement begins to phase out for single individuals with no children | $39,495 | $38,495 ... | Adjusted family net income at which the supplement begins to phase out for families | $51,687 | $50,377",
+    "figure": "$38,495",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Maximum supplement | $882 | $860 | $843 | $821",
+    "figure": "$882",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45300-canada-workers-benefit-cwb/who-is-eligible.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You are eligible for the disability tax credit and have an approved Form T2201, Disability Tax Credit Certificate, on file with the Canada Revenue Agency",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45300-canada-workers-benefit-cwb/how-much-you-can-get.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The CWB disability supplement is gradually reduced if your adjusted net income is more than $37,740. No disability supplement is paid if your adjusted net income is more than $43,360.",
+    "figure": "$43,360",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-workers-benefit"
+  ]
+ },
+ {
+  "slug": "ontario-lift-credit",
+  "name": "Ontario low-income workers (LIFT) credit",
+  "short": "Ontario LIFT credit",
+  "jurisdiction": "ontario",
+  "kind": "credit",
+  "topic": "Benefits and low income",
+  "for": [
+   "employee",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Ontario lowers the income tax of low-income workers by up to $875 for 2026, worked out from your employment income.",
+  "answer": "The Low-income Individuals and Families Tax (LIFT) credit gives workers a credit of 5.05% of their employment income, up to $875. It then shrinks by 5 cents for each dollar of income above $32,500 for a single person, or above $65,000 for a family. A single worker's credit ends at $50,000. It only reduces Ontario tax, so it cannot create a refund.",
+  "who": "Ontario residents with employment income whose adjusted individual net income is below about $50,000 and whose adjusted family net income is below about $82,500. Both tests apply, so if either one is too high you get nothing. The form works out both limits for you.",
+  "amounts": [
+   {
+    "label": "Maximum credit",
+    "value": "$875",
+    "source": 1
+   },
+   {
+    "label": "Credit rate on employment income",
+    "value": "5.05%",
+    "source": 1
+   },
+   {
+    "label": "Reduction starts, individual net income",
+    "value": "$32,500",
+    "source": 1
+   },
+   {
+    "label": "Reduction starts, family net income",
+    "value": "$65,000",
+    "source": 1
+   },
+   {
+    "label": "Reduction rate",
+    "value": "5%",
+    "source": 1
+   },
+   {
+    "label": "Credit ends at, single worker",
+    "value": "$50,000",
+    "derived": true,
+    "calc": "$32,500 + $875 / 0.05 = $50,000"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "ON428 line 85 (box 62140), with Schedule ON428-A, on the 2025 forms",
+   "t1_line": null,
+   "on_line": "ON428 line 85",
+   "form": "Schedule ON428-A"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario)",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Make sure you have employment income",
+    "detail": "The credit is based on employment income, shown on your T4 slips."
+   },
+   {
+    "step": "Complete Schedule ON428-A",
+    "detail": "It works out the 5.05% credit and the reduction based on your income."
+   },
+   {
+    "step": "Carry the result to ON428, line 85",
+    "detail": "Tax software handles this. The line number is from the 2025 form."
+   }
+  ],
+  "needs": [
+   "T4 slips",
+   "Spouse or partner's net income if you have one"
+  ],
+  "watch_outs": [
+   "It is non-refundable. It lowers Ontario tax to zero at most.",
+   "Both income tests apply. The reduction uses the greater of the individual and the family result, so a partner's income can cancel the credit. Example from the rule above: you earn $45,000, which alone leaves a $250 credit. Your partner earns $60,000, so family income is $105,000 and the family reduction is $2,000. The credit is $0.",
+   "The 2026 Ontario forms are not out yet. Line numbers come from the 2025 forms."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are a single Ontario employee with employment income at this level",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": {
+      "by_income": [
+       500,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "note": "The credit is largest for incomes below $32,500 and ends at $50,000 for a single worker."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Government of Ontario",
+    "quote": "Tax filers who have employment income may claim a credit calculated as 5.05 per cent of their employment income, to a maximum of $875. The amount claimed is reduced by 5 per cent of the greater of adjusted individual net income over $32,500, and adjusted family net income over $65,000.",
+    "figure": "$875",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Low-income individuals and families tax (LIFT) credit (complete Schedule ON428-A) 62140 - • 85",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-workers-benefit",
+   "basic-personal-amount",
+   "ontario-sales-tax-credit"
+  ]
+ },
+ {
+  "slug": "ontario-sales-tax-credit",
+  "name": "Ontario sales tax credit",
+  "short": "Ontario sales tax credit",
+  "jurisdiction": "ontario",
+  "kind": "benefit",
+  "topic": "Benefits and low income",
+  "for": [
+   "low income",
+   "parent"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A tax-free payment of up to $378 for each adult and child in your family for July 2026 to June 2027, paid with the Ontario Trillium Benefit.",
+  "answer": "The Ontario sales tax credit pays up to $378 a year for each adult and each child in a family, based on your 2025 return. A single person's credit shrinks by 4% of income above $29,047. A single parent or couple's credit shrinks by 4% of family income above $36,309. You do not apply for it. The CRA pays it as part of the Ontario Trillium Benefit once you file.",
+  "who": "Ontario residents with low or modest income who file a return. You do not apply. The CRA uses your return to decide. It is paid to the person whose return is assessed first.",
+  "amounts": [
+   {
+    "label": "Maximum per adult and per child (July 2026 to June 2027)",
+    "value": "$378",
+    "source": 1
+   },
+   {
+    "label": "Shrinking starts, single person",
+    "value": "$29,047",
+    "source": 1
+   },
+   {
+    "label": "Shrinking starts, single parent or couple",
+    "value": "$36,309",
+    "source": 1
+   },
+   {
+    "label": "Reduction rate",
+    "value": "4%",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "File your 2026 return by April 30, 2027 to keep payments coming from July 2027 (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "automatic",
+  "claim": {
+   "where": "No line to claim. File your return and the CRA works it out. Payments from July 2027 use your 2026 return.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario)",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "File your return by April 30, 2027",
+    "detail": "Your 2026 return sets the credit for July 2027 to June 2028. File even with no income."
+   },
+   {
+    "step": "Include your spouse or partner's details",
+    "detail": "Their income counts toward family income."
+   },
+   {
+    "step": "Look for the notice",
+    "detail": "The CRA sends a notice if you are entitled. Payments arrive monthly with the Ontario Trillium Benefit, usually on the 10th. Some 2026 dates fall earlier, such as January 9, May 8 and October 9."
+   }
+  ],
+  "needs": [
+   "Spouse or partner's net income",
+   "Children's details"
+  ],
+  "watch_outs": [
+   "You must file a return to get it, even with no income.",
+   "It is paid to one person in a couple, whoever's return is assessed first.",
+   "Amounts shown are for July 2026 to June 2027. The July 2027 amounts are not published yet.",
+   "If your yearly Ontario Trillium Benefit total is $500 or less, the CRA pays it in one July payment."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "A couple with two children, at this family net income. July 2026 to June 2027 payments, set by your 2025 return.",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 1512,
+     "slopes": [
+      {
+       "above": 36309,
+       "rate": 0.04
+      }
+     ]
+    }
+   ],
+   "note": "Your 2026 return sets the payments from July 2027, and those amounts are not published yet. Four people at $378 each is $1,512 (derived). A single person gets nothing at these five incomes.",
+   "person": "A couple with two children"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "a maximum annual credit of $378 for each adult and each child in a family. If you are a single individual with no children, the credit will be reduced by 4% of your adjusted net income over $29,047. ... the credit will be reduced by 4% of your adjusted family net income over $36,309.",
+    "figure": "$378",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You do not need to apply for the OSTC. The CRA will use the information from your income tax and benefit return to determine your eligibility.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-trillium-benefit",
+    "publisher": "Government of Ontario",
+    "quote": "You must file your tax return even if you don't have any income to report.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/page/ontario-trillium-benefit",
+    "publisher": "Government of Ontario",
+    "quote": "While the Ontario Sales Tax Credit component of the Ontario Trillium Benefit is paid to the person whose return is assessed first",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Ontario trillium benefit (OTB) ... January 9, 2026 ... February 10, 2026 ... May 8, 2026 ... October 9, 2026",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-energy-property-tax-credit",
+   "northern-ontario-energy-credit",
+   "file-a-return-to-get-benefits"
+  ]
+ },
+ {
+  "slug": "ontario-energy-property-tax-credit",
+  "name": "Ontario energy and property tax credit",
+  "short": "Ontario energy & property credit",
+  "jurisdiction": "ontario",
+  "kind": "benefit",
+  "topic": "Home and housing",
+  "for": [
+   "renter",
+   "homeowner",
+   "low income",
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A tax-free payment of up to $1,307 (or $1,488 for seniors) to help with rent or property tax and energy costs, for July 2026 to June 2027.",
+  "answer": "The Ontario energy and property tax credit helps low and moderate-income Ontarians with property tax, rent and the sales tax on energy. For July 2026 to June 2027 the maximum is $1,307, or $1,488 if you were 64 or older on December 31, 2025. You apply on Form ON-BEN with your tax return. The CRA pays it monthly as part of the Ontario Trillium Benefit.",
+  "who": "Ontario residents on December 31 who are 18 or older (or have a spouse or child) and who paid rent or property tax on their main home, live on a reserve and paid energy costs, or live in a public long-term care home. Income limits apply.",
+  "amounts": [
+   {
+    "label": "Maximum, under 64 on December 31, 2025",
+    "value": "$1,307",
+    "source": 1
+   },
+   {
+    "label": "Maximum, 64 or older on December 31, 2025",
+    "value": "$1,488",
+    "source": 1
+   },
+   {
+    "label": "Occupancy cost for a renter: share of 2025 rent counted",
+    "value": "20% of rent",
+    "source": 5
+   },
+   {
+    "label": "Credit starts to shrink at 2025 adjusted family net income of (single, under 64, no children)",
+    "value": "$29,047",
+    "source": 5
+   },
+   {
+    "label": "Reduction rate above that income",
+    "value": "2%",
+    "source": 5
+   },
+   {
+    "label": "Credit before the income reduction, renter paying $24,000 rent in 2025",
+    "value": "$843",
+    "source": 5,
+    "derived": true,
+    "calc": "Occupancy cost 20% x $24,000 = $4,800. Energy part: lesser of $4,800 and $290 = $290. Property tax part: 10% x $4,800 = $480, plus $73 = $553, less than $4,800, so $553. Total $290 + $553 = $843."
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "File your 2026 return by April 30, 2027 to keep payments coming from July 2027 (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form ON-BEN, filed with your return. For the 2026 return it applies to July 2027 to June 2028.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form ON-BEN"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario)",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "File your 2026 return by April 30, 2027",
+    "detail": "You file even with no income. This applies for the July 2027 to June 2028 year."
+   },
+   {
+    "step": "Complete Form ON-BEN",
+    "detail": "Enter the rent or property tax you paid for 2026. Attach the form to your return."
+   },
+   {
+    "step": "Choose monthly or lump sum",
+    "detail": "If your yearly total is over $500, you can choose one payment at the end of the benefit year instead of monthly payments. The total is the same."
+   }
+  ],
+  "needs": [
+   "Rent receipts or property tax bill",
+   "Spouse or partner's details",
+   "Landlord or long-term care home details"
+  ],
+  "watch_outs": [
+   "You must file and complete Form ON-BEN. It does not come automatically.",
+   "Seniors who get the Ontario senior homeowners' property tax grant may see a lower property tax component.",
+   "Your credit shrinks as family income rises. For a single person under 64 with no children it falls by 2 cents per dollar above $29,047, so the $24,000 renter in the example gets nothing from about $71,000.",
+   "Amounts here are for July 2026 to June 2027. The July 2027 figures are not published yet."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are a single renter under 64 with no children. You paid $24,000 of rent in 2025 ($2,000 a month). The July 2026 to June 2027 benefit year is set by your 2025 return, so the five incomes are your 2025 adjusted family net income.",
+   "person": "A single renter under 64 with no children, who paid $24,000 of rent in 2025",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 843,
+     "slopes": [
+      {
+       "above": 29047,
+       "rate": 0.02
+      }
+     ]
+    }
+   ],
+   "note": "Cash paid monthly with the Ontario Trillium Benefit. Your 2026 return sets July 2027 to June 2028, and those amounts are not published yet. Homeowners follow the same steps with property tax in place of rent. A senior or a couple has different limits."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-questions-answers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum 2026 OEPTC is: $1,307 for non-seniors ($290 for the energy component plus $1,017 for the property tax component) $1,488 for seniors ($290 for the energy component plus $1,198 for the property tax component)",
+    "figure": "$1,307",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If your 2026 OTB annual entitlement is $500 or less, it will be issued in one lump-sum payment in the first payment month (usually July).",
+    "figure": "$500",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-trillium-benefit",
+    "publisher": "Government of Ontario",
+    "quote": "$1,307 if you are between 18 and 64 years old",
+    "figure": "$1,307",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheets.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Calculation sheets for taxpayers who are 64 years of age or older on December 31, 2025:",
+    "figure": "64",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheet-single-individuals-no-children.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Multiply your rent paid in Ontario for 2025 by 20%. ... Subtract $29,047.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply B by 2%.",
+    "figure": "$29,047",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-sales-tax-credit",
+   "northern-ontario-energy-credit",
+   "file-a-return-to-get-benefits"
+  ]
+ },
+ {
+  "slug": "northern-ontario-energy-credit",
+  "name": "Northern Ontario energy credit",
+  "short": "Northern Ontario energy credit",
+  "jurisdiction": "ontario",
+  "kind": "benefit",
+  "topic": "Benefits and low income",
+  "for": [
+   "low income",
+   "renter",
+   "homeowner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A tax-free payment of up to $189 for a single person or $290 for a family in Northern Ontario, to help with higher home energy costs.",
+  "answer": "The Northern Ontario energy credit helps with higher home energy costs in the north. For July 2026 to June 2027 the maximum is $189 for a single person with no children and $290 for couples and single parents. It shrinks by 1% of income above $50,833 for a single person, or $65,356 for a family. You apply on Form ON-BEN with your return, and it is paid with the Ontario Trillium Benefit.",
+  "who": "Residents of Northern Ontario on December 31 who are 18 or older (or have a spouse or child) and who paid rent or property tax on their main home, paid energy costs on a reserve, or live in a long-term care home. Northern means ten districts, such as Sudbury and Thunder Bay.",
+  "amounts": [
+   {
+    "label": "Maximum, single with no children",
+    "value": "$189",
+    "source": 1
+   },
+   {
+    "label": "Maximum, couple or single parent",
+    "value": "$290",
+    "source": 1
+   },
+   {
+    "label": "Shrinking starts, single",
+    "value": "$50,833",
+    "source": 1
+   },
+   {
+    "label": "Shrinking starts, family",
+    "value": "$65,356",
+    "source": 1
+   },
+   {
+    "label": "Reduction rate",
+    "value": "1%",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "File your 2026 return by April 30, 2027 to keep payments coming from July 2027 (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form ON-BEN, filed with your return",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form ON-BEN"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario)",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "File your return by April 30, 2027",
+    "detail": "You file even with no income. Your 2026 return applies to July 2027 to June 2028."
+   },
+   {
+    "step": "Complete Form ON-BEN",
+    "detail": "Tick the Northern Ontario part and enter rent or property tax paid. Attach it to your return."
+   },
+   {
+    "step": "Wait for the Ontario Trillium Benefit",
+    "detail": "The credit is added to your other Ontario credits and paid monthly with the Ontario Trillium Benefit, usually on the 10th. Some 2026 dates fall earlier, such as January 9, May 8 and October 9."
+   }
+  ],
+  "needs": [
+   "Rent receipts or property tax bill",
+   "Spouse or partner's details"
+  ],
+  "watch_outs": [
+   "You must live in a listed Northern Ontario district on December 31. If you move south, payments stop.",
+   "You must be a Northern resident at the start of each month to get that month's payment.",
+   "The amounts shown are for July 2026 to June 2027. July 2027 amounts are not published yet.",
+   "It is separate from the Ontario energy and property tax credit. You may get both."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "A couple living in Northern Ontario, at this family net income. July 2026 to June 2027 payments, set by your 2025 return.",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 290,
+     "slopes": [
+      {
+       "above": 65356,
+       "rate": 0.01
+      }
+     ]
+    }
+   ],
+   "note": "Your 2026 return sets the payments from July 2027, and those amounts are not published yet. A single person with no children gets $189 up to an income of $50,833 and nothing at $75,000 or more.",
+   "person": "A couple living in Northern Ontario"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/northern-ontario-energy-credit-questions-answers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum 2026 NOEC is $189 for single individuals with no children and $290 for couples and single parents. ... your credit will be reduced by 1% of your adjusted net income over $50,833. ... your credit will be reduced by 1% of your adjusted family net income over $65,356.",
+    "figure": "$189",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/northern-ontario-energy-credit-questions-answers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For the NOEC, Northern Ontario means the districts of Algoma, Cochrane, Kenora, Manitoulin, Nipissing, Parry Sound, Rainy River, Sudbury (including the City of Greater Sudbury), Thunder Bay, and Timiskaming.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-trillium-benefit",
+    "publisher": "Government of Ontario",
+    "quote": "Each year, you must apply for the Ontario Trillium Benefit by filing your personal Income Tax and Benefit Return and completing and enclosing the ON-BEN Application Form included in your tax return package.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Ontario trillium benefit (OTB) ... January 9, 2026 ... February 10, 2026 ... May 8, 2026 ... October 9, 2026",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-energy-property-tax-credit",
+   "ontario-sales-tax-credit"
+  ]
+ },
+ {
+  "slug": "file-a-return-to-get-benefits",
+  "name": "File a return even with no income",
+  "short": "File a return, even with no income",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Filing and fixing",
+  "for": [
+   "low income",
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "Filing a return to get benefits is law. The CRA filing a return for you is proposed in Bill C-31, which has not passed the Senate.",
+  "summary": "Many federal and Ontario benefits are paid only if you file a tax return, even when you earned nothing. Filing is how you collect them.",
+  "answer": "The CRA works out most benefits from your tax return. To get the Canada Groceries and Essentials Benefit, the Ontario sales tax credit and the Ontario Trillium Benefit, you must file, even if you had no income. From July 2026 to June 2027 a single adult with income under $11,564 collects $445 of the groceries benefit, and up to $378 of the Ontario sales tax credit. The groceries benefit reaches $679 for a single adult with income of $25,000 to $45,000. Skipping the return means skipping the money.",
+  "who": "Anyone who might be eligible for a benefit, including students, seniors with only pension income, and people with no income. Help may be available through the Community Volunteer Income Tax Program.",
+  "amounts": [
+   {
+    "label": "Groceries and Essentials Benefit, single adult with income under $11,564 (July 2026 to June 2027)",
+    "value": "$445",
+    "source": 10
+   },
+   {
+    "label": "Groceries and Essentials Benefit, single adult maximum, at income of $25,000 to $45,000",
+    "value": "$679",
+    "source": 10
+   },
+   {
+    "label": "Ontario sales tax credit, per adult maximum",
+    "value": "$378",
+    "source": 2
+   },
+   {
+    "label": "Days you get to review a CRA-prepared return, if Bill C-31 passes",
+    "value": "90 days",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "File your regular T1 return. Add Form ON-BEN to apply for the Ontario energy and property tax credit and the Northern Ontario energy credit.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Form ON-BEN"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 150(1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-150.html"
+  },
+  "steps": [
+   {
+    "step": "Gather your slips and your SIN",
+    "detail": "Include your spouse or partner's SIN and net income, even if it is zero."
+   },
+   {
+    "step": "File by April 30, 2027",
+    "detail": "Use CRA-certified software, or ask the Community Volunteer Income Tax Program for help."
+   },
+   {
+    "step": "Complete Form ON-BEN if you rent or pay property tax",
+    "detail": "This applies for the Ontario energy and property tax credit and the Northern Ontario energy credit."
+   },
+   {
+    "step": "Set up direct deposit",
+    "detail": "If you get your refund by direct deposit, your Ontario Trillium Benefit payments come the same way."
+   }
+  ],
+  "needs": [
+   "Social insurance number",
+   "Spouse or partner's SIN and net income",
+   "Children's details",
+   "Rent receipts or property tax bill"
+  ],
+  "watch_outs": [
+   "No return means no payment. Payments from July 2027 depend on your 2026 return.",
+   "The Ontario Trillium Benefit also needs the return, even with no income.",
+   "Bill C-31 would let the CRA file a return for some lower-income people, but it has not passed the Senate. Do not wait for it.",
+   "Your spouse or partner's net income counts toward family net income, so both of you should file."
+  ],
+  "in_2027": {
+   "line": "Bill C-31 would let the CRA file returns for some lower-income people after a 90-day review notice. It is in Senate committee and is not law.",
+   "status": "proposed",
+   "source": 4
+  },
+  "value": {
+   "illustrative": "A single adult with no income who files collects $445 a year of the Canada Groceries and Essentials Benefit and up to $378 of the Ontario sales tax credit. With income of $25,000 to $45,000 the groceries benefit is $679 for a single adult. Without a return, they get neither."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To get the CGEB, including payments from related provincial and territorial programs, you have to file a tax return for 2025, even if you have not received income in the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the program provides a maximum annual credit of $378 for each adult and each child in a family.",
+    "figure": "$378",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-trillium-benefit",
+    "publisher": "Government of Ontario",
+    "quote": "You must file your tax return even if you don't have any income to report.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "(f) the Minister has notified the individual of the information on file with the Minister for the year and the individual has not, within 90 days after the day on which the notice is mailed or sent electronically by the Minister,",
+    "figure": "90 days",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+    "publisher": "Parliament of Canada",
+    "quote": "At consideration in committee in the Senate",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Adult maximum | $457 | $445 | $349 | $340",
+    "figure": "$445",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "$679 if you are single",
+    "figure": "$679",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.ontario.ca/page/ontario-trillium-benefit",
+    "publisher": "Government of Ontario",
+    "quote": "If you're unable to prepare your tax return yourself, the Community Volunteer Income Tax Program may be able to help you.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.ontario.ca/page/ontario-trillium-benefit",
+    "publisher": "Government of Ontario",
+    "quote": "If you receive your income tax refund by direct deposit, you will receive your Ontario Trillium Benefit payment(s) by direct deposit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much/payments-chart.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Under $11,564 | $445.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00 ... | $25,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00 ... | $45,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+    "figure": "$445",
+    "primary": true
+   }
+  ],
+  "related": [
+   "groceries-and-essentials-benefit",
+   "ontario-sales-tax-credit",
+   "canada-workers-benefit",
+   "ontario-energy-property-tax-credit"
+  ]
+ },
+ {
+  "slug": "other-payments-deduction",
+  "name": "Other payments deduction (workers' comp, social assistance)",
+  "short": "Other payments deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Benefits and low income",
+  "for": [
+   "low income",
+   "disability"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Workers' compensation, social assistance and federal income supplements are reported, then deducted, so they are not taxed.",
+  "answer": "If you received workers' compensation benefits, social assistance payments or net federal supplements, you report them as income on lines 14400, 14500 and 14600. The total, on line 14700, is then deducted on line 25000, so you owe no tax on it, federally or in Ontario. The payments still count in your net income. The CRA uses net income for every income-tested benefit, so these payments can shrink those benefits.",
+  "who": "Anyone who received these payments in the year. If you reported net federal supplements and also repaid OAS, the CRA's chart on the Federal Worksheet sets the amount you can deduct.",
+  "amounts": [
+   {
+    "label": "Deduction on line 25000",
+    "value": "Everything on line 14700",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 25000 (amount from line 14700)",
+   "t1_line": "25000",
+   "on_line": null,
+   "form": "Federal Worksheet (when line 14600 is used)"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110(1)(f)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html"
+  },
+  "steps": [
+   {
+    "step": "Report the payments",
+    "detail": "Enter workers' compensation on line 14400, social assistance on 14500 and net federal supplements on 14600. Your information slips show the amounts."
+   },
+   {
+    "step": "Total them on line 14700",
+    "detail": "Lines 14400, 14500 and 14600 add up to line 14700."
+   },
+   {
+    "step": "Deduct them on line 25000",
+    "detail": "Enter the line 14700 amount on line 25000, unless you reported net federal supplements and had an OAS repayment."
+   }
+  ],
+  "needs": [
+   "The information slips for your workers' compensation, social assistance or federal supplements"
+  ],
+  "watch_outs": [
+   "The deduction cancels tax, but the payments still raise your net income. That can shrink income-tested benefits such as the Canada Groceries and Essentials Benefit.",
+   "If you reported net federal supplements and repaid OAS, use the chart on the Federal Worksheet.",
+   "Forget line 25000 and you pay tax on money that should be tax-free.",
+   "The CRA's line 25000 page still shows 2025 thresholds. Use the 2026 worksheet."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You receive $10,000 of workers' compensation or social assistance in the year, on top of other income at this level. The figure is the income tax you do not pay because you deduct the $10,000 on line 25000. Your net income still includes the $10,000.",
+   "person": "An employee who also receives $10,000 of workers' compensation or social assistance",
+   "components": [
+    {
+     "kind": "deduction_ti",
+     "amount": 10000,
+     "on_top": true
+    }
+   ],
+   "note": "The payment is reported as income and then deducted on line 25000, so net income, and every income-tested benefit, still counts it. The figure shows income tax avoided only and does not include the benefits you could lose."
+  },
+  "finance_measure": "Non-taxation of workers' compensation benefits",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25000-other-payments-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, you can deduct the amount from line 14700 of your return on line 25000.",
+    "figure": "14700",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(1) For the purpose of computing the taxable income of a taxpayer for a taxation year, there may be deducted such of the following amounts as are applicable",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-23600-net-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The CRA also uses your net income (and your spouse's or common-law partner's net income) to calculate amounts such as the Canada child benefit, GST/HST credit, social benefits repayment and certain other credits.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "groceries-and-essentials-benefit",
+   "canada-workers-benefit"
+  ]
+ }
+]

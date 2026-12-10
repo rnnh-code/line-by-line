@@ -1,0 +1,1956 @@
+[
+ {
+  "slug": "capital-gains-inclusion",
+  "name": "Only half of a capital gain is taxed",
+  "short": "Half-taxed capital gains",
+  "jurisdiction": "federal+ontario",
+  "kind": "rate",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Only half of a capital gain is added to your income. The planned increase to two-thirds was cancelled, so one-half still applies for 2026.",
+  "answer": "When you sell shares, land or a rental building for more than it cost, only half of the profit is added to your income. That half is taxed at your normal rates, so the tax on a gain is about half the tax on the same amount of salary. The government planned to raise the share to two-thirds on gains above $250,000 a year, then cancelled that plan in March 2025. One-half applies to every dollar of gain in 2026, with no yearly cap.",
+  "who": "Any individual who sells, or is treated as selling, capital property such as shares, land or a rental building for more than its cost. Your main home may be exempt under the principal residence rules.",
+  "amounts": [
+   {
+    "label": "Share of a capital gain that is taxed",
+    "value": "One-half",
+    "source": 3
+   },
+   {
+    "label": "Cancelled proposal: two-thirds above",
+    "value": "$250,000 a year",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Report gains on your 2026 return, due April 30, 2027",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Schedule 3, then T1 line 12700",
+   "t1_line": "12700",
+   "on_line": null,
+   "form": "Schedule 3"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 38(a)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html"
+  },
+  "steps": [
+   {
+    "step": "Work out each gain",
+    "detail": "For each sale, subtract the adjusted cost base and selling costs from the proceeds."
+   },
+   {
+    "step": "List sales on Schedule 3",
+    "detail": "Report every sale of shares, funds or land held outside a registered plan on Schedule 3."
+   },
+   {
+    "step": "Let the form halve it",
+    "detail": "Schedule 3 works out the taxable half. Enter the result on line 12700."
+   },
+   {
+    "step": "Net your losses first",
+    "detail": "Capital losses from the same year reduce your gains before the half is taxed."
+   }
+  ],
+  "needs": [
+   "Trade confirmations or T5008 slips from your broker",
+   "Purchase records to prove your cost",
+   "Details of any property sold, including selling costs"
+  ],
+  "watch_outs": [
+   "A home or rental unit owned less than 365 days is treated as business income, so the whole gain is taxed.",
+   "Capital losses only reduce capital gains. You cannot use them against salary or other income.",
+   "The alternative minimum tax counts 100% of a capital gain, so a very large gain can lead to extra tax. Check Form T691.",
+   "Your net income rises by the taxable half, which can cut income-tested benefits such as the Canada child benefit."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You sell shares at a $20,000 gain, so $10,000 is added to your income and $10,000 is not. The figure is the tax on that untaxed $10,000, priced on top of the taxed $10,000 and your other income",
+   "components": [
+    {
+     "kind": "exempt_income",
+     "amount": 10000,
+     "above": 10000
+    }
+   ],
+   "note": "The figure compares tax with the whole $20,000 added to your income against tax with half added, with the same other income in both cases."
+  },
+  "finance_measure": "Partial inclusion of capital gains",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) subject to paragraphs (a.1) to (a.3), a taxpayer's taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer's capital gain for the year from the disposition of the property;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.pm.gc.ca/en/news/news-releases/2025/03/21/prime-minister-mark-carney-cancels-proposed-capital-gains-tax-increase",
+    "publisher": "Prime Minister of Canada",
+    "quote": "Today, Prime Minister Carney announced that the Government of Canada will cancel the proposed hike in the capital gains inclusion rate.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/update-cra-administration-proposed-capital-gains-taxation-changes.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the inclusion rate will increase from one-half to two-thirds on capital gains realized in excess of $250,000 annually for individuals ... the Canada Revenue Agency (CRA) has reverted to administering the currently enacted capital gains inclusion rate of one-half.",
+    "figure": "$250,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/page-119.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) the references to the fraction applicable to the individual for the year in each of paragraphs 38(a) and (b) and section 41 were read as a reference to \"1/1\"",
+    "figure": "1/1",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "owned or held for less than 365 consecutive days before its disposition is deemed to be business income and not a capital gain",
+    "figure": "365",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, if you had an allowable capital loss in a year, you have to apply it against your taxable capital gain for that year.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tax-loss-selling",
+   "capital-loss-carryback",
+   "principal-residence-exemption",
+   "lifetime-capital-gains-exemption",
+   "donate-securities-in-kind"
+  ]
+ },
+ {
+  "slug": "tax-loss-selling",
+  "name": "Tax-loss selling before year-end",
+  "short": "Tax-loss selling",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Sell investments that are down by December 30, 2026 to cancel capital gains from this year, or from the last three years.",
+  "answer": "If you made capital gains this year, you can sell other investments at a loss and use those losses to cancel the gains. Each dollar of loss cancels a dollar of gain. A trade only counts for 2026 if it settles in 2026, so the last trade date is Wednesday, December 30, 2026. The loss is denied if you or an affiliated person buy the same security in the 30 days before or after the sale and still own it 30 days after the sale.",
+  "who": "Anyone who holds investments outside an RRSP or TFSA and has capital gains this year or in the past three years. Losses on personal-use property such as a car or boat are not allowed.",
+  "amounts": [
+   {
+    "label": "Last trade date that settles in 2026",
+    "value": "December 30, 2026",
+    "derived": true,
+    "calc": "A trade on Thursday, December 31, 2026 settles Monday, January 4, 2027 (TSX schedule), so a trade on Wednesday, December 30 settles Thursday, December 31."
+   },
+   {
+    "label": "Superficial loss window",
+    "value": "30 days before and after",
+    "source": 3
+   },
+   {
+    "label": "Second superficial loss test: you or an affiliated person still own the same security",
+    "value": "30 days after the sale",
+    "source": 8
+   },
+   {
+    "label": "Years you can carry a net capital loss back",
+    "value": "Three years",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-30",
+   "words": "Trade by Wednesday, December 30, 2026 so the sale settles on December 31, 2026",
+   "type": "fixed-date"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Schedule 3, then T1 line 12700",
+   "t1_line": "12700",
+   "on_line": null,
+   "form": "Schedule 3"
+  },
+  "law": {
+   "cite": "Income Tax Act, ss. 40(2)(g)(i) and 54 (superficial loss)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-54.html"
+  },
+  "steps": [
+   {
+    "step": "Add up your 2026 gains",
+    "detail": "Total the gains you have realized so far this year, including mutual fund distributions of gains."
+   },
+   {
+    "step": "Pick losers to sell",
+    "detail": "Choose investments you hold outside registered plans that are worth less than you paid."
+   },
+   {
+    "step": "Sell by December 30",
+    "detail": "Place the trade by Wednesday, December 30, 2026 so it settles on December 31."
+   },
+   {
+    "step": "Wait before buying back",
+    "detail": "Do not let you, your spouse, a corporation you control or your own RRSP or TFSA buy the same security from 30 days before the sale to 30 days after, and still hold it 30 days after the sale."
+   },
+   {
+    "step": "Report the loss",
+    "detail": "List the sale on Schedule 3. A loss bigger than your gains becomes a net capital loss you can carry back or forward."
+   }
+  ],
+  "needs": [
+   "Your 2026 trade history from your broker",
+   "Cost of each holding (adjusted cost base)",
+   "A list of what your spouse and your registered accounts bought"
+  ],
+  "watch_outs": [
+   "The settlement date counts, not the trade date. A sale placed on December 31 settles in January 2027.",
+   "Some trades settle earlier than December 30. Mutual fund redemptions, foreign and US-dollar trades and some brokers' own cut-offs can fall earlier, so place the trade early and confirm the settlement date on the trade confirmation.",
+   "A loss is denied as a superficial loss only when both tests are met. First, you or an affiliated person buy the same security in the 61-day window, 30 days before to 30 days after the sale. Second, you or that person still own it 30 days after the sale. Affiliated persons include your spouse or common-law partner and a corporation you or your spouse control.",
+   "The CRA lists a trust and its majority-interest beneficiary as affiliated. Ask a professional before you buy the same security inside your own RRSP or TFSA, because a denied loss cannot be added to cost there. In a taxable account, a denied loss can usually be added to the cost of the shares you bought back, so you get it when you finally sell them.",
+   "Losses only cancel capital gains. Losses on personal-use property are not allowed at all."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You sold shares for a $10,000 gain earlier this year, then sell another holding at a $10,000 loss. The figure is this year's reduction in tax.",
+   "components": [
+    {
+     "kind": "exempt_gain",
+     "amount": 10000
+    }
+   ],
+   "note": "This year's reduction applies only if you have gains to cancel, this year or in the past three years. If you buy the same investment back after the 30 days, its lower cost means a bigger gain when you sell it, so the tax is put off, not erased."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.tsx.com/en/resource/3407/",
+    "publisher": "TMX Group (TSX)",
+    "quote": "Thursday, December 31, 2026 Monday, January 4, 2027",
+    "figure": "January 4, 2027",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/financial-slips-summaries/return-securities-transactions-t5008/t5008-slip.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Enter the month and day on which the transaction was completed (the settlement date).",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A superficial loss can occur when you dispose of capital property for a loss and both of the following conditions are met ... during the period starting 30 calendar days before the sale and ending 30 calendar days after the sale",
+    "figure": "30 calendar days",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-54.html",
+    "publisher": "Justice Laws Website",
+    "quote": "during the period that begins 30 days before and ends 30 days after the disposition, the taxpayer or a person affiliated with the taxpayer acquires a property",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.taxtips.ca/personaltax/investing/taxtreatment/superficial-losses-and-other-disallowed-losses.htm",
+    "publisher": "TaxTips.ca",
+    "quote": "a trust, including an RRSP, TFSA or RRIF, of which you or a person affiliated with you is a beneficiary",
+    "figure": "",
+    "primary": false
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can carry this net capital loss back to apply against taxable capital gains in any of the three previous years or carry it forward to any future year.",
+    "figure": "three",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Personal-use property loss | No loss allowedFootnote 5 | Not applicable",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You, or a person affiliated with you, still owns, or has a right to buy, the substituted property 30 calendar days after the sale ... you and your spouse or common-law partner ... you and a corporation that is controlled by you or your spouse or common-law partner",
+    "figure": "30",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-loss-carryback",
+   "capital-gains-inclusion",
+   "asset-location",
+   "tfsa"
+  ]
+ },
+ {
+  "slug": "capital-loss-carryback",
+  "name": "Carry capital losses back three years or forward forever",
+  "short": "Capital loss carryback",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A net capital loss can cancel taxable gains from any of the last three years for a refund, or wait for future gains with no expiry.",
+  "answer": "If your capital losses for the year are bigger than your capital gains, half of the extra is a net capital loss. You can use it against taxable capital gains in any of the three previous years, which lowers the tax you paid then and can bring a refund. You can also carry it forward to any future year. It only reduces taxable capital gains, never salary or other income. You choose which years to apply it to.",
+  "who": "Anyone with a net capital loss for the year. To carry back, you needed taxable capital gains in 2023, 2024 or 2025 for the 2026 loss to cancel.",
+  "amounts": [
+   {
+    "label": "Years you can carry a net capital loss back",
+    "value": "3 years",
+    "source": 1
+   },
+   {
+    "label": "Years you can carry it forward",
+    "value": "No time limit",
+    "source": 1
+   },
+   {
+    "label": "Form to request a carryback",
+    "value": "Form T1A, Part 5",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "File Form T1A with your 2026 return, due April 30, 2027",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T1A, Part 5, to carry back; T1 line 25300 to use an older loss",
+   "t1_line": "25300",
+   "on_line": null,
+   "form": "T1A"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 111(1)(b)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html"
+  },
+  "steps": [
+   {
+    "step": "Find your net capital loss",
+    "detail": "Complete Schedule 3. If losses beat gains, the extra is a net capital loss for 2026."
+   },
+   {
+    "step": "Check the earlier years",
+    "detail": "Look at your 2023, 2024 and 2025 notices of assessment for taxable capital gains."
+   },
+   {
+    "step": "Fill in Form T1A",
+    "detail": "Use Part 5, Net capital loss for carryback, and choose the years to apply the loss to."
+   },
+   {
+    "step": "Do not amend the old return",
+    "detail": "CRA reassesses the earlier years for you once it processes the form."
+   },
+   {
+    "step": "Track what is left",
+    "detail": "Anything unused carries forward. Your notice of assessment shows the balance."
+   }
+  ],
+  "needs": [
+   "Schedule 3 for 2026",
+   "Notices of assessment for 2023, 2024 and 2025",
+   "Notices showing older unused net capital losses"
+  ],
+  "watch_outs": [
+   "A carryback lowers taxable income in the earlier year, not net income, so credits and benefits there do not change.",
+   "If you claimed the lifetime capital gains exemption in the earlier year, a carryback can reduce it.",
+   "Older net capital losses are used before newer ones when you carry forward.",
+   "The loss is worth what the earlier year's tax rate was, which can differ from your 2026 rate."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You have a $10,000 capital loss, which is a $5,000 net capital loss, and carry it back against a $10,000 capital gain from an earlier year. That gain had $5,000 of taxable gain, so all $5,000 is used",
+   "components": [
+    {
+     "kind": "gain_deduction",
+     "amount": 10000
+    }
+   ],
+   "note": "Your refund is figured at the earlier year's tax rates and income. The site uses 2026 rates as a stand-in. The earlier year's net income stays the same."
+  },
+  "finance_measure": "Capital loss carry-overs",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25300-net-capital-losses-other-years.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can use a net capital loss to reduce your taxable capital gain in any of the 3 previous years or in any future year.",
+    "figure": "3 previous years",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "When you apply a net capital loss back to a previous year's taxable capital gain, it will reduce your taxable income for that previous year. However, your net income, which is used to calculate certain credits and benefits, will not change.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To apply a 2025 net capital loss to 2022, 2023, or 2024, complete \"Part 5 - Net capital loss for carryback\" on Form T1A, Request for Loss Carryback. ... Do not file an amended Income Tax and Benefit Return for the year you want to apply the loss.",
+    "figure": "Part 5",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you apply a 2025 net capital loss to a previous year, any capital gains deduction that you claimed in that year or a following year, may be reduced.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25300-net-capital-losses-other-years.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Apply net capital losses of earlier years before you apply net capital losses of later years",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) net capital losses for taxation years preceding and the three taxation years immediately following the year;",
+    "figure": "three",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tax-loss-selling",
+   "capital-gains-inclusion",
+   "business-investment-loss",
+   "non-capital-loss-carryback",
+   "lifetime-capital-gains-exemption"
+  ]
+ },
+ {
+  "slug": "lifetime-capital-gains-exemption",
+  "name": "Lifetime capital gains exemption on small business shares",
+  "short": "Lifetime capital gains exemption",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Business owners",
+  "for": [
+   "business owner",
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Sell qualifying small business shares and shelter up to $1,275,000 of capital gains from tax over your lifetime.",
+  "answer": "If you sell shares of a qualifying small business corporation, you can shelter up to $1,275,000 of capital gains from tax in 2026. That limit is a lifetime total, shared with farm and fishing property, and it rises with inflation again from 2026. The shares must belong to a Canadian-controlled private corporation, and you or a related person must have owned them for the 24 months before the sale. Over half of the company's assets must be used in an active business during those 24 months, and the company must still be a small business corporation when you sell.",
+  "who": "Canadian residents who sell qualified small business corporation shares. The company must be a Canadian-controlled private corporation, and the 24-month holding and active-business tests must be met. At the sale, 90% or more of its asset value must be in the active business or related shares. Check before you sell.",
+  "amounts": [
+   {
+    "label": "Lifetime limit on eligible gains, 2026",
+    "value": "$1,275,000",
+    "source": 1
+   },
+   {
+    "label": "Deduction limit, half of the gain",
+    "value": "$637,500",
+    "source": 2
+   },
+   {
+    "label": "Holding period before the sale",
+    "value": "24 months",
+    "source": 3
+   },
+   {
+    "label": "Asset test during the 24 months",
+    "value": "More than 50%",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027. Plan well before the sale.",
+   "type": "filing"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "T1 line 25400, with Form T657 (and Form T936 if you have investment losses). Done by a CPA.",
+   "t1_line": "25400",
+   "on_line": null,
+   "form": "T657"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110.6",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html"
+  },
+  "steps": [
+   {
+    "step": "Test the shares before you sell",
+    "detail": "Confirm the 24-month holding rule and the active-business asset tests with an accountant. Many owners also move spare cash out of the company first, a step often called purification. This is common practice, and no government page describes it."
+   },
+   {
+    "step": "Check your unused room",
+    "detail": "Add up capital gains deductions you claimed in past years. Only the rest of your lifetime limit is left."
+   },
+   {
+    "step": "Report the sale",
+    "detail": "List the sale on Schedule 3 so the taxable gain flows to line 12700."
+   },
+   {
+    "step": "Complete Form T657",
+    "detail": "Form T657 works out your allowed deduction. Add Form T936 if you have investment income or expenses back to 1988."
+   },
+   {
+    "step": "Claim it",
+    "detail": "Enter the amount, up to the maximum, on line 25400."
+   }
+  ],
+  "needs": [
+   "Past capital gains deduction claims or Forms T657",
+   "Share purchase records and the company's share register",
+   "The company's balance sheet showing what its assets are used for",
+   "Form T936 details if you have investment income or expenses"
+  ],
+  "watch_outs": [
+   "The company's assets must pass the more-than-50% test for the full 24 months, and a stricter test at the sale. The CRA describes a small business corporation as one where all or most (90% or more) of asset value is in active business or related shares. A cash pile or rental property can make the shares fail.",
+   "Your cumulative net investment loss (CNIL) cuts your room, and so do allowable business investment losses you claimed. Form T936 works out CNIL.",
+   "Owners often purify the company before a sale by moving cash and other non-active assets out so the 90% test is met. This is common practice, no government page describes it, and it needs a CPA.",
+   "The alternative minimum tax still counts 30% of an exempt gain, because the Act lets it deduct only 7/5 of the usual deduction. Part of a large gain can still be taxed. Check Form T691.",
+   "The exemption is a lifetime total. Using it on one sale leaves less for the next. Gains you defer under a small business rollover do not qualify."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the limit is $1,308,150 for 2027.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You sell qualifying small business shares at a $500,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain",
+   "components": [
+    {
+     "kind": "gain_deduction",
+     "amount": 500000
+    }
+   ],
+   "max": {
+    "scenario": "You sell shares at a gain equal to the 2026 limit of $1,275,000",
+    "components": [
+     {
+      "kind": "gain_deduction",
+      "amount": 1275000
+     }
+    ]
+   },
+   "note": "The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite. The figure counts the effect on credits but ignores the alternative minimum tax, which can reduce the saving on a large gain.",
+   "person": "a single Ontario resident who sells qualifying small business shares, with job income at the level shown"
+  },
+  "finance_measure": "Lifetime Capital Gains Exemption",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Exemption limit | $1,308,150 | $1,275,000 | $1,250,000 | Footnote 6",
+    "figure": "$1,275,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Deduction limit (since ½ of the capital gain is taxable) | $654,075 | $637,500 | $625,000 | Footnote 6",
+    "figure": "$637,500",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) throughout the 24 months immediately preceding the determination time, was not owned by anyone other than the individual or a person or partnership related to the individual, and",
+    "figure": "24 months",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html",
+    "publisher": "Justice Laws Website",
+    "quote": "was a share of the capital stock of a Canadian-controlled private corporation more than 50% of the fair market value of the assets of which was attributable to",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25400-capital-gains-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Complete Form T657, Calculation of Capital Gains Deduction, to calculate your capital gains deduction. If you have investment income or investment expenses in any years from 1988 to 2025, you must also complete Form T936",
+    "figure": "Form T657",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/page-1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "increasing the limit under the Lifetime Capital Gains Exemption so that it applies on up to $1.25 million of eligible capital gains, applicable to dispositions that occur on or after June 25, 2024, with indexation of the limit to resume in 2026",
+    "figure": "$1.25 million",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Any ABIL that you claim for 2025 will reduce the capital gains deduction you can claim in 2025 and future years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/page-119.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(ii) 7/5 of the amounts deducted under any of paragraph 110(1)(d.01) and subsections 110.6(2) and (2.1),",
+    "figure": "7/5",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Deferred capital gains do not qualify for the capital gains deduction (line 25400).",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/definitions-capital-gains.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "This is a Canadian-controlled private corporation in which all or most (90% or more) of the fair market value (FMV) of its assets: are used mainly in an active business carried on primarily in Canada by the corporation or by a related corporation",
+    "figure": "90%",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(d) all amounts deducted under this section in computing the individual's taxable incomes for preceding taxation years, and (e) the individual's cumulative net investment loss at the end of the year;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Capital gains exempted through this measure would be subject to an inclusion rate of 30 per cent for the purposes of the AMT, consistent with the treatment of gains eligible for the Lifetime Capital Gains Exemption.",
+    "figure": "30 per cent",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lcge-farm-fishing",
+   "employee-ownership-trust-exemption",
+   "canada-growth-incentive",
+   "business-investment-loss",
+   "small-business-share-rollover",
+   "minimum-tax-carryover"
+  ],
+  "done_by_kind": "a CPA"
+ },
+ {
+  "slug": "lcge-farm-fishing",
+  "name": "Lifetime capital gains exemption on farm and fishing property",
+  "short": "Farm and fishing gains exemption",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Business owners",
+  "for": [
+   "farmer",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "The exemption is law. Budget 2026's change for nieces and nephews is proposed and not in a passed bill.",
+  "summary": "Sell qualifying farm or fishing property and shelter up to $1,275,000 of gain, or pass it to a child and defer the tax.",
+  "answer": "Selling qualified farm or fishing property can be tax free on up to $1,275,000 of gain in 2026. That limit is a lifetime total shared with small business shares. The property includes farmland, buildings, fishing vessels, quotas and shares or partnership interests in a family farm or fishing business. You, or a close family member, must have owned it for 24 months, and farming or fishing must have been the main income source in at least two of those years. Passing the property to a child can also defer the gain.",
+  "who": "Owners of qualifying farmland, buildings, fishing vessels, quotas, or interests in a family farm or fishing corporation or partnership. The 24-month ownership and farming income tests apply. Check them before the sale or transfer.",
+  "amounts": [
+   {
+    "label": "Lifetime limit on eligible gains, 2026",
+    "value": "$1,275,000",
+    "source": 1
+   },
+   {
+    "label": "Deduction limit, half of the gain",
+    "value": "$637,500",
+    "source": 1
+   },
+   {
+    "label": "Ownership period before the sale",
+    "value": "24 months",
+    "source": 2
+   },
+   {
+    "label": "Years farm revenue must beat other income",
+    "value": "Two years",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027. Plan before the sale or transfer.",
+   "type": "filing"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "T1 line 25400, with Form T657. Report the sale or transfer on Schedule 3. Done by a CPA.",
+   "t1_line": "25400",
+   "on_line": null,
+   "form": "T657"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110.6 (and s. 73(3) for transfers to a child)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm the property qualifies",
+    "detail": "Check the ownership and farming income tests with an accountant before any sale or transfer."
+   },
+   {
+    "step": "Pick sale or transfer",
+    "detail": "A sale to an outsider uses the exemption. A transfer to a child can defer the gain instead."
+   },
+   {
+    "step": "Report on Schedule 3",
+    "detail": "Show the sale or transfer, then complete Form T657 for the deduction."
+   },
+   {
+    "step": "Claim line 25400",
+    "detail": "Enter the allowed amount, up to your remaining lifetime limit."
+   }
+  ],
+  "needs": [
+   "Past Forms T657 showing exemption already used",
+   "Land, quota or vessel purchase records",
+   "Farm or fishing income history for the years you owned it",
+   "Guide T4002 or RC4060 if you farm"
+  ],
+  "watch_outs": [
+   "Farm revenue must beat your other income in two years, or you must have been active in the business on a regular and continuous basis. Many part-time farms fail this.",
+   "A transfer to a child defers tax. The gain returns when the child sells, and the exemption is not used up.",
+   "Any allowable business investment loss you claimed reduces the exemption.",
+   "The alternative minimum tax allows only 7/5 of the usual deduction, so part of a sheltered gain can still be taxed. Check Form T691.",
+   "The Budget 2026 change for nieces and nephews is only proposed. Until it passes, a niece or nephew does not count as a child for this rollover."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes extending the farm and fishing rollover to nieces, nephews, grandnieces and grandnephews for transfers from January 1, 2027, and Bill C-43 would do it.",
+   "status": "proposed",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You sell qualifying farmland at a $600,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain",
+   "components": [
+    {
+     "kind": "gain_deduction",
+     "amount": 600000
+    }
+   ],
+   "max": {
+    "scenario": "You sell qualifying property at a gain equal to the 2026 limit of $1,275,000",
+    "components": [
+     {
+      "kind": "gain_deduction",
+      "amount": 1275000
+     }
+    ]
+   },
+   "note": "The limit is shared with small business shares. The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite. The figure counts the effect on credits but ignores the alternative minimum tax.",
+   "person": "a single Ontario farmer or fisher who sells qualifying property, with other income at the level shown"
+  },
+  "finance_measure": "Deferral of capital gains through intergenerational rollovers of family farms or fishing businesses",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares ... | Exemption limit | $1,308,150 | $1,275,000 | $1,250,000 | Footnote 6 ... | Deduction limit (since ½ of the capital gain is taxable) | $654,075 | $637,500 | $625,000 | Footnote 6",
+    "figure": "$1,275,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) the property was owned throughout the period of at least 24 months immediately preceding that time by one or more of (A) the individual, or a spouse, common-law partner, child or parent of the individual,",
+    "figure": "24 months",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(A) in at least two years while the property was owned by one or more persons or partnerships referred to in subparagraph (i), ... exceeded the income of the operator from all other sources for that period, and",
+    "figure": "two years",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/transfers-capital-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you transfer farm or fishing property to your child, spouse or common-law partner, or spousal or common-law partner trust, you may be able to postpone any taxable capital gain or recapture of capital cost allowance.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to expand the rollover so that it is available for transfers to a niece, nephew, grandniece, or grandnephew of the taxpayer or the taxpayer's spouse or common-law partner. This measure would be effective for transfers that occur on or after January 1, 2027.",
+    "figure": "January 1, 2027",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.parl.ca/Content/Bills/451/Government/C-43/C-43_1/C-43_1.PDF",
+    "publisher": "Parliament of Canada",
+    "quote": "fishing property rollover to include transfers to nieces and",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Any ABIL that you claim for 2025 will reduce the capital gains deduction you can claim in 2025 and future years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/page-119.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(ii) 7/5 of the amounts deducted under any of paragraph 110(1)(d.01) and subsections 110.6(2) and (2.1),",
+    "figure": "7/5",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lifetime-capital-gains-exemption",
+   "intergenerational-business-transfer",
+   "capital-gains-reserve",
+   "business-investment-loss"
+  ],
+  "done_by_kind": "a CPA"
+ },
+ {
+  "slug": "employee-ownership-trust-exemption",
+  "name": "Capital gains exemption on a sale to an employee ownership trust",
+  "short": "Employee ownership trust exemption",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Sell your private company to an employee ownership trust or a worker co-op and the first $10 million of capital gain is exempt. The end date was removed.",
+  "answer": "If you sell the shares of your private corporation to an employee ownership trust, or to a worker co-operative, the first $10 million of capital gain is exempt from tax. The trust must be set up for your employees, and you must give up control of the business. The exemption was due to end after 2026. Bill C-30 became law on June 18, 2026 and made it permanent. Sellers can also spread the gain over up to 10 years with a reserve.",
+  "who": "Individual owners aged 18 or older who sell shares of a private corporation to an employee ownership trust or worker co-operative. You must have owned the shares 24 months and been actively involved in the business. The company cannot be a professional corporation.",
+  "amounts": [
+   {
+    "label": "Exempt capital gain per sale",
+    "value": "$10,000,000",
+    "source": 1
+   },
+   {
+    "label": "Share ownership before the sale",
+    "value": "24 months",
+    "source": 2
+   },
+   {
+    "label": "Trust beneficiaries who must live in Canada",
+    "value": "At least 75%",
+    "source": 3
+   },
+   {
+    "label": "Longest reserve period for the gain",
+    "value": "10 years",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "The joint election is due on or before the trust's filing due date for the year of the sale",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "T1 line 25395, with Form T2048. File the joint election on Form T24EOT first. Done by a CPA and a tax lawyer.",
+   "t1_line": "25395",
+   "on_line": null,
+   "form": "T24EOT and T2048"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110.61",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.61.html"
+  },
+  "steps": [
+   {
+    "step": "Set up the trust and test the sale",
+    "detail": "Work with a lawyer and accountant so the trust meets the definition and the sale is a qualifying business transfer."
+   },
+   {
+    "step": "File the joint election",
+    "detail": "You, the trust and any purchaser corporation file Form T24EOT. It names the elected amount, up to $10,000,000."
+   },
+   {
+    "step": "Report the sale",
+    "detail": "Show the disposition on Schedule 3 in the year of sale."
+   },
+   {
+    "step": "Claim on Form T2048",
+    "detail": "Use the elected amount allocated to you on Form T2048 and enter the result on line 25395."
+   },
+   {
+    "step": "Claim a reserve if paid over time",
+    "detail": "If the trust pays you in instalments, Form T2017 spreads the gain over up to 10 years."
+   }
+  ],
+  "needs": [
+   "The signed purchase and sale agreement",
+   "The trust agreement",
+   "Proof of 24 months of share ownership",
+   "Records of your involvement in the business",
+   "A list of the trust's beneficiaries and where they live"
+  ],
+  "watch_outs": [
+   "You cannot keep control. You must deal at arm's length with the company and the trust after the sale and keep no right or influence that lets you control either one.",
+   "Professional corporations do not qualify.",
+   "No joint election means no deduction. Late elections can be accepted but carry a penalty.",
+   "The 2025 CRA form still says the sale must occur before 2027. The Act no longer has that limit.",
+   "Claim the deduction on line 25395 first. It comes before any exemption claimed on line 25400."
+  ],
+  "in_2027": {
+   "line": "The exemption continues in 2027 and later years because Bill C-30 removed the 2026 end date.",
+   "status": "law",
+   "source": 4
+  },
+  "value": {
+   "scenario": "You sell your company shares to an employee ownership trust at a $2,000,000 gain. The gain is reported, then removed by a deduction on line 25395, so your net income still includes the gain",
+   "components": [
+    {
+     "kind": "gain_deduction",
+     "amount": 2000000
+    }
+   ],
+   "max": {
+    "scenario": "You sell at a gain equal to the $10,000,000 exemption cap",
+    "components": [
+     {
+      "kind": "gain_deduction",
+      "amount": 10000000
+     }
+    ]
+   },
+   "note": "Only a sale that meets every test qualifies. The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite, and the figure ignores the alternative minimum tax. Ask a professional before you rely on this.",
+   "person": "a single Ontario business owner who sells company shares to an employee ownership trust, with other income at the level shown"
+  },
+  "finance_measure": "Employee Ownership Capital Gains Exemption",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.61.html",
+    "publisher": "Justice Laws Website",
+    "quote": "an amount (in this paragraph referred to as the \"elected amount\") equal to the total amount of capital gains that the parties agree may be eligible for a deduction under subsection (2) with respect to the qualifying business transfer, not exceeding $10,000,000, and",
+    "figure": "$10,000,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.61.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) throughout the 24 months immediately preceding the disposition time,",
+    "figure": "24 months",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.61.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(iii) at least 75% of the beneficiaries of the trust are resident in Canada; and",
+    "figure": "75%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-30/royal-assent",
+    "publisher": "Parliament of Canada",
+    "quote": "(b) making permanent the capital gains tax exemption for the sale of a business to an employee ownership trust or a worker co-operative;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25395-qualifying-business-transfer.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Form T24EOT must be submitted to the CRA before you can claim the capital gains deduction for QBT ... You must claim any capital gains deduction for QBTs on line 25395 before you claim any capital gains deduction for QCCs on line 25395 or any capital gains deduction on line 25400 for a particular disposition.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html",
+    "publisher": "Justice Laws Website",
+    "quote": "that subparagraph is to be read as if the references in that subparagraph to \"1/5\" and \"4\" were references to \"1/10\" and \"9\" respectively, if the shares were disposed of by the taxpayer under a qualifying business transfer.",
+    "figure": "1/10",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t24eot/t24eot-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the taxpayer does not retain any right or influence that, if exercised, would allow the taxpayer (whether alone or together with any person or partnership that is related to or affiliated with the taxpayer) to control, directly or indirectly in any manner whatever, the subject corporation, the trust, or any purchaser corporation.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.61.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) the subject corporation and each corporation affiliated with the subject corporation in which the subject corporation owns (directly or indirectly) shares is not a professional corporation,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/page-1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "exempting the first $10 million in capital gains on the sale of a business to a worker cooperative and amending the corresponding exemption for sales to an employee ownership trust",
+    "figure": "$10 million",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t24eot/t24eot-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The disposition of the subject shares must occur after 2023 and before 2027 under a QBT.",
+    "figure": "2027",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lifetime-capital-gains-exemption",
+   "intergenerational-business-transfer",
+   "capital-gains-reserve",
+   "canada-growth-incentive"
+  ],
+  "done_by_kind": "a CPA and a tax lawyer"
+ },
+ {
+  "slug": "canada-growth-incentive",
+  "name": "Canada Growth Incentive capital gains exemption",
+  "short": "Canada Growth Incentive",
+  "jurisdiction": "federal",
+  "kind": "exemption",
+  "topic": "Business owners",
+  "for": [
+   "business owner",
+   "investor",
+   "employee"
+  ],
+  "status": "proposed",
+  "status_note": "Budget 2026 (November 5, 2026) proposes it. It is not yet law, and Finance says the integrity rules will be released at a later date.",
+  "summary": "A proposed exemption on up to $15 million of gain from shares you receive in a new Canadian private company, held 36 months. Not available for 2026.",
+  "answer": "Budget 2026 proposes a new exemption for capital gains on shares you get when a Canadian private company issues them for cash or for your work. You could shelter up to $15 million per business. The shares must be issued on or after November 5, 2026, and held for at least 36 months. It is only a proposal, and nothing can be claimed on your 2026 return.",
+  "who": "Proposed: Canadian residents aged 18 or older who get new shares from a Canadian-controlled private corporation, for cash or for services, and sell them after 36 months. The company's assets cannot exceed $100 million, and certain service and resource businesses are excluded.",
+  "amounts": [
+   {
+    "label": "Proposed exemption limit per business",
+    "value": "$15 million",
+    "source": 1
+   },
+   {
+    "label": "Maximum company assets at issuance",
+    "value": "$100 million",
+    "source": 2
+   },
+   {
+    "label": "Minimum holding period",
+    "value": "36 months",
+    "source": 3
+   },
+   {
+    "label": "Alternative minimum tax inclusion on exempt gains",
+    "value": "30%",
+    "source": 7
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Nothing to claim for 2026. Shares issued from November 5, 2026 to 2036 could qualify.",
+   "type": "none"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "Not claimable yet. No form or return line exists for this proposal. Done by a CPA and a tax lawyer.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Proposed Income Tax Act amendment, Budget 2026 (not yet in a bill)",
+   "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html"
+  },
+  "steps": [
+   {
+    "step": "Do not count on it yet",
+    "detail": "The rules are still proposals. Watch for draft legislation before you rely on them."
+   },
+   {
+    "step": "Note when shares were issued",
+    "detail": "Only shares issued on or after November 5, 2026 and before 2037 could qualify. Keep the issue date and how you paid."
+   },
+   {
+    "step": "Plan for the long hold",
+    "detail": "A sale must come at least 36 months after you received the shares."
+   },
+   {
+    "step": "Ask about the choice with the lifetime exemption",
+    "detail": "Claiming one exemption on shares of a company would limit the other for that same company."
+   }
+  ],
+  "needs": [
+   "Share certificates or subscription records showing the issue date",
+   "Proof of what you paid or the services you gave for the shares",
+   "The company's asset values at issuance"
+  ],
+  "watch_outs": [
+   "It is a proposal. It is not in Bill C-43 and may change before it becomes law.",
+   "Many businesses are excluded, including professional practices, consulting, and businesses in sectors such as farming, mining, finance and real estate.",
+   "Claiming it on shares of a company would limit your lifetime capital gains exemption on that same company, and the reverse.",
+   "Extra rules to stop people multiplying the limit through several corporations have not been released.",
+   "Exempt gains would still count at 30% for the alternative minimum tax."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "Nothing can be claimed for 2026, and the earliest sale that could qualify is after November 2029. If the proposal becomes law, a qualifying gain of up to $15 million per business would be exempt from regular tax. Only 30% of the exempt gain would still count for the alternative minimum tax, so some tax could remain. The saving depends on your gain and the final rules."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to introduce a new Canada Growth Incentive (CGI) capital gains exemption which would allow a Canadian-resident individual to claim a tax exemption on capital gains realized on the disposition of qualifying shares of a qualifying corporation, up to a $15-million limit.",
+    "figure": "$15-million",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Immediately before and after the share's issuance, the combined carrying value of the assets of the corporation and all corporations related to it must not exceed $100 million.",
+    "figure": "$100 million",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "For a minimum period of 36 consecutive months immediately before the disposition, the share must have been held by the qualifying individual or the partnership of which the qualifying individual was a member.",
+    "figure": "36 consecutive months",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "This measure would apply in respect of qualifying shares of a qualifying corporation issued on or after Budget Day and before 2037.",
+    "figure": "2037",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "a business operating in the agricultural, fishing, forestry, mining, financial, insurance, utilities, real estate, food and accommodation, arts, recreation, or entertainment sectors;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Additional rules will be proposed to prevent individuals from accessing the CGI exemption in circumstances that do not align with the intent of the measure ... Details of these rules will be released at a later date.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Capital gains exempted through this measure would be subject to an inclusion rate of 30 per cent for the purposes of the AMT, consistent with the treatment of gains eligible for the Lifetime Capital Gains Exemption.",
+    "figure": "30 per cent",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "A CGI exemption claimed on qualifying shares of a qualifying corporation would limit the ability of a qualifying individual to claim the Lifetime Capital Gains Exemption for a sale of shares of the same corporation.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://budget.canada.ca/2025/report-rapport/pdf/budget-2025.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "The estimates for cancelling the proposed capital gains tax increase also include the cancellation of the Canadian Entrepreneurs' Incentive",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lifetime-capital-gains-exemption",
+   "small-business-share-rollover",
+   "employee-ownership-trust-exemption",
+   "stock-option-deduction"
+  ],
+  "done_by_kind": "a CPA and a tax lawyer"
+ },
+ {
+  "slug": "capital-gains-reserve",
+  "name": "Spread a capital gain over up to five years",
+  "short": "Capital gains reserve",
+  "jurisdiction": "federal+ontario",
+  "kind": "deferral",
+  "topic": "Investing",
+  "for": [
+   "investor",
+   "business owner",
+   "farmer"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you are paid for a sale over several years, you can report the gain over up to five years, or 10 years for some family and employee sales.",
+  "answer": "When you sell property and get paid over several years, you can claim a reserve for the part of the gain tied to money you have not yet received. That spreads the gain over as many as five years: the year of sale and up to four more. Sales of family farm or fishing property or small business shares to your child, and sales to an employee ownership trust, can spread over 10 years. You complete Form T2017. This defers tax and can keep you in lower brackets.",
+  "who": "Most people who sell capital property and are paid after the year of sale. You cannot claim it if you are non-resident or tax-exempt at year-end or in the next year, or if you sell to a corporation you control.",
+  "amounts": [
+   {
+    "label": "Usual period the gain can be spread over",
+    "value": "Five years",
+    "source": 1
+   },
+   {
+    "label": "Longer period for child transfers and employee sales",
+    "value": "10 years",
+    "source": 2
+   },
+   {
+    "label": "Smallest share of the gain reported each year",
+    "value": "1/5",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim with your 2026 return, due April 30, 2027",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T2017, then Schedule 3 line 19200 (2025 form), carried to T1 line 12700",
+   "t1_line": "12700",
+   "on_line": null,
+   "form": "T2017"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 40(1)(a)(iii)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html"
+  },
+  "steps": [
+   {
+    "step": "Check the payment schedule",
+    "detail": "You need proceeds that are payable after the end of the year of sale. The reserve covers only the share of the gain that matches the proceeds you have not yet received, so a large first payment shrinks it."
+   },
+   {
+    "step": "Work out the full gain",
+    "detail": "Proceeds minus the adjusted cost base and selling costs."
+   },
+   {
+    "step": "Complete Form T2017",
+    "detail": "The last page explains the most you can deduct as a reserve and for how many years."
+   },
+   {
+    "step": "Carry the result to Schedule 3",
+    "detail": "Enter the amount from line 31 of Form T2017 on line 19200 of Schedule 3 (2025 form)."
+   },
+   {
+    "step": "Repeat next year",
+    "detail": "Add back last year's reserve, and claim a new one if money is still owing."
+   }
+  ],
+  "needs": [
+   "The sale agreement showing when you are paid",
+   "Your cost records for the property",
+   "Last year's Form T2017 if you claimed a reserve before"
+  ],
+  "watch_outs": [
+   "This defers tax. Last year's reserve comes back into income the next year.",
+   "At least one fifth of the gain is reported each year under the ordinary five-year reserve, and at least one tenth under the ten-year reserve, so you cannot push all of it to the end.",
+   "You lose the reserve if you leave Canada or the buyer is a corporation you control.",
+   "Claim the lifetime capital gains exemption on the same sale if you qualify. It can shelter the gain.",
+   "Ten-year reserves cover specific transfers to children, and sales to an employee ownership trust or worker co-operative."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You sell property for $100,000 that cost $50,000, a $50,000 gain. The buyer pays five equal instalments of $20,000, the first in 2026 and one each year from 2027 to 2030. Four fifths of the proceeds are still unpaid at the end of 2026, so you reserve $40,000 of the gain, the same as the five-year limit of one fifth of the gain for each of the four later years. You report $10,000 of gain this year ($5,000 taxable) and $40,000 later. The figure is this year's tax put off on the $20,000 of taxable gain you postpone.",
+   "components": [
+    {
+     "kind": "exempt_gain",
+     "amount": 40000,
+     "above": 5000
+    }
+   ],
+   "note": "Tax put off, not saved. The $40,000 is reported over the next four years, at least $10,000 a year, and taxed then. The figure covers this year's tax only."
+  },
+  "finance_measure": "Deferral through five-year capital gain reserve",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/claiming-a-capital-gains-reserve.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, the maximum period over which most reserves can be claimed is four years, resulting in the total capital gain included in income over five years.",
+    "figure": "five years",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/claiming-a-capital-gains-reserve.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, a nine-year reserve period is provided for, resulting in the total capital gain included in income over 10 years.",
+    "figure": "10 years",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/claiming-a-capital-gains-reserve.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To deduct a reserve in any year, you have to complete Form T2017, Summary of Reserves on Dispositions of Capital Property.",
+    "figure": "T2017",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/claiming-a-capital-gains-reserve.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You were not a resident of Canada at the end of the tax year, or at any time in the following year ... You sold the capital property to a corporation that you control in any way",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(D) an amount equal to the product obtained when 1/5 of the amount determined under subparagraph 40(1)(a)(i) in respect of the property is multiplied by the amount, if any, by which 4 exceeds the number of preceding taxation years of the taxpayer ending after the disposition of the property; and",
+    "figure": "1/5",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/claiming-a-capital-gains-reserve.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you claimed a reserve in the previous year, include that reserve in the calculation of your capital gains for the current year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/claiming-a-capital-gains-reserve.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "transfers to your child of family farm or fishing property ... transfers to your child of qualified small business corporation shares",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html",
+    "publisher": "Justice Laws Website",
+    "quote": "that subparagraph is to be read as if the references in that subparagraph to \"1/5\" and \"4\" were references to \"1/10\" and \"9\" respectively, if the shares were disposed of by the taxpayer under a qualifying business transfer.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lifetime-capital-gains-exemption",
+   "lcge-farm-fishing",
+   "employee-ownership-trust-exemption",
+   "intergenerational-business-transfer",
+   "capital-gains-inclusion"
+  ]
+ },
+ {
+  "slug": "business-investment-loss",
+  "name": "Allowable business investment loss",
+  "short": "Business investment loss",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Investing",
+  "for": [
+   "investor",
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If shares or loans in a small business go bad, half of the loss comes off any income, not only capital gains.",
+  "answer": "A business investment loss comes from selling, or being treated as selling, shares or a loan of a small business corporation at a loss, often after the company goes bankrupt. Half of the loss, called the allowable business investment loss, comes off any income you have, such as salary, not only capital gains. If it is more than your income, the rest becomes a non-capital loss you can carry back three years and forward 10 years.",
+  "who": "Individuals who lose money on shares or a debt of a small business corporation, sold to someone they deal with at arm's length or deemed sold on bankruptcy, insolvency or a bad debt.",
+  "amounts": [
+   {
+    "label": "Deductible share of the loss",
+    "value": "One-half",
+    "derived": true,
+    "calc": "The business investment loss is multiplied by the capital gains inclusion rate of one-half (CRA line 21700 page)."
+   },
+   {
+    "label": "Carryover for an unused loss",
+    "value": "Back 3 years, forward 10 years",
+    "source": 3
+   },
+   {
+    "label": "Look-back for small business corporation status",
+    "value": "12 months",
+    "source": 8
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on your 2026 return, due April 30, 2027",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 21700 (allowable amount) and line 21699 (gross loss), with the Capital Gains Worksheet and Schedule 3",
+   "t1_line": "21700",
+   "on_line": null,
+   "form": "Schedule 3"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 39(1)(c)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-39.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm the loss qualifies",
+    "detail": "The shares or debt must be of a small business corporation, and the sale must be at arm's length or a deemed disposition."
+   },
+   {
+    "step": "Use the chart for line 21700",
+    "detail": "The Capital Gains Worksheet works out the allowable amount and any reduction."
+   },
+   {
+    "step": "Enter the amounts",
+    "detail": "Put the gross loss on line 21699 and the allowable amount on line 21700."
+   },
+   {
+    "step": "Attach a note",
+    "detail": "Name the corporation and give the share class and number, the date you bought them, the insolvency or wind-up date and the proceeds."
+   },
+   {
+    "step": "Elect a deemed loss if needed",
+    "detail": "For an insolvent company, attach a signed letter asking that subsection 50(1) apply."
+   }
+  ],
+  "needs": [
+   "Share certificates or loan agreements",
+   "Proof of bankruptcy, insolvency or wind-up",
+   "Purchase records and any proceeds",
+   "Notes of any related capital gains deductions already claimed"
+  ],
+  "watch_outs": [
+   "The company must qualify as a small business corporation at some point in the 12 months before the loss. Ordinary losses on listed shares do not count.",
+   "An allowable business investment loss you claim reduces the lifetime capital gains exemption you can use, now and later.",
+   "If the company starts business again within 24 months, you can be deemed to have an offsetting capital gain.",
+   "An unused amount that is not applied within 10 years becomes a net capital loss in the eleventh year.",
+   "Loans to a business you do not deal with at arm's length do not qualify."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You lose $20,000 on shares of a small business corporation that goes bankrupt, so $10,000 is deductible",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 10000
+    }
+   ],
+   "note": "The deduction can use up exemption room you might want for a future sale. Ask a professional if you expect a big sale."
+  },
+  "finance_measure": "Deduction of allowable business investment losses",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-21699-21700-business-investment-loss.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Business investment loss for the year multiplied byCapital gains inclusion rate for the year equalsAllowable business investment loss (ABIL)",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can deduct your ABIL from your other sources of income for the year. If your ABIL is more than your other sources of income for the year, include the difference as part of your non-capital loss.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Any unapplied portion of an ABIL becomes a non-capital loss that can be: carried back three years carried forward 10 years",
+    "figure": "10 years",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "It can happen when you dispose of one of the following to a person you deal with at arm's length: a share of a small business corporation a debt owed to you by a small business corporation",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Any ABIL that you claim for 2025 will reduce the capital gains deduction you can claim in 2025 and future years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You, or a person that you do not deal with at arm's length, will be deemed to have realized an offsetting capital gain if the corporation, or a corporation it controls, carries on business within 24 months following the end of the year in which the disposition occurred.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-39.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) a taxpayer's business investment loss for a taxation year from the disposition of any property is the amount, if any, by which the taxpayer's capital loss for the year from a disposition after 1977",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For business investment loss purposes, a small business corporation includes a corporation that was a small business corporation at any time during the 12 months before the disposition.",
+    "figure": "12 months",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-loss-carryback",
+   "lifetime-capital-gains-exemption",
+   "non-capital-loss-carryback",
+   "capital-gains-inclusion"
+  ]
+ },
+ {
+  "slug": "small-business-share-rollover",
+  "name": "Defer a gain by reinvesting in another small business",
+  "short": "Small business share rollover",
+  "jurisdiction": "federal+ontario",
+  "kind": "deferral",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "The rollover is law. Budget 2026's longer replacement period is proposed and not in a passed bill.",
+  "summary": "Sell shares of an eligible small business and reinvest in new eligible shares by the end of next year to defer tax on the gain.",
+  "answer": "If you sell shares of an eligible small business corporation and put the money into new eligible shares, you can defer tax on the gain. The deferred gain is deducted from the cost of the new shares, so tax is due when you sell those. You must have held the old shares for more than 185 days, and the company's assets cannot exceed $100 million. You must buy the replacement shares in the year of sale or the next calendar year.",
+  "who": "Individuals other than trusts who sell shares of a Canadian-controlled private corporation that issued them to you and was an eligible small business corporation then, and who reinvest. The company must be an active business corporation while you hold the shares.",
+  "amounts": [
+   {
+    "label": "Maximum company assets at issuance",
+    "value": "$100,000,000",
+    "source": 2
+   },
+   {
+    "label": "Holding period before the sale",
+    "value": "185 days",
+    "source": 1
+   },
+   {
+    "label": "Time to buy replacement shares",
+    "value": "Year of sale plus the next calendar year",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-12-31",
+   "words": "For a 2026 sale, buy replacement shares by December 31, 2027",
+   "type": "fixed-date"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Schedule 3: report the gain, then the deferral on line 16100 (2025 form)",
+   "t1_line": "12700",
+   "on_line": null,
+   "form": "Schedule 3"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 44.1",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-44.1.html"
+  },
+  "steps": [
+   {
+    "step": "Check the old shares",
+    "detail": "You must have held them more than 185 days, and the company must have qualified when it issued them."
+   },
+   {
+    "step": "Buy replacement shares",
+    "detail": "Buy eligible small business corporation shares in the year of sale or the next calendar year."
+   },
+   {
+    "step": "Work out the deferral",
+    "detail": "The deferral is the gain multiplied by the smaller of the proceeds and the cost of replacement shares, divided by the proceeds."
+   },
+   {
+    "step": "Report on Schedule 3",
+    "detail": "Show the full gain, then the deferral on line 16100 (2025 form), so only the rest is taxed now."
+   },
+   {
+    "step": "Lower the new cost",
+    "detail": "Reduce the cost of each replacement share by the deferral share assigned to it."
+   }
+  ],
+  "needs": [
+   "Records of when you bought and sold the old shares",
+   "Purchase records for the replacement shares",
+   "Confirmation of the company's asset size and active business status"
+  ],
+  "watch_outs": [
+   "Deferred gains do not qualify for the lifetime capital gains exemption. Compare the two before you choose.",
+   "The cost of the new shares is reduced, so a bigger gain is waiting when you sell them.",
+   "Shares of holding companies or companies that mainly hold investments may not qualify.",
+   "The rule needs actual replacement shares. Proceeds you keep as cash are taxed.",
+   "The longer Budget 2026 replacement period is only proposed."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes giving you the year of sale plus three more calendar years to buy replacement shares, for sales from January 1, 2027.",
+   "status": "proposed",
+   "source": 7
+  },
+  "value": {
+   "scenario": "You sell eligible small business shares for $100,000 at a $60,000 gain and reinvest the whole $100,000",
+   "components": [
+    {
+     "kind": "exempt_gain",
+     "amount": 60000
+    }
+   ],
+   "note": "Deferral only. The $60,000 gain is taken off the cost of the new shares, so it comes due in the year you sell them. The figure is the tax put off this year."
+  },
+  "finance_measure": "Rollovers of investments in small businesses",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-44.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) throughout the 185-day period that ended immediately before the disposition of the share, owned by the individual.",
+    "figure": "185-day",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-44.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) immediately before and after the share was issued, the total carrying value of the assets of the corporation and corporations related to it did not exceed $100,000,000.",
+    "figure": "$100,000,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-44.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) acquired by the individual in the year or in the following calendar year; and",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For dispositions in 2025, report the total capital gain on lines 13199 and 13200 of Schedule 3. Also report the capital gains deferral on line 16100 of Schedule 3.",
+    "figure": "16100",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You must use the capital gains deferral to reduce the ACB of each of the eligible replacement shares by the amount determined by the following formula:",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Deferred capital gains do not qualify for the capital gains deduction (line 25400).",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "First, the period to acquire replacement shares would be extended to encompass the year of disposition and the three following calendar years. ... These measures would apply to qualifying dispositions that occur on or after January 1, 2027.",
+    "figure": "January 1, 2027",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/page-1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) expanding the rollover for small business corporation shares;",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "lifetime-capital-gains-exemption",
+   "canada-growth-incentive",
+   "capital-gains-inclusion",
+   "business-investment-loss"
+  ]
+ },
+ {
+  "slug": "donate-securities-in-kind",
+  "name": "Donate listed shares instead of cash",
+  "short": "Donate shares in kind",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Giving",
+  "for": [
+   "donor",
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Give publicly listed shares straight to a charity and none of the capital gain is taxed, while you still get a donation receipt for the full value.",
+  "answer": "If you donate publicly listed shares, or mutual fund units, directly to a registered charity, none of the capital gain is taxed. You still get a receipt for the full market value, so you get the same donation tax credit as a cash gift. Selling first and giving the cash would put half the gain into your income. You can claim gifts up to 75% of your net income, and unused amounts carry forward five years.",
+  "who": "Anyone who owns publicly listed shares, mutual fund units or similar securities with a gain and gives them to a registered charity or other qualified donee. The securities must go to the charity itself. Selling first does not qualify.",
+  "amounts": [
+   {
+    "label": "Inclusion rate on the gain",
+    "value": "Zero",
+    "source": 1
+   },
+   {
+    "label": "Usual limit on gifts claimed in a year",
+    "value": "75% of net income",
+    "source": 3
+   },
+   {
+    "label": "Carry forward for unused gifts",
+    "value": "5 years",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "The charity must receive the shares by December 31, 2026 to count for 2026",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T1170 and Schedule 3, then Schedule 9 and T1 line 34900",
+   "t1_line": "34900",
+   "on_line": "line 58969 on the 2025 form",
+   "form": "T1170"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 38(a.1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html"
+  },
+  "steps": [
+   {
+    "step": "Pick shares with a gain",
+    "detail": "Choose listed shares or mutual fund units that cost less than they are worth now."
+   },
+   {
+    "step": "Ask the charity how to transfer",
+    "detail": "Charities have in-kind gift forms. Your broker moves the shares to the charity's account."
+   },
+   {
+    "step": "Get the receipt",
+    "detail": "The receipt shows the market value on the day the charity gets the shares."
+   },
+   {
+    "step": "Report on Form T1170",
+    "detail": "List each gift on Form T1170, then carry the amounts to Schedule 3."
+   },
+   {
+    "step": "Claim the donation",
+    "detail": "Enter the receipt on Schedule 9 for the credit on line 34900."
+   }
+  ],
+  "needs": [
+   "The charity's official donation receipt",
+   "Your broker's transfer confirmation",
+   "The adjusted cost base of the shares"
+  ],
+  "watch_outs": [
+   "Sell the shares first and you pay tax on the gain. The shares must go to the charity itself.",
+   "If you get a benefit from the gift, only part of the gain gets the zero rate. The receipt shows the eligible amount.",
+   "The alternative minimum tax still counts 30% of the gain, which can matter on a large gift.",
+   "Shares in a flow-through share class have extra rules. See Guide P113."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You hold shares worth $10,000 that cost $4,000. The figure compares giving the shares straight to a charity with selling them first and giving the $10,000 in cash. Either way you claim the full $10,000 receipt this year. The gift in kind leaves the $6,000 gain untaxed.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "gain": 6000,
+       "donation": 10000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "donation": 10000
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "Shows the tax avoided on the gain. The same $10,000 receipt is claimed in both cases, so the donation credit is identical and only the gain differs. At lower incomes the receipt already wipes out most of your tax, so the untaxed gain saves less there."
+  },
+  "finance_measure": "Non-taxation of capital gains on donations of publicly listed securities",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/capital-gains-realized-on-gifts-certain-capital-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may be entitled to an inclusion rate of zero on any capital gain realized on such gifts if you donate: ... a share, debt obligation, or right listed on a designated stock exchange",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a.1) a taxpayer's taxable capital gain for a taxation year from the disposition of a property is equal to zero if (i) the disposition is the making of a gift to a qualified donee of a share, debt obligation or right listed on a designated stock exchange,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/how-much-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, you can claim part or all of the eligible amount of your gifts, up to the limit of 75% of your net income for the year. You may be able to increase this limit if you gift capital property, including depreciable property.",
+    "figure": "75%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/how-much-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may carry forward amounts on your return for any of the next 5 years.",
+    "figure": "5 years",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/capital-gains-realized-on-gifts-certain-capital-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If there is no advantage received in respect of the gift, the full amount of the capital gain is eligible for the inclusion rate of zero. However, if you receive an advantage in respect of the gift, only a portion of the capital gain is eligible for the inclusion rate of zero.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/page-119.html",
+    "publisher": "Justice Laws Website",
+    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of a property is equal to 3/10 of the taxpayer's capital gain for the year from the disposition of the property if",
+    "figure": "3/10",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/capital-gains-realized-on-gifts-certain-capital-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Complete Form T1170, Capital Gains on Gifts of Certain Capital Property for all donations of these properties.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/how-much-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The eligible amount of the gift is the fair market value of the gifted property that exceeds the amount of an advantage, if any, as it relates to the gift.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "charitable-donations",
+   "ecological-and-cultural-gifts",
+   "capital-gains-inclusion",
+   "tax-loss-selling"
+  ]
+ }
+]

@@ -1,0 +1,1776 @@
+[
+ {
+  "slug": "us-social-security-deduction",
+  "name": "US Social Security deduction (15% or 50%)",
+  "short": "US Social Security deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Seniors",
+  "for": [
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you report US Social Security benefits as income, you can deduct 15% of them, or 50% if you have received them since before 1996.",
+  "answer": "You report your US Social Security benefits as income in Canada, then take a deduction on line 25600 under the Canada-US tax treaty. The deduction is 15% of the benefits, including US Medicare premiums paid on your behalf. If you have lived in Canada and received US Social Security without a break since before January 1, 1996, the deduction is 50%. Ontario tax follows your lower taxable income.",
+  "who": "Residents of Canada who report US Social Security benefits on line 11500. The 50% rate needs unbroken residence in Canada while receiving benefits since before 1996. Some survivors of such a person also qualify.",
+  "amounts": [
+   {
+    "label": "Standard deduction (CRA 2025 page; 2026 page not yet published)",
+    "value": "15%",
+    "source": 1
+   },
+   {
+    "label": "Long-term recipient deduction",
+    "value": "50%",
+    "source": 2
+   },
+   {
+    "label": "Receiving benefits continuously since before",
+    "value": "January 1, 1996",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 with your 2026 return (June 15 if you or your spouse is self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 25600 (name the deduction in the space provided); the benefits go on line 11500",
+   "t1_line": "25600",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110(1)(f)(i)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html"
+  },
+  "steps": [
+   {
+    "step": "Report the full benefit",
+    "detail": "Include your US Social Security benefits, and any US Medicare premiums paid for you, in income on line 11500 in Canadian dollars."
+   },
+   {
+    "step": "Pick your rate",
+    "detail": "Use 15%. Use 50% if you have received US Social Security while living in Canada continuously since before January 1, 1996."
+   },
+   {
+    "step": "Claim the deduction",
+    "detail": "Enter the amount on line 25600 and describe it in the space provided. Add a note if you claim more than one type of deduction."
+   }
+  ],
+  "needs": [
+   "Your US benefit statement (SSA-1099 or similar)",
+   "Proof of when your benefits started and where you lived since then"
+  ],
+  "watch_outs": [
+   "You must report the full benefit first. The deduction is a separate step on line 25600.",
+   "The 50% rate needs an unbroken record of living in Canada and receiving benefits since before 1996. The CRA gives a separate set of conditions for survivors.",
+   "The CRA page used here is the 2025 version. The 2026 page was not out when this was written."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "The income shown includes $15,000 of US Social Security, reported in Canadian dollars. You deduct 15%, which is $2,250, on line 25600",
+   "person": "someone who receives US Social Security",
+   "components": [
+    {
+     "kind": "deduction_ti",
+     "amount": 2250
+    }
+   ],
+   "max": {
+    "scenario": "The income shown includes $15,000 of US Social Security that you have received since before 1996. You deduct 50%, which is $7,500",
+    "person": "someone who receives US Social Security",
+    "components": [
+     {
+      "kind": "deduction_ti",
+      "amount": 7500
+     }
+    ]
+   },
+   "note": "The deduction only applies to benefits you have reported as income. It lowers taxable income only, so your net income stays the same and income-tested benefits do not drop."
+  },
+  "finance_measure": "Partial inclusion of U.S. Social Security benefits",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25600-additional-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Under the Canada-United States (U.S.) tax treaty, you can claim a deduction equal to 15% of the U.S. Social Security benefits, including U.S. Medicare premiums paid on your behalf, that you reported as income on line 11500 of your return.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25600-additional-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you have been a resident of Canada receiving U.S. Social Security benefits continuously during the period starting before January 1, 1996, and ending in 2025, you can claim a deduction equal to 50% of the U.S. Social Security benefits received in 2025.",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html",
+    "publisher": "Justice Laws Website",
+    "quote": "an amount exempt from income tax in Canada because of a provision contained in a tax convention or agreement with another country that has the force of law in Canada,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Calculate your tax on taxable income using the chart in Part A.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "pension-income-amount",
+   "age-amount",
+   "foreign-tax-credit",
+   "adult-basic-education-deduction"
+  ]
+ },
+ {
+  "slug": "employer-death-benefit",
+  "name": "First $10,000 of an employer death benefit is tax-free",
+  "short": "Employer death benefit",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Family and children",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If an employer pays you a death benefit after an employee dies, the first $10,000 is tax-free. Only the part above that is income.",
+  "answer": "A death benefit is money paid after an employee's death to recognize their service. Up to $10,000 of it is tax-free. If you are the only recipient, you report only the amount above $10,000 on line 13000. The $10,000 is a total limit across all recipients, all employers and all years for that employee. Ontario tax follows the lower income. CPP and QPP death benefits do not get this exemption.",
+  "who": "Anyone, often a surviving spouse or family member, who receives an employer death benefit shown in box 106 of a T4A slip or box 26 of a T3 slip. The payment must recognize the deceased person's service.",
+  "amounts": [
+   {
+    "label": "Tax-free amount, shared across all recipients, employers and years",
+    "value": "$10,000",
+    "source": 2
+   },
+   {
+    "label": "Part you report on line 13000 if you are the only recipient",
+    "value": "Only the amount over $10,000",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 with your 2026 return, for a benefit received in 2026",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 13000: report only the amount over the $10,000 exemption",
+   "t1_line": "13000",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 248(1), definition of death benefit",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html"
+  },
+  "steps": [
+   {
+    "step": "Find the slip",
+    "detail": "Look for box 106 on a T4A slip or box 26 on a T3 slip. The slip should be in your name, not the deceased person's."
+   },
+   {
+    "step": "Add up all death benefits",
+    "detail": "Include every employer payment for the same employee, from every recipient, in every year. The $10,000 is shared."
+   },
+   {
+    "step": "Report the excess",
+    "detail": "Report only the amount above your share of the $10,000 on line 13000. If you are the only recipient and the total is $10,000 or less, report nothing."
+   }
+  ],
+  "needs": [
+   "T4A slip (box 106) or T3 slip (box 26)",
+   "Amounts other recipients or employers paid for the same person"
+  ],
+  "watch_outs": [
+   "The $10,000 is shared by all recipients, across all years and employers. Using it up in one year leaves none for the next.",
+   "CPP and QPP death benefits are not eligible for the $10,000 exemption.",
+   "A CPP or QPP death benefit does not go on the final return of the person who died. Whoever receives it reports it.",
+   "If an estate or trust receives the benefit, it is reported on the T3 return and may be allocated to beneficiaries."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "An employer pays you a $10,000 death benefit and you are the only recipient",
+   "person": "a surviving family member who receives an employer death benefit",
+   "components": [
+    {
+     "kind": "exempt_income",
+     "amount": 10000
+    }
+   ],
+   "note": "Only the first $10,000 is tax-free. Any more is taxed as income."
+  },
+  "finance_measure": "Non-taxation of up to $10,000 of death benefits",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-13000-other-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may not have to pay tax on up to $10,000 of death benefits you receive. If you are the only recipient, report only the amount that is more than $10,000.",
+    "figure": "$10,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/death-benefits.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Up to $10,000 of the total of all employer death benefits received is exempt from being taxed. The $10,000 exempt amount is the maximum that may be applied to the total of the death benefit amounts received in respect of a deceased employee from all employers, across all years, by all recipients.",
+    "figure": "$10,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/report-income/death-benefits.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Unlike the death benefit that an employer may pay to an estate, or to a named beneficiary, the CPP or QPP death benefit is not eligible for the $10,000 death benefit exemption.",
+    "figure": "$10,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html",
+    "publisher": "Justice Laws Website",
+    "quote": "death benefit means the total of all amounts received by a taxpayer in a taxation year on or after the death of an employee in recognition of the employee's service in an office or employment minus",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-caregiver-amount",
+   "tax-free-employer-benefits"
+  ]
+ },
+ {
+  "slug": "spousal-rollover",
+  "name": "Transfer property to a spouse at cost, in life or at death",
+  "short": "Spousal rollover",
+  "jurisdiction": "federal+ontario",
+  "kind": "deferral",
+  "topic": "Investing",
+  "for": [
+   "investor",
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Capital property you give a spouse or partner moves at its tax cost, so no gain is taxed at the transfer. Later gains can be taxed back to you.",
+  "answer": "When you give capital property to your spouse or common-law partner, you are treated as selling it for its tax cost, so you have no gain or loss at the transfer. Your partner takes over your cost. At death, property passed to a spouse or qualifying trust is also moved at cost. This only defers tax. You can elect out on your return, and attribution rules can tax later gains to you.",
+  "who": "Residents of Canada who give or sell capital property such as shares, land or a rental property to a spouse, common-law partner or a qualifying spousal trust. At death, the same rule applies to property that passes to a surviving spouse or partner.",
+  "amounts": [
+   {
+    "label": "Gain taxed at the time of a rollover transfer",
+    "value": "None unless you elect out",
+    "source": 1
+   },
+   {
+    "label": "Tax cost your spouse takes over (non-depreciable property)",
+    "value": "Your adjusted cost base",
+    "source": 1
+   },
+   {
+    "label": "Where the election out goes",
+    "value": "Your return for the year of transfer",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 with your 2026 return, for a transfer made in 2026 (election out also goes on that return)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Automatic. To elect out, report the sale at fair market value on Schedule 3 on your return for the year of transfer",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Schedule 3 (only if you elect out)"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 73(1) (during life) and s. 70(6) (at death)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-73.html"
+  },
+  "steps": [
+   {
+    "step": "Record the cost",
+    "detail": "Write down your adjusted cost base (or undepreciated capital cost) on the date of transfer. Your spouse needs it later to work out a gain."
+   },
+   {
+    "step": "Decide whether to roll over",
+    "detail": "The rollover is the default. Choose to elect out only if you want to realize a gain now, for example to use a capital loss or an exemption."
+   },
+   {
+    "step": "Elect out if you want to",
+    "detail": "Report the sale at fair market value on Schedule 3 for the year of transfer. The CRA says you make the election in that year's return."
+   },
+   {
+    "step": "Watch later sales",
+    "detail": "If your spouse sells the property while you are both resident and still together, you report the gain or loss, not your spouse."
+   }
+  ],
+  "needs": [
+   "Adjusted cost base and date of purchase",
+   "Fair market value on the transfer date",
+   "Spouse or partner's name and tax details"
+  ],
+  "watch_outs": [
+   "A rollover defers tax. The gain is taxed when the property is later sold or on death.",
+   "Attribution: if your spouse sells property you gave or lent, the CRA says you usually report the gain or loss while you are resident in Canada and still together.",
+   "The rollover needs both of you to be residents of Canada at the time of transfer.",
+   "At death, the rollover under s. 70(6) applies to a spouse or a qualifying trust. Other heirs get a deemed sale at fair market value under s. 70(5)."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "This puts tax off. It does not cancel it. On a $20,000 gain, about $1,900 to $5,350 of tax, depending on your income, waits until the property is sold or the surviving spouse dies."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/transfers-capital-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You generally do not have a capital gain or loss if you give capital property to your spouse or common-law partner , a spousal or common-law partner trust, a joint spousal or common-law partner trust, or an alter ego trust.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/transfers-capital-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The transferor may elect in the tax return for the tax year in which the property is transferred to the transferor's spouse or common-law partner (resulting in a disposition) not to have the provisions of subsection 73(1) apply.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/transfers-capital-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If that person or the trust sells the property during your lifetime, you usually have to report any capital gain or loss from the sale. You usually have to do this if, at the time of the sale, you meet both of the following conditions: You are a resident of Canada",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-70.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(6) Where any property of a taxpayer who was resident in Canada immediately before the taxpayer's death that is a property to which subsection 70(5) would otherwise apply is, as a consequence of the death, transferred or distributed to",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-70.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the taxpayer shall be deemed to have, immediately before the taxpayer's death, disposed of each capital property of the taxpayer and received proceeds of disposition therefor equal to the fair market value of the property immediately before the death;",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-gains-inclusion",
+   "prescribed-rate-spousal-loan",
+   "principal-residence-exemption",
+   "tax-loss-selling",
+   "lifetime-capital-gains-exemption"
+  ]
+ },
+ {
+  "slug": "personal-use-property",
+  "name": "Personal-use property and the $1,000 rule",
+  "short": "Personal-use property $1,000 rule",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Investing",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Selling everyday belongings for $1,000 or less, with a cost of $1,000 or less, creates no gain or loss and needs no reporting.",
+  "answer": "For personal-use property such as furniture, a boat or a car, the law treats both your cost and your sale price as at least $1,000. If both are $1,000 or less, there is no capital gain or loss, and you do not report the sale. Gains above that are taxable. Losses on personal-use property usually cannot be deducted. Listed personal property, such as art and jewellery, has its own loss rules.",
+  "who": "Anyone who sells or gives up property they use personally, such as a car, boat, furniture, a computer or collectibles. It does not apply to business property or to property held to earn income.",
+  "amounts": [
+   {
+    "label": "Minimum cost and minimum sale price used",
+    "value": "$1,000",
+    "source": 1
+   },
+   {
+    "label": "Listed personal property loss carry-back",
+    "value": "Three years",
+    "source": 3
+   },
+   {
+    "label": "Listed personal property loss carry-forward",
+    "value": "Seven years",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 with your 2026 return, for sales in 2026",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Schedule 3, Part 3. Report only sales where cost or sale price is over $1,000",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Schedule 3"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 46",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-46.html"
+  },
+  "steps": [
+   {
+    "step": "List what you sold",
+    "detail": "Write down the cost and the price for each item of personal-use property you sold in the year."
+   },
+   {
+    "step": "Apply the $1,000 floor",
+    "detail": "If cost or price is below $1,000, treat it as $1,000. If both are $1,000 or less, there is no gain or loss and nothing to report."
+   },
+   {
+    "step": "Report gains above it",
+    "detail": "If the gain is more than zero after the floor, report it on Schedule 3. Losses on personal-use property are not deductible."
+   },
+   {
+    "step": "Check listed personal property",
+    "detail": "Art, jewellery, rare books and similar items are listed personal property. Their losses only offset gains from the same kind of property."
+   }
+  ],
+  "needs": [
+   "Purchase price and sale price for each item",
+   "Receipts or an appraisal for valuable items"
+  ],
+  "watch_outs": [
+   "A loss on personal-use property, such as a car sold for less than you paid, usually cannot be deducted.",
+   "Listed personal property losses are limited to gains from listed personal property.",
+   "If you buy personal-use property to donate it as part of a promoted arrangement, the $1,000 floor does not apply.",
+   "A home you live in has its own exemption. See the principal residence exemption."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You sell an item you bought for $300 for $900",
+   "components": [
+    {
+     "kind": "exempt_gain",
+     "amount": 600
+    }
+   ],
+   "note": "Without the $1,000 rule, the $600 would be a taxable gain."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If both the ACB and proceeds of disposition are $1,000 or less, you do not have a capital gain or capital loss. Do not report the sale on Schedule 3 when you file your Income Tax and Benefit Return",
+    "figure": "$1,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "if you have a capital loss, you usually cannot deduct that loss when you calculate your income for the year. In addition, you cannot use the loss to decrease capital gains on other personal-use property.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Listed personal property (LPP) loss | Carry back three years. Carry forward seven years. | Limited to net gains from LPP in the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-46.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the adjusted cost base to the taxpayer of the property immediately before the disposition shall be deemed to be the greater of $1,000 and the amount otherwise determined to be its adjusted cost base to the taxpayer at that time;",
+    "figure": "$1,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-gains-inclusion",
+   "principal-residence-exemption",
+   "windfalls-not-taxed",
+   "tax-loss-selling"
+  ]
+ },
+ {
+  "slug": "artists-employment-expenses",
+  "name": "Employed artists and musicians: expenses and instrument costs",
+  "short": "Employed artists' expenses",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you earn employment income as an artist, you can deduct artistic expenses up to the lesser of $1,000 and 20% of that income, plus musical instrument costs.",
+  "answer": "Employed artists can deduct expenses they paid to earn employment income from an artistic activity. The cap is the lesser of $1,000 and 20% of your artistic employment income, reduced by any musical instrument and vehicle costs you claim separately. Unused expenses carry forward against future artistic income. Employed musicians required to supply their own instrument can also deduct maintenance, rental, insurance and capital cost allowance.",
+  "who": "Employees who compose dramatic, musical or literary works, perform as actors, dancers, singers or musicians, are certified professional artists' association members doing artistic work, or create paintings, sculptures and similar works. Musicians must be required to supply their own instrument for the instrument claim.",
+  "amounts": [
+   {
+    "label": "Dollar cap on artists' employment expenses (2025 CRA page; 2026 page not yet published)",
+    "value": "$1,000",
+    "source": 1
+   },
+   {
+    "label": "Share-of-income cap",
+    "value": "20%",
+    "source": 1
+   },
+   {
+    "label": "Maximum capital cost allowance rate, musical instruments (Class 8)",
+    "value": "20%",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 with your 2026 return",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Form T777 (artists' employment expenses line and musical instrument lines), total on T1 line 22900",
+   "t1_line": "22900",
+   "on_line": null,
+   "form": "Form T777"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 8(1)(q) (artists) and s. 8(1)(p) (musical instruments)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm your work is artistic",
+    "detail": "Your employment income must come from composing, performing or creating works that fit the CRA list."
+   },
+   {
+    "step": "Add up your expenses",
+    "detail": "Include GST and HST you paid. Add carry-forward amounts from earlier years."
+   },
+   {
+    "step": "Work out the cap",
+    "detail": "Take the lesser of $1,000 and 20% of your artistic employment income, then subtract instrument and vehicle claims."
+   },
+   {
+    "step": "Claim on Form T777",
+    "detail": "Enter the amount on the artists' employment expenses line, add any instrument claim, and put the total on line 22900."
+   }
+  ],
+  "needs": [
+   "Receipts for artistic expenses",
+   "T4 slips showing artistic employment income",
+   "Instrument records, if you are a musician required to supply one"
+  ],
+  "watch_outs": [
+   "If you have several employers, total your artistic income and expenses first. You cannot make a separate claim for each.",
+   "You cannot deduct the actual cost of a musical instrument. You can deduct maintenance, rent, insurance and capital cost allowance.",
+   "Instrument expenses cannot be more than your income from employment as a musician after other employment expenses.",
+   "You may also deduct ordinary employee expenses. Choose, for each expense, whichever route gives the bigger deduction this year, because unused amounts you can deduct this year cannot be carried forward."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You are an employed artist with at least $5,000 of artistic employment income and $1,000 or more of artistic expenses",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 1000
+    }
+   ],
+   "note": "Instrument costs and other employee expenses are extra, and the cap is lower if your artistic income is under $5,000.",
+   "person": "an employed artist with at least $5,000 of artistic employment income, and job income at the level shown"
+  },
+  "finance_measure": "Deductibility of expenses by employed artists",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The amount you can claim is limited to the lesser of: a) the expenses you actually paid in 2025 plus any amounts you carried forward from previous years b) the lesser of: $1,000 20% of your employment income from artistic activities",
+    "figure": "$1,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you have expenses you cannot claim because of the 20% or $1,000 limit, you can deduct them from artistic income you earn in a future year.",
+    "figure": "20%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4044/employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Although you cannot deduct the actual cost of your musical instrument, the amounts you can deduct for your musical instrument are: maintenance costs rental fees insurance costs capital cost allowance (if you own the instrument)",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4044/employment-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum CCA rate for this class is 20%. Musical instruments are included in Class 8.",
+    "figure": "20%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the lesser of $1,000 and 20% of the total of all amounts each of which is the taxpayer's income from an office or employment for the year, before deducting any amount under this section, that was income from an artistic activity",
+    "figure": "$1,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "employment-expenses",
+   "tradesperson-tools",
+   "home-office-employee",
+   "employee-gst-hst-rebate"
+  ]
+ },
+ {
+  "slug": "adult-basic-education-deduction",
+  "name": "Deduction for adult basic education tuition assistance",
+  "short": "Adult basic education deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Education",
+  "for": [
+   "student",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If a qualifying program paid your tuition for basic adult education and the amount is in your income, you can deduct it, so it is not taxed.",
+  "answer": "Adult basic education is primary or secondary level schooling or certain other training. If a qualifying program gives you assistance to pay those tuition fees, the amount shows up as income on a T4E or T4A slip. You then claim a deduction for the same amount on line 25600. The result is no tax on that assistance. The fees it paid cannot also be used for the tuition tax credit.",
+  "who": "People who received assistance for adult basic education tuition from a qualifying program, with the amount included in income and shown on a T4E (box 21) or T4A (box 196) slip.",
+  "amounts": [
+   {
+    "label": "Slip box for assistance, T4E",
+    "value": "Box 21",
+    "source": 1
+   },
+   {
+    "label": "Slip box for assistance, T4A",
+    "value": "Box 196",
+    "source": 1
+   },
+   {
+    "label": "Deduction line on the T1",
+    "value": "Line 25600",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 with your 2026 return (June 15 if you or your spouse is self-employed)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 25600 (name the deduction in the space provided)",
+   "t1_line": "25600",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 110(1)(g)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html"
+  },
+  "steps": [
+   {
+    "step": "Check your slip",
+    "detail": "Find box 21 on your T4E or box 196 on your T4A for the adult basic education assistance."
+   },
+   {
+    "step": "Make sure it is in income",
+    "detail": "The assistance has to be included in your income first, normally from the slip."
+   },
+   {
+    "step": "Claim the deduction",
+    "detail": "Enter the amount on line 25600 and describe it in the space provided. Attach a note if you claim more than one type."
+   }
+  ],
+  "needs": [
+   "T4E slip (box 21) or T4A slip (box 196)",
+   "Proof the training was adult basic education"
+  ],
+  "watch_outs": [
+   "The law covers assistance for tuition fees that are not used for the tuition tax credit. Do not count the same fees twice.",
+   "The assistance must come from a qualifying program, not any gift or loan.",
+   "The CRA page used here is the 2025 version. The 2026 page was not out when this was written."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You earn the income shown and also receive $4,000 of adult basic education tuition assistance, which is added to your income and deducted on line 25600",
+   "person": "a student receiving adult basic education assistance",
+   "components": [
+    {
+     "kind": "deduction_ti",
+     "amount": 4000,
+     "on_top": true
+    }
+   ],
+   "note": "The $4,000 sits on top of the income shown, so net income is the income shown plus $4,000 with or without the deduction. The deduction lowers taxable income only, so income-tested benefits do not drop. The figure is the tax the deduction removes from the $4,000."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25600-additional-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim the assistance received if you meet all of the following conditions: You received assistance to pay tuition fees for basic adult education The assistance was provided by a qualifying program The amount of the assistance is included in your income You received a T4E slip (box 21) or T4A slip (box 196) for the assistance received",
+    "figure": "box 21",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25600-additional-deductions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Claim on line 25600 of your return the amount of adult basic education assistance received. Specify the deduction you are claiming in the space provided at line 25600 of your return.",
+    "figure": "25600",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(ii) is financial assistance for the payment of tuition fees of the taxpayer that are not included in computing an amount deductible under subsection 118.5(1) in computing the taxpayer's tax payable under this Part for any taxation year,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Calculate your tax on taxable income using the chart in Part A.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tuition-tax-credit",
+   "scholarship-exemption",
+   "canada-training-credit",
+   "us-social-security-deduction"
+  ]
+ },
+ {
+  "slug": "labour-sponsored-funds-credit",
+  "name": "Labour-sponsored funds tax credit",
+  "short": "Labour-sponsored funds credit",
+  "jurisdiction": "federal",
+  "kind": "credit",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "ended",
+  "status_note": "Ontario has eliminated its own credit, and the federal credit on a provincially registered fund applies only when a provincial credit is also available for those shares. The fund found that still earns the credit, the Fonds de solidarité FTQ, sells shares only to Quebec residents, so no fund open to an Ontario resident was found.",
+  "summary": "In practice an Ontario resident gets nothing from this federal 15% credit. It needs a matching provincial credit, and Ontario ended its own.",
+  "answer": "The federal credit is 15% of up to $5,000 invested in approved shares of a provincially registered labour-sponsored venture capital corporation, worth at most $750. The CRA says it applies to a provincially registered fund only if a provincial credit is also available for those shares. A 2013 federal budget document says Ontario eliminated its credit. The fund found that still earns the credit sells only to Quebec residents. Do not buy a fund for this credit alone.",
+  "who": "Individuals who were the first registered holder of an approved share of a prescribed labour-sponsored fund, directly or through an RRSP, where the share also qualifies under provincial rules. Check with the fund before buying.",
+  "amounts": [
+   {
+    "label": "Credit rate (2025 CRA page; 2026 page not yet published)",
+    "value": "15%",
+    "source": 1
+   },
+   {
+    "label": "Maximum investment that earns the credit",
+    "value": "$5,000",
+    "source": 1
+   },
+   {
+    "label": "Maximum credit",
+    "value": "$750",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "type": "none",
+   "words": "No deadline. This credit has ended for Ontario residents, so there is nothing to claim for 2026."
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 41300 (net cost of shares) and line 41400 (credit)",
+   "t1_line": "41400",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 127.4",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.4.html"
+  },
+  "steps": [
+   {
+    "step": "Ask before you buy",
+    "detail": "Ask the fund whether Ontario residents earn both the federal credit and a provincial credit on the shares."
+   },
+   {
+    "step": "Get the slip",
+    "detail": "The fund issues the information you need for line 41300. Keep it with your tax records."
+   },
+   {
+    "step": "Claim it",
+    "detail": "Enter your net cost on line 41300. Enter the credit, 15% up to $750, on line 41400."
+   }
+  ],
+  "needs": [
+   "Fund receipt or slip showing your net cost",
+   "Confirmation that the shares are approved and prescribed"
+  ],
+  "watch_outs": [
+   "A provincially registered fund earns the federal credit only if a provincial credit is also available on those shares.",
+   "The credit for funds registered only federally was eliminated for 2017 and later.",
+   "No government page lists funds an Ontario resident can buy for this credit, and none was found. Ask the CRA before you buy any fund because of it.",
+   "The CRA page used here is the 2025 version. The 2026 page was not out when this was written."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "At most $750 a year (15% of up to $5,000). The federal credit needs a matching provincial credit, and Ontario has eliminated its own, so for an Ontario resident the real saving is usually zero."
+  },
+  "finance_measure": "Labour-Sponsored Venture Capital Corporations Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-413-414-labour-sponsored-funds-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For 2025, the LSVCC tax credit limit is equal to 15% of the lesser of: $5,000 the total of all amounts each of which is the net cost of the original acquisition of shares of a prescribed provincially registered LSVCC (net provincial acquisition) You cannot claim more than $750.",
+    "figure": "$750",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-413-414-labour-sponsored-funds-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you bought shares after 2003 of a provincially or territorially registered LSVCC that is not federally registered, you can claim the federal labour-sponsored funds tax credit only if a provincial or territorial tax credit is also available for those shares.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.budget.canada.ca/2013/doc/plan/anx2-eng.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Select provinces provide a similar tax credit, although Ontario recently eliminated its credit.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-413-414-labour-sponsored-funds-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The labour-sponsored funds tax credit for a solely federally registered LSVCC was eliminated for the 2017 and subsequent tax years.",
+    "figure": "2017",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.fondsftq.com/-/media/EspaceEpargnant/Files/Documents-Legaux/Prospectus_EN.pdf?la=en",
+    "publisher": "Fonds de solidarité FTQ (short form prospectus, June 23, 2026)",
+    "quote": "Only individuals 18 years of age or older residing in Québec may subscribe to Shares for their own account.",
+    "figure": "",
+    "primary": false
+   },
+   {
+    "n": 6,
+    "url": "https://www.fondsftq.com/en/personal/faq/understanding-rrsp-plus/rrsp-plus-benefits/eligible-for-tax-credits-when-contributing-to-the-fonds",
+    "publisher": "Fonds de solidarité FTQ (FAQ)",
+    "quote": "Under federal legislation, a federal tax credit will only be granted if you are also eligible for the Quebec tax credit.",
+    "figure": "",
+    "primary": false
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "tfsa",
+   "flow-through-shares"
+  ]
+ },
+ {
+  "slug": "windfalls-not-taxed",
+  "name": "Lottery winnings, gifts and inheritances are not taxed",
+  "short": "Windfalls are not taxed",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Investing",
+  "for": [
+   "everyone"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Lottery prizes, most gifts and most inheritances are not income, so there is nothing to report. Interest or gains earned on them later are taxed.",
+  "answer": "You do not report lottery winnings of any amount, most gifts or most inheritances as income. The exceptions include prizes tied to employment, business or achievement, and gifts from an employer. What you earn on the money afterward is taxable. For example, interest you earn by investing lottery winnings goes on your return. When someone dies, the deceased person's final return carries the tax on their property, not the heir's.",
+  "who": "Anyone who wins a lottery, receives a gift or receives an inheritance. It does not cover prizes that come from your job, business or achievement, or gifts from an employer.",
+  "amounts": [
+   {
+    "label": "Lottery winnings that are not taxed",
+    "value": "Any amount",
+    "source": 1
+   },
+   {
+    "label": "Gifts and inheritances",
+    "value": "Most are not taxed",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Nothing to claim or file for the windfall itself. Report any income it earns on your normal return",
+   "type": "none"
+  },
+  "done_by": "automatic",
+  "claim": {
+   "where": "Nothing to claim. Do not report the windfall as income; do report interest, dividends and gains it earns",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 40(2)(f) (lottery prizes) and s. 70(5)(b) (an heir's cost is fair market value at death)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html"
+  },
+  "steps": [
+   {
+    "step": "Do not report the windfall",
+    "detail": "Winnings, gifts and inheritances do not go on the return as income."
+   },
+   {
+    "step": "Keep a record of value",
+    "detail": "Note the date and value. For an inheritance, the cost to you is the fair market value at death. You need it if you sell later."
+   },
+   {
+    "step": "Report what it earns",
+    "detail": "Interest, dividends, rent and capital gains from investing the money are taxable in your hands."
+   }
+  ],
+  "needs": [
+   "Proof of the prize, gift or inheritance and its date",
+   "Fair market value on the date you got it"
+  ],
+  "watch_outs": [
+   "Income earned on these amounts is taxable. Interest from investing lottery winnings must be reported.",
+   "A prize can be income if it comes from employment, a business or property, or is a prize for achievement.",
+   "Voluntary payments from an employer, or received because of a business or profession, are generally taxable.",
+   "Gifts of property can later create a capital gain when the property is sold, measured from its value when you received it."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "This is not a choice you make, so there is no saving to compare. A $50,000 prize is simply not income, so it adds no tax. Only the interest or gains you earn on it later are taxed."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/amounts-that-taxed.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "lottery winnings of any amount, unless the prize can be considered income from employment, a business or property, or a prize for achievement most gifts and inheritances",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/amounts-that-taxed.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Income earned on any of the above amounts is taxable. For example, any interest that you earn when you invest lottery winnings must be reported on your return.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plans-folio-9-miscellaneous-payments-receipts/income-tax-folio-s3-f9-c1-lottery-winnings-miscellaneous-receipts-income-losses-crime.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The amount or value of a prize received by a taxpayer from a lottery scheme is not taxable as either a capital gain or income.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-70.html",
+    "publisher": "Justice Laws Website",
+    "quote": "any person who as a consequence of the taxpayer's death acquires any property that is deemed by paragraph 70(5)(a) to have been disposed of by the taxpayer shall be deemed to have acquired it at the time of the death at a cost equal to its fair market value immediately before the death;",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "personal-use-property",
+   "gift-to-adult-children",
+   "spousal-rollover",
+   "tfsa"
+  ]
+ },
+ {
+  "slug": "digital-news-subscription-credit",
+  "name": "Digital news subscription tax credit (ended)",
+  "short": "Digital news credit (ended)",
+  "jurisdiction": "federal",
+  "kind": "credit",
+  "topic": "Filing and fixing",
+  "for": [
+   "everyone"
+  ],
+  "status": "ended",
+  "status_note": "The CRA says the credit applied to 2020 to 2024 only and is not available for 2025 and later tax years; nothing replaced it.",
+  "summary": "This federal credit has ended and last applied to 2024. You can still claim up to $500 of subscriptions paid in 2020 to 2024 that you never claimed.",
+  "answer": "The digital news subscription credit has ended. It last applied to the 2024 tax year, so you cannot claim it on your 2026 return. The CRA says you can still claim qualifying subscription costs paid from 2020 to 2024 that you have not claimed. Each year allowed up to $500 of costs, a federal credit of up to $75. To claim a missed year, ask the CRA to change that year's return.",
+  "who": "People who paid for a digital news subscription from a qualified Canadian journalism organization in 2020 to 2024, where the content was mainly written news. Only the person who subscribed can claim it. Shared subscriptions can be split, up to $500 combined.",
+  "amounts": [
+   {
+    "label": "Tax years the credit applied",
+    "value": "2020 to 2024",
+    "source": 1
+   },
+   {
+    "label": "Maximum expenses claimed per year",
+    "value": "$500",
+    "source": 2
+   },
+   {
+    "label": "Maximum federal credit per year",
+    "value": "$75",
+    "derived": true,
+    "calc": "15% lowest federal rate on up to $500 of expenses, per the CRA's description of the maximum credit: 0.15 x 500 = 75"
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Closed for 2025 and later. A missed year can be adjusted within 10 calendar years, so 2020 can be changed until December 31, 2030",
+   "type": "none"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Ask the CRA to change the return for the year you missed (line 31350 on that year's return)",
+   "t1_line": "31350",
+   "on_line": null,
+   "form": "Form T1-ADJ"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.02",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.02.html"
+  },
+  "steps": [
+   {
+    "step": "Check the year",
+    "detail": "Only subscription costs paid in 2020 to 2024 count. Nothing is available for 2025 or later."
+   },
+   {
+    "step": "Check the subscription",
+    "detail": "Look at the CRA's list of qualifying digital news subscriptions, or ask the publisher."
+   },
+   {
+    "step": "Gather proof",
+    "detail": "Collect your subscription receipts for the year you missed."
+   },
+   {
+    "step": "Ask for a change",
+    "detail": "Use Change my return in CRA My Account, or mail Form T1-ADJ. Add the amount on line 31350 for that year."
+   }
+  ],
+  "needs": [
+   "Receipts for the subscription",
+   "Notice of assessment for the year you want to change"
+  ],
+  "watch_outs": [
+   "The credit cannot be claimed on your 2026 return or any 2025 or later return.",
+   "Only the individual who subscribed can claim the cost, and a subscription also covering non-digital content may only be partly eligible.",
+   "The CRA does not issue a refund for an adjustment request beyond 10 calendar years.",
+   "It is non-refundable, so it only helps if you owed federal tax in that year."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "When it applied, the credit was worth up to $75 a year in federal tax (15% of up to $500 of subscription costs), only against tax you owed. Nothing is available for 2025 or later."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31350-digital-news-subscription-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "This credit was only available for tax years 2020 to 2024. It is not available for 2025 and later tax years.",
+    "figure": "2020 to 2024",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31350-digital-news-subscription-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim whichever is less of the following amounts: total amount paid for qualifying subscription expenses in the year $500",
+    "figure": "$500",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/deductions-credits-expenses/digital-news-subscription.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum credit was calculated by: multiplying the lowest personal income tax rate (15%) by the total of all amounts paid by the individual for qualifying subscription expenses in the year up to $500.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/change-your-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A refund cannot be issued for adjustment request beyond 10 calendar years.",
+    "figure": "10 calendar years",
+    "primary": true
+   }
+  ],
+  "related": [
+   "adjust-past-returns",
+   "canada-employment-amount"
+  ]
+ },
+ {
+  "slug": "canada-carbon-rebate",
+  "name": "Canada Carbon Rebate (ended)",
+  "short": "Canada Carbon Rebate (ended)",
+  "jurisdiction": "federal",
+  "kind": "benefit",
+  "topic": "Benefits and low income",
+  "for": [
+   "everyone",
+   "low income"
+  ],
+  "status": "ended",
+  "status_note": "The federal government stopped the fuel charge and the rebate in 2025, and the CRA says there are no payments after April 2025. The October 30, 2026 filing cutoff for back payments comes from Bill C-31, which is not law yet.",
+  "summary": "The Canada Carbon Rebate ended with the April 2025 payment. A cutoff for back payments, October 30, 2026, is in a bill that is not law yet.",
+  "answer": "The Canada Carbon Rebate for individuals has ended. The federal government stopped the fuel charge and the rebate on March 15, 2025, and the last payment was in April 2025, based on your 2024 return. No payment is coming for 2026. Bill C-31, still in the Senate on December 8, 2026, would stop payments for returns or adjustment requests filed after October 30, 2026. That is proposed, not law. The CRA already shows the deadline as past.",
+  "who": "Residents of Ontario who filed a return for the applicable year used to get payments. It was never means-tested, and there is nothing to apply for now.",
+  "amounts": [
+   {
+    "label": "Last payment, Ontario individual (April 2025)",
+    "value": "$151",
+    "source": 2
+   },
+   {
+    "label": "Last payment, Ontario spouse or partner",
+    "value": "$75.50",
+    "source": 2
+   },
+   {
+    "label": "Last payment, Ontario, per child under 19",
+    "value": "$37.75",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Closed. The CRA shows a proposed October 30, 2026 cutoff for back payments as past, but the bill is not law yet",
+   "type": "none"
+  },
+  "done_by": "automatic",
+  "claim": {
+   "where": "Nothing to claim. Payments were issued from your filed return",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.8 (Climate Action Incentive)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.8.html"
+  },
+  "steps": [
+   {
+    "step": "Do not expect new payments",
+    "detail": "The CRA says there are no further quarterly payments after April 2025."
+   },
+   {
+    "step": "Ask about missing returns",
+    "detail": "If you never filed a 2021 to 2024 return, ask the CRA whether back payments are still possible. The cutoff is only proposed in Bill C-31, but the CRA already treats it as past."
+   },
+   {
+    "step": "Look at your assessments",
+    "detail": "If you think a payment is still owed, check your notice of assessment and CRA My Account, or call the CRA."
+   }
+  ],
+  "needs": [
+   "Notices of assessment for 2021 to 2024",
+   "CRA My Account access"
+  ],
+  "watch_outs": [
+   "The October 30, 2026 cutoff is in Bill C-31, which has not passed. The CRA still shows it as past, so do not assume a late return will earn back payments. Ask the CRA.",
+   "The rebate was tax-free and did not reduce with income, so it did not belong on your return as income.",
+   "Only one spouse or partner received the family payment, usually the one whose return was assessed first."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The last payment for Ontario, in April 2025, was $151 for an individual, $75.50 for a spouse or partner and $37.75 per child, with a 20% rural top-up. Nothing is paid for 2026."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-carbon-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "On March 15, 2025, the Government of Canada stopped the federal fuel charge and the Canada Carbon Rebate for individuals. There will be no further quarterly CCR payments after the April 2025 payment.",
+    "figure": "April 2025",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-carbon-rebate/how-much.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The base amount for Ontario was: $151 for an individual $75.50 for a spouse or common-law partner $37.75 per eligible child under the age of 19",
+    "figure": "$151",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-carbon-rebate.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Under proposed legislation tabled in November 2025, eligible Canadians must have filed any outstanding 2018 to 2024 tax returns or submit any adjustment requests by October 30, 2026, in order to receive any retroactive Canada Carbon Rebate for individuals or Climate Action Incentive payments.",
+    "figure": "October 30, 2026",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/department-finance/news/2025/03/removing-the-consumer-carbon-price-effective-april-1-2025.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "eligible Canadians will receive a final Canada Carbon Rebate payment, starting April 22.",
+    "figure": "April 22",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "providing that no Canada Carbon Rebate payments would be made in respect of tax returns, or adjustment requests, filed after October 30, 2026;",
+    "figure": "October 30, 2026",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-31",
+    "publisher": "Parliament of Canada (LEGISinfo)",
+    "quote": "At consideration in committee in the Senate",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "groceries-and-essentials-benefit",
+   "canada-workers-benefit",
+   "file-a-return-to-get-benefits"
+  ]
+ },
+ {
+  "slug": "home-office-flat-rate",
+  "name": "Home office flat rate method for employees (ended)",
+  "short": "Home office flat rate (ended)",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Work and employment",
+  "for": [
+   "employee"
+  ],
+  "status": "ended",
+  "status_note": "The CRA says the temporary flat rate method applied to 2020, 2021 and 2022 only; the detailed method with Form T2200 replaced it.",
+  "summary": "The $2-a-day flat rate ended after 2022. You can still claim a missed year by adjusting, and the detailed method now applies.",
+  "answer": "The $2-a-day temporary flat rate for working from home ended after the 2022 tax year, so it cannot be used on your 2026 return. It allowed $2 per day, up to $400 for 2020 and $500 for 2021 and 2022. From 2023 you must use the detailed method with Form T2200. If you worked from home in 2020 to 2022 and never claimed, you can ask the CRA to change those returns within 10 years.",
+  "who": "Employees who worked from home because of COVID-19 for more than 50% of the time over at least four consecutive weeks in 2020, 2021 or 2022, claiming only home office expenses. Your employer did not need to reimburse all costs.",
+  "amounts": [
+   {
+    "label": "Flat rate per day worked from home",
+    "value": "$2",
+    "source": 1
+   },
+   {
+    "label": "Maximum claim, 2021 and 2022",
+    "value": "$500",
+    "source": 1
+   },
+   {
+    "label": "Maximum claim, 2020",
+    "value": "$400",
+    "source": 1
+   },
+   {
+    "label": "Last tax year the flat rate could be used",
+    "value": "2022",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Closed for 2023 and later. A missed year can be adjusted within 10 calendar years: 2020 until December 31, 2030, 2022 until December 31, 2032",
+   "type": "none"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Ask the CRA to change the 2020, 2021 or 2022 return (Form T777S, line 22900). For 2026, use the detailed method on Form T777",
+   "t1_line": "22900",
+   "on_line": null,
+   "form": "Form T777S"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 8(13) (work space in the home, detailed method)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html"
+  },
+  "steps": [
+   {
+    "step": "Check the year",
+    "detail": "Only 2020, 2021 and 2022 qualify. For 2023 and later use the detailed method."
+   },
+   {
+    "step": "Check the conditions",
+    "detail": "You worked from home due to COVID-19 for more than 50% of the time for at least four consecutive weeks, and claimed no other employment expenses on line 22900."
+   },
+   {
+    "step": "Count your days",
+    "detail": "Count days worked from home in that year and multiply by $2, up to $400 for 2020 or $500 for 2021 and 2022."
+   },
+   {
+    "step": "Ask for a change",
+    "detail": "Use Change my return or Form T1-ADJ, attaching Form T777S for the year you are fixing."
+   }
+  ],
+  "needs": [
+   "A record of the days you worked from home",
+   "Notice of assessment for the year"
+  ],
+  "watch_outs": [
+   "The flat rate does not apply to 2023 and later tax years. You need a signed T2200 and receipts now.",
+   "You could not claim other employment expenses on line 22900 in the same year if you used the flat rate.",
+   "The CRA does not issue refunds for adjustment requests beyond 10 calendar years.",
+   "Days off, vacation days and sick days did not count."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "At $2 a day, the most it ever cut taxable income was $500 a year (250 days). For a 2020 to 2022 year you missed, the refund is that amount times your tax rate for that year."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses/work-space-home-expenses/how-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum amount that can be claimed is $400 per individual in 2020 and $500 per individual in 2021 and in 2022. This method can only be used for the 2020, 2021 and 2022 tax years.",
+    "figure": "$500",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses/work-space-home-expenses/how-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you can claim $2 for each day you worked from home during that period.",
+    "figure": "$2",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22900-other-employment-expenses/work-space-home-expenses/what-changes.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Eligible employees who worked from home in 2023 or later tax years will be required to use the detailed method to claim home office expenses. The temporary flat rate method does not apply to the 2023 and later tax years.",
+    "figure": "2023",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/change-your-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A refund cannot be issued for adjustment request beyond 10 calendar years.",
+    "figure": "10 calendar years",
+    "primary": true
+   }
+  ],
+  "related": [
+   "home-office-employee",
+   "employment-expenses",
+   "adjust-past-returns"
+  ]
+ },
+ {
+  "slug": "education-textbook-amounts",
+  "name": "Education and textbook amounts (ended, old carryforwards still count)",
+  "short": "Education and textbook (ended)",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Education",
+  "for": [
+   "student"
+  ],
+  "status": "ended",
+  "status_note": "The federal education and textbook credits were eliminated effective January 1, 2017; unused amounts earned before 2017 can still be carried forward.",
+  "summary": "The federal education and textbook credits ended in 2017, but unused amounts earned before 2017 still carry forward on your tuition balance.",
+  "answer": "The federal education and textbook tax credits were eliminated from 2017. You cannot earn new ones. Unused amounts you earned for 2016 and earlier stay available and are included in the unused tuition amount on your notice of assessment. You use them against federal tax in later years. If you forgot to claim one, ask the CRA to change your return so it can update its records.",
+  "who": "Former students with unused tuition, education or textbook amounts from 2016 or earlier, shown on their notice of assessment. Amounts carried forward can no longer be transferred to a spouse, parent or grandparent.",
+  "amounts": [
+   {
+    "label": "Credits eliminated starting",
+    "value": "January 1, 2017",
+    "source": 1
+   },
+   {
+    "label": "Last year new amounts could be earned or transferred",
+    "value": "2016",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "No deadline. Carry-forward amounts stay available until used",
+   "type": "none"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Schedule 11, line 9 (unused amounts from your notice of assessment), then T1 line 32300. Ontario: Schedule ON(S11), line 58560 on the 2025 form",
+   "t1_line": "32300",
+   "on_line": "ON428 line 58560 (2025 form)",
+   "form": "Schedule 11"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.61",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.61.html"
+  },
+  "steps": [
+   {
+    "step": "Read your notice of assessment",
+    "detail": "Look for the unused tuition, education and textbook amount carried forward."
+   },
+   {
+    "step": "File Schedule 11",
+    "detail": "Enter the unused amount from last year's notice on line 9. File even if you owe no tax so the CRA can update its records."
+   },
+   {
+    "step": "Fix a missed amount",
+    "detail": "If you forgot a previous-year amount, ask the CRA to change that return so it can update its records."
+   }
+  ],
+  "needs": [
+   "Last year's notice of assessment or reassessment",
+   "Schedule 11"
+  ],
+  "watch_outs": [
+   "No new education or textbook amounts can be earned for 2017 and later.",
+   "Amounts carried forward cannot be transferred again to another person.",
+   "You can claim only up to your federal tax owing, so unused amounts can sit for years.",
+   "Ontario tracks unused tuition and education amounts on its own Schedule ON(S11), so file it as well. This entry did not check the Ontario amounts."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "Each dollar of carried-forward amount you use cuts federal tax by the lowest federal rate, up to the federal tax you owe. There is no new amount to earn."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-2-students/income-tax-folio-s1-f2-c1-education-textbook-tax-credits.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Beginning with the 2017 tax year, the education and textbook tax credits have been eliminated and will no longer be available for a student to claim or transfer to a spouse or common-law partner, or to a parent or grandparent.",
+    "figure": "2017",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-2-students/income-tax-folio-s1-f2-c1-education-textbook-tax-credits.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The credits are still available for tax years up to, and including, the 2016 tax year. Unused education and textbook credit amounts that were earned and carried forward from years prior to 2017 will remain available to be claimed in future years.",
+    "figure": "2016",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32300-your-tuition-education-textbook-amounts/completing-schedule-11.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you have unused amounts from a previous year that you forgot to claim, see How to change your return, so that we may update our records.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-2-students/income-tax-folio-s1-f2-c2-tuition-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, unused tax credits that are carried forward to a future year may not subsequently be transferred.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Complete the \"Carryforward of unused amounts\" section of Schedule ON(S11) to calculate the amount you can carry forward to a future year.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "tuition-tax-credit",
+   "tuition-transfer-carryforward",
+   "student-loan-interest",
+   "adjust-past-returns"
+  ]
+ },
+ {
+  "slug": "ontario-staycation-credit",
+  "name": "Ontario staycation tax credit (ended)",
+  "short": "Ontario staycation credit (ended)",
+  "jurisdiction": "ontario",
+  "kind": "refundable credit",
+  "topic": "Benefits and low income",
+  "for": [
+   "everyone"
+  ],
+  "status": "ended",
+  "status_note": "Ontario introduced it as a temporary credit for 2022 expenses only; the 2025 Ontario guide does not list it.",
+  "summary": "This Ontario credit has ended and last applied to 2022 stays. If you missed it for 2022, you may be able to adjust that return.",
+  "answer": "The Ontario staycation tax credit has ended. It last applied to the 2022 tax year, as a temporary, refundable credit. It gave 20% of qualifying 2022 leisure accommodation costs in Ontario, up to $1,000 for an individual and $2,000 for a family, so $200 or $400 at most. It cannot be claimed for 2026. If you had qualifying 2022 stays and missed it, you can ask the CRA to change your 2022 return within 10 years.",
+  "who": "Ontario residents on December 31, 2022 who paid for qualifying stays of under a month in Ontario in 2022 that were exclusively for leisure. One person per family could claim it.",
+  "amounts": [
+   {
+    "label": "Credit rate on 2022 qualifying costs",
+    "value": "20%",
+    "source": 1
+   },
+   {
+    "label": "Maximum costs, individual",
+    "value": "$1,000",
+    "source": 1
+   },
+   {
+    "label": "Maximum costs, family",
+    "value": "$2,000",
+    "source": 1
+   },
+   {
+    "label": "Maximum credit, individual or family",
+    "value": "$200 or $400",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Closed for 2023 and later. A missed 2022 claim can be adjusted until December 31, 2032",
+   "type": "none"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Ask the CRA to change your 2022 return. The credit was on Form ON479 (line 63051 and the line 63052 worksheet on the 2022 form)",
+   "t1_line": null,
+   "on_line": "ON479 line 63051 on the 2022 form",
+   "form": "Form ON479 (2022)"
+  },
+  "law": {
+   "cite": "Ontario Economic Outlook and Fiscal Review 2021, Annex (Ontario Staycation Tax Credit, 2022 tax year)",
+   "url": "https://budget.ontario.ca/2021/fallstatement/annex.html"
+  },
+  "steps": [
+   {
+    "step": "Check the year",
+    "detail": "Only stays between January 1 and December 31, 2022 counted."
+   },
+   {
+    "step": "Find your receipts",
+    "detail": "Detailed receipts needed the payer's name, stay dates, accommodation name, total paid, GST/HST and provider business number."
+   },
+   {
+    "step": "Ask for a change",
+    "detail": "Use Change my return or Form T1-ADJ to claim the credit on your 2022 return."
+   }
+  ],
+  "needs": [
+   "Detailed 2022 accommodation receipts",
+   "2022 notice of assessment"
+  ],
+  "watch_outs": [
+   "It is not available for 2023 and later years.",
+   "Only one person per family could claim, up to $2,000 of costs.",
+   "Travel costs, admission fees, groceries and reimbursed costs did not qualify.",
+   "The CRA does not issue refunds for adjustment requests beyond 10 calendar years."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "For 2022, $1,000 of eligible stays earned a $200 refundable credit, or $400 on $2,000 for a family. Nothing is available for 2026."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/archived-general-income-tax-benefit-package-2022/ontario/5006-pc/information-residents-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Ontario residents can claim a credit for 20% of their 2022 qualifying expenses for leisure accommodation in Ontario of up to $1,000 as an individual or up to $2,000 as a family.",
+    "figure": "20%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2021/fallstatement/annex.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The government is proposing a new, temporary Ontario Staycation Tax Credit for the 2022 tax year. This Personal Income Tax (PIT) credit would provide Ontario residents with support of 20 per cent of eligible 2022 accommodation expenses of up to $1,000 for an individual and $2,000 for a family, for a maximum credit of $200 or $400, respectively.",
+    "figure": "$200",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/archived-general-income-tax-benefit-package-2022/ontario/5006-pc/information-residents-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A temporary, refundable Ontario staycation tax credit has been introduced for individuals or families who have qualifying expenses for leisure accommodation in Ontario in 2022.",
+    "figure": "2022",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/change-your-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A refund cannot be issued for adjustment request beyond 10 calendar years.",
+    "figure": "10 calendar years",
+    "primary": true
+   }
+  ],
+  "related": [
+   "adjust-past-returns",
+   "ontario-jobs-training-credit",
+   "ontario-sales-tax-credit"
+  ]
+ },
+ {
+  "slug": "ontario-jobs-training-credit",
+  "name": "Ontario jobs training tax credit (ended)",
+  "short": "Ontario jobs training (ended)",
+  "jurisdiction": "ontario",
+  "kind": "refundable credit",
+  "topic": "Education",
+  "for": [
+   "student",
+   "employee"
+  ],
+  "status": "ended",
+  "status_note": "Ontario introduced it for 2021 and extended it to 2022 only; the 2025 Ontario guide does not list it.",
+  "summary": "This Ontario credit has ended and last applied to 2022. If you missed it for 2021 or 2022 training, you may be able to adjust those returns.",
+  "answer": "The Ontario jobs training tax credit has ended. It last applied to 2022, after a one-year extension of the temporary, refundable credit that began in 2021. It paid 50% of eligible training costs, up to $2,000 a year, to people with a positive Canada training credit limit. It cannot be claimed for 2026. If you paid eligible training fees in 2021 or 2022 and never claimed, you can ask the CRA to change those returns within 10 years.",
+  "who": "Ontario residents on December 31 of 2021 or 2022 with a Canada training credit limit above zero and eligible tuition fees on line 32000 of federal Schedule 11. The same expenses as the Canada training credit counted.",
+  "amounts": [
+   {
+    "label": "Share of eligible training costs",
+    "value": "50%",
+    "source": 1
+   },
+   {
+    "label": "Maximum credit per year",
+    "value": "$2,000",
+    "source": 1
+   },
+   {
+    "label": "Tax years it applied",
+    "value": "2021 and 2022",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Closed for 2023 and later. A missed 2021 claim can be adjusted until December 31, 2031 and 2022 until December 31, 2032",
+   "type": "none"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Ask the CRA to change your 2021 or 2022 return. The credit was on Form ON479 (line 3 on the 2022 form)",
+   "t1_line": null,
+   "on_line": "ON479 line 3 on the 2022 form",
+   "form": "Form ON479 (2022)"
+  },
+  "law": {
+   "cite": "Ontario Economic Outlook and Fiscal Review 2021, Annex (Extending the Ontario Jobs Training Tax Credit)",
+   "url": "https://budget.ontario.ca/2021/fallstatement/annex.html"
+  },
+  "steps": [
+   {
+    "step": "Check the year",
+    "detail": "Only 2021 and 2022 qualified. Nothing applies to 2023 or later."
+   },
+   {
+    "step": "Check your training limit",
+    "detail": "You needed a Canada training credit limit above zero for that year, shown on your prior notice of assessment."
+   },
+   {
+    "step": "Find your tuition slip",
+    "detail": "Use the amount on line 32000 of federal Schedule 11 for that year."
+   },
+   {
+    "step": "Ask for a change",
+    "detail": "Use Change my return or Form T1-ADJ to claim the credit on that year's return."
+   }
+  ],
+  "needs": [
+   "Tuition slips for 2021 or 2022",
+   "Notice of assessment showing your Canada training credit limit"
+  ],
+  "watch_outs": [
+   "It is not available for 2023 and later years.",
+   "It was tied to having a Canada training credit limit above zero for that year.",
+   "The CRA does not issue refunds for adjustment requests beyond 10 calendar years.",
+   "You could not claim it if you were bankrupt in the year."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "At 50% of eligible training costs, $4,000 of fees earned a $2,000 refundable credit for the year, the most it paid. Nothing is available for 2026."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://budget.ontario.ca/2021/fallstatement/annex.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The credit would be calculated as 50 per cent of eligible expenses for the year. The maximum credit would be $2,000 for the year.",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2021/fallstatement/annex.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "With this proposed extension, individuals could claim the Ontario Jobs Training Tax Credit on their 2021 and 2022 PIT returns.",
+    "figure": "2021 and 2022",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/archived-general-income-tax-benefit-package-2022/ontario/5006-pc/information-residents-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The temporary, refundable Ontario jobs training tax credit has been extended for 2022.",
+    "figure": "2022",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/change-your-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A refund cannot be issued for adjustment request beyond 10 calendar years.",
+    "figure": "10 calendar years",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-training-credit",
+   "tuition-tax-credit",
+   "adjust-past-returns",
+   "ontario-staycation-credit"
+  ]
+ }
+]

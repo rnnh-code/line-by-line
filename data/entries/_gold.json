@@ -1,0 +1,170 @@
+[
+ {
+  "slug": "rrsp-deduction",
+  "name": "RRSP contribution deduction",
+  "short": "RRSP deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "employee",
+   "self-employed",
+   "business owner",
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Money you put into an RRSP comes off your taxable income, up to your deduction limit.",
+  "answer": "Every dollar you contribute to a registered retirement savings plan, up to your limit, is deducted from your income for the year. You pay no tax on it until you take it out, ideally in retirement at a lower rate. Your limit is 18% of last year's earned income up to $33,810 for 2026, plus any room you have not used in past years.",
+  "who": "Anyone with RRSP deduction room who has not passed December 31 of the year they turn 71, the last day to contribute to your own RRSP. Room comes from earned income (salary, self-employment, rental profit) reported on a filed return. Members of a workplace pension get less room.",
+  "amounts": [
+   {
+    "label": "2026 RRSP dollar limit",
+    "value": "$33,810",
+    "source": 2
+   },
+   {
+    "label": "Share of last year's earned income",
+    "value": "18%",
+    "source": 3
+   },
+   {
+    "label": "Over-contribution cushion",
+    "value": "$2,000",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-03-01",
+   "words": "March 1, 2027 for the 2026 tax year. If you turn 71 in 2026, your last day to contribute is December 31, 2026.",
+   "type": "rrsp"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 20800, with Schedule 7",
+   "t1_line": "20800",
+   "on_line": null,
+   "form": "Schedule 7"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146(5)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html"
+  },
+  "steps": [
+   {
+    "step": "Find your limit",
+    "detail": "Your RRSP deduction limit is on your latest notice of assessment and in CRA My Account."
+   },
+   {
+    "step": "Contribute by the deadline",
+    "detail": "Contributions from March 3, 2026 to March 1, 2027 can be deducted on your 2026 return. If you turn 71 in 2026, contribute by December 31, 2026."
+   },
+   {
+    "step": "Decide how much to deduct",
+    "detail": "You can deduct less than you contributed and carry the rest forward to a year when your income is higher."
+   },
+   {
+    "step": "Report it on Schedule 7",
+    "detail": "Enter every contribution on Schedule 7 if its instructions say you must, then claim the deduction on line 20800."
+   }
+  ],
+  "needs": [
+   "RRSP contribution receipts from your bank or broker",
+   "Your RRSP deduction limit from your notice of assessment"
+  ],
+  "watch_outs": [
+   "If you turn 71 in 2026, your last day to contribute to your own RRSP is December 31, 2026, not March 1, 2027. You cannot contribute to your own RRSP after December 31 of the year you turn 71. See the entry on RRSP moves at 71.",
+   "Contributions more than $2,000 over your limit are taxed at 1% a month until you withdraw them.",
+   "Withdrawals are fully taxable, and the room does not come back.",
+   "If you are a US citizen or green-card holder, or you may leave Canada, check the US and non-resident rules first. The Canada-US tax treaty lets US citizens and residents defer US tax on income inside an RRSP, but US reporting rules can still apply.",
+   "At low income the deduction saves little tax, because your tax rate is low now. Compare it with a TFSA."
+  ],
+  "in_2027": {
+   "line": "The RRSP dollar limit rises to $35,390 for 2027.",
+   "status": "announced",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You contribute and deduct $5,000",
+   "person": "a single Ontario employee with no pension plan",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 5000
+    }
+   ],
+   "max": {
+    "scenario": "You contribute 18% of your income, up to the $33,810 limit. This assumes your 2025 earned income equals the income shown, you have no pension adjustment and no unused room from earlier years, and the $33,810 limit for 2026 applies",
+    "components": [
+     {
+      "kind": "deduction",
+      "amount": {
+       "pct_income": 0.18,
+       "cap": 33810
+      }
+     }
+    ]
+   },
+   "note": "This is tax put off until you withdraw, not tax saved for good, because withdrawals are taxed later. Your notice of assessment shows your actual room."
+  },
+  "finance_measure": "Registered Retirement Savings Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-20800-rrsp-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "March 1, 2027, is the deadline for contributing to your RRSP for amounts you want to deduct on your 2026 income tax and benefit return.",
+    "figure": "March 1, 2027",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $35,390 | $3,932.22 | $33,810 | $17,695 | $74,600 | $85,000",
+    "figure": "$33,810",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "18% of your earned income in the previous year ... Generally, you have to pay a tax of 1 percent per month on your contributions that exceed your RRSP deduction limit by more than $2,000.",
+    "figure": "$2,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+    "publisher": "Justice Laws Website",
+    "quote": "There may be deducted in computing a taxpayer's income for a taxation year such amount as the taxpayer claims not exceeding the lesser of",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $36,390 | $4,043.33 | $35,390 | $18,195 | $76,700 | $87,400",
+    "figure": "$35,390",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/important-dates-rrsp-rrif-rdsp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "December 31 of the year you turn 71 years of age is the last day you can contribute to your own RRSP.",
+    "figure": "71",
+    "primary": true
+   }
+  ],
+  "related": [
+   "spousal-rrsp",
+   "rrsp-deduct-later",
+   "rrsp-at-71",
+   "tfsa",
+   "fhsa",
+   "home-buyers-plan"
+  ]
+ }
+]

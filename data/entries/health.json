@@ -1,0 +1,1921 @@
+[
+ {
+  "slug": "medical-expenses",
+  "name": "Medical expense tax credit",
+  "short": "Medical expenses",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Health and disability",
+  "for": [
+   "everyone",
+   "parent",
+   "caregiver",
+   "disability"
+  ],
+  "status": "law",
+  "status_note": "The medical expense credit is law. Budget 2026's lighter paperwork for some claims is proposed in Bill C-43, which has not passed.",
+  "summary": "Medical costs you paid above 3% of your net income (or $2,890 if lower) earn a federal credit, with an Ontario credit on top.",
+  "answer": "You can claim eligible medical costs you paid in any 12-month period that ends in 2026, for yourself, your spouse or common-law partner and your children under 18. Only the part above the lesser of 3% of your net income and $2,890 counts federally. The federal credit is 14% of that part. Ontario adds 5.05% of the part above the lesser of 3% of net income and $2,940. There is no dollar cap on the amount you claim, but you need receipts.",
+  "who": "Anyone who paid eligible medical expenses and kept receipts. Line 33099 covers you, your spouse or common-law partner and your children under 18. Costs for other dependants go on line 33199 (see the separate entry). Either spouse can claim the family total.",
+  "amounts": [
+   {
+    "label": "Federal ceiling on the 3% threshold, 2026",
+    "value": "$2,890",
+    "source": 1
+   },
+   {
+    "label": "Ontario ceiling on the 3% threshold, 2026",
+    "value": "$2,940",
+    "source": 2
+   },
+   {
+    "label": "Federal credit rate, 2026",
+    "value": "14%",
+    "source": 3
+   },
+   {
+    "label": "Ontario credit rate",
+    "value": "5.05%",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 33099 (line 33199 for other dependants); Ontario line 58689 on the 2025 form",
+   "t1_line": "33099",
+   "on_line": "ON428 line 58689 (2025 form)",
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.2",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.2.html"
+  },
+  "steps": [
+   {
+    "step": "Pick a 12-month period",
+    "detail": "Choose any 12 months that end in 2026. Expenses you already claimed for 2025 cannot be used again."
+   },
+   {
+    "step": "Add up eligible costs",
+    "detail": "Check each item against the CRA list of eligible medical expenses. Some items need a prescription or a practitioner's note."
+   },
+   {
+    "step": "Decide who claims",
+    "detail": "Either spouse can claim the whole family's costs. Work out both claims and use the larger one. The lower earner often gets the bigger claim because the 3% threshold is smaller."
+   },
+   {
+    "step": "Enter the total on line 33099",
+    "detail": "Then subtract the lesser of 3% of net income (line 23600) and $2,890. Ontario line 58689 uses its own $2,940 ceiling."
+   }
+  ],
+  "needs": [
+   "Receipts that show who was paid",
+   "Prescriptions or practitioner certifications where the CRA list asks for them",
+   "Insurance or workplace plan reimbursement statements",
+   "Net income of each spouse (line 23600)"
+  ],
+  "watch_outs": [
+   "You can only claim what you were not, and will not be, reimbursed for. A reimbursement counts only if it is included in income and not deducted elsewhere.",
+   "The credit is non-refundable. If you owe no tax it is worth nothing, though a low-income worker may qualify for the refundable medical expense supplement.",
+   "An expense eligible for both this credit and the disability supports deduction can be claimed under either one, not both. Since 2026 it also cannot be claimed as a home accessibility expense.",
+   "Budget 2026 proposes less paperwork for some 2026 claims, but the bill (C-43) has not passed. Keep prescriptions and receipts until it does."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes optional flat claims of $500 for incontinence products and $2,000 for a service dog, with no receipts needed.",
+   "status": "proposed",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You pay $6,000 of eligible medical costs in a 12-month period",
+   "components": [
+    {
+     "kind": "medical",
+     "amount": 6000
+    }
+   ],
+   "note": "The credit is non-refundable, so it is worth nothing if you owe no tax. The engine applies the 3% threshold to your income."
+  },
+  "finance_measure": "Medical Expense Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Medical expense tax credit (3% of net income ceiling) | $2,966 | $2,890 | $2,834 | $2,759",
+    "figure": "$2,890",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The credit is calculated as 5.05 per cent of eligible expenses over the lesser of $2,940 and 3 per cent of the individual's net income for the year.",
+    "figure": "$2,940",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Federal rate: 2026 ... | $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim only eligible medical expenses on your tax return if you, or your spouse or common-law partner: paid for the medical expenses in any 12-month period ending in 2025 did not claim them in 2024",
+    "figure": "12-month period",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to allow an METC claim based on an optional flat amount of $500 in respect of these expenses incurred over a particular year. This measure would apply to the 2027 and subsequent taxation years. ... optional flat amount of $2,000 for expenses that are incurred in relation to a service dog",
+    "figure": "$500",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.2.html",
+    "publisher": "Justice Laws Website",
+    "quote": "that were paid by the individual or the individual's legal representative within any period of 12 months that ends in the taxation year",
+    "figure": "12 months",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "(j) simplifying documentation requirements for certain expenses eligible for the Medical Expense Tax Credit;",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses-other-dependants",
+   "refundable-medical-expense-supplement",
+   "disability-supports-deduction",
+   "attendant-care-or-disability-amount",
+   "home-accessibility-tax-credit"
+  ]
+ },
+ {
+  "slug": "medical-expenses-other-dependants",
+  "name": "Medical expenses for other dependants",
+  "short": "Medical costs, other dependants",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Health and disability",
+  "for": [
+   "caregiver",
+   "parent",
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Medical costs you pay for an adult child, parent or other dependent relative earn a credit once they pass 3% of that person's net income.",
+  "answer": "If you pay medical costs for a dependent adult child, grandchild, parent, grandparent, sibling, aunt, uncle, niece or nephew, you can claim them on line 33199. The amount is reduced by the lesser of 3% of the dependant's net income and $2,890. A dependant with little income makes the threshold small, so most of the cost counts. Ontario allows up to $15,846 per dependant, using a $2,940 ceiling. The credit is 14% federally and 5.05% in Ontario.",
+  "who": "You, or your spouse or common-law partner, paid the costs for a relative who depended on you for support. Children under 18 go on line 33099 instead. The relative must be a child 18 or older, grandchild, parent, grandparent, sibling, aunt, uncle, niece or nephew.",
+  "amounts": [
+   {
+    "label": "Federal ceiling on the 3% threshold, 2026",
+    "value": "$2,890",
+    "source": 1
+   },
+   {
+    "label": "Ontario ceiling on the 3% threshold, 2026",
+    "value": "$2,940",
+    "source": 2
+   },
+   {
+    "label": "Ontario maximum per dependant",
+    "value": "$15,846",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 33199 (use the Federal Worksheet); Ontario line 58729 on the 2025 form",
+   "t1_line": "33199",
+   "on_line": "ON428 line 58729 (2025 form)",
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.2(1) (amount D)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.2.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm the person depended on you",
+    "detail": "They must have relied on you for support and be in the CRA list of relatives for line 33199."
+   },
+   {
+    "step": "Add up what you paid",
+    "detail": "Use any 12-month period that ends in 2026, the same period you use for your own claim."
+   },
+   {
+    "step": "Subtract the dependant's threshold",
+    "detail": "Use the lesser of 3% of the dependant's net income (line 23600 on their return) and $2,890."
+   },
+   {
+    "step": "Enter the result on line 33199",
+    "detail": "Do the same for Ontario on line 58729. Ontario also caps the claim at $15,846 per dependant."
+   }
+  ],
+  "needs": [
+   "Receipts for each medical cost",
+   "The dependant's net income (line 23600 of their return)",
+   "Proof of relationship and of support, if the CRA asks"
+  ],
+  "watch_outs": [
+   "The threshold uses the dependant's net income, not yours. A dependant with high income shrinks the claim.",
+   "You cannot claim costs for your spouse or common-law partner here. Those go on line 33099.",
+   "You can claim only what insurance or a plan did not reimburse.",
+   "The credit is non-refundable, so you need tax to owe for it to help."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the federal 3% ceiling rises to $2,966 for 2027.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You pay $6,000 of medical costs for a parent whose net income is $20,000 (the threshold is $600, so $5,400 counts)",
+   "person": "an employee paying a parent's medical costs",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 5400,
+     "on": 5400
+    }
+   ],
+   "note": "The threshold is 3% of the dependant's income, so it shrinks for a low-income relative."
+  },
+  "finance_measure": "Medical Expense Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Medical expense tax credit (3% of net income ceiling) | $2,966 | $2,890 | $2,834 | $2,759",
+    "figure": "$2,890",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "up to $15,846 of eligible medical expenses paid on behalf of other dependent relatives may be claimed to the extent that they exceed the lesser of $2,940 and 3 per cent of the dependant's net income.",
+    "figure": "$15,846",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Use line 33199 to claim the part of eligible medical expenses that you or your spouse or common-law partner paid for any of the following persons who depended on you for support:",
+    "figure": "line 33199",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.2.html",
+    "publisher": "Justice Laws Website",
+    "quote": "in respect of a dependant of the individual (within the meaning assigned by subsection 118(6), other than a child of the individual who has not attained the age of 18 years before the end of the taxation year)",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses",
+   "canada-caregiver-amount",
+   "disability-amount-transfer"
+  ]
+ },
+ {
+  "slug": "refundable-medical-expense-supplement",
+  "name": "Refundable medical expense supplement",
+  "short": "Medical expense supplement",
+  "jurisdiction": "federal",
+  "kind": "refundable credit",
+  "topic": "Health and disability",
+  "for": [
+   "employee",
+   "self-employed",
+   "low income",
+   "disability"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you work, have a modest family income and claim medical costs, you can get up to $1,534 in cash even if you owe no tax.",
+  "answer": "This is a cash top-up for working people with low family income and high medical or disability support costs. It equals 25% of your allowable medical expenses plus 25% of your disability supports deduction, up to $1,534 for 2026. It shrinks by 5% of adjusted family net income above $33,960 and ends when income is high enough. You need at least $4,478 of work income. It is paid even if you owe no tax.",
+  "who": "You were a resident of Canada all year, were 18 or older at year end, and had at least $4,478 of employment or self-employment income. You must claim medical expenses (line 33200) or the disability supports deduction (line 21500). Your adjusted family net income must be low enough to leave a supplement.",
+  "amounts": [
+   {
+    "label": "Maximum supplement, 2026",
+    "value": "$1,534",
+    "source": 1
+   },
+   {
+    "label": "Minimum work income",
+    "value": "$4,478",
+    "source": 1
+   },
+   {
+    "label": "Family net income where the supplement starts to shrink",
+    "value": "$33,960",
+    "source": 1
+   },
+   {
+    "label": "Share of medical and disability supports costs",
+    "value": "25%",
+    "source": 3
+   },
+   {
+    "label": "Reduction rate above the income threshold",
+    "value": "5%",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 45200, using the Federal Worksheet",
+   "t1_line": "45200",
+   "on_line": null,
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.51",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.51.html"
+  },
+  "steps": [
+   {
+    "step": "Claim your medical expenses or the disability supports deduction",
+    "detail": "The supplement depends on an amount on line 33200 or line 21500, so complete those first."
+   },
+   {
+    "step": "Check your work income",
+    "detail": "Employment income (after certain deductions) plus net self-employment income must reach $4,478."
+   },
+   {
+    "step": "Complete the Federal Worksheet",
+    "detail": "The chart for line 45200 takes 25% of your claims, caps it at $1,534 and subtracts 5% of income above $33,960."
+   },
+   {
+    "step": "Enter the result on line 45200",
+    "detail": "It is paid as a refund or reduces what you owe."
+   }
+  ],
+  "needs": [
+   "Your medical expense and disability supports figures (lines 33200 and 21500)",
+   "Your spouse's net income, if you have one",
+   "T4 slips or business income records"
+  ],
+  "watch_outs": [
+   "Wage-loss replacement plan payments do not count toward the $4,478 work income test.",
+   "The income test uses family net income, so a working spouse's income can wipe out the supplement.",
+   "The CRA line page still shows 2025 figures. The 2026 figures come from the CRA indexation page.",
+   "You can claim the supplement for the same expenses you use for the regular medical expense credit."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the maximum supplement rises to $1,574, the work income test to $4,595 and the income threshold to $34,843.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You work and pay $9,000 of medical costs, enough to reach the $1,534 maximum. Your family net income is your income.",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 1534,
+     "slopes": [
+      {
+       "above": 33960,
+       "rate": 0.05
+      }
+     ]
+    }
+   ],
+   "note": "The supplement is separate from the regular medical credit. It ends at about $64,640 of family income at the maximum."
+  },
+  "finance_measure": "Refundable Medical Expense Supplement",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 | Maximum supplement | $1,574 | $1,534 | $1,504 | $1,464 | Minimum earnings threshold | $4,595 | $4,478 | $4,390 | $4,275 | Family net income threshold | $34,843 | $33,960 | $33,294 | $32,419",
+    "figure": "$1,534",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45200-refundable-medical-expense-supplement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You entered an amount on line 21500 or line 33200 of your return You were a resident in Canada throughout 2025 You were 18 years of age or older at the end of 2025",
+    "figure": "line 33200",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.51.html",
+    "publisher": "Justice Laws Website",
+    "quote": "25% of the total of all amounts each of which is the amount deductible under section 64 in computing the individual's income for a taxation year that ends in the calendar year; and B is 5% of the amount, if any, by which",
+    "figure": "25%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses",
+   "disability-supports-deduction",
+   "canada-workers-benefit"
+  ]
+ },
+ {
+  "slug": "disability-tax-credit",
+  "name": "Disability tax credit",
+  "short": "Disability tax credit",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Health and disability",
+  "for": [
+   "disability",
+   "caregiver",
+   "parent"
+  ],
+  "status": "law",
+  "status_note": "The disability tax credit is law. A change to the application process is in Bill C-43, which has not passed.",
+  "summary": "If a doctor certifies a severe and prolonged impairment, you claim a $10,341 federal amount and a $10,494 Ontario amount, and it opens other benefits.",
+  "answer": "Once the CRA approves your disability tax credit certificate, you claim a disability amount of $10,341 federally for 2026 and $10,494 in Ontario. It cuts tax by about 14% and 5.05% of those amounts. Children under 18 get a supplement of up to $6,032 federally and $6,121 in Ontario. The credit is non-refundable, but unused amounts can pass to a supporting family member. Approval also opens the RDSP, the Canada Disability Benefit and the Canada workers benefit disability supplement.",
+  "who": "A person with a severe and prolonged impairment, certified by a medical practitioner, that markedly restricts a daily activity, or significantly limits two or more, or who needs life-sustaining therapy. The CRA must approve Form T2201.",
+  "amounts": [
+   {
+    "label": "Federal disability amount, 2026",
+    "value": "$10,341",
+    "source": 1
+   },
+   {
+    "label": "Federal supplement for children under 18, 2026",
+    "value": "$6,032",
+    "source": 1
+   },
+   {
+    "label": "Ontario disability amount, 2026",
+    "value": "$10,494",
+    "source": 2
+   },
+   {
+    "label": "Ontario supplement for children under 18, 2026",
+    "value": "$6,121",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Apply any time. Claim on the return due April 30, 2027.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 31600, with Form T2201 approved first; Ontario line 58440 on the 2025 form",
+   "t1_line": "31600",
+   "on_line": "ON428 line 58440 (2025 form)",
+   "form": "Form T2201"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.3",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.3.html"
+  },
+  "steps": [
+   {
+    "step": "Complete Part A of Form T2201",
+    "detail": "Use the digital form, phone or paper. Tick the box allowing the CRA to adjust past returns."
+   },
+   {
+    "step": "Ask a medical practitioner to complete Part B",
+    "detail": "The practitioner certifies the impairment. Some practitioners can charge a fee, which you may claim as a medical expense."
+   },
+   {
+    "step": "Wait for the notice of determination",
+    "detail": "It shows the years you qualify. If it has an expiry date, you must reapply at the end of that period."
+   },
+   {
+    "step": "Claim the amount on line 31600",
+    "detail": "Enter the disability amount when you file. Unused amounts can move to a supporting family member on line 31800 or 32600."
+   }
+  ],
+  "needs": [
+   "Form T2201, approved by the CRA",
+   "Your notice of determination",
+   "Social insurance number of any supporting family member named on the form"
+  ],
+  "watch_outs": [
+   "The credit is non-refundable. If you owe little tax, ask whether a spouse or supporting relative can claim the unused part.",
+   "Attendant care or care in a facility can change what you may claim. See the attendant care entry.",
+   "A pending bill (C-43) would change the application process, but it has not passed. Use the current process.",
+   "Send DTC applications by the digital form or mail, not through the CRA account document upload."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the federal disability amount rises to $10,610 and the child supplement to $6,189.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You are an adult with an approved DTC and enough tax to use the whole amount",
+   "person": "an adult with an approved disability tax credit",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 10341,
+     "on": 10494
+    }
+   ],
+   "note": "Children under 18 can claim a larger amount, less certain child care and attendant care costs. Unused amounts can transfer to a supporting family member."
+  },
+  "finance_measure": "Disability Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Disability amount | $10,610 | $10,341 | $10,138 | $9,872 | Supplement for children with disabilities (maximum) | $6,189 | $6,032 | $5,914 | $5,758",
+    "figure": "$10,341",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "may claim a credit equal to 5.05 per cent of $10,494. Eligible tax filers under 18 years of age may claim an additional amount, the disability supplement, equal to 5.05 per cent of up to $6,121.",
+    "figure": "$10,494",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/eligible-dtc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may be eligible for the DTC if a medical practitioner certifies that you have a severe and prolonged impairment in 1 of the categories, significant limitations in 2 or more categories, or receive therapy to support a vital function.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/about-dtc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Being eligible for the DTC may help you access other federal programs such as: registered disability savings plan Canada workers benefit disability supplement child disability benefit Canada disability benefit",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "(a) amending the Disability Tax Credit to improve the application process for individuals diagnosed with certain long-lasting medical conditions and to expand the list of medical practitioners authorized to certify impairments;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "disability-amount-transfer",
+   "dtc-back-claims",
+   "rdsp",
+   "canada-disability-benefit",
+   "cwb-disability-supplement",
+   "child-disability-benefit",
+   "attendant-care-or-disability-amount"
+  ]
+ },
+ {
+  "slug": "disability-amount-transfer",
+  "name": "Disability amount transferred from a dependant",
+  "short": "Disability amount transfer",
+  "jurisdiction": "federal+ontario",
+  "kind": "credit",
+  "topic": "Health and disability",
+  "for": [
+   "caregiver",
+   "parent",
+   "disability"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If a relative with the disability tax credit cannot use all of it, you can claim the unused part and cut your own tax.",
+  "answer": "A person approved for the disability tax credit may not owe enough tax to use the whole amount. The unused part can move to a supporting relative. For 2026 the full federal amount is $10,341, plus up to $6,032 for a child under 18. Ontario adds $10,494, plus up to $6,121 for a child. You claim it on line 31800 (line 32600 for a spouse). The credit rates are 14% federally and 5.05% in Ontario.",
+  "who": "A parent, grandparent, child, grandchild, sibling, aunt, uncle, niece or nephew of you or your spouse, who qualified for the DTC and relied on you for food, shelter or clothing. A spouse or common-law partner transfer uses line 32600. Their approved Form T2201 must be on file.",
+  "amounts": [
+   {
+    "label": "Federal disability amount, 2026",
+    "value": "$10,341",
+    "source": 1
+   },
+   {
+    "label": "Federal child supplement, 2026",
+    "value": "$6,032",
+    "source": 1
+   },
+   {
+    "label": "Ontario disability amount, 2026",
+    "value": "$10,494",
+    "source": 2
+   },
+   {
+    "label": "Ontario child supplement, 2026",
+    "value": "$6,121",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 31800 (line 32600 for a spouse), using the Federal Worksheet; Ontario line 58480 on the 2025 form",
+   "t1_line": "31800",
+   "on_line": "ON428 line 58480 (2025 form)",
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.3(2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.3.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm the person has DTC approval for 2026",
+    "detail": "Their disability tax credit certificate (Form T2201) must be approved for the year."
+   },
+   {
+    "step": "Find out how much they can use",
+    "detail": "Work out what they need on line 31600 to cut their own tax to nil. Only the unused part transfers."
+   },
+   {
+    "step": "Check you qualify",
+    "detail": "They must have relied on you for food, shelter or clothing, and you must meet the relationship and dependency rules."
+   },
+   {
+    "step": "Enter the amount on line 31800",
+    "detail": "Use the Federal Worksheet. If you are not attaching the T2201, attach a note with their name, social insurance number and relationship."
+   }
+  ],
+  "needs": [
+   "The dependant's approved DTC certificate",
+   "The dependant's tax return to see the unused amount",
+   "Their social insurance number and relationship to you"
+  ],
+  "watch_outs": [
+   "Only the unused part transfers. If the dependant needs it to cut their own tax, you get less.",
+   "Several supporters can split the claim, but the total cannot exceed the maximum amount for that person.",
+   "You cannot claim it if attendant care or nursing home costs for that person were claimed as medical expenses, except for the $10,000 attendant care case.",
+   "A spouse or common-law partner transfer goes on line 32600, not line 31800."
+  ],
+  "in_2027": {
+   "line": "Announced by the CRA under the indexation formula: the federal disability amount rises to $10,610 and the child supplement to $6,189.",
+   "status": "announced",
+   "source": 1
+  },
+  "value": {
+   "scenario": "You have job income and support an adult relative with a disability who pays no tax of their own. You claim their full transferred amount. You already claim their amount in Ontario's tax reduction, and no other credit for them.",
+   "person": "someone with job income who supports a dependant with a disability",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "dependants": 1,
+       "credit_fed": 10341,
+       "credit_on": 10494
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "max": {
+    "scenario": "You are a single parent of a child under 18 with a disability. You claim the child's amount with the full supplement, with no child or attendant care expenses claimed. You already claim the eligible dependant amount and both of the child's amounts in Ontario's tax reduction.",
+    "person": "a single parent claiming a child's unused disability amount",
+    "components": [
+     {
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "employment": "level",
+        "dependants": 2,
+        "eligible_dependant": 0
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "employment": "level",
+        "dependants": 2,
+        "eligible_dependant": 0,
+        "credit_fed": 16373,
+        "credit_on": 16615
+       }
+      ],
+      "couple": false
+     }
+    ]
+   },
+   "note": "The child supplement shrinks by child care and attendant care costs above the threshold ($3,533 federally for 2026)."
+  },
+  "finance_measure": "Disability Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Disability amount | $10,610 | $10,341 | $10,138 | $9,872 | Supplement for children with disabilities (maximum) | $6,189 | $6,032 | $5,914 | $5,758",
+    "figure": "$10,341",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "may claim a credit equal to 5.05 per cent of $10,494. Eligible tax filers under 18 years of age may claim an additional amount, the disability supplement, equal to 5.05 per cent of up to $6,121.",
+    "figure": "$10,494",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31800-disability-amount-transferred-a-dependant.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If your dependant is eligible for the disability tax credit (DTC) and does not need to claim all or part of the disability amount on their tax return (on line 31600) to reduce their income tax, they may transfer it to you.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/claiming-dtc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you and another person support the same dependant, you can split the claim for that dependant. However, the total amount of your claim and the other person's claim cannot be more than the maximum amount allowed for that dependant.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "disability-tax-credit",
+   "medical-expenses-other-dependants",
+   "canada-caregiver-amount",
+   "attendant-care-or-disability-amount"
+  ]
+ },
+ {
+  "slug": "dtc-back-claims",
+  "name": "Claim the disability tax credit for up to 10 past years",
+  "short": "DTC back claims",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Health and disability",
+  "for": [
+   "disability",
+   "caregiver",
+   "parent"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you qualified for the disability tax credit in earlier years but never claimed it, you can ask the CRA to reassess up to 10 past years and refund the tax.",
+  "answer": "Many people are approved for the disability tax credit long after their impairment began. If your certificate covers earlier years, the CRA can reassess returns going back up to 10 years and refund the tax you overpaid. Tick the box on Form T2201 and the CRA adjusts past returns automatically. Otherwise you ask for each year through your CRA account or by letter. The oldest year you can reach (2016) closes at the end of 2026.",
+  "who": "Anyone whose approved DTC certificate covers years they did not claim. A supporting family member who could have received the transferred amount can ask for a reassessment too. You still need tax paid in that year, or a relative who paid it.",
+  "amounts": [
+   {
+    "label": "Years you can go back",
+    "value": "10 years",
+    "source": 1
+   },
+   {
+    "label": "2025 federal disability amount",
+    "value": "$10,138",
+    "source": 1
+   },
+   {
+    "label": "2016 federal disability amount",
+    "value": "$8,001",
+    "source": 1
+   },
+   {
+    "label": "Federal child supplement, 2016",
+    "value": "$4,667",
+    "source": 1
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "December 31, 2026 for tax year 2016. Each later year closes one year later.",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Tick the reassessment box in Part A of Form T2201, or use Change my return in CRA My Account for each year. The claim is the same as T1 line 31600 for that year.",
+   "t1_line": "31600",
+   "on_line": null,
+   "form": "Form T2201"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 152(4.2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-152.html"
+  },
+  "steps": [
+   {
+    "step": "Get approved first",
+    "detail": "The notice of determination must show the years you qualify. Medical practitioners certify the years on the T2201."
+   },
+   {
+    "step": "Tick the reassessment box",
+    "detail": "In Part A of the T2201, consent to the CRA adjusting your previous returns. The CRA then reassesses automatically."
+   },
+   {
+    "step": "Or request each year yourself",
+    "detail": "Sign in to CRA My Account, choose Change my return and select each year. You can also write a letter to ask for the adjustment."
+   },
+   {
+    "step": "Check each year's amount",
+    "detail": "The disability amount changes by year, so use the CRA table of past amounts when you check the refund."
+   }
+  ],
+  "needs": [
+   "Your notice of determination showing the approved years",
+   "Notices of assessment for the years you want adjusted",
+   "Form T2201 reference details"
+  ],
+  "watch_outs": [
+   "The refund is tax you already paid. If you owed little tax in a year, you get little back, and you may transfer the unused amount to a supporting family member.",
+   "Claims run 10 calendar years after the end of the tax year, so the 2016 window closes on December 31, 2026.",
+   "Attendant care or nursing home costs claimed in a past year can change what you may claim for that year.",
+   "Ontario credits follow the federal claim, so the Ontario part of each year is adjusted with it."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "Each past year is worth the disability amount for that year times the federal and Ontario credit rates, limited by the tax you paid that year. The CRA table of past amounts runs from $8,001 for 2016 to $10,138 for 2025. A low earner who owed no tax gets nothing back for that year, but a supporting relative may claim the transfer."
+  },
+  "finance_measure": "Disability Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/claiming-dtc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you were eligible for the DTC in past years but did not claim the disability amount, you may be able to claim it going back up to 10 years. ... | 2025 | $10,138 | $5,914 ... | 2016 | $8,001 | $4,667",
+    "figure": "10 years",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/claiming-dtc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "We will automatically reassess your previous tax returns if you checked the box asking us to do so in Part A of the DTC application form.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-152.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the Minister may, if the taxpayer makes an application for that determination on or before the day that is 10 calendar years after the end of that taxation year",
+    "figure": "10 calendar years",
+    "primary": true
+   }
+  ],
+  "related": [
+   "disability-tax-credit",
+   "disability-amount-transfer",
+   "attendant-care-or-disability-amount"
+  ]
+ },
+ {
+  "slug": "disability-supports-deduction",
+  "name": "Disability supports deduction",
+  "short": "Disability supports deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Health and disability",
+  "for": [
+   "disability",
+   "employee",
+   "self-employed",
+   "student"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you have an impairment, you can deduct the cost of certain supports you need to work or study, which beats a credit for most people.",
+  "answer": "If you have an impairment in physical or mental functions, you can deduct what you paid for supports that let you work, run a business, go to school or do funded research. Examples include a prescribed device, voice recognition software, tutoring, note-taking, job coaching, real-time captioning and a service animal. A deduction cuts taxable income, so it saves more than a credit at higher incomes. It is limited to your earned income, with extra room for students.",
+  "who": "A person with an impairment in physical or mental functions who paid for an eligible support in the year, with any prescription or practitioner certification the item needs. Only the person with the disability can claim it. A claim is not allowed for costs already claimed as medical expenses.",
+  "amounts": [
+   {
+    "label": "Student limit per year",
+    "value": "$15,000",
+    "source": 3
+   },
+   {
+    "label": "Student limit per week of attendance",
+    "value": "$375",
+    "source": 3
+   },
+   {
+    "label": "Share of costs counted for the refundable supplement",
+    "value": "25%",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "type": "year-end",
+   "words": "Pay by December 31, 2026 to claim it for 2026. Claim on the return due April 30, 2027 (June 15, 2027 if you are self-employed, but any balance owing is still due April 30)."
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 21500, using Form T929",
+   "t1_line": "21500",
+   "on_line": null,
+   "form": "Form T929"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 64",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-64.html"
+  },
+  "steps": [
+   {
+    "step": "Match your expense to the CRA list",
+    "detail": "Check which items need a prescription and which need written certification from a medical practitioner."
+   },
+   {
+    "step": "Collect receipts",
+    "detail": "Keep them. The CRA asks for them only if it reviews your claim."
+   },
+   {
+    "step": "Complete Form T929",
+    "detail": "Do not attach it to your return. Enter line 12 of the form on line 21500."
+   },
+   {
+    "step": "Consider the medical claim",
+    "detail": "The same expense can go on line 21500 or line 33099. You can split a claim between them, up to the total paid."
+   }
+  ],
+  "needs": [
+   "Receipts and invoices",
+   "Prescription or practitioner certification where required",
+   "Proof of employment, business or school attendance"
+  ],
+  "watch_outs": [
+   "The deduction cannot exceed your earned income (employment or business income), plus a student allowance. You cannot use it to create a loss.",
+   "Expenses must be claimed in the year you pay them. Unused amounts do not carry forward.",
+   "You cannot claim amounts anyone else claimed as medical expenses, or amounts you were or could be reimbursed for by non-taxable payments such as insurance.",
+   "If you claim this deduction you can also qualify for the refundable medical expense supplement, which pays 25% of the amount."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes an optional flat $2,000 a year for service dog costs, claimable here or as a medical expense.",
+   "status": "proposed",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You pay $3,000 for a prescribed device you need to do your job",
+   "person": "a person with an impairment who pays for a support needed to work",
+   "components": [
+    {
+     "kind": "deduction",
+     "amount": 3000
+    }
+   ],
+   "note": "The deduction is limited to your earned income, which these five incomes all exceed."
+  },
+  "finance_measure": "Disability supports deduction",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21500-disability-supports-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Individuals who have an impairment in physical or mental functions and have paid for certain medical expenses can, under certain conditions, claim the disability supports deduction.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-21500-disability-supports-deduction.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Expenses must be claimed in the same year they are paid. Unused amounts cannot be applied to another year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-64.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(ii) where the taxpayer is in attendance at a designated educational institution or a secondary school at which the taxpayer is enrolled in an educational program, the least of (A) $15,000, (B) $375 times the number of weeks in the year during which the taxpayer is in attendance at the institution or school",
+    "figure": "$15,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.51.html",
+    "publisher": "Justice Laws Website",
+    "quote": "25% of the total of all amounts each of which is the amount deductible under section 64 in computing the individual's income for a taxation year that ends in the calendar year",
+    "figure": "25%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to allow an METC or DSD claim based on an optional flat amount of $2,000 for expenses that are incurred in relation to a service dog over a particular year.",
+    "figure": "$2,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses",
+   "refundable-medical-expense-supplement",
+   "attendant-care-or-disability-amount",
+   "disability-tax-credit"
+  ]
+ },
+ {
+  "slug": "home-accessibility-tax-credit",
+  "name": "Home accessibility tax credit",
+  "short": "Home accessibility credit",
+  "jurisdiction": "federal",
+  "kind": "credit",
+  "topic": "Home and housing",
+  "for": [
+   "homeowner",
+   "senior",
+   "disability",
+   "caregiver"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Renovations that make your home safer or more accessible earn a 14% credit on up to $20,000, if you are 65 or older or have the DTC.",
+  "answer": "You get a non-refundable federal credit of 14% on up to $20,000 of eligible renovation costs per year, a maximum of $2,800. The renovation must make a home safer or easier to use for someone who is 65 or older or approved for the disability tax credit. Family members who own the home with them can claim too. Since 2026, an expense claimed as a medical expense cannot also be claimed here.",
+  "who": "A qualifying individual (age 65 or older at year end, or eligible for the DTC) or an eligible relative or spouse who pays for the work. The home must be a housing unit in Canada that the qualifying person owns and lives in, or that an eligible relative owns and shares with them.",
+  "amounts": [
+   {
+    "label": "Maximum eligible expenses per year",
+    "value": "$20,000",
+    "source": 1
+   },
+   {
+    "label": "Federal credit rate, 2026",
+    "value": "14%",
+    "source": 2
+   },
+   {
+    "label": "Maximum credit",
+    "value": "$2,800",
+    "source": 2,
+    "derived": true,
+    "calc": "14% x $20,000 = $2,800"
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "Work must be done and goods acquired by December 31, 2026. Claim on the return due April 30, 2027.",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 31285, using the Federal Worksheet",
+   "t1_line": "31285",
+   "on_line": null,
+   "form": "Federal Worksheet"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.041, as amended by S.C. 2026, c. 3, s. 42",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.041.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm who qualifies",
+    "detail": "The renovated home must be for a person age 65 or older at year end, or one eligible for the disability tax credit."
+   },
+   {
+    "step": "Check the work qualifies",
+    "detail": "It must be enduring and integral to the home, and improve access, mobility or safety. Items that do not become a permanent part of the home are generally not eligible."
+   },
+   {
+    "step": "Decide between this credit and the medical claim",
+    "detail": "Since 2026, the same expense cannot go on both. Compare the 14% credit with no threshold against the medical credit that starts after 3% of income."
+   },
+   {
+    "step": "Complete the Federal Worksheet and line 31285",
+    "detail": "Enter the eligible expenses, up to $20,000 per qualifying person and per home."
+   }
+  ],
+  "needs": [
+   "Invoices and receipts showing work and goods in 2026",
+   "Proof the person is 65 or older, or the approved DTC certificate",
+   "Proof of ownership of the dwelling"
+  ],
+  "watch_outs": [
+   "The $20,000 cap is shared. All claimants combined cannot exceed it for one qualifying person or one dwelling.",
+   "The CRA page for 2025 says you could claim both this credit and the medical credit. The Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3, s. 42) took that rule out of the Act as of January 1, 2026, so ignore it for 2026.",
+   "The credit is non-refundable. If you owe no tax, it is worth nothing.",
+   "Costs you claim here cannot be used for the multigenerational home renovation credit."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes an optional one-time flat claim of $1,000 instead of actual expenses. The text gives no start year.",
+   "status": "proposed",
+   "source": 5
+  },
+  "value": {
+   "scenario": "You spend $12,000 on a walk-in shower, grab bars and a ramp",
+   "person": "a senior or a person with a disability",
+   "components": [
+    {
+     "kind": "credit",
+     "fed": 12000
+    }
+   ],
+   "max": {
+    "scenario": "You spend the full $20,000 limit",
+    "person": "a senior or a person with a disability",
+    "components": [
+     {
+      "kind": "credit",
+      "fed": 20000
+     }
+    ]
+   },
+   "note": "Ontario has no matching credit for this entry. The credit is non-refundable."
+  },
+  "finance_measure": "Home Accessibility Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31285-home-accessibility-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A qualifying individual can claim up to $20,000 per year in eligible expenses. When there is more than one qualifying individual for an eligible dwelling, the total eligible expenses cannot be more than $20,000 for the dwelling.",
+    "figure": "$20,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Federal rate: 2026 ... | $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://budget.canada.ca/2025/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2025 proposes to amend the Income Tax Act such that an expense claimed under the Medical Expense Tax Credit cannot also be claimed under the Home Accessibility Tax Credit. This measure would apply to the 2026 and subsequent taxation years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.041.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(k) that is included in computing a deduction under section 118.2 for any taxpayer for any taxation year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to allow eligible individuals who incur qualifying expenses to calculate the Home Accessibility Tax Credit using a one-time optional flat-expense amount of $1,000 for a year instead of claiming their actual expenses incurred.",
+    "figure": "$1,000",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-15/royal-assent",
+    "publisher": "Parliament of Canada",
+    "quote": "(i) improving the efficiency of the Home Accessibility Tax Credit;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/FullText.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(2) Subsection 118.041(4) of the Act is repealed. (3) Subsections (1) and (2) come into force or are deemed to have come into force on January 1, 2026.",
+    "figure": "January 1, 2026",
+    "primary": true
+   }
+  ],
+  "related": [
+   "medical-expenses",
+   "multigenerational-home-renovation",
+   "disability-tax-credit"
+  ]
+ },
+ {
+  "slug": "multigenerational-home-renovation",
+  "name": "Multigenerational home renovation tax credit",
+  "short": "Multigenerational reno credit",
+  "jurisdiction": "federal",
+  "kind": "refundable credit",
+  "topic": "Home and housing",
+  "for": [
+   "homeowner",
+   "senior",
+   "disability",
+   "caregiver"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Building a self-contained suite so a senior or an adult with a disability can live with family earns a refundable credit of up to $7,000 for 2026.",
+  "answer": "If you spend money to create a secondary unit so a senior or an adult with the disability tax credit can live with a qualifying relative, you get a refundable federal credit. It is the lowest federal rate on up to $50,000 of qualifying costs. For 2026 that is 14%, so up to $7,000. You claim it in the year the renovation is completed. It is refundable, so it pays out even if you owe no tax.",
+  "who": "An eligible individual: a qualifying individual age 65 or older, or age 18 to 64 with the DTC, or their spouse, or a qualifying relation 18 or older. The home must be in Canada and be lived in by both the qualifying person and a relative within 12 months of the renovation ending.",
+  "amounts": [
+   {
+    "label": "Maximum qualifying costs per renovation",
+    "value": "$50,000",
+    "source": 1
+   },
+   {
+    "label": "Federal credit rate, 2026",
+    "value": "14%",
+    "source": 2
+   },
+   {
+    "label": "Maximum credit, 2026",
+    "value": "$7,000",
+    "source": 1,
+    "derived": true,
+    "calc": "14% x $50,000 = $7,000"
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Claim on the return for the year the renovation is completed. For a 2026 finish, that is due April 30, 2027.",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 45355, with Schedule 12",
+   "t1_line": "45355",
+   "on_line": null,
+   "form": "Schedule 12"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 122.92, with the s. 248(1) definition of appropriate percentage",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html"
+  },
+  "steps": [
+   {
+    "step": "Plan a qualifying secondary unit",
+    "detail": "It needs a private entrance, kitchen, bathroom and sleeping area, and must meet local permits, codes and by-laws."
+   },
+   {
+    "step": "Confirm the people qualify",
+    "detail": "One resident must be age 65 or older, or age 18 to 64 with the DTC. Both that person and a qualifying relative must live there."
+   },
+   {
+    "step": "Keep every invoice",
+    "detail": "Receipts must show the vendor, work, address, amount and proof of payment in full."
+   },
+   {
+    "step": "Claim it when the renovation ends",
+    "detail": "Report it on Schedule 12 and line 45355 for the year the renovation passes final inspection or is complete."
+   }
+  ],
+  "needs": [
+   "Invoices with GST/HST numbers and proof of payment",
+   "Building permits and final inspection",
+   "Proof of the qualifying person's age or DTC approval"
+  ],
+  "watch_outs": [
+   "Only one renovation can be claimed for a qualifying individual in their lifetime.",
+   "Work done by a related person does not qualify unless they are registered for GST/HST. The value of your own labour and tools never counts.",
+   "Costs claimed under the medical expense credit or the home accessibility credit cannot be claimed here.",
+   "The CRA claim pages you will open still show a credit of 14.5% and a maximum of $7,250. Those are the 2025 figures. The Act sets the credit at the lowest federal rate, which is 14% for 2026, so the 2026 maximum is $7,000 (14% of $50,000)."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "You finish a qualifying $50,000 secondary suite in 2026",
+   "person": "a homeowner adding a suite for a senior or a relative with a disability",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": 7000
+    }
+   ],
+   "note": "The credit is refundable, so it pays out even with no tax owing. It is claimed once per qualifying person."
+  },
+  "finance_measure": "Multigenerational Home Renovation Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45355-mhrtc/expenses-claim-mhrtc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "An eligible individual can claim up to $50,000 in qualifying costs for one qualifying renovation that was completed in the tax year.",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Federal rate: 2026 ... | $0 | $58,523 | 14%",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html",
+    "publisher": "Justice Laws Website",
+    "quote": "an amount equal to the amount determined by the formula A × B where A is the appropriate percentage for the taxation year; and B is the least of (a) $50,000",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html",
+    "publisher": "Justice Laws Website",
+    "quote": "appropriate percentage, for a taxation year, means the lowest percentage referred to in subsection 117(2) for the taxation year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45355-mhrtc/who-claim-mhrt.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Only one renovation can be claimed for a qualifying individual during their lifetime.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45355-mhrtc.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The tax credit is 14.5% of your costs, up to a maximum of $7,250, for each claim you are eligible to make.",
+    "figure": "$7,250",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For 2025, the lowest tax rate was set at 14.5%. Effective July 2025, a prorated tax rate of 14% was used. For 2026 and subsequent tax years, the lowest federal tax bracket will be 14%.",
+    "figure": "14%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(2) The tax payable under this Part by an individual on the individual's taxable income ... for a taxation year is ... (a) 14% of the amount taxable, if the amount taxable is equal to or less than the amount determined for the taxation year in respect of $57,375;",
+    "figure": "14%",
+    "primary": true
+   }
+  ],
+  "related": [
+   "home-accessibility-tax-credit",
+   "medical-expenses",
+   "disability-tax-credit"
+  ]
+ },
+ {
+  "slug": "canada-disability-benefit",
+  "name": "Canada Disability Benefit",
+  "short": "Canada Disability Benefit",
+  "jurisdiction": "federal",
+  "kind": "benefit",
+  "topic": "Health and disability",
+  "for": [
+   "disability",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Adults aged 18 to 64 with the disability tax credit can get up to $204.20 a month, tax-free, if their income is low enough.",
+  "answer": "The Canada Disability Benefit pays up to $204.20 a month from July 2026 to June 2027. It is income-tested, based on your 2025 return, and it is not taxable. You must be 18 to 64, approved for the disability tax credit, and have filed your return. The first $10,210 of working income is exempt for a single person ($14,294 for a couple). A $150 lump sum for the cost of getting the DTC is paid from fall 2026.",
+  "who": "You are 18 to 64, approved for the DTC, a resident of Canada for tax purposes, and a citizen, permanent resident, Indian Act registrant, protected person, or temporary resident who has lived in Canada for 18 months. You and your spouse must have filed your 2025 returns.",
+  "amounts": [
+   {
+    "label": "Maximum monthly benefit, July 2026 to June 2027",
+    "value": "$204.20",
+    "source": 1
+   },
+   {
+    "label": "Working income exempt, single",
+    "value": "$10,210",
+    "source": 1
+   },
+   {
+    "label": "Working income exempt, couple (combined)",
+    "value": "$14,294",
+    "source": 1
+   },
+   {
+    "label": "Supplemental lump sum for the DTC cost",
+    "value": "$150",
+    "source": 5
+   },
+   {
+    "label": "Single income threshold before the benefit shrinks, July 2026 to June 2027 (after the earnings exemption)",
+    "value": "$23,483",
+    "source": 6,
+    "derived": true,
+    "calc": "$23,000 x 1.021. The factor 1.021 is $10,210 / $10,000, and $204.20 x 12 / $2,400 gives the same factor"
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Apply any time. Back payments reach up to 24 months before you apply, but not before June 2025. File your 2026 return by April 30, 2027 to keep payments coming from July 2027.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Apply to Service Canada. Nothing is reported on your tax return, but you must file by April 30 each year to stay eligible.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Canada Disability Benefit Act, s. 4 (with the Canada Disability Benefit Regulations)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.45/section-4.html"
+  },
+  "steps": [
+   {
+    "step": "Get approved for the DTC",
+    "detail": "The CDB depends on an approved disability tax credit certificate."
+   },
+   {
+    "step": "File your tax return",
+    "detail": "Both you and your spouse or common-law partner must have filed, because the benefit uses adjusted family net income."
+   },
+   {
+    "step": "Apply to Service Canada",
+    "detail": "Apply online, by phone, or on paper by mail or drop-off at a Service Canada office. If approved, back payments can reach 24 months."
+   },
+   {
+    "step": "File every year by April 30",
+    "detail": "Your entitlement is reviewed each year from your prior-year return. You do not reapply."
+   }
+  ],
+  "needs": [
+   "Approved DTC certificate",
+   "Social insurance number",
+   "Latest notice of assessment for you and your spouse"
+  ],
+  "watch_outs": [
+   "The benefit shrinks as adjusted family net income rises, and your spouse's income counts.",
+   "Payments follow your return from the previous tax year. Your 2025 return sets the July 2026 to June 2027 payments, so a 2026 income change only shows up in July 2027.",
+   "You must be 18 to 64. If you are 65 or older you may still get back payments up to the month you turn 65.",
+   "The 2026 to 2027 thresholds are not printed on the government page, whose examples use 2025 to 2026 figures. The regulations set them by an indexing factor of 1.021, so the single threshold is $23,000 x 1.021 = $23,483."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "A single adult aged 18 to 64 with the disability tax credit, with no spouse, had the income shown in 2025, all from a job. The figure is the benefit for July 2026 to June 2027, set by the 2025 return and not counting the separate $150 payment.",
+   "person": "a single adult aged 18 to 64 with the disability tax credit and job income",
+   "components": [
+    {
+     "kind": "refundable",
+     "amount": {
+      "by_income": [
+       1189,
+       0,
+       0,
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "note": "Worked from section 6 of the Canada Disability Benefit Regulations for July 2026 to June 2027: $2,450.40 less 20% of income above the $10,210 exemption and $23,483. At $40,000 that is $2,450.40 less $1,261.40, about $1,189. The benefit is tax-free. The yearly maximum is $2,450.40, paid when 2025 income is $33,693 or less ($23,483 after the $10,210 exemption), which is below every income column here."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+    "publisher": "Service Canada",
+    "quote": "For the period of July 2026 to June 2027 the maximum monthly benefit you could receive is $204.20; ... If you are single, up to $10,210 of working income will be exempt when calculating your benefit. If you have a spouse or common-law partner, up to $14,294 of combined working income will be exempt.",
+    "figure": "$204.20",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/eligibility.html",
+    "publisher": "Service Canada",
+    "quote": "you must be between the ages of 18 and 64 years old ... you must have been approved for the disability tax credit (DTC)",
+    "figure": "18 and 64",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/payments.html",
+    "publisher": "Service Canada",
+    "quote": "Canada Disability Benefit (CDB) payments are non taxable. These payments do not need to be reported as income on your income tax return, and no tax slips are issued for CDB payments.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.45/section-4.html",
+    "publisher": "Justice Laws Website",
+    "quote": "A person is eligible for a Canada disability benefit if they meet the eligibility criteria set out in the regulations.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/services/benefits/disability/canada-disability-benefit/amount.html",
+    "publisher": "Service Canada",
+    "quote": "This supplemental amount is fixed at $150 and you receive it as a lump-sum payment.",
+    "figure": "$150",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://gazette.gc.ca/rp-pr/p2/2025/2025-03-12/html/sor-dors35-eng.html",
+    "publisher": "Canada Gazette",
+    "quote": "20% × (C − D − ($23,000 × A)) ... (b) the product of $10,000 and the indexing factor for the payment period, calculated in accordance with subsection (5); and",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "disability-tax-credit",
+   "cwb-disability-supplement",
+   "rdsp"
+  ]
+ },
+ {
+  "slug": "rdsp",
+  "name": "Registered Disability Savings Plan grants and bonds",
+  "short": "RDSP grants and bonds",
+  "jurisdiction": "federal",
+  "kind": "registered plan",
+  "topic": "Health and disability",
+  "for": [
+   "disability",
+   "parent",
+   "low income"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "An RDSP lets the government add up to $3,500 a year in grants and $1,000 in bonds to savings for someone who has the disability tax credit.",
+  "answer": "The Registered Disability Savings Plan is a long-term savings account for a person approved for the disability tax credit. The government matches contributions with a grant of up to $3,500 a year ($70,000 lifetime) and pays a bond of up to $1,000 a year ($20,000 lifetime) to lower-income families. Contributions are not deductible. Growth is tax-deferred. You can catch up on missed grants and bonds from the past 10 years.",
+  "who": "A person approved for the DTC. Grants and bonds are paid up to December 31 of the year the beneficiary turns 49, and contributions are allowed until the year they turn 59. Family income from two years earlier sets the amounts.",
+  "amounts": [
+   {
+    "label": "Maximum grant per year",
+    "value": "$3,500",
+    "source": 1
+   },
+   {
+    "label": "Lifetime grant limit",
+    "value": "$70,000",
+    "source": 1
+   },
+   {
+    "label": "Maximum bond per year",
+    "value": "$1,000",
+    "source": 1
+   },
+   {
+    "label": "Lifetime contribution limit",
+    "value": "$200,000",
+    "source": 1
+   },
+   {
+    "label": "Bond starts to shrink at income of",
+    "value": "$38,237",
+    "source": 2
+   },
+   {
+    "label": "Grant rate falls above family income of",
+    "value": "$117,045",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "December 31, 2026 to open, contribute and apply for the 2026 grant and bond",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Open an RDSP with a bank or other issuer. Withdrawals are reported on your return (T4A box 131, line 12500). Contributions are not deducted.",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146.4 (with the Canada Disability Savings Act)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.4.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm DTC approval",
+    "detail": "The beneficiary must be approved for the disability tax credit."
+   },
+   {
+    "step": "Open a plan with an issuer",
+    "detail": "A bank, investment firm or credit union that offers the plan can open it, and you can then apply for the grant and bond."
+   },
+   {
+    "step": "Contribute by December 31",
+    "detail": "A $1,500 contribution can earn the maximum $3,500 grant at lower family income. You can contribute until the year the beneficiary turns 59."
+   },
+   {
+    "step": "Catch up on past grants",
+    "detail": "A contribution can attract grant and bond entitlements from up to 10 past years, up to the yearly grant limit."
+   }
+  ],
+  "needs": [
+   "Social insurance number of the beneficiary",
+   "Approved DTC certificate",
+   "Notice of assessment for family income",
+   "Legal representative documents, if the beneficiary cannot contract"
+  ],
+  "watch_outs": [
+   "If you take money out and have received grants or bonds in the past 10 years, you may have to repay them. Talk to the issuer before you withdraw.",
+   "Contributions are not tax deductible. Withdrawals of grants, bonds and growth are taxable income to the beneficiary.",
+   "If you are a US citizen or green-card holder, or you may leave Canada, check the US and non-resident rules first. The US does not treat this account the way Canada does.",
+   "Contributions above the amount that earns the full grant get no match. The extra cannot be withdrawn without repayment.",
+   "Withdrawals must begin by December 31 of the year the beneficiary turns 60."
+  ],
+  "in_2027": {
+   "line": "The temporary rule that lets a qualifying family member open a plan ends after 2026 unless Bill C-43, which has not passed, makes it permanent.",
+   "status": "proposed",
+   "source": 6
+  },
+  "value": {
+   "scenario": "You contribute $1,500 in 2026. The grant is paid into the plan, not to you. The bond is extra for lower incomes and is not counted.",
+   "person": "a person with a disability, or a family member who contributes",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": {
+      "by_income": [
+       3500,
+       3500,
+       1000,
+       1000,
+       1000
+      ]
+     }
+    }
+   ],
+   "note": "The grant uses family income from two years earlier. It is deposited into the plan and taxed only when withdrawn."
+  },
+  "finance_measure": "Registered Disability Savings Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "The maximum yearly grant amount is $3,500, with a limit of $70,000 over your lifetime. ... The maximum yearly bond amount is $1,000 until you reach the limit of $20,000. ... you do not exceed the lifetime maximum of $200,000.",
+    "figure": "$3,500",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/employment-social-development/programs/disability/savings/issuers/bulletins/notice-2025-577.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "| $38,237 | \"Phase out income\": the income level above which the annual amount of Canada Disability Savings bond payable begins to decrease. ... | $117,045 | \"Second threshold\": The income level that, when below or equal to, the matching grant will be 300% of the first $500 in contributions and 200% of the next $1,000 in contributions.",
+    "figure": "$38,237",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Contributions to an RDSP are not tax deductible and can be made until the end of the year in which the beneficiary turns 59.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/important-dates-rrsp-rrif-rdsp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The deadline for opening an RDSP, making contributions and applying for the matching grant and the income-tested bond for the 2026 contribution year is December 31, 2026.",
+    "figure": "December 31, 2026",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/employment-social-development/programs/disability/savings/withdraw.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "The last time you received a grant or bond in your account was more than 10 years ago",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "a temporary measure is in place up to the end of 2026 to allow a qualifying family member of the individual to open an RDSP and",
+    "figure": "end of 2026",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "(g) making the Registered Disability Savings Plan qualifying family member provision permanent;",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "disability-tax-credit",
+   "canada-disability-benefit",
+   "tfsa"
+  ]
+ },
+ {
+  "slug": "attendant-care-or-disability-amount",
+  "name": "Attendant care or the disability amount: which to claim",
+  "short": "Attendant care or DTC amount",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Health and disability",
+  "for": [
+   "disability",
+   "caregiver",
+   "senior"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "For attendant care, claim all the wages as medical costs, or keep the disability amount and claim up to $10,000 of wages. Compare both.",
+  "answer": "If you pay a full-time attendant at home, you choose one of two routes. You can claim all the wages as medical expenses, with no dollar cap, and give up the disability amount for that person. Or you can keep the disability amount and claim attendant wages up to $10,000 ($20,000 in the year of death). In Ontario the 2025 limit is $17,627. Nursing home fees allow one or the other. Group home care allows both. Work out each option and use the better one.",
+  "who": "Someone with an approved disability tax credit certificate who pays for attendant care or facility care, and who claims or whose family claims medical expenses. The attendant must be 18 or older and cannot be the spouse or common-law partner.",
+  "amounts": [
+   {
+    "label": "Attendant care limit when you also claim the disability amount",
+    "value": "$10,000",
+    "source": 1
+   },
+   {
+    "label": "Same limit in the year of death",
+    "value": "$20,000",
+    "source": 1
+   },
+   {
+    "label": "Ontario limit (2025 amount; 2026 not yet published)",
+    "value": "$17,627",
+    "source": 1
+   },
+   {
+    "label": "Federal disability amount, 2026",
+    "value": "$10,341",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance owing is still due April 30)",
+   "type": "filing"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 33099 or 33199 for the care costs, and line 31600 or 31800 for the disability amount",
+   "t1_line": "33099",
+   "on_line": "ON428 line 58689 (2025 form)",
+   "form": "Form T2201"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.2(2)(b) and (b.1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.2.html"
+  },
+  "steps": [
+   {
+    "step": "Get the right certification",
+    "detail": "Form T2201 usually covers the certification for attendant care or nursing home claims."
+   },
+   {
+    "step": "Identify which type of care you pay for",
+    "detail": "The CRA chart treats a nursing home, a full-time attendant, other attendant wages and a group home differently."
+   },
+   {
+    "step": "Compare the two outcomes",
+    "detail": "Work out net federal and Ontario tax with the full medical claim, and again with the disability amount plus up to $10,000 of costs."
+   },
+   {
+    "step": "Claim the better option",
+    "detail": "Report care costs on line 33099 or 33199 and, where allowed, the disability amount on line 31600 or 31800."
+   }
+  ],
+  "needs": [
+   "Approved Form T2201",
+   "Receipts, with the attendant's SIN on each one if an individual was paid",
+   "A breakdown from a facility showing the staff salary share",
+   "Net income of the claimant and spouse"
+  ],
+  "watch_outs": [
+   "Claiming all of a full-time attendant's wages, or a nursing home's full-time care fees, as medical expenses means no one can claim the disability amount for that person.",
+   "If someone else claims the disability amount for the person, you may be blocked from the full medical claim. Coordinate the family.",
+   "Facility claims need a detailed breakdown from the facility showing staff salaries, net of subsidies.",
+   "The Ontario limits shown are 2025 amounts. The 2026 amounts are not yet published."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The disability amount alone is worth about $1,978 of tax at $40,000 and $75,000 and about $2,274 at $120,000 and above, because the Ontario surtax raises the Ontario credit at higher incomes. The CRA's own example shows the other route: keep the disability amount and also claim up to $10,000 of attendant wages. On the site's tax engine, for $16,000 of full-time attendant wages, this route counts $10,000 of wages federally and the full $16,000 in Ontario (the Ontario limit of $17,627 is a 2025 amount). It saves about $3,544 at $40,000, $3,757 at $75,000, $4,200 at $120,000 and $4,299 at $180,000 and $300,000. Claiming all $16,000 as medical costs without the disability amount saves about $2,819, $2,619, $2,864, $2,864 and $2,864 at the same incomes. The full claim only starts to win once care costs pass roughly $20,400 at $40,000 and $22,500 to $23,200 at higher incomes. Compare both on the federal worksheet and the Ontario form."
+  },
+  "finance_measure": "Medical Expense Tax Credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4065/medical-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim the disability amount and up to $10,000 for these expenses ($20,000 if the person died in the year). For residents of Ontario, the provincial limit is up to $17,627 for these expenses ($35,253 if the person died in the year).",
+    "figure": "$10,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Description | 2027 | 2026 | 2025 | 2024 ... | Disability amount | $10,610 | $10,341 | $10,138 | $9,872",
+    "figure": "$10,341",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4065/medical-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Fees paid for full-time care in a nursing home | ... | You can claim the disability amount, if eligible, or these expenses, but not both.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.2.html",
+    "publisher": "Justice Laws Website",
+    "quote": "to the extent that the total of amounts so paid does not exceed $10,000 (or $20,000 if the individual dies in the year);",
+    "figure": "$10,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4065/medical-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Dali's first option is to claim $10,000 of their attendant care expenses as a medical expense on line 33099 and claim the disability amount of $10,138 on line 31600.",
+    "figure": "$10,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "disability-tax-credit",
+   "medical-expenses",
+   "disability-amount-transfer",
+   "disability-supports-deduction"
+  ]
+ }
+]

@@ -1,0 +1,518 @@
+[
+ {
+  "slug": "newcomer-first-year",
+  "name": "Your first year in Canada: tax and benefits for newcomers",
+  "short": "Newcomer first year",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Filing and fixing",
+  "for": [
+   "newcomer"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you became a Canadian resident in 2026, tax starts on your arrival date, your property's cost resets to its value that day, and you can apply for benefits at once.",
+  "answer": "Canada taxes your income from all countries, but only from the day you became a resident. Most credits are prorated by the days you lived here. Property you owned on arrival gets a new cost equal to its value that day, so gains from before you arrived are never taxed in Canada. Apply for the Canada Child Benefit and the groceries and essentials benefit as soon as you arrive, before your first return. TFSA room starts only in the year you arrive. An RRSP deduction generally waits past your first return. Moving costs into Canada are generally not deductible.",
+  "who": "People who became residents of Canada for income tax purposes in 2026. For most newcomers that is the first day you live in Canada. Some benefits also need a valid immigration status, and a temporary resident may wait longer for the Canada Child Benefit.",
+  "amounts": [
+   {
+    "label": "Canadian-source share of your pre-arrival net world income that allows full credits",
+    "value": "90%",
+    "source": 7
+   },
+   {
+    "label": "2026 TFSA dollar limit (no room for years before you arrived)",
+    "value": "$7,000",
+    "source": 11
+   },
+   {
+    "label": "FHSA room in the year you open your first account",
+    "value": "$8,000",
+    "source": 12
+   },
+   {
+    "label": "Month a temporary resident can start getting the Canada Child Benefit",
+    "value": "19th month",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Apply for benefits as soon as you arrive. File your 2026 return by April 30, 2027.",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Date of entry on page 1 of the T1; benefits on Form RC151 (groceries and essentials) or Form RC66 with RC66SCH (child benefit)",
+   "t1_line": null,
+   "on_line": null,
+   "form": "RC151, RC66, RC66SCH"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 128.1(1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-128.1.html"
+  },
+  "steps": [
+   {
+    "step": "Write down your arrival date",
+    "detail": "For most newcomers residency starts the first day you live in Canada. That date sets when tax starts, how many days of credits you get and when benefits can begin."
+   },
+   {
+    "step": "Record what you own and its value that day",
+    "detail": "For shares, jewellery, paintings and similar property, keep a record of the fair market value on your arrival date. That value becomes your cost when you sell."
+   },
+   {
+    "step": "Apply for benefits now",
+    "detail": "Use Form RC151 for the groceries and essentials benefit. If you have a child, use Form RC66 with RC66SCH instead, because it covers both. You do not need a tax return first. Only one application per household is needed."
+   },
+   {
+    "step": "Plan your registered accounts",
+    "detail": "Your TFSA room for 2026 is the $7,000 limit, with nothing for earlier years. An FHSA gives $8,000 of room in the year you open it. Do not count on deducting an RRSP contribution on your first return."
+   },
+   {
+    "step": "File a 2026 return by April 30, 2027",
+    "detail": "Report world income from your arrival date and enter your date of entry on page 1. File even with no income, because the CRA uses the return to set your benefit amounts each year."
+   }
+  ],
+  "needs": [
+   "Your arrival date and proof of your immigration status",
+   "The fair market value of property you owned on your arrival date",
+   "Income earned outside Canada before and after arrival, in Canadian dollars",
+   "Your SIN, or a TTN if you do not have one yet",
+   "Your children's details and your spouse or partner's income, if you have them"
+  ],
+  "watch_outs": [
+   "The reset works both ways. If property was worth less on your arrival date than you paid, your cost is the lower value and that loss is gone for Canadian tax.",
+   "Taxable Canadian property, such as real estate in Canada, is left out of the reset and keeps its original cost. Foreign property above the reporting threshold may also need Form T1135.",
+   "A home you owned and lived in abroad within the last four calendar years can stop you from opening an FHSA, even though a qualifying home itself must be in Canada.",
+   "A temporary resident may not receive the Canada Child Benefit until the 19th month in Canada, and payments stop if the permit expires.",
+   "Moving costs to Canada are generally not deductible. The exception is a full-time post-secondary student who receives a taxable Canadian scholarship or similar award."
+  ],
+  "in_2027": {
+   "line": "The TFSA dollar limit rises to $7,500 for 2027.",
+   "status": "announced",
+   "source": 17
+  },
+  "value": {
+   "scenario": "You become a resident of Canada on July 1, 2026. The job income shown is what you earn in Canada after you arrive. You arrive with shares that cost you $50,000 abroad and are worth $80,000 that day, then sell them in 2026 for $80,000. The $30,000 gain from before you arrived is not taxed in Canada.",
+   "person": "a newcomer who became resident on July 1, 2026, single, earning the job income shown in Canada after arriving",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "gain": 30000,
+       "resident": false
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "resident": false
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "This is tax you never owe, not a deferral, and it applies only to property worth more than you paid. A newcomer who arrives part-way through the year gets no Ontario low-income workers credit, so the figure leaves it out. It uses full-year rates as a simplification for a part-year resident, and another country may still tax the gain."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You do not need to do your first tax return before you can get the CGEB benefit. You can apply using one of the methods below - only one application per household is required. ... Use the Web Form RC151, Canada Groceries and Essentials Benefit Application for Individuals Who Became Residents of Canada.",
+    "figure": "RC151",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "use the form RC66, Canada Child Benefit Application includes federal, provincial, and territorial programs to apply instead as the information you provide will also be used to determine your eligibility for the Canada Groceries and Essentials Benefit (CGEB). ... Form RC66SCH, Status in Canada and Income Information for the Canada Child Benefits Application",
+    "figure": "RC66SCH",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For example, a temporary resident can start receiving the Canada child benefit (CCB) payment in the 19th month they have lived in Canada, provided they hold a valid permit and meet all other eligibility requirements.",
+    "figure": "19th month",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You have to report your world income (in Canadian dollars) for the part of the year that you were considered a resident of Canada. World income is income from all sources inside and outside Canada.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you owned certain property at the time that you immigrated to Canada, the CRA considers you to have sold the property and to have immediately reacquired it at a cost equal to the fair market value (FMV) on the date that you became a resident of Canada. This is a deemed disposition.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-128.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) the taxpayer shall be deemed to have acquired at the particular time each property deemed by paragraph 128.1(1)(b) to have been disposed of by the taxpayer, at a cost equal to the proceeds of disposition of the property;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In addition, you can claim the remaining federal non-refundable tax credits in full if the Canadian-source income you are reporting for the part of the year that you were not a resident of Canada is 90% or more of your net world income for that part of the year.",
+    "figure": "90%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In addition, you can claim the other remaining federal non-refundable tax credits (if applicable to you) based on the number of days that you were a resident of Canada in the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, the rules for calculating your provincial or territorial non-refundable tax credits are the same as the rules for calculating your corresponding federal non-refundable tax credits.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/before.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you are a new resident of Canada, you start to accumulate contribution room on the day you have residency if you are 18 years of age or older. ... Because David only became a resident of Canada in 2024, he only has $7,000 of available contribution room (the dollar limit for 2024).",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The TFSA dollar limit for 2026 is $7,000. The dollar limit is added to your contribution room on January 1, 2026.",
+    "figure": "$7,000",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your FHSA participation room in the year you open your first FHSA is $8,000.",
+    "figure": "$8,000",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/opening-your-fhsas.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You did not live in a qualifying home (or what would be a qualifying home if located in Canada) as your principal place of residence that you owned or jointly owned in this calendar year or in the previous 4 calendar years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 14,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, you cannot deduct contributions that you made to a registered retirement savings plan (RRSP) in 2025 if it is the first year that you will be filing a return in Canada.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 15,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, you cannot deduct moving expenses incurred to move to Canada. However, there is an exception for individuals who came to Canada as full-time students enrolled in a post-secondary program",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 16,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you are eligible for the Canada Groceries and Essentials Benefit, you may automatically be entitled to certain benefits and credits ... Ontario trillium benefit which includes:",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 17,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $7,500 | $190,000",
+    "figure": "$7,500",
+    "primary": true
+   }
+  ],
+  "related": [
+   "canada-child-benefit",
+   "groceries-and-essentials-benefit",
+   "ontario-child-benefit",
+   "ontario-sales-tax-credit",
+   "basic-personal-amount",
+   "tfsa",
+   "fhsa",
+   "rrsp-deduction",
+   "moving-expenses",
+   "foreign-tax-credit",
+   "foreign-property-reporting",
+   "file-a-return-to-get-benefits"
+  ]
+ },
+ {
+  "slug": "personal-services-business",
+  "name": "Personal services business rule for incorporated contractors",
+  "short": "Personal services business",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Business owners",
+  "for": [
+   "business owner",
+   "self-employed"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "If you work through your own corporation for one client like an employee, the CRA can tax that income at 44.5% in 2026 and allow almost no deductions.",
+  "answer": "A corporation is a personal services business (PSB) when you would reasonably be the client's employee without it, you or a relative own 10% or more of it, it has five or fewer full-time employees, and the client is not an associated corporation. A PSB gets no small business deduction and no general rate reduction, pays an extra 5% federal tax, and can deduct little beyond your salary and benefits. For 2026 that is 44.5% combined federal and Ontario tax. You stay outside it by working independently, having more than five full-time employees, or paying the income out as salary.",
+  "who": "Owners of a corporation that sells their personal work to one main client, such as IT consultants and tradespeople. It matters when you or a relative hold 10% or more of the shares and the work looks like employment. A corporation with several independent clients is often outside it, but the answer depends on the facts.",
+  "amounts": [
+   {
+    "label": "Federal base rate after abatement (a PSB gets no rate reduction)",
+    "value": "28%",
+    "source": 6
+   },
+   {
+    "label": "Extra federal tax on PSB income",
+    "value": "5%",
+    "source": 10
+   },
+   {
+    "label": "Ontario general corporate rate",
+    "value": "11.5%",
+    "source": 7
+   },
+   {
+    "label": "2026 combined federal and Ontario rate on PSB income",
+    "value": "44.5%",
+    "derived": true,
+    "calc": "28% federal base rate after abatement + 5% extra PSB tax + 11.5% Ontario general rate"
+   },
+   {
+    "label": "Full-time employees at or below which a corporation can be a PSB",
+    "value": "5 or fewer",
+    "source": 2
+   },
+   {
+    "label": "Share ownership that makes you a specified shareholder",
+    "value": "10%",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "Salary must be paid within the corporation's tax year to be deducted, which is December 31, 2026 for a calendar-year corporation",
+   "type": "year-end"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "T2 return: Schedule 7 line 520, T2 line 432 and line 555; salary and other expenses on Schedule 125",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2 return, Schedule 7, Schedule 125"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 125(7) (definition) and s. 123.5 (extra 5% tax)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html"
+  },
+  "steps": [
+   {
+    "step": "Test the five conditions",
+    "detail": "The rule applies only if all five hold: you work through a corporation, you or a relative own 10% or more of it, it has five or fewer full-time employees, the client is not an associated corporation, and you would reasonably be the client's employee without the corporation."
+   },
+   {
+    "step": "Compare your work with the employee tests",
+    "detail": "Look at who controls how and when you work, who owns the tools, whether you carry financial risk, and whether you may serve other clients. Either you or the client can ask the CRA for a CPP/EI ruling on employment status."
+   },
+   {
+    "step": "Change the facts if you can",
+    "detail": "Take on other clients, set your own methods and hours, use your own tools, and carry your own risk. Adding more than five full-time employees also takes you outside the rule."
+   },
+   {
+    "step": "Pay the income out as salary if it stays a PSB",
+    "detail": "Salary paid to you in the corporation's tax year is deductible, so little taxable income is left for the extra 5%. You then pay personal tax on it, and the corporation issues you a T4."
+   },
+   {
+    "step": "File it as a PSB if it is one",
+    "detail": "Report the income on Schedule 7 line 520, T2 line 432 and T2 line 555. Deduct only salary, benefits, certain selling costs and legal costs of collecting what you are owed."
+   }
+  ],
+  "needs": [
+   "Your contract and invoices for each client",
+   "Share records showing who owns the corporation",
+   "Payroll records for any employees",
+   "A written note of who controls your hours, methods and tools"
+  ],
+  "watch_outs": [
+   "A contract that calls you a contractor does not settle it. The CRA looks at all the facts of the working relationship, not just what the parties intended.",
+   "Only more than five full-time employees takes you outside the rule. Full-time means a full business day on each working day of the year, so part-time helpers and a spouse working a few hours do not count.",
+   "A PSB cannot deduct rent, equipment, vehicle, home office or similar costs. A corporation that looks profitable on paper can owe tax on nearly all its revenue.",
+   "Paying yourself salary makes you an employee of your own corporation. It needs a payroll account and T4 slips, and the income is taxed in your hands at personal rates, so you lose the chance to leave profit in the company.",
+   "Having several clients helps but does not decide the question. Needing the client's permission to work for others points to employment, and the CRA weighs control, tools and risk together."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "On $100,000 of profit left in a corporation with a calendar 2026 tax year, a personal services business pays about $44,500 of combined federal and Ontario tax. A corporation outside the rule pays about $11,696 at the small business rates on the same profit, so the gap is about $32,800. If you pay the profit out as salary within the year, the corporation owes none of it and you pay personal tax on the salary instead."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/tax-implications-personal-services-business/what-psb.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, a PSB exists where a corporation carries on a business of providing services and the individual is a specified shareholder who is performing the work would reasonably be considered to be an employee of the payer if it were not for the existence of the corporation through which they are performing the services.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/tax-implications-personal-services-business/factors-psb.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The worker's corporation employs in the business 5 full-time employees or fewer throughout the year ... The amounts received by the corporation in the year for its services were not paid by a corporation that was associated in the year",
+    "figure": "5 full-time employees or fewer",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/tax-implications-personal-services-business/factors-psb.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, a specified shareholder of the corporation is an individual who at any time in the year directly or indirectly owns at least 10% of the issued shares of any class of the capital stock of the corporation or of any other corporation that is related to the corporation.",
+    "figure": "10%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/tax-implications-personal-services-business/obligations-psb.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Not eligible for the general tax rate reduction or the small business deduction. These allow certain other corporations to reduce their corporate tax rates. ... Subject to the full federal and provincial corporate tax rates, plus an additional 5% tax that is specifically for a PSB.",
+    "figure": "5%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/tax-implications-personal-services-business/obligations-psb.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Only deduct the following eligible expenses on Schedule 125, Income Statement Information: ... Salary and wages the corporation pays to their incorporated employee ... Any benefit or allowance the corporation provides to their incorporated employee",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The basic rate of Part I tax is 38% of your taxable income, 28% after the federal tax abatement.",
+    "figure": "28%",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Ontario | 2.2%Footnote 2 | 11.5% | $500,000 ... Reduced from 3.2%, effective July 1, 2026",
+    "figure": "11.5%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For Canadian-controlled private corporations claiming the small business deduction, the net tax rate is 9% (4.5% for manufacturers of qualifying zero-emission technology).",
+    "figure": "9%",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) the corporation employs in the business throughout the year more than five full-time employees, or ... (d) the amount paid or payable to the corporation in the year for the services is received or receivable by it from a corporation with which it was associated in the year;",
+    "figure": "five",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-123.5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "There shall be added to the tax otherwise payable under this Part for each taxation year by a corporation an amount equal to 5% of the corporation's taxable income for the year from a personal services business.",
+    "figure": "5%",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-18.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) the salary, wages or other remuneration paid in the year to an incorporated employee of the corporation, (ii) the cost to the corporation of any benefit or allowance provided to an incorporated employee in the year,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/canada-pension-plan-cpp-employment-insurance-ei-rulings/employee-self-employed/contract-outside-quebec.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the key question to ask is whether the person was engaged to carry out services as an employee or as a person doing business on their own account. ... The worker requires permission to work for other payers while working for this payer",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/canada-pension-plan-cpp-employment-insurance-ei-rulings/employee-self-employed.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "all of the facts, including the actual terms and conditions of employment, determine a worker's employment status, not just the intention. ... If a worker or payer is unsure of the worker's employment status, either can ask the CRA for a CPP/EI ruling.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 14,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/tax-implications-personal-services-business/factors-psb.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "An employee who works a full business day on each working day of the year, subject to normal absences due to illness or vacation.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 15,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/tax-implications-personal-services-business/obligations-psb.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, the corporation must open a payroll account and file information returns if it makes payments to its employees or self-employed workers, including where the employee is also the specified shareholder of the corporation.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 16,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4110.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "This publication was cancelled as of 2026-01-30",
+    "figure": "2026-01-30",
+    "primary": true
+   }
+  ],
+  "related": [
+   "small-business-deduction",
+   "salary-or-dividends",
+   "keep-profits-in-the-company",
+   "rrsp-deduction"
+  ]
+ }
+]

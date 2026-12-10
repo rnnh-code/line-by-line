@@ -1,0 +1,970 @@
+[
+ {
+  "slug": "rrsp-meltdown",
+  "name": "RRSP meltdown: draw your RRSP down early on purpose",
+  "short": "RRSP meltdown",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Retirement and savings plans",
+  "for": [
+   "senior",
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Take RRSP money out in lower-income years on purpose, so less of it is taxed at a high rate later, above the Old Age Security repayment line, or on your final return.",
+  "answer": "An RRSP meltdown means withdrawing RRSP or RRIF money on a plan, in years when your other income is low, instead of leaving it to be taxed later at a higher rate. Withdrawals are taxable income in the year you take them. The saving is the gap between this year's rate and the rate the money would meet later, beside Canada Pension Plan, Old Age Security and RRIF payments, or on your final return. A borrow-to-invest version exists. It adds debt, tracing rules and anti-avoidance risk, and promoters sell it hard.",
+  "who": "People with a large RRSP who expect higher income later: those who retire before CPP, OAS or pension income starts, take a year off, or have no spouse to inherit the plan. The plain version needs only a projection. The borrow-to-invest version suits very few people and needs written advice first.",
+  "amounts": [
+   {
+    "label": "Tax withheld on an RRSP withdrawal (outside Quebec)",
+    "value": "10% up to $5,000, 20% to $15,000, 30% above",
+    "source": 1
+   },
+   {
+    "label": "Year you must convert or wind up your RRSP",
+    "value": "the year you turn 71",
+    "source": 2
+   },
+   {
+    "label": "OAS recovery tax threshold, 2026 income",
+    "value": "$95,323",
+    "source": 3
+   },
+   {
+    "label": "Combined federal and Ontario rate in the lowest bracket (before personal credits)",
+    "value": "19.05%",
+    "source": 4,
+    "derived": true,
+    "calc": "14% federal (to $58,523) plus 5.05% Ontario (to $53,891)"
+   },
+   {
+    "label": "Combined rate on taxable income above $258,482",
+    "value": "53.53%",
+    "source": 5,
+    "derived": true,
+    "calc": "33% federal plus 13.16% Ontario x 1.56 (20% and 36% Ontario surtax) = 20.53% Ontario"
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Any year before you turn 71. A withdrawal counts for 2026 if you take it by December 31, 2026.",
+   "type": "rolling"
+  },
+  "done_by": "a professional",
+  "done_by_kind": "a fee-only financial planner and a CPA",
+  "claim": {
+   "where": "T1 line 12900 (RRSP income, from your T4RSP slip), with tax withheld on line 43700. Borrow-to-invest interest, if allowed at all: line 22100.",
+   "t1_line": "12900",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 146(8) (RRSP withdrawals are income) and s. 20(1)(c) (interest)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html"
+  },
+  "steps": [
+   {
+    "step": "Map your income by year",
+    "detail": "List expected income for each year until 71: pensions, CPP, OAS, RRIF payments, rent and investment income. The low years are your window."
+   },
+   {
+    "step": "Pick a yearly ceiling",
+    "detail": "Choose the taxable income you are willing to reach in a low year and withdraw up to it. Rates rise by bracket, so a bigger withdrawal is not always a better one."
+   },
+   {
+    "step": "Check the income-tested lines",
+    "detail": "See whether the extra income pushes you over the OAS recovery threshold or shrinks other income-tested benefits before you withdraw."
+   },
+   {
+    "step": "Withdraw and set tax aside",
+    "detail": "Your RRSP issuer withholds 10%, 20% or 30% by the size of the withdrawal. That can be too little, so keep cash aside for the balance."
+   },
+   {
+    "step": "Report it and review every year",
+    "detail": "Enter the T4RSP amount on line 12900. Redo the projection each year, because the right amount moves with your income."
+   },
+   {
+    "step": "Get written advice before any borrowing",
+    "detail": "If a promoter or lender offers the borrow-to-invest version, ask a CPA for a written opinion on interest deductibility and ITA 245 before you sign."
+   }
+  ],
+  "needs": [
+   "A projection of your income for each year to age 71",
+   "Your RRSP and RRIF statements",
+   "T4RSP slips each year",
+   "Your latest notice of assessment"
+  ],
+  "watch_outs": [
+   "A meltdown saves tax only if the money would otherwise be taxed at a higher rate later. If your later income stays low, you pay tax now and lose years of tax-deferred growth for nothing; the gap between the lowest bracket (19.05%) and the top one (53.53% above $258,482) is $3,448 per $10,000 withdrawn.",
+   "Withdrawals count in every income test. OAS is recovered at 15% of income over $95,323 for 2026 income (see oas-clawback). The CRA lists what builds RRSP room, and withdrawals are not on that list, so the room looks gone for good. That is an inference from the list, not a CRA sentence.",
+   "Borrow-to-invest is where the risk sits. Interest is deductible under ITA 20(1)(c) only if the borrowed money is used to earn income from a business or property, and you must trace it. The CRA says that if the investment can only produce capital gains, you cannot claim the interest, and interest on money borrowed to contribute to an RRSP is never deductible. The debt stays if markets fall, and the withdrawals that service it are still taxed.",
+   "The general anti-avoidance rule, ITA 245, lets the CRA deny the tax benefit of an avoidance transaction that misuses or abuses the Act, and the Act says a transaction significantly lacking in economic substance tends to indicate misuse or abuse. A plan built mainly to create a deduction against RRSP withdrawals invites that question. Promoter-sold packages also tend to draw audit attention, which is common practice knowledge with no government page.",
+   "On death, the CRA treats you as having received the full market value of an unmatured RRSP just before death, so it lands on your final return, often in the top bracket. A spouse or common-law partner named as sole beneficiary can roll it into their own RRSP or RRIF tax-free if the transfer is made by December 31 of the year after death, so a meltdown matters most for a single person or a very large plan."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 announces plans to merge the RRSP and RRIF into one RRSP for life, which would remove the age 71 conversion. It is a proposal under consultation, not law.",
+   "status": "announced",
+   "source": 13
+  },
+  "value": {
+   "illustrative": "The saving is the gap between the rate on this year's withdrawal and the rate the same money would meet later. Per $10,000 withdrawn, combined federal and Ontario tax is $1,905 at 19.05% and $5,353 at 53.53%, a gap of $3,448 between those two rates. The gap is real only if your later income would be that high. It shrinks if later income stays low, and OAS recovery or lost benefits can eat part of it."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "10% (5% in Quebec) on amounts up to $5,000 ... 20% (10% in Quebec) on amounts exceeding $5,000, up to and including $15,000 ... 30% (15% in Quebec) on amounts over $15,000",
+    "figure": "$15,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/rrsp-options-when-you-turn-71/options-your-rrsps.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In the year you turn 71 years old, you have to choose one of the following options for your RRSPs:",
+    "figure": "71",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Old age security repayment threshold | $97,801 | $95,323 | $93,454 | $90,997",
+    "figure": "$95,323",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14% ... | $258,482.01 | unlimited | 33% ... | $0 | $53,891 | 5.05% ... | $220,000.01 | unlimited | 13.16%",
+    "figure": "13.16%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "where the basic provincial tax payable is greater than $7,446, the surtax is 20% of the basic provincial tax payable over $5,818, plus 36% of the basic provincial tax payable over $7,446",
+    "figure": "36%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "When the annuitant of an unmatured RRSP dies, we consider that the annuitant received, immediately before death, an amount equal to the FMV of all the property held in the RRSP at the time of death.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+    "publisher": "Justice Laws Website",
+    "quote": "There shall be included in computing a taxpayer's income for a taxation year the total of all amounts received by the taxpayer in the year as benefits out of or under registered retirement savings plans",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) borrowed money used for the purpose of earning income from a business or property (other than borrowed money used to acquire property the income from which would be exempt or to acquire a life insurance policy),",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22100-carrying-charges-interest-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the only earnings your investment can produce are capital gains, you cannot claim the interest you paid. ... interest you paid on money that you borrowed to contribute to an RRSP, a deferred profit-sharing plan (DPSP) ... a TFSA or an FHSA",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-6-interest/income-tax-folio-s3-f6-c1-interest-deductibility.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In determining what borrowed money has been used for, the onus is on a taxpayer to trace or link the borrowed money to a specific eligible use, giving effect to the existing legal relationships.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-245.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(3) Unless it may reasonably be considered that obtaining the tax benefit is not one of the main purposes for undertaking or arranging a transaction, the transaction is an avoidance transaction if the transaction",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-245.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(4.1) If an avoidance transaction - or a series of transactions that includes the avoidance transaction - is significantly lacking in economic substance, this is an important consideration that tends to indicate that the transaction results in a misuse under paragraph (4)(a) or an abuse under paragraph (4)(b).",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 15,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4177/death-rrsp-annuitant-a-prpp-member.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "by December 31 of the year following the year of death, all the RRSP property is directly transferred to an RRSP, pooled registered pension plan (PRPP), specified pension plan (SPP) or a registered retirement income fund (RRIF) under which the spouse or common-law partner is the annuitant/member",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Budget 2026 (Department of Finance Canada)",
+    "quote": "Budget 2026 announces the government's intention to merge the core features of the RRSP and RRIF under the Income Tax Act into a single \"RRSP for life\" and to make other changes to improve and modernize the RRSP tax rules.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 14,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "your unused RRSP deduction room at the end of the preceding year ... 18% of your earned income in the previous year ... your unused RRSP, PRPP or SPP contributions from a previous year",
+    "figure": "18%",
+    "primary": true
+   },
+   {
+    "n": 16,
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html",
+    "publisher": "Service Canada",
+    "quote": "Your repayment calculation is based on the difference between your income and the threshold amount for the year. The first step is to figure out how much higher your income is than the threshold. You must repay 15% of that amount.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 17,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-245.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(2) Where a transaction is an avoidance transaction, the tax consequences to a person shall be determined as is reasonable in the circumstances in order to deny a tax benefit ... (4) Subsection (2) applies to a transaction only if it may reasonably be considered that the transaction",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-withdrawals-in-low-income-years",
+   "oas-clawback",
+   "make-mortgage-interest-deductible",
+   "rrif-at-65",
+   "spousal-rollover",
+   "carrying-charges-interest"
+  ]
+ },
+ {
+  "slug": "prescribed-rate-loan-to-family",
+  "name": "Lend to an adult child or relative at the prescribed rate",
+  "short": "Prescribed-rate family loan",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Investing",
+  "for": [
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Lend money to an adult child or other relative at the CRA prescribed rate, 3% through March 31, 2027, so investment income above the interest is taxed to the borrower.",
+  "answer": "A loan to a relative you do not deal with at arm's length can be taxed back to you if one of the main reasons for it is to cut tax. Charging at least the CRA prescribed rate, and being paid the interest within 30 days after each year end, switches that rule off. The rate is 3% for loans made from October 1, 2026 to March 31, 2027, and the rate on the day you lend is the one tested. The borrower pays tax on what the money earns above the interest. You still pay tax on the interest you receive.",
+  "who": "A parent or grandparent with savings who lends to an adult child or grandchild with lower income, or a sibling lending to a sibling. These pairs are deemed not to deal at arm's length. For an aunt, uncle, niece, nephew or cousin, it is a question of fact. The borrower invests in a taxable account. Spouses and minors have their own rules (see the spousal loan entry).",
+  "amounts": [
+   {
+    "label": "Prescribed rate for loans made October 1 to December 31, 2026 (the CRA's low-interest loan rate)",
+    "value": "3%",
+    "source": 1
+   },
+   {
+    "label": "Prescribed rate for loans made January 1 to March 31, 2027 (the CRA's low-interest loan rate)",
+    "value": "3%",
+    "source": 2
+   },
+   {
+    "label": "Interest for each year must be paid within",
+    "value": "30 days after the end of the year",
+    "source": 4
+   },
+   {
+    "label": "2026 TFSA dollar limit",
+    "value": "$7,000",
+    "source": 10
+   },
+   {
+    "label": "FHSA room in the year you open your first FHSA",
+    "value": "$8,000",
+    "source": 9
+   }
+  ],
+  "deadline": {
+   "date": "2027-01-30",
+   "words": "The legal date to pay 2026 interest is January 30, 2027, a Saturday. As a caution, pay by Friday, January 29, 2027. A new loan made by March 31, 2027 locks in 3%.",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "done_by_kind": "a lawyer for the loan agreement and a CPA",
+  "claim": {
+   "where": "Lender reports the interest on T1 line 12100. Borrower deducts it on line 22100 only if the investments can earn more than capital gains.",
+   "t1_line": "12100",
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 56(4.1) and 56(4.2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-56.html"
+  },
+  "steps": [
+   {
+    "step": "Decide between a loan and a gift",
+    "detail": "Lend if you want the money to stay yours to recover. For a TFSA or an FHSA a loan makes little sense: you are taxed on the interest and the borrower cannot deduct it. See the watch-out on gifts."
+   },
+   {
+    "step": "Sign a loan agreement before any money moves",
+    "detail": "State the amount, the interest rate (at least the prescribed rate on the loan date), when interest is due, and the repayment terms."
+   },
+   {
+    "step": "Move the money to the borrower's own taxable account",
+    "detail": "Keep it apart from your accounts and from joint money so the loan and its investments are easy to trace."
+   },
+   {
+    "step": "Borrower pays the interest by January 30 each year",
+    "detail": "The borrower should pay from their own money. Paying with money you gave them invites a challenge. That is an inference from the Act, and no CRA page says it."
+   },
+   {
+    "step": "Report it on both returns",
+    "detail": "You report the interest on line 12100. The borrower claims it on line 22100 if the loan funds investments that can earn more than capital gains. Keep the agreement and proof of every payment."
+   }
+  ],
+  "needs": [
+   "A signed loan agreement showing date, amount, rate and due dates",
+   "Proof of each yearly interest payment",
+   "A separate investment account in the borrower's name"
+  ],
+  "watch_outs": [
+   "The legal deadline for 2026 interest is January 30, 2027, which is a Saturday. As a caution, pay by Friday, January 29, 2027, and keep the bank record. ITA 56(4.2)(c) needs every year's interest paid within 30 days after year end, so one miss ends the protection and income from the loaned money can be taxed to you under ITA 56(4.1) for that year and every later year.",
+   "The loan only pays if the borrower earns more than the loan rate, and the interest is deductible only if the investments can earn more than capital gains. At a 3% return on a 3% loan nothing is shifted. Below 3%, the borrower pays you more interest than the money earns, and you are taxed on that interest at your own rate.",
+   "For a TFSA or FHSA, a gift may suit better than a loan. The CRA says interest on money borrowed to contribute to a TFSA or FHSA cannot be deducted, and only the account holder can contribute. The gift attribution rule (ITA 74.1) names a spouse or common-law partner and a person under 18 who is not at arm's length or is a niece or nephew, so the sources show no attribution rule for a gift to an adult child. No CRA page addresses a parent's gift to an adult child's TFSA or FHSA, and the CRA TFSA page covers gifts to a spouse only.",
+   "Rules beyond the loan can still bite. ITA 56(5) says the loan rule does not apply to income caught as split income, so lending money that buys private company shares can trigger the tax on split income. Interest paid with money you gave the borrower may also be challenged. That last point is an inference from the Act's wording, with no CRA page behind it.",
+   "A family loan is a real debt. If the borrower cannot repay, you carry the loss, and a borrower's marriage breakdown or creditor can reach the loan or the investments. That is common practice advice with no government page."
+  ],
+  "in_2027": {
+   "line": "The prescribed rate is 3% for January 1 to March 31, 2027, so a loan made in that quarter locks in 3%. The rate for later quarters is not yet published.",
+   "status": "announced",
+   "source": 2
+  },
+  "value": {
+   "scenario": "You earn the income shown from a job. You lend $100,000 at 3% for the whole year to a single adult child who earns $20,000 from a job, and they invest it at 6% in ordinary interest ($6,000). They pay you $3,000 of interest, which is your income, and deduct it. The figure compares that with you investing the $100,000 yourself and paying tax on all $6,000.",
+   "components": [
+    {
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level",
+       "other": 6000
+      },
+      {
+       "label": "Your adult child",
+       "employment": 20000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "other": 3000
+      },
+      {
+       "label": "Your adult child",
+       "employment": 20000,
+       "other": 3000
+      }
+     ],
+     "couple": false
+    }
+   ],
+   "note": "Both returns are priced in full: your $3,000 of interest sits in your income either way, and $3,000 of the return is taxed on top of your child's $20,000 job income instead of yours. The loan pays only when the borrower's investments earn more than the 3% loan rate, and the saving shrinks as the borrower's other income rises. At a 3% return nothing is shifted, and below 3% the borrower pays you more interest than the money earns. The example treats the return as ordinary interest, so the interest is deductible.",
+   "person": "a parent with job income and a single adult child who earns $20,000 from a job"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2026-q4.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "These rates will be in effect from October 1, 2026 to December 31, 2026. ... The interest rate used to calculate taxable benefits for employees and shareholders from interest free and low-interest loans will be 3%.",
+    "figure": "3%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates/2027-q1.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "These rates will be in effect from January 1, 2027 to March 31, 2027. ... The interest rate used to calculate taxable benefits for employees and shareholders from interest free and low-interest loans will be 3%.",
+    "figure": "3%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-56.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) it can reasonably be considered that one of the main reasons for making the loan or incurring the indebtedness was to reduce or avoid tax by causing income from",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-56.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) the prescribed rate of interest in effect at the time the loan was made or the indebtedness arose, and ... (b) the amount of interest that was payable in respect of the particular year in respect of the loan or indebtedness was paid not later than 30 days after the end of the particular year; and",
+    "figure": "30 days",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-56.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) the amount of interest that was payable in respect of each taxation year preceding the particular year in respect of the loan or indebtedness was paid not later than 30 days after the end of each of those preceding taxation years.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-56.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(5) Subsections (2), (4) and (4.1) do not apply to any amount that is included in computing a specified individual's split income for a taxation year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-251.html",
+    "publisher": "Justice Laws Website",
+    "quote": "related persons shall be deemed not to deal with each other at arm's length; ... it is a question of fact whether persons not related to each other are ... dealing with each other at arm's length. ... blood relationship if one is the child or other descendant of the other or one is the brother or sister",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may have to report income, such as dividends (line 12000) or interest (line 12100) from property (including money and any replacement property) that you loaned or transferred to: your spouse or common-law partner a related minor (including a niece or a nephew) who was under 18 years of age at the end of 2025",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your FHSA participation room in the year you open your first FHSA is $8,000. ... Only the holder of the FHSA can participate directly in their own FHSAs.",
+    "figure": "$8,000",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $7,000 | $180,000",
+    "figure": "$7,000",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-22100-carrying-charges-interest-expenses.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the only earnings your investment can produce are capital gains, you cannot claim the interest you paid. ... interest you paid on money that you borrowed to contribute to an RRSP, a deferred profit-sharing plan (DPSP) ... a TFSA or an FHSA",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.2.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) the arrangement prohibits anyone other than the holder from making contributions under the arrangement;",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/how.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you may gift your spouse or common-law partner money so that they can contribute to their own TFSA. This amount or any income earned from this amount will not be allocated back to you.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 14,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "If an individual has transferred or lent property ... to or for the benefit of a person who is the individual's spouse or common-law partner ... a person who was under 18 years of age ... and who (a) does not deal with the individual at arm's length, or (b) is the niece or nephew of the individual",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 15,
+    "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-4301.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(c) every other provision of the Act in which reference is made to a prescribed rate of interest or to interest at a prescribed rate, the prescribed rate in effect during any particular quarter is the rate determined under subparagraph (a)(i) in respect of the particular quarter.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "prescribed-rate-spousal-loan",
+   "gift-to-adult-children",
+   "tfsa",
+   "fhsa",
+   "carrying-charges-interest",
+   "family-dividends-tosi"
+  ]
+ },
+ {
+  "slug": "donor-advised-fund",
+  "name": "Give through a donor-advised fund",
+  "short": "Donor-advised fund",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Giving",
+  "for": [
+   "donor",
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Give to a fund at a public foundation, get the receipt this year, and recommend grants to charities later. The credit comes from the gift, not the grants.",
+  "answer": "A donor-advised fund is an account at a registered charity, usually a public foundation. You make an irrevocable gift and get the receipt for the year the foundation receives it. Later you suggest which charities get grants, and the foundation decides. The credit, the 75% of net income limit, the five-year carry-forward and the zero gain on listed shares given in kind are the same as for any gift to a charity. The benefit is control over timing, so you can give in a high-income year and grant over many years.",
+  "who": "Donors who want a receipt in a year with high income, such as a big bonus, a business sale or a large stock gain, but want time to choose charities. The foundation owns the money and sets its own minimums and fees. You only advise.",
+  "amounts": [
+   {
+    "label": "Limit on gifts you can claim in a year",
+    "value": "75% of net income",
+    "source": 5
+   },
+   {
+    "label": "Carry-forward for unclaimed gifts",
+    "value": "5 years",
+    "source": 5
+   },
+   {
+    "label": "Capital gain inclusion on listed shares given in kind",
+    "value": "zero",
+    "source": 6
+   },
+   {
+    "label": "Foundation's yearly spending quota (it applies to the charity, not each fund)",
+    "value": "3.5% on property up to $1 million, 5% above",
+    "source": 2
+   },
+   {
+    "label": "Extra credit for each year of giving folded into one gift",
+    "value": "about $42",
+    "source": 7,
+    "derived": true,
+    "calc": "$200 x ((29% + 11.16%) minus (14% + 5.05%)) = $42.22: the first $200 earns the low rates, so one gift uses that tier once instead of once a year"
+   },
+   {
+    "label": "Share of the donation credit allowed against alternative minimum tax (2025 form; 2026 form not yet published)",
+    "value": "80%",
+    "source": 11
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "The foundation must receive the gift by December 31, 2026 to count for 2026. Shares need days to transfer.",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "T1 line 34900, with Schedule 9 (and Form T1170 for shares); Ontario Form ON428 line 58969 (2025 form)",
+   "t1_line": "34900",
+   "on_line": "ON428 line 58969 (2025 form)",
+   "form": "Schedule 9"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 118.1 (credit) and s. 38(a.1) (zero inclusion on listed securities)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.1.html"
+  },
+  "steps": [
+   {
+    "step": "Choose a foundation and read its terms",
+    "detail": "Ask for the minimum gift, annual fees, how grants are made, and whether it takes shares in kind."
+   },
+   {
+    "step": "Time the gift to a high-income year",
+    "detail": "A gift counts for the year the charity receives it, so a December 2026 gift goes on your 2026 return even if grants come years later."
+   },
+   {
+    "step": "Give listed shares in kind if you hold gains",
+    "detail": "Transfer the shares to the foundation's brokerage account, not into cash first. Complete Form T1170 to report the gift."
+   },
+   {
+    "step": "Recommend grants later",
+    "detail": "You suggest charities and the foundation decides. The CRA calls donor suggestions non-binding."
+   },
+   {
+    "step": "Claim it on Schedule 9",
+    "detail": "Claim up to 75% of net income and carry the rest forward for up to five years. Ontario's credit follows on the ON428 form."
+   }
+  ],
+  "needs": [
+   "The foundation's official donation receipt",
+   "For shares: broker transfer confirmation, cost records and Form T1170",
+   "The foundation's gift agreement"
+  ],
+  "watch_outs": [
+   "The gift is final: the CRA says a donor-advised fund is owned and controlled by the charity, which alone decides payouts, and that if the donor keeps control the gift fails and no receipt can be issued. You cannot take the money back or direct it to a person or a non-qualified donee.",
+   "A fund adds no extra credit. The one tax gain is bunching: giving several years of gifts at once puts more of the total above the first $200, where the federal credit is 29% instead of 14% and Ontario's is 11.16% instead of 5.05%, about $42 per year folded in. In a year when taxable income is above the top federal bracket start of $258,482, the part of the gift that matches that excess earns the 33% federal rate.",
+   "Watch the alternative minimum tax. The CRA's 2025 AMT form allows only 80% of the donation credit and adds 30% of the gain on gifts of listed securities. A large gift in a year with a large gain can trigger AMT. The 2026 form is not published, so check before you give.",
+   "Timing trap: the CRA treats the date of donation as the date the charity receives the gift. Shares sent on December 30 that land in January belong to 2027. The spending quota in the sources applies to the charity as a whole, not to your fund, so ask the foundation when it grants. The 2026 Finance Canada charity consultation lists four areas, and none is per-fund payouts.",
+   "The term donor-advised fund is the industry's. The CRA uses it in its charity return guide for reporting, not in a donor tax guide, so the tax rules you rely on are the ordinary rules for gifts to registered charities. Fees and fund rules vary by foundation."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "A fund does not raise your credit. A $20,000 gift earns the same credit whether it goes to a fund or straight to a charity. The extra from a fund is timing: one big gift uses the low first-$200 credit tier once instead of once a year, so folding three more years of giving into one gift adds about $127 of credit (three times $42). The example assumes you live in Ontario, have enough tax to use every credit, have taxable income below $258,482 and pay no Ontario surtax. If you pay both Ontario surtax tiers, the same three years are worth about $147, and more if the gift lands in a year when income is above $258,482. You can also bunch gifts without a fund by carrying unclaimed receipts forward up to five years, so the fund's added value is control over when grants reach charities. Giving listed shares in kind also avoids tax on their gain."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4033/t4033-completing-registered-charity-information-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "a DAF is a fund segregated into donor accounts, owned and controlled by a registered charity. Each account is comprised of contributions made by individual donors. Donors may provide ongoing non-binding suggestions on payouts from DAFs, but it is the charity's sole responsibility to make such decisions.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4033/t4033-completing-registered-charity-information-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For property equal to or less than $1 million, the DQ rate remains at 3.5%. On the portion of property exceeding $1 million, the DQ rate increases to 5%.",
+    "figure": "3.5%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/operating-a-registered-charity/receiving-gifts/what-a-gift.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the donor retains control, the donation is no longer considered a gift at law and a receipt cannot be issued.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/operating-a-registered-charity/issuing-receipts/what-you-need-know-issue-official-donation-receipt.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The date of donation is the date the gift is actually received by the charity.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/how-much-claim.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Generally, you can claim part or all of the eligible amount of your gifts, up to the limit of 75% of your net income for the year. ... You may carry forward amounts on your return for any of the next 5 years.",
+    "figure": "75%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts/capital-gains-realized-on-gifts-certain-capital-property.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You may be entitled to an inclusion rate of zero on any capital gain realized on such gifts if you donate: ... a share, debt obligation, or right listed on a designated stock exchange",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "A is the appropriate percentage for the year; ... E is 29%;",
+    "figure": "29%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Government of Ontario",
+    "quote": "Tax filers may claim a credit of 5.05 per cent of the first $200 of eligible charitable donations and gifts plus 11.16 per cent on the part of eligible charitable donations and gifts above $200.",
+    "figure": "11.16 per cent",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| $0 | $58,523 | 14% ... | $258,482.01 | unlimited | 33%",
+    "figure": "$258,482",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "C is the highest individual percentage for the year; ... (ii) the amount, if any, by which the individual's amount taxable for the year for the purposes of subsection 117(2) exceeds the first dollar amount for the year referred to in paragraph 117(2)(e);",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Capital gains on gifts of publicly listed securities ... Line 24 minus line 25 = × 30% = + 26 ... (line 34900 of your return) × 80% = + 99",
+    "figure": "80%",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.canada.ca/en/department-finance/programs/consultations/2026/consultations-on-modernizing-framework-charitable-sector-paper.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "The consultation will focus on four key areas: ... The registration process ... Digital service delivery ... Audit and compliance activities with respect to charities",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a.1) a taxpayer's taxable capital gain for a taxation year from the disposition of a property is equal to zero if",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "charitable-donations",
+   "donate-securities-in-kind",
+   "minimum-tax-carryover",
+   "capital-gains-inclusion"
+  ]
+ },
+ {
+  "slug": "december-or-january",
+  "name": "Owner-managers: pay yourself in December or in January",
+  "short": "December or January pay",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Salary or dividends paid by December 31 are 2026 income. Paid in January they are 2027 income, with a lower Ontario dividend credit and RRSP room a year later.",
+  "answer": "You are taxed on salary and dividends in the year you receive them, so the pay date picks the year. Pay by December 31 and it is 2026 income. Pay in January and it is 2027 income, on 2027 brackets. Salary paid in 2026 builds RRSP room for 2027. Ontario's non-eligible dividend credit falls from 2.9863% to 1.9863% on January 1, 2027, so a $100,000 non-eligible dividend costs about $1,150 more Ontario tax if paid in January.",
+  "who": "Owners who control their corporation's payroll and dividends. It matters most when December 31 falls near a bracket line, when 2027 income will differ from 2026, or when you want RRSP room for 2027. Payments must be real and made by the date.",
+  "amounts": [
+   {
+    "label": "2027 RRSP dollar limit",
+    "value": "$35,390",
+    "source": 2
+   },
+   {
+    "label": "Share of last year's earned income that builds RRSP room",
+    "value": "18%",
+    "source": 3
+   },
+   {
+    "label": "2026 earned income needed to build the full 2027 limit",
+    "value": "$196,612",
+    "source": 2,
+    "derived": true,
+    "calc": "$35,390 divided by 18%"
+   },
+   {
+    "label": "Ontario non-eligible dividend credit rate",
+    "value": "2.9863% in 2026, 1.9863% from January 1, 2027",
+    "source": 4
+   },
+   {
+    "label": "Extra Ontario tax on a $100,000 non-eligible dividend paid in 2027",
+    "value": "$1,150",
+    "source": 4,
+    "derived": true,
+    "calc": "1 percentage point of credit x 115% gross-up x $100,000"
+   },
+   {
+    "label": "Federal indexation of 2027 bracket thresholds",
+    "value": "2.6%",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "Payment must be made by December 31, 2026 to count as 2026 income. Anything paid in January is 2027 income.",
+   "type": "year-end"
+  },
+  "done_by": "a professional",
+  "done_by_kind": "a CPA",
+  "claim": {
+   "where": "No claim. Salary appears on your T4 and dividends on a T5 for the year paid (T1 lines 10100, 12000 and 12010).",
+   "t1_line": "10100",
+   "on_line": null,
+   "form": "T4 or T5 slip"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 5(1) (salary) and s. 82(1) (dividends); Taxation Act, 2007 (Ontario), s. 19.1 (dividend credit)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-5.html"
+  },
+  "steps": [
+   {
+    "step": "Project 2026 and 2027 personal income",
+    "detail": "Add the salary and dividends you plan to pay to your other income for each year, and see which bracket the next dollar falls in each year."
+   },
+   {
+    "step": "Decide how much RRSP room you want for 2027",
+    "detail": "Salary paid by December 31, 2026 counts as 2026 earned income and builds 2027 room. Salary paid in January builds room for 2028. Dividends build none."
+   },
+   {
+    "step": "Decide on any non-eligible dividend",
+    "detail": "If you plan one in the next few months, paying it by December 31 avoids the lower Ontario credit. Run the numbers with your 2026 income first."
+   },
+   {
+    "step": "Pay for real before the year ends",
+    "detail": "Have the corporation pay by transfer or cheque that clears by December 31 and pass the resolutions in time. Keep the bank record."
+   },
+   {
+    "step": "Remit and file on the pay date",
+    "detail": "For a regular monthly remitter, December payroll is due January 15, 2027 and January payroll February 15. T4 and T5 slips follow the calendar year of payment."
+   }
+  ],
+  "needs": [
+   "Your corporation's cash position",
+   "Your projected 2026 and 2027 personal income",
+   "Director resolutions for any dividend",
+   "Your RRSP deduction limit from your notice of assessment"
+  ],
+  "watch_outs": [
+   "Moving pay across year end only shifts when you pay tax, and it saves money only if 2027 rates or rules beat 2026; pulling pay into December without a rate gain means paying the tax a year sooner. Never backdate a resolution or record to make January pay look like December pay, because bank records show the real date.",
+   "The payment date picks the year. The Act taxes salary and dividends when received, and the CRA says a T4 reports pay for the year it is paid, whenever it was earned. Bracket indexation helps very little: federal thresholds rise 2.6%, and the Ontario brackets move to $55,023 and $110,049.",
+   "Salary earned in 2026 builds 2027 RRSP room at 18% up to $35,390, which needs $196,612 of earned income. Salary paid in January moves that room to 2028. If you pull salary into December and your 2026 income is already high, you also pay tax on it a year sooner.",
+   "The Ontario credit cut is law: Bill 97 (Royal Assent April 24, 2026, S.O. 2026, c. 2, Schedule 15) amended s. 19.1 of the Taxation Act, 2007 for years ending after December 31, 2026. It changes the non-eligible dividend clause only, so eligible dividends keep their Ontario credit. The credit is non-refundable, so the $1,150 applies only if you have enough Ontario tax to use it.",
+   "Source deductions follow the pay date, and your remitter type sets the due date: the 15th of the next month for a regular monthly remitter. Check your own type before you choose the date. Salary the company accrues in 2026 and pays within 180 days after its year end is still deductible to the company for 2026 (ITA 78(4)), so a January payment need not cost the company a year of deduction. See accrue-a-bonus."
+  ],
+  "in_2027": {
+   "line": "Ontario's non-eligible dividend tax credit rate is 1.9863% from January 1, 2027, down from 2.9863%, under Bill 97, which received Royal Assent on April 24, 2026.",
+   "status": "law",
+   "source": 11
+  },
+  "value": {
+   "illustrative": "Moving pay between December and January shifts tax by a year. It saves tax only where rates or rules differ. The clear gap is Ontario's lower non-eligible dividend credit from January 1, 2027: a $100,000 non-eligible dividend costs about $1,150 more Ontario tax if paid in January (the credit falls 1 percentage point on a 115% gross-up). Salary timing moves RRSP room by a year and the tax bill by a year. That is a deferral: the tax comes due a year later, in the year the pay lands."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/completing-filing-information-returns/t4-information-employers/t4-slip.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Income is reported on a T4 slip for the year in which it is paid, regardless of when it was earned",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2027 | $36,390 | $4,043.33 | $35,390 | $18,195 | $76,700 | $87,400",
+    "figure": "$35,390",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "18% of your earned income in the previous year",
+    "figure": "18%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.budget.ontario.ca/2026/annex.html",
+    "publisher": "Government of Ontario",
+    "quote": "dividend tax credit rate would be reduced from 2.9863 per cent to 1.9863 per cent, effective January 1, 2027.",
+    "figure": "1.9863 per cent",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Indexation increase | 2.6 % | 2.0 % | 2.7% | 4.7%",
+    "figure": "2.6 %",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-5.html",
+    "publisher": "Justice Laws Website",
+    "quote": "a taxpayer's income for a taxation year from an office or employment is the salary, wages and other remuneration, including gratuities, received by the taxpayer in the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-82.html",
+    "publisher": "Justice Laws Website",
+    "quote": "received by the taxpayer in the taxation year from corporations resident in Canada as, on account of, in lieu of payment of or in satisfaction of, taxable dividends,",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A 0 55,023 110,049 150,000 220,000 ... ON V 0.0505 0.0915 0.1116 0.1216 0.1316",
+    "figure": "55,023",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-remit-due-dates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your remitting frequency is monthly ... Your remittance due date is the 15th day of the next month",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-97",
+    "publisher": "Legislative Assembly of Ontario",
+    "quote": "Bill 97 has been enacted as Chapter 2 of the Statutes of Ontario, 2026. ... April 24, 2026 | Royal Assent | Royal Assent received",
+    "figure": "April 24, 2026",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.ontario.ca/laws/statute/s26002",
+    "publisher": "Ontario e-Laws",
+    "quote": "Assented to April 24, 2026 ... (a.4) 15.2283 per cent of any amount required under subparagraph 82 (1) (b) (i) of the Federal Act to be included in computing the individual's income for the year, if the year ends after December 31, 2026",
+    "figure": "15.2283 per cent",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) an office or employment, ... (ii) a business carried on by the taxpayer either alone or as a partner actively engaged in the business, or (iii) property, where the income is derived from the rental of real or immovable property or from royalties in respect of a work or invention",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-78.html",
+    "publisher": "Justice Laws Website",
+    "quote": "is unpaid on the day that is 180 days after the end of the taxation year in which the expense was incurred, ... the amount shall be deemed not to have been incurred as an expense in the year and shall be deemed to be incurred as an expense in the taxation year in which the amount is paid.",
+    "figure": "180 days",
+    "primary": true
+   }
+  ],
+  "related": [
+   "salary-or-dividends",
+   "accrue-a-bonus",
+   "keep-profits-in-the-company",
+   "rrsp-deduction",
+   "shareholder-loans",
+   "dividend-tax-credit"
+  ]
+ }
+]

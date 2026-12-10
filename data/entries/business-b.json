@@ -1,0 +1,1893 @@
+[
+ {
+  "slug": "small-business-deduction",
+  "name": "Small business corporate tax rate",
+  "short": "Small business tax rate",
+  "jurisdiction": "federal+ontario",
+  "kind": "rate",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "The Ontario rate cut is law: Bill 97 (Plan to Protect Ontario Act (Budget Measures), 2026), assented to April 24, 2026. Schedule 15, section 2 sets Ontario's small business deduction rate by days: 8.3% for days before July 1, 2026 and 9.3% for days after June 30, 2026. That leaves 3.2% and then 2.2% against the 11.5% general rate.",
+  "summary": "Your Canadian-controlled private corporation pays a low combined rate on its first $500,000 of active business income.",
+  "answer": "A Canadian-controlled private corporation (CCPC) pays federal tax of 9% on its first $500,000 of active business income. Ontario tax is 3.2% for days before July 1, 2026 and 2.2% for days after June 30, 2026, blended by the days in your tax year. A calendar 2026 year pays about 11.7% combined, and a tax year that starts after June 30, 2026 pays 11.2%. The general rate is 26.5%. The limit shrinks for large groups and, federally, for passive investment income.",
+  "who": "A CCPC earning active business income in Ontario. Associated corporations share one $500,000 limit. The limit shrinks from $10 million of taxable capital and is gone at $50 million. Federally, it also shrinks when passive income passes $50,000.",
+  "amounts": [
+   {
+    "label": "Federal net rate on small business income",
+    "value": "9%",
+    "source": 1
+   },
+   {
+    "label": "Ontario lower rate from July 1, 2026 (3.2% before)",
+    "value": "2.2%",
+    "source": 3
+   },
+   {
+    "label": "Combined small business rate: calendar 2026 year / tax year starting after June 30, 2026",
+    "value": "11.7% / 11.2%",
+    "derived": true,
+    "calc": "Calendar 2026: 9% federal + (181 days x 3.2% + 184 days x 2.2%) / 365 = 9% + 2.7%. Tax year starting after June 30, 2026: 9% + 2.2%"
+   },
+   {
+    "label": "Business limit per corporation or associated group",
+    "value": "$500,000",
+    "source": 6
+   },
+   {
+    "label": "Federal general rate / Ontario general rate",
+    "value": "15% / 11.5%",
+    "source": 1
+   },
+   {
+    "label": "Passive income that starts to shrink the federal limit",
+    "value": "$50,000",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-06-30",
+   "words": "For a calendar 2026 tax year, file the T2 return by June 30, 2027 (six months after year end). Pay the balance two months after year end, or three months for a CCPC that meets the CRA conditions",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "T2 return page 4, lines 400 to 428 (small business deduction); Schedule 7 for passive income; Schedule 23 if associated. Done by a CPA.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2 Schedule 7 and Schedule 23"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 125",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-125.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm CCPC status",
+    "detail": "Your corporation must be a Canadian-controlled private corporation throughout the tax year."
+   },
+   {
+    "step": "Find your business limit",
+    "detail": "It is $500,000 unless you are associated with other CCPCs, taxable capital is over $10 million, or passive income is over $50,000."
+   },
+   {
+    "step": "Split the limit if associated",
+    "detail": "Associated CCPCs file Schedule 23 to share the single $500,000 limit."
+   },
+   {
+    "step": "Claim it on the T2",
+    "detail": "The small business deduction is worked out on page 4 of the T2 return, and Ontario applies its lower rate to the same income."
+   },
+   {
+    "step": "Pay the balance on time",
+    "detail": "The balance is due two months after year end. It is due three months after year end for a CCPC that claimed the small business deduction and kept last year's taxable income within its business limit, among other conditions."
+   }
+  ],
+  "needs": [
+   "Year-end financial statements",
+   "Active business income figure",
+   "Taxable capital if over $10 million",
+   "List of associated corporations"
+  ],
+  "watch_outs": [
+   "Federal passive income grind: when your corporation and associated corporations earn between $50,000 and $150,000 of passive investment income, the federal limit shrinks, and it is nil above $150,000. Ontario says it does not parallel this rule.",
+   "Income above the limit is taxed at the general rates, 15% federal and 11.5% Ontario.",
+   "Ontario prorates its small business rate by the days in your tax year before and after July 1, 2026. A calendar 2026 year has 181 days at 3.2% and 184 days at 2.2%, about 2.7% in all, so the combined rate is about 11.7%. Only a tax year that starts after June 30, 2026 gets 11.2%.",
+   "Associated corporations share one limit. Splitting a business into several companies does not multiply it.",
+   "This rate cuts the corporation's tax only. Personal tax still applies when you pay yourself salary or dividends."
+  ],
+  "in_2027": {
+   "line": "Ontario's non-eligible dividend tax credit falls for tax years ending after December 31, 2026 (law, Bill 97), which raises personal tax when small business profit is paid out as dividends.",
+   "status": "law",
+   "source": 10
+  },
+  "value": {
+   "scenario": "Your corporation is a CCPC with a calendar 2026 tax year (T2 return due June 30, 2027) and earns $500,000 of active business income. Federal tax is 9%. Ontario's rate is 3.2% for 181 days and 2.2% for 184 days, about 2.7%, so the combined rate is about 11.7% instead of 26.5% at the general rates.",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 74021
+    }
+   ],
+   "note": "This is corporate tax saved (about 14.8% of $500,000), the same at every personal income level. It is a corporate saving only. When you take the money out as salary or dividends, you still pay personal tax on it.",
+   "max": {
+    "scenario": "Your corporation's tax year starts after June 30, 2026, so the full 2.2% Ontario rate applies. On $500,000 the combined rate is 11.2% instead of 26.5% at the general rates.",
+    "components": [
+     {
+      "kind": "fixed",
+      "amount": 76500
+     }
+    ]
+   },
+   "person": "a CCPC with a calendar 2026 tax year, T2 return due June 30, 2027"
+  },
+  "finance_measure": "Preferential tax rate for small businesses",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "After the general tax reduction, the net tax rate is 15% (7.5% for manufacturers of qualifying zero-emission technology). ... the net tax rate is 9% (4.5% for manufacturers of qualifying zero-emission technology).",
+    "figure": "9%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Ontario | 2.2%Footnote 2 | 11.5% | $500,000 ... Reduced from 3.2%, effective July 1, 2026",
+    "figure": "11.5%",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Government of Ontario",
+    "quote": "Effective July 1, 2026, the lower rate of Ontario corporate income tax is reduced from 3.2 per cent to 2.2 per cent.",
+    "figure": "2.2 per cent",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The business limit of a CCPC is also reduced if the CCPC, and any other corporation it is associated with, earn combined income from $50,000 to $150,000 from passive investments. The business limit is nil once the combined income from passive investments is more than $150,000.",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Government of Ontario",
+    "quote": "Ontario does not parallel the federal government measure that phases out the $500,000 small business limit for corporations earning between $50,000 and $150,000 of passive investment income in a taxation year.",
+    "figure": "$150,000",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-125.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(2) For the purpose of this section, a corporation's business limit for a taxation year is $500,000 unless the corporation is associated in the taxation year with one or more other Canadian-controlled private corporations",
+    "figure": "$500,000",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Government of Ontario",
+    "quote": "Ontario parallels the federal SBD phase-out where a CCPC's (and associated groups of CCPCs) taxable capital is between $10 million and $50 million for taxation years that begin on or after April 7, 2022",
+    "figure": "$10 million",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.budget.ontario.ca/2026/annex.html",
+    "publisher": "Government of Ontario",
+    "quote": "dividend tax credit rate would be reduced from 2.9863 per cent to 1.9863 per cent, effective January 1, 2027.",
+    "figure": "1.9863 per cent",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.budget.ontario.ca/2026/annex.html",
+    "publisher": "Government of Ontario",
+    "quote": "the government is proposing to cut the Ontario small business CIT rate from 3.2 per cent to 2.2 per cent, effective July 1, 2026. The tax rate reduction would be prorated for taxation years straddling July 1, 2026.",
+    "figure": "July 1, 2026",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.ontario.ca/laws/statute/s26002",
+    "publisher": "Ontario e-Laws, Government of Ontario",
+    "quote": "Plan to Protect Ontario Act (Budget Measures), 2026, S.O. 2026, c. 2 - Bill 97 ... Assented to April 24, 2026 ... (a.4) 15.2283 per cent of any amount required under subparagraph 82 (1) (b) (i) of the Federal Act to be included in computing the individual's income for the year, if the year ends after December 31, 2026",
+    "figure": "15.2283 per cent",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-payments/paying-your-balance-corporation-tax/balance-day.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "all corporation taxes (except Part III and Part XII.6) charged under the Income Tax Act are due two months after the end of the tax year ... the balance of tax is due three months after the end of the tax year if conditions 1 and 2 that follow are met",
+    "figure": "three months",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.ontario.ca/laws/statute/s26002",
+    "publisher": "Ontario e-Laws, Government of Ontario",
+    "quote": "(f) 9.3 per cent multiplied by the ratio of the number of days in the taxation year that are after June 30, 2026 to the total number of days in the taxation year.",
+    "figure": "9.3 per cent",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the rate changes during the tax year, you have to base your calculation on the number of days in the year that each rate is in effect.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "keep-profits-in-the-company",
+   "salary-or-dividends",
+   "ontario-employer-health-tax-exemption"
+  ],
+  "done_by_kind": "a CPA"
+ },
+ {
+  "slug": "salary-or-dividends",
+  "name": "Salary or dividends for owner-managers",
+  "short": "Salary or dividends",
+  "jurisdiction": "federal+ontario",
+  "kind": "strategy",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "You choose how to pay yourself from your corporation. Salary builds RRSP room and CPP. Dividends skip payroll tax but build neither.",
+  "answer": "As an owner-manager you can pay yourself salary, dividends, or a mix. Salary is deductible to the corporation, creates RRSP room and costs CPP contributions. Dividends are paid from after-tax profit and carry a gross-up and a dividend tax credit, so the total tax is close to salary but not equal. Dividends add no RRSP room and no CPP. The best mix depends on your need for RRSP room, CPP and cash.",
+  "who": "Anyone who owns and manages a corporation and can choose between salary and dividends. It is a planning choice, not a claim.",
+  "amounts": [
+   {
+    "label": "RRSP room earned per dollar of salary (share of earned income)",
+    "value": "18%",
+    "source": 1
+   },
+   {
+    "label": "2026 RRSP dollar limit",
+    "value": "$33,810",
+    "source": 2
+   },
+   {
+    "label": "2026 CPP rate on salary, employee and employer each",
+    "value": "5.95%",
+    "source": 3
+   },
+   {
+    "label": "Gross-up on non-eligible dividends",
+    "value": "15%",
+    "source": 4
+   },
+   {
+    "label": "Gross-up on eligible dividends",
+    "value": "38%",
+    "source": 5
+   },
+   {
+    "label": "Ontario non-eligible dividend credit for 2026 (falls to 1.9863% in 2027)",
+    "value": "2.9863%",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "Salary must be paid by December 31, 2026 to be on your 2026 T4; dividends are taxed in the year paid",
+   "type": "year-end"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "Salary on a T4 (T1 line 10100); dividends on a T5 (T1 line 12000 for all taxable dividends, line 12010 for dividends other than eligible, credit on line 40425)",
+   "t1_line": "12000",
+   "on_line": null,
+   "form": "T4 or T5 slip"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 82 and s. 121",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html"
+  },
+  "steps": [
+   {
+    "step": "Decide what you need",
+    "detail": "Check your RRSP room, CPP plans and cash needs for the year."
+   },
+   {
+    "step": "Set salary first",
+    "detail": "Salary above the CPP exemption creates RRSP room for the next year and CPP credit, and it is deductible to the corporation."
+   },
+   {
+    "step": "Pay dividends from what is left",
+    "detail": "Pass a directors' resolution, then issue a T5. Ask which dividends are eligible and which are non-eligible."
+   },
+   {
+    "step": "Report both on your T1",
+    "detail": "Salary goes on the T4 line. Dividends are grossed up and earn the federal and Ontario dividend tax credits."
+   }
+  ],
+  "needs": [
+   "Corporate profit forecast",
+   "Your RRSP deduction limit from your notice of assessment",
+   "Payroll account if you pay salary",
+   "Directors' resolution for dividends"
+  ],
+  "watch_outs": [
+   "Dividends do not count as earned income, so a year paid only in dividends adds no RRSP room.",
+   "Salary above the basic exemption means CPP contributions on both the employee and the employer half. Your corporation pays the employer half, so both halves come out of your business.",
+   "Ontario's non-eligible dividend credit falls from 2.9863% to 1.9863% for tax years ending after December 31, 2026. That raises tax on small business dividends paid in 2027 and later.",
+   "Dividends paid to family members are limited by the split income rules. See the family dividends entry.",
+   "Grossed-up dividends raise your net income, which can reduce income-tested benefits."
+  ],
+  "in_2027": {
+   "line": "Ontario's non-eligible dividend tax credit falls from 2.9863% to 1.9863% for tax years ending after December 31, 2026. It is law (Bill 97, assented to April 24, 2026).",
+   "status": "law",
+   "source": 9
+  },
+  "value": {
+   "illustrative": "The tax gap between salary and dividends depends on your corporation's rate, your personal bracket and whether the dividend is eligible. The dividend credit is meant to roughly offset corporate tax, so the gap is often small. The bigger differences are RRSP room, CPP and cash timing. Worked line, comparing room and costs and not tax: $70,000 taken as salary creates 18% x $70,000 = $12,600 of RRSP room for the next year. It costs CPP of 5.95% x ($70,000 minus the $3,500 exemption) = $3,956.75 from you, and the same from the corporation. $70,000 taken as a non-eligible dividend creates no RRSP room and no CPP, and is reported on your return as $80,500 (the 15% gross-up), before the dividend credits. It assumes you have no other earned income and the salary is reasonable and deductible. The income tax on each route depends on your bracket."
+  },
+  "finance_measure": "Dividend gross-up and tax credit",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "18% of your earned income in the previous year",
+    "figure": "18%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $35,390 | $3,932.22 | $33,810 | $17,695 | $74,600 | $85,000",
+    "figure": "$33,810",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $74,600 | $3,500 | $71,100 | 5.95 | $4,230.45 | $8,460.90",
+    "figure": "5.95",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/financial-slips-summaries/return-investment-income-t5/t5-slip/completing-t5-slip.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the taxable gross-up amount is 15% of the amount of dividends reported in box 10 ... the amount you enter in box 12 is 9/13 of the taxable gross-up amount, or 9.0301% of the amount you entered in box 11.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/financial-slips-summaries/return-investment-income-t5/t5-slip/completing-t5-slip.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The taxable gross-up amount is equal to 38% of the amount of dividends reported in box 24 that were paid in 2012 and subsequent tax years. ... the amount you enter is 15.0198% of the amount entered in box 25",
+    "figure": "38%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.budget.ontario.ca/2026/annex.html",
+    "publisher": "Government of Ontario",
+    "quote": "dividend tax credit rate would be reduced from 2.9863 per cent to 1.9863 per cent, effective January 1, 2027.",
+    "figure": "2.9863 per cent",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.budget.ontario.ca/2026/annex.html",
+    "publisher": "Government of Ontario",
+    "quote": "individual shareholders are eligible for personal income tax relief through the federal and Ontario dividend tax credits, the rate of which approximates the CIT rate paid by the corporation.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Earned income - the CRA calculates your earned income by adding your employment earnings, self-employment earnings, and certain other types of income, then subtracting specific employment expenses and business or rental losses.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.ontario.ca/laws/statute/s26002",
+    "publisher": "Ontario e-Laws, Government of Ontario",
+    "quote": "Plan to Protect Ontario Act (Budget Measures), 2026, S.O. 2026, c. 2 - Bill 97 ... Assented to April 24, 2026 ... (a.4) 15.2283 per cent of any amount required under subparagraph 82 (1) (b) (i) of the Federal Act to be included in computing the individual's income for the year, if the year ends after December 31, 2026",
+    "figure": "15.2283 per cent",
+    "primary": true
+   }
+  ],
+  "related": [
+   "small-business-deduction",
+   "keep-profits-in-the-company",
+   "family-dividends-tosi",
+   "rrsp-deduction"
+  ]
+ },
+ {
+  "slug": "keep-profits-in-the-company",
+  "name": "Leave profits in the company and defer personal tax",
+  "short": "Leave profit in the company",
+  "jurisdiction": "federal+ontario",
+  "kind": "deferral",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Profit you leave in your corporation is taxed at the low corporate rate now, and personal tax waits until you pay it out.",
+  "answer": "Your corporation pays tax on its profit whether or not you take the cash. Profit left inside is taxed at the corporate rate. On the first $500,000 of small business income that rate is about 11.7% for a calendar 2026 year (11.2% for a tax year that starts after June 30, 2026), and 26.5% above that. You pay personal tax only when you take salary or dividends. The deferral is your personal rate on that income minus the corporate rate, and you can invest it in the meantime.",
+  "who": "Owner-managers whose corporation earns more than they need to spend personally. It is a timing strategy, so you pay the rest of the tax later.",
+  "amounts": [
+   {
+    "label": "Federal small business rate",
+    "value": "9%",
+    "source": 1
+   },
+   {
+    "label": "Ontario small business rate from July 1, 2026",
+    "value": "2.2%",
+    "source": 2
+   },
+   {
+    "label": "Federal general rate",
+    "value": "15%",
+    "source": 1
+   },
+   {
+    "label": "Ontario general rate",
+    "value": "11.5%",
+    "source": 3
+   },
+   {
+    "label": "Passive income that starts to shrink the federal business limit",
+    "value": "$50,000",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "No deadline. You decide each year how much to pay out",
+   "type": "rolling"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "No claim. Your corporation files its T2; you report only what you take out",
+   "t1_line": null,
+   "on_line": null,
+   "form": null
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 125",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-125.html"
+  },
+  "steps": [
+   {
+    "step": "Estimate your personal cash needs",
+    "detail": "Pay out only what you need for living costs and personal goals."
+   },
+   {
+    "step": "Leave the rest in the corporation",
+    "detail": "The corporation pays its own tax on that profit on its T2 return."
+   },
+   {
+    "step": "Watch passive investment income",
+    "detail": "Income earned on retained cash counts toward the $50,000 federal passive income limit."
+   },
+   {
+    "step": "Plan the payout",
+    "detail": "Pay salary or dividends in a year when your personal rate is lower, such as a low income year."
+   }
+  ],
+  "needs": [
+   "Corporate year-end statements",
+   "Projection of your personal income needs"
+  ],
+  "watch_outs": [
+   "The deferral is a timing gain. You still pay personal tax later when the money comes out.",
+   "Investment income earned inside the corporation above $50,000 can shrink the federal small business limit. Ontario does not parallel this rule.",
+   "Withdrawals are taxed when paid, so a large payout in one year can push you into a higher bracket.",
+   "Investment income earned inside the corporation is taxed at a high flat rate: about 38 2/3% federally (28% after the abatement plus 10 2/3% extra refundable tax) plus Ontario's 11.5%, roughly 50% in all. 30 2/3% of that income is refundable when the company pays taxable dividends, so the deferral on investment income is not free.",
+   "Ontario prorates its small business rate by the days in your tax year before and after July 1, 2026. Only a tax year that starts after June 30, 2026 gets the full 2.2%, which makes the combined rate 11.2%."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "The deferral on each $100,000 left in the corporation is your personal tax on $100,000 of income minus the corporate tax already paid on it, at about 11.7% on the first $500,000 of small business income in a calendar 2026 year. It grows with the return you earn on the deferred amount until you pay the profit out. Worked line, tax deferred and not tax saved: $100,000 left in the company in a calendar 2026 year pays about $11,696 of corporate tax (federal 9% plus an Ontario rate of about 2.7%, blended by days around the July 1, 2026 cut). Paid out as salary to an owner in the top bracket, the same $100,000 would be taxed at 53.53% ($53,530; federal 33% plus Ontario 13.16% x 1.56 surtax). About $41,834 of tax is deferred, and it comes due when the money is paid out."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "After the general tax reduction, the net tax rate is 15% (7.5% for manufacturers of qualifying zero-emission technology). ... the net tax rate is 9% (4.5% for manufacturers of qualifying zero-emission technology).",
+    "figure": "9%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Government of Ontario",
+    "quote": "Effective July 1, 2026, the lower rate of Ontario corporate income tax is reduced from 3.2 per cent to 2.2 per cent.",
+    "figure": "2.2 per cent",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Ontario | 2.2%Footnote 2 | 11.5% | $500,000 ... Reduced from 3.2%, effective July 1, 2026",
+    "figure": "11.5%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-4-page-4-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The business limit of a CCPC is also reduced if the CCPC, and any other corporation it is associated with, earn combined income from $50,000 to $150,000 from passive investments.",
+    "figure": "$50,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Government of Ontario",
+    "quote": "Ontario does not parallel the federal government measure that phases out the $500,000 small business limit for corporations earning between $50,000 and $150,000 of passive investment income in a taxation year.",
+    "figure": "$150,000",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "An additional refundable tax of 10 2/3% is levied on the investment income (other than deductible dividends) of a corporation that is a CCPC throughout a tax year",
+    "figure": "10 2/3%",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2018-equality-growth-strong-middle-class/passive-investment-income/dividend-refund-rules.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the refundable portion of the Part I income tax that it paid on investment income in the year (equal to 30 2/3% of its aggregate investment income, subject to certain limits)",
+    "figure": "30 2/3%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The basic rate of Part I tax is 38% of your taxable income, 28% after the federal tax abatement.",
+    "figure": "28%",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the rate changes during the tax year, you have to base your calculation on the number of days in the year that each rate is in effect.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "small-business-deduction",
+   "salary-or-dividends",
+   "capital-dividend-account"
+  ]
+ },
+ {
+  "slug": "capital-dividend-account",
+  "name": "Capital dividend account: tax-free dividends",
+  "short": "Capital dividend account",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Business owners",
+  "for": [
+   "business owner",
+   "investor"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Your corporation can pay out the tax-free part of its capital gains to you as a capital dividend, with no personal tax.",
+  "answer": "A private corporation tracks tax-free amounts in its capital dividend account (CDA). The most common one is the non-taxable half of capital gains. The corporation can pay that balance to Canadian-resident shareholders as a capital dividend, and no part of it is included in the shareholder's income. The corporation must file an election on Form T2054 before or when it pays the dividend.",
+  "who": "A private corporation with a positive CDA balance, paying shareholders who live in Canada. The balance comes from sources such as the non-taxable part of capital gains and certain life insurance proceeds.",
+  "amounts": [
+   {
+    "label": "Non-taxable portion of a capital gain",
+    "value": "50%",
+    "source": 4
+   },
+   {
+    "label": "Part III tax on an excess election",
+    "value": "60%",
+    "source": 3
+   },
+   {
+    "label": "Election form",
+    "value": "T2054",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "File Form T2054 by the day the dividend becomes payable, or the first day any part is paid if earlier",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "Form T2054 filed with the CRA; Schedule 89 can verify the balance. Done by a CPA.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2054, T2SCH89"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 83(2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-83.html"
+  },
+  "steps": [
+   {
+    "step": "Work out your CDA balance",
+    "detail": "Add the non-taxable part of capital gains and other CDA items, then subtract capital dividends already paid."
+   },
+   {
+    "step": "Get a directors' resolution",
+    "detail": "The resolution declares the dividend and authorizes the election."
+   },
+   {
+    "step": "File Form T2054 on time",
+    "detail": "Attach the resolution and a schedule that shows the CDA balance just before the election."
+   },
+   {
+    "step": "Pay the dividend",
+    "detail": "The shareholder reports nothing on the T1 for a valid capital dividend."
+   }
+  ],
+  "needs": [
+   "CDA balance calculation",
+   "Directors' resolution",
+   "Form T2054",
+   "Schedule 89 if you want the CRA to verify the balance"
+  ],
+  "watch_outs": [
+   "The election must cover the full amount of each dividend (ITA 83(2)). One dividend cannot be paid partly from the CDA and partly from another source, so use separate dividends for each.",
+   "Electing more than your balance triggers Part III tax of 60% of the excess, plus interest.",
+   "If you miss the election date you can file late, but you pay a late-filing penalty.",
+   "Anti-avoidance rules can turn a capital dividend into a taxable dividend if the arrangement exists mainly to receive it."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "A capital dividend is paid with no personal tax. A taxable dividend of the same size would be grossed up and taxed after the dividend tax credit. The saving equals the personal tax you would otherwise owe on that amount, which rises with your bracket."
+  },
+  "finance_measure": "Non-taxation of capital dividends",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "1.2 Certain dividends, called capital dividends, may be paid tax-free by private corporations to their Canadian-resident shareholders. This means that no part of the dividend is included in computing the shareholder's income.",
+    "figure": "Canadian-resident",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "1.8 The election is made by completing and filing Form T2054, Election for a Capital Dividend Under Subsection 83(2) with the CRA by the election due date.",
+    "figure": "T2054",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "1.11 Although no part of the excess amount will be included in the income of a recipient shareholder resident in Canada, the corporation itself will be subject to an additional tax (called the Part III tax) that is 60% of the excess amount plus interest until the date of payment.",
+    "figure": "60%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the non-taxable portion increased to 50% of a capital gain for dispositions made after October 17, 2000.",
+    "figure": "50%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-83.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(a) the dividend shall be deemed to be a capital dividend to the extent of the corporation's capital dividend account immediately before the particular time",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Because an election must be made on the full amount of the dividend, this means it may not specify that the dividend is payable partly from the corporation's CDA and partly from another source.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-83.html",
+    "publisher": "Justice Laws Website",
+    "quote": "the corporation so elects in respect of the full amount of the dividend, in prescribed manner and prescribed form and at or before the particular time",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "keep-profits-in-the-company",
+   "salary-or-dividends"
+  ],
+  "done_by_kind": "a CPA"
+ },
+ {
+  "slug": "family-dividends-tosi",
+  "name": "Dividends to family members under the split income (TOSI) rules",
+  "short": "Family dividends and TOSI",
+  "jurisdiction": "federal+ontario",
+  "kind": "exemption",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Dividends paid to family shareholders are taxed at the top rate unless an exception applies, such as 20 hours a week in the business.",
+  "answer": "Tax on split income (TOSI) is a special tax on certain income received from a related business, including dividends on private company shares. It adds tax at the highest individual rate. Several exclusions switch it off. You work on average 20 hours or more a week in the business. You are 25 or older and own excluded shares, which also need less than 90% of the company's income from services and a company that is not a professional practice. At 18 to 24, only a reasonable return on your own arm's length capital, or a safe harbour return, is excluded. Or your spouse is 65 or older and would qualify.",
+  "who": "Family members who receive dividends from a corporation run by a relative. The exclusions depend on your age (18 to 24 and 25 or older are tested differently), your hours, your share ownership, the type of business, or your spouse's age and status.",
+  "amounts": [
+   {
+    "label": "Hours per week that meet the excluded business test (average)",
+    "value": "20 hours",
+    "source": 1
+   },
+   {
+    "label": "Minimum age for the excluded shares exclusion",
+    "value": "25",
+    "source": 2
+   },
+   {
+    "label": "Minimum ownership for excluded shares (votes and value)",
+    "value": "10%",
+    "source": 3
+   },
+   {
+    "label": "Spouse age that can pass the exclusion to you",
+    "value": "65",
+    "source": 4
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "April 30, 2027 with your 2026 return (June 15 if self-employed)",
+   "type": "filing"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "T1 line 40424 (federal tax on split income), with Form T1206. Done by a CPA.",
+   "t1_line": "40424",
+   "on_line": "ON428 line 61510 (line number from the 2025 form)",
+   "form": "T1206"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 120.4",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.4.html"
+  },
+  "steps": [
+   {
+    "step": "Check if you are a specified individual",
+    "detail": "Most family members who receive private company dividends are."
+   },
+   {
+    "step": "Test each exclusion",
+    "detail": "Excluded business (20 hours a week), excluded shares (age 25, 10% ownership, less than 90% service income, not a professional corporation), reasonable return or safe harbour return (ages 18 to 24), or a spouse aged 65 or more."
+   },
+   {
+    "step": "Keep proof",
+    "detail": "Keep time records, share records and the corporation's income mix in case the CRA asks."
+   },
+   {
+    "step": "Complete Form T1206",
+    "detail": "If TOSI applies, file T1206 and report the tax on line 40424."
+   }
+  ],
+  "needs": [
+   "Hours worked in the business",
+   "Share ownership records",
+   "Corporation's service income share",
+   "Form T1206"
+  ],
+  "watch_outs": [
+   "Excluded shares need every condition: you are 25 or older, own 10% or more of the votes and value, less than 90% of the corporation's business income is from services, it is not a professional corporation (accountant, dentist, lawyer, doctor, veterinarian, chiropractor), and its income does not come from another related business.",
+   "If you are 18 to 24, the excluded shares exclusion does not apply. Only a reasonable return on your own arm's length capital, or a safe harbour return (up to a prescribed interest rate on the value of property you contributed), is excluded. The 20-hour rule can still apply.",
+   "The dividend tax credit can still reduce the tax, but TOSI is charged at the top rate on the whole amount.",
+   "You also meet the excluded business test if you were actively engaged in the business in any five earlier years.",
+   "If you are under 18 at year end, most private company dividends you receive are split income, and the adult exclusions do not apply."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "No single figure: the result depends on whether an exclusion applies and on the family member's other income. If TOSI does not apply, dividends paid to a family member with no other income can be taxed at that person's lower brackets. If it applies, the dividend is taxed at the highest individual rate. The difference depends on the recipient's other income."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If the individual works in the business an average of 20 hours or more per week during the portion of the year that the business operates, they are considered to have met the excluded business exception in the tax year.",
+    "figure": "20 hours",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you were at least 25 years of age at the end of the year and you received any of the following:",
+    "figure": "25",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the specified individual owns 10% or more of shares of the capital stock of the corporation, determined by reference to their fair market value relative to all of the issued and outstanding shares of the capital stock of the corporation, and to the votes that could be cast at an annual meeting of the shareholders of the corporation",
+    "figure": "10%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "if the amount was included in calculating the income of your spouse or common-law partner who was at least 65 years of age at the end of the years",
+    "figure": "65",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.4.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(2) There shall be added to a specified individual's tax payable under this Part for a taxation year the highest individual percentage for the year multiplied by the individual's split income for the year.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you were under 18 years of age at the end of the year, the following amounts are considered split income:",
+    "figure": "18",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "less than 90% of the business income of the corporation, for the corporation's last tax year before that time, is from the provision of services ... the corporation is not a professional corporation that carries on the professional practice of an accountant, dentist, lawyer, medical doctor, veterinarian, or chiropractor",
+    "figure": "90%",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "you were between 18 and 24 years of age at the end of the year and the amount you received is any of the following: your safe harbour capital return for the years an amount that represents a reasonable return from your arm's length capital contributions",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "salary-or-dividends",
+   "keep-profits-in-the-company"
+  ],
+  "done_by_kind": "a CPA"
+ },
+ {
+  "slug": "individual-pension-plan",
+  "name": "Individual pension plan for owner-managers",
+  "short": "Individual pension plan (IPP)",
+  "jurisdiction": "federal+ontario",
+  "kind": "registered plan",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "The IPP rules are law for 2026. The new IPP rules in Budget 2026, including the 200% surplus limit, are a proposal and are not yet law. They are not in a bill: Bill C-43, the Budget 2026 bill (in House committee), does not list them in its summary.",
+  "summary": "Your corporation can fund a defined benefit pension for you, with deductible contributions and tax-sheltered growth.",
+  "answer": "An individual pension plan (IPP) is a defined benefit pension with fewer than four members, at least one related to the employer. It provides pension benefits to owner-managers, and employer contributions are tax-deductible while earnings are sheltered. The defined benefit limit is $3,932.22 per year of service for 2026. Budget 2026 proposes new IPP rules from 2027 and 2028.",
+  "who": "Owner-managers who are paid salary by their corporation and want it to fund a pension for them. The plan needs fewer than four members, at least one related to the employer.",
+  "amounts": [
+   {
+    "label": "2026 defined benefit limit per year of service",
+    "value": "$3,932.22",
+    "source": 1
+   },
+   {
+    "label": "Maximum members to be an IPP",
+    "value": "fewer than four",
+    "source": 2
+   },
+   {
+    "label": "Proposed surplus limit (assets over this share of liabilities makes the plan revocable)",
+    "value": "200%",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "No set date. Set up and funding are done with an actuary and registration with the CRA",
+   "type": "rolling"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "Corporation deducts the contributions on its T2; the plan is registered with the CRA and the pension adjustment is reported on your T4. Done by an actuary and a CPA.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "Plan registration with the CRA; T4 pension adjustment"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 147.1; Income Tax Regulations, s. 8300(1)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-147.1.html"
+  },
+  "steps": [
+   {
+    "step": "Check your pay history",
+    "detail": "An IPP covers you as an employee of the corporation, so the plan rests on the salary the corporation pays you."
+   },
+   {
+    "step": "Get an actuarial valuation",
+    "detail": "An actuary works out the contribution the plan needs each year."
+   },
+   {
+    "step": "Register the plan with the CRA",
+    "detail": "Employer-sponsored pension plans must apply for registration under the Income Tax Act."
+   },
+   {
+    "step": "Report the pension adjustment",
+    "detail": "Your pension adjustment lowers next year's RRSP room, so track it."
+   }
+  ],
+  "needs": [
+   "Salary history on T4s",
+   "Actuarial valuation",
+   "Plan documents",
+   "Registration with the CRA"
+  ],
+  "watch_outs": [
+   "A pension adjustment reduces your RRSP deduction room for the following year.",
+   "The CRA applies extra conditions to IPPs that other registered pension plans do not face.",
+   "Budget 2026 proposes new rules: a wider IPP definition from January 1, 2027, and anti-avoidance rules and a 200% surplus limit from January 1, 2028.",
+   "Set-up and actuary fees apply, and the plan is a long-term commitment."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes to widen the IPP definition from January 1, 2027, with a 200% surplus limit and anti-avoidance rules from January 1, 2028.",
+   "status": "proposed",
+   "source": 6
+  },
+  "value": {
+   "illustrative": "No single figure: what an IPP allows depends on your age, salary, years of service and investment assumptions. Whether an IPP allows larger deductible contributions than an RRSP depends on your age, salary, years of service and investment assumptions. It needs an actuary's estimate, so there is no standard figure."
+  },
+  "finance_measure": "Registered Pension Plans",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| 2026 | $35,390 | $3,932.22 | $33,810 | $17,695 | $74,600 | $85,000",
+    "figure": "$3,932.22",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-pension-plans-glossary.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "the plan has fewer than four members and at least one of the them is related to a participating employer in the plan; or",
+    "figure": "fewer than four",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to impose a new condition that an IPP must satisfy to maintain its RPP registration. If the value of an IPP's assets exceeds 200 per cent of its pension liabilities, the plan would become a \"revocable plan\" for RPP registration purposes.",
+    "figure": "200 per cent",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "IPPs provide businesses with a mechanism to provide pension benefits to owner-managers in respect of their employment.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to expand the IPP definition to include defined benefit RPPs under which all members are either related to a participating employer or do not deal at arm's length with any member related to a participating employer. ... This measure would apply as of January 1, 2027.",
+    "figure": "January 1, 2027",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4099/registered-pension-plan-guide.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Registration under the Act results in preferred tax treatment for the plan (that is, contributions to the plan by the employer and by employees are tax-deductible and investment earnings are tax-sheltered).",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "rrsp-deduction",
+   "salary-or-dividends"
+  ],
+  "done_by_kind": "an actuary and a CPA"
+ },
+ {
+  "slug": "sred-credits",
+  "name": "Scientific research (SR&ED) tax credits",
+  "short": "SR&ED tax credits",
+  "jurisdiction": "federal+ontario",
+  "kind": "refundable credit",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "The credits above are law. The Budget 2026 expansion of SR&ED in the 2027 line is a proposal. It is not yet law and is not in a bill: Bill C-43, the Budget 2026 bill (in House committee), does not list it in its summary.",
+  "summary": "A Canadian-controlled private corporation can earn a refundable federal credit of 35% on eligible research spending up to an annual limit, plus Ontario credits.",
+  "answer": "The federal SR&ED program gives a 35% investment tax credit on qualified research spending up to $6 million a year for most CCPCs, and 15% above that. For a qualifying corporation, the credit on current spending is 100% refundable, so you get cash even with no tax owing. Ontario adds an 8% refundable innovation tax credit and a 3.5% non-refundable research and development credit. The Ontario innovation credit lowers the spending that earns the federal credit.",
+  "who": "A corporation that does scientific research or experimental development in Canada. The 35% rate needs a CCPC. The Ontario credits need a permanent establishment in Ontario and research done in Ontario.",
+  "amounts": [
+   {
+    "label": "Federal enhanced credit rate for CCPCs (up to the expenditure limit)",
+    "value": "35%",
+    "source": 1
+   },
+   {
+    "label": "Maximum expenditure limit for tax years beginning after December 15, 2024",
+    "value": "$6 million",
+    "source": 2
+   },
+   {
+    "label": "Federal basic rate, and rate above the limit",
+    "value": "15%",
+    "source": 3
+   },
+   {
+    "label": "Ontario innovation tax credit rate (refundable)",
+    "value": "8%",
+    "source": 4
+   },
+   {
+    "label": "Ontario research and development tax credit rate (non-refundable)",
+    "value": "3.5%",
+    "source": 5
+   },
+   {
+    "label": "Time to file Form T661 after the tax year end (corporations)",
+    "value": "18 months",
+    "source": 6
+   }
+  ],
+  "deadline": {
+   "date": "2028-06-30",
+   "words": "For a corporation with a calendar 2026 tax year, file Form T661 and Schedule 31 by June 30, 2028. That is 12 months after the T2 due date of June 30, 2027, or 18 months after year end",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "T2 Schedule 31 and Form T661; Ontario Schedule 566 (innovation credit) and Schedule 508 (research credit). Done by a CPA with SR&ED experience.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T661, T2 Schedule 31, Ontario Schedules 566 and 508"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 127(10.1) and (10.2)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.html"
+  },
+  "steps": [
+   {
+    "step": "Check the work qualifies",
+    "detail": "Work must meet the SR&ED definition: systematic investigation in science or technology by experiment or analysis."
+   },
+   {
+    "step": "Add up eligible spending",
+    "detail": "Wages, materials, contract costs and, for spending after December 15, 2024, capital expenditures."
+   },
+   {
+    "step": "Work out your expenditure limit",
+    "detail": "The $6 million limit shrinks as your taxable capital passes $15 million, and associated companies share it."
+   },
+   {
+    "step": "File with the T2",
+    "detail": "File Form T661 and Schedule 31, and Ontario Schedules 566 and 508. For a calendar 2026 year the T2 is due June 30, 2027 and the SR&ED deadline is June 30, 2028, but the CRA advises filing the SR&ED forms with the T2."
+   }
+  ],
+  "needs": [
+   "Project descriptions and technical records",
+   "Payroll and time records for staff on projects",
+   "Invoices for materials and contract work",
+   "Prior year taxable income and taxable capital"
+  ],
+  "watch_outs": [
+   "Refund rates differ. For a qualifying corporation, the 35% credit on current spending is 100% refundable and on capital spending 40% refundable. Excluded corporations get only 40% of the credit refunded, and a CCPC that is not a qualifying corporation gets no refund on spending above the limit.",
+   "The Ontario innovation credit counts as government assistance for the federal claim, so it lowers the spending that earns the 35% credit. On $200,000, a $16,000 Ontario credit leaves $184,000 for the federal credit.",
+   "The 3.5% Ontario R&D credit is also government assistance unless you renounce it by the filing due date. If you claim it, it is $6,440 (3.5% of $184,000) and it lowers the federal base to $177,560 and the federal credit to $62,146. You then get $78,146 refundable plus a $6,440 credit that only reduces Ontario tax, with carryback and carryforward if unused.",
+   "The Ontario innovation credit covers spending up to $3 million a year (a $240,000 credit at most), and it shrinks when prior-year taxable income passes $500,000 and is nil at $800,000.",
+   "A claim filed after the 18 month deadline cannot be accepted. For a calendar 2026 year that is June 30, 2028."
+  ],
+  "in_2027": {
+   "line": "Budget 2026 proposes to expand SR&ED to cover regulatory-approval testing and the cost of registering intellectual property. It is not yet law.",
+   "status": "proposed",
+   "source": 7
+  },
+  "value": {
+   "scenario": "Your small qualifying CCPC has a calendar 2026 tax year and spends $200,000 on current SR&ED in Ontario, with no other government assistance and no proxy amount. You claim the 8% Ontario innovation credit, which is $16,000, and you renounce the 3.5% Ontario R&D credit. The innovation credit counts as government assistance, so the federal base is $184,000 and the 35% federal credit is $64,400. Together that is $80,400, both refundable. The T2 is due June 30, 2027 and the SR&ED forms by June 30, 2028",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 16000
+    },
+    {
+     "kind": "fixed",
+     "amount": 64400
+    }
+   ],
+   "note": "These are corporate credits, the same at every personal income level. If you claim the 3.5% Ontario R&D credit instead of renouncing it, the federal credit falls to $62,146 (35% of $177,560), so you get $78,146 refundable plus a $6,440 Ontario credit that only reduces Ontario tax. The Ontario credit lowers the federal base, and the federal credit lowers the pool of expenses you can deduct.",
+   "person": "a small qualifying CCPC with a calendar 2026 tax year, T2 return due June 30, 2027"
+  },
+  "finance_measure": "Scientific Research and Experimental Development Investment Tax Credit (refundable portion)",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/sred-claim/investment-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Qualifying corporations (see section 4.2) other than excluded corporations | 35% | 100% | 40% | 15% | 40%",
+    "figure": "35%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/sred-claim/investment-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "$6 million for tax years beginning after December 15, 2024",
+    "figure": "$6 million",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/sred-claim/investment-tax-credit.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The basic ITC rate is 15% on qualified SR&ED expenditures for corporations, individuals, trusts, and partners in a partnership.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/page/ontario-innovation-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "For taxation years that commence after May 31, 2016, the tax credit rate is 8%",
+    "figure": "8%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/page/ontario-research-and-development-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "For taxation years that commence after May 31, 2016, the tax credit rate is 3.5%",
+    "figure": "3.5%",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/filing-requirements-policy.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A corporation will have up to 18 months after the end of the tax year in which an SR&ED expenditure was incurred to include an SR&ED expenditure with the prescribed information (see section 4.0) in respect of the expenditure on Form T661",
+    "figure": "18 months",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "Budget 2026 proposes to expand the activities and expenditures eligible under the SR&ED program.",
+    "figure": "Budget 2026",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/investment-tax-credit-policy.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "For tax years beginning after December 15, 2024, the expenditure limit of a CCPC begins to decrease when the taxable capital employed in Canada during the previous tax year reaches $15 million. The expenditure limit becomes nil when the previous year's taxable capital reaches $75 million.",
+    "figure": "$15 million",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.ontario.ca/page/ontario-innovation-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "for taxation years that commence after May 31, 2016, the maximum tax credit amount is $240,000",
+    "figure": "$240,000",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/assistance-contract-payments-policy.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A provincial or territorial R&D tax credit is government assistance and it will reduce a claimant's pool of deductible SR&ED expenditures and the qualified SR&ED expenditures.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.ontario.ca/page/ontario-innovation-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "The Ontario Research and Development Tax Credit, Ontario Business Research Institute Tax Credit, Ontario Innovation Tax Credit and federal Scientific Research and Experimental Development investment tax credit are not government assistance for purposes of determining the Ontario Innovation Tax Credit qualified expenditures.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/assistance-contract-payments-policy.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "In circumstances where the claimant renounces the provincial R&D tax credits, the pool of deductible SR&ED expenditures and the qualified SR&ED expenditures would not be reduced by the provincial or territorial R&D tax credit if renounced by the filing-due date of the income tax return.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 13,
+    "url": "https://www.ontario.ca/page/ontario-research-and-development-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "However, the Ontario Innovation Tax Credit is one form of government assistance that reduces eligible expenditures for the tax credit. ... The tax credit can only be used to reduce the Ontario corporate income tax payable. ... carried back three years to tax years ending after December 31, 2008 ... carried forward 20 years",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 14,
+    "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/filing-requirements-policy.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The filing due date for a T2, Corporation Income Tax Return, is 6 months after the end of the tax year. ... the SR&ED reporting deadline is 12 months after the tax return filing due date.",
+    "figure": "12 months",
+    "primary": true
+   }
+  ],
+  "related": [
+   "small-business-deduction"
+  ],
+  "done_by_kind": "a CPA with SR&ED experience"
+ },
+ {
+  "slug": "intergenerational-business-transfer",
+  "name": "Sell the family business to your children at capital gains rates",
+  "short": "Family business transfer to kids",
+  "jurisdiction": "federal",
+  "kind": "strategy",
+  "topic": "Business owners",
+  "for": [
+   "business owner",
+   "farmer"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "You can sell qualifying shares of your company to a corporation your adult children control and keep capital gains treatment, if you meet strict tests.",
+  "answer": "Section 84.1 normally treats part of the price you receive from a corporation you do not deal with at arm's length as a dividend, not a capital gain. Since 2024, subsections 84.1(2.31) and (2.32) let you avoid that on qualifying shares sold to a corporation controlled by your adult children. You must give up control and ownership, hand over management, and complete Form T2066 on time.",
+  "who": "A Canadian-resident individual selling qualified small business corporation shares or family farm or fishing corporation shares to a corporation controlled by one or more children aged 18 or older, for sales on or after January 1, 2024. A child includes a grandchild, niece or nephew.",
+  "amounts": [
+   {
+    "label": "Minimum age of each child controlling the buyer",
+    "value": "18",
+    "source": 2
+   },
+   {
+    "label": "Immediate transfer: time to step back and sell remaining shares",
+    "value": "36 months",
+    "source": 3
+   },
+   {
+    "label": "Gradual transfer: time to step back on management",
+    "value": "60 months",
+    "source": 4
+   },
+   {
+    "label": "Gradual transfer: time to sell down your interest",
+    "value": "10 years",
+    "source": 5
+   }
+  ],
+  "deadline": {
+   "date": "2027-04-30",
+   "words": "Complete Form T2066 by your filing due date for the year of the sale (April 30, 2027 for a 2026 sale; June 15 if self-employed). Keep it in your records; do not send it to the CRA",
+   "type": "filing"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "Form T2066 (election) completed and kept in your records, not filed; report the sale on your T1 (Schedule 3). Done by a CPA and a tax lawyer.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2066"
+  },
+  "law": {
+   "cite": "Income Tax Act, s. 84.1(2.31) and (2.32)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-84.1.html"
+  },
+  "steps": [
+   {
+    "step": "Confirm the shares qualify",
+    "detail": "They must be qualified small business corporation shares or family farm or fishing corporation shares."
+   },
+   {
+    "step": "Choose immediate or gradual",
+    "detail": "Immediate has a 36 month window. Gradual spreads the sale and step back across 60 months to 10 years."
+   },
+   {
+    "step": "Document the sale",
+    "detail": "Use a written agreement and, ideally, a valuation report, since Form T2066 asks about both."
+   },
+   {
+    "step": "Complete Form T2066",
+    "detail": "You and the children make the election on the form by your filing due date for the year of the sale. Keep it with your records in case the CRA asks."
+   }
+  ],
+  "needs": [
+   "Share sale agreement",
+   "Valuation report",
+   "Corporate structure chart",
+   "Completed Form T2066"
+  ],
+  "watch_outs": [
+   "You and your spouse must stop controlling the companies and give up management within the time limits, or the election can fail.",
+   "You can use the exception once for the same business after 2023.",
+   "If the conditions are not met, section 84.1 applies and part of the price is treated as a taxable dividend, with no capital gains treatment.",
+   "The buyer must be a corporation controlled by the children, and your spouse is covered by the same limits as you."
+  ],
+  "in_2027": null,
+  "value": {
+   "illustrative": "No single figure: the result depends on your gain, your cost base, how much of the gain the lifetime exemption covers and whether the section 84.1 exception applies. If the exception applies, the gain is taxed as a capital gain, and qualified small business corporation shares may use the lifetime capital gains exemption. If section 84.1 applies instead, part of the price is a deemed dividend, taxed at higher rates with no exemption. The difference depends on the gain and your adjusted cost base."
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-84.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) for the purposes of this Act, a dividend shall be deemed to be paid to the taxpayer by the purchaser corporation and received by the taxpayer from the purchaser corporation at the time of the disposition in an amount determined by the formula",
+    "figure": "dividend",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-84.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(ii) the purchaser corporation is controlled by one or more children (within the meaning of paragraph (2.3)(a), in this subsection referred to as the \"child\" or \"children\") of the taxpayer, each of whom is 18 years of age or older, and",
+    "figure": "18",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-84.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(e) within 36 months after the disposition time and at all times thereafter, the taxpayer and a spouse or common-law partner of the taxpayer do not own, directly or indirectly,",
+    "figure": "36 months",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-84.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(h) subject to subsection (2.3), no later than 60 months after the disposition time or such greater period as is reasonable in the circumstances, the taxpayer and a spouse or common-law partner of the taxpayer have taken reasonable steps to",
+    "figure": "60 months",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-84.1.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(f) within 10 years after the disposition time (referred to in this subsection as the \"final sale time\") and at all times after the final sale time, the taxpayer and a spouse or common-law partner of the taxpayer do not own, directly or indirectly,",
+    "figure": "10 years",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2066/t2066-26e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "These rules apply to dispositions of shares that occur on or after January 1, 2024.",
+    "figure": "January 1, 2024",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2066/t2066-26e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "or before the filing due date of the transferor for the year the disposition of the subject shares occurs.",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2066/t2066-26e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Do not file this election, instead keep it in your records in case the CRA asks for it later.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "capital-dividend-account",
+   "keep-profits-in-the-company"
+  ],
+  "done_by_kind": "a CPA and a tax lawyer"
+ },
+ {
+  "slug": "ontario-employer-health-tax-exemption",
+  "name": "Ontario Employer Health Tax exemption",
+  "short": "Employer Health Tax exemption",
+  "jurisdiction": "ontario",
+  "kind": "exemption",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "Ontario employers with total payroll under $5 million do not pay Employer Health Tax on their first $1,000,000 of payroll.",
+  "answer": "Ontario's Employer Health Tax (EHT) is charged on Ontario payroll. Eligible employers with payroll under $5 million get an exemption of $1,000,000. If your payroll is under the exemption amount, you pay no EHT and do not need to file an annual return. If it is higher, you pay only on the amount above $1,000,000, at the rate that applies to your full payroll. Associated employers share one exemption.",
+  "who": "Eligible employers with Ontario payroll under $5 million, including associated employers combined. Registered charities can claim it even over $5 million. Governments and employers under government control are generally not eligible.",
+  "amounts": [
+   {
+    "label": "EHT exemption amount",
+    "value": "$1,000,000",
+    "source": 1
+   },
+   {
+    "label": "Payroll limit for the exemption (associated group combined)",
+    "value": "$5 million",
+    "source": 2
+   },
+   {
+    "label": "Rate on payroll up to $200,000",
+    "value": "0.98%",
+    "source": 3
+   },
+   {
+    "label": "Rate on payroll over $400,000",
+    "value": "1.95%",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2027-03-15",
+   "words": "March 15, 2027, but only if you must file: your 2026 Ontario payroll is above your exemption amount, you are not eligible for the exemption, you paid instalments, or your associated group is above its exemption. If your payroll stays under the exemption, no return is due.",
+   "type": "fixed-date"
+  },
+  "done_by": "you",
+  "claim": {
+   "where": "EHT annual return, only if you must file one. You claim the exemption by reducing instalments or on the return. Associated employers file the Associated Employers Exemption Allocation form",
+   "t1_line": null,
+   "on_line": null,
+   "form": "EHT annual return; Associated Employers Exemption Allocation form"
+  },
+  "law": {
+   "cite": "Employer Health Tax Act, R.S.O. 1990, c. E.11",
+   "url": "https://www.ontario.ca/laws/statute/90e11"
+  },
+  "steps": [
+   {
+    "step": "Add up Ontario payroll",
+    "detail": "Include all associated employers' Ontario payroll to see if the group is under $5 million."
+   },
+   {
+    "step": "Check whether you must file",
+    "detail": "If you are eligible and your payroll is under your exemption amount, you do not register for EHT or file a return. Associated employers may still have to register and file if the group's payroll is above the exemption."
+   },
+   {
+    "step": "Share the exemption",
+    "detail": "If you are associated with other employers, file the allocation form so the group uses one $1,000,000."
+   },
+   {
+    "step": "Claim it through instalments",
+    "detail": "Reduce instalments by your exemption amount. Monthly instalments start only when payroll passes $1.2 million."
+   },
+   {
+    "step": "File the annual return if you must",
+    "detail": "File by March 15 of the next year and pay any balance. Do this when your payroll is above your exemption or you paid instalments."
+   }
+  ],
+  "needs": [
+   "Ontario payroll totals",
+   "List of associated employers",
+   "EHT account number"
+  ],
+  "watch_outs": [
+   "The exemption disappears at $5 million of payroll, for you and for your associated group.",
+   "The tax rate is set by your total payroll before the exemption, so a payroll over $400,000 uses 1.95% on the amount above $1,000,000.",
+   "A missing associated employer on the allocation form can deny the exemption to the whole group.",
+   "The exemption amount is scheduled for an inflation adjustment on January 1, 2029."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your corporation has $175,000 of Ontario payroll in calendar 2026. With the exemption you pay no EHT; without it, 0.98% would be $1,715.",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 1715
+    }
+   ],
+   "max": {
+    "scenario": "Your Ontario payroll is $1,000,000 or more, under $5 million. The exemption removes $1,000,000 of payroll at 1.95%.",
+    "components": [
+     {
+      "kind": "fixed",
+      "amount": 19500
+     }
+    ]
+   },
+   "note": "This is employer tax saved, the same at every personal income level.",
+   "person": "a corporation with a calendar 2026 year and Ontario payroll (EHT return due March 15, 2027 if required)"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+    "publisher": "Government of Ontario",
+    "quote": "If you are an eligible employer with a total Ontario payroll of $1,800,000 per year, you would claim the exemption on the first $1,000,000 and pay EHT on the remaining $800,000 of your payroll for the year.",
+    "figure": "$1,000,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht/tax-exemption",
+    "publisher": "Government of Ontario",
+    "quote": "Employers with more than $5 million in annual Ontario payroll are not eligible to claim the EHT exemption. The only exception is for registered charities, which may still claim the exemption even if their payroll exceeds the $5 million threshold.",
+    "figure": "$5 million",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+    "publisher": "Government of Ontario",
+    "quote": "| Up to $200,000.00 | 0.98% ... | Over $400,000.00 | 1.95%",
+    "figure": "0.98%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+    "publisher": "Government of Ontario",
+    "quote": "You do not have to pay monthly instalments. File your annual return and pay EHT on or before March 15th of the following calendar year.",
+    "figure": "March 15th",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+    "publisher": "Government of Ontario",
+    "quote": "You must file an EHT annual return if: your annual Ontario payroll is greater than your exemption amount (or prorated portion of your exemption amount for partial year eligible employers) ... you remitted EHT instalments for the year",
+    "figure": "",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+    "publisher": "Government of Ontario",
+    "quote": "You do not have to pay EHT if you are eligible to claim the exemption and your company's annual Ontario payroll is below your exemption amount.",
+    "figure": "",
+    "primary": true
+   }
+  ],
+  "related": [
+   "small-business-deduction"
+  ]
+ },
+ {
+  "slug": "ontario-made-manufacturing-credit",
+  "name": "Ontario made manufacturing investment tax credit",
+  "short": "Ontario manufacturing credit",
+  "jurisdiction": "ontario",
+  "kind": "refundable credit",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A CCPC that buys or builds manufacturing buildings and equipment in Ontario can get a refundable credit of 15% of the cost, within annual limits.",
+  "answer": "The Ontario made manufacturing investment tax credit (OMMITC) is a refundable corporate credit for CCPCs that invest in buildings, and machinery and equipment, used for manufacturing or processing in Ontario. Since May 15, 2025 the rate is 15%, on up to $20 million of eligible spending a year, for a maximum credit of $3 million. Before that date it was 10% with a $2 million maximum.",
+  "who": "A CCPC with a permanent establishment in Ontario that invests in eligible Class 1 buildings or machinery and equipment for manufacturing or processing in Ontario. Other corporations can claim a 15% non-refundable version.",
+  "amounts": [
+   {
+    "label": "Credit rate for investments from May 15, 2025 (10% before)",
+    "value": "15%",
+    "source": 1
+   },
+   {
+    "label": "Annual eligible spending limit",
+    "value": "$20 million",
+    "source": 1
+   },
+   {
+    "label": "Maximum credit per year",
+    "value": "$3 million",
+    "source": 1
+   },
+   {
+    "label": "Last year for expenditures",
+    "value": "2029",
+    "source": 2
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Claim on the T2 return for the year the property becomes available for use (due June 30, 2027 for a calendar 2026 year)",
+   "type": "fixed-date"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "T2 Schedule 572 (Ontario Made Manufacturing Investment Tax Credit) and Schedule 5. Done by a CPA.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2 Schedule 572"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), ss. 53.3 and 97.2",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Confirm eligible property",
+    "detail": "Buildings in Class 1 where 90% of the floor space is used for manufacturing, or machinery and equipment for manufacturing or processing."
+   },
+   {
+    "step": "Check timing",
+    "detail": "The enhanced 15% rate applies when the property becomes available for use on or after May 15, 2025 and before January 1, 2030."
+   },
+   {
+    "step": "Add up eligible cost",
+    "detail": "Count spending up to the $20 million annual limit, shared across associated corporations."
+   },
+   {
+    "step": "File Schedule 572",
+    "detail": "Attach it to your T2 and enter the credit on Schedule 5."
+   }
+  ],
+  "needs": [
+   "Invoices and capital cost records",
+   "CCA class and available-for-use dates",
+   "List of associated corporations"
+  ],
+  "watch_outs": [
+   "You may have to repay the credit if you sell the property, change its use or move it out of Ontario within five years.",
+   "The $20 million limit is shared by associated corporations and prorated for short tax years.",
+   "The credit is repealed from January 1, 2030, and spending must be incurred by December 31, 2029.",
+   "Machinery and equipment after 2025 must fall under Class 43 paragraph (a) rules, not Class 53."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your small CCPC has a calendar 2026 tax year and puts $200,000 of eligible manufacturing equipment into service in 2026. Credit is 15%, refundable. You claim it on the T2 return due June 30, 2027.",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 30000
+    }
+   ],
+   "note": "This is a corporate refund, the same at every personal income level. The legal maximum is $3 million a year, shown in the amounts above.",
+   "person": "a small CCPC with a calendar 2026 tax year, T2 return due June 30, 2027"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax/ontario-made-manufacturing-investment-tax-credit-en.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A 15% refundable corporation income tax credit applies to eligible investments made after May 14, 2025, and before 2030, of up to $20 million in a tax year made by qualifying corporations, for a maximum credit of $3 million a year. Previously, the rate was 10% and the maximum credit was $2 million.",
+    "figure": "15%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/page/ontario-made-manufacturing-investment-tax-credit-and-expanded-ontario-made-manufacturing",
+    "publisher": "Government of Ontario",
+    "quote": "The OMMITC is repealed effective January 1, 2030, and expenditures must be incurred on or before December 31, 2029, in order to be eligible.",
+    "figure": "2029",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/page/ontario-made-manufacturing-investment-tax-credit-and-expanded-ontario-made-manufacturing",
+    "publisher": "Government of Ontario",
+    "quote": "The OMMITC is a refundable corporate income tax credit for Canadian-controlled private corporations (CCPCs). As of May 15, 2025, the rate is 15% and a qualifying corporation could receive a tax credit of up to $3 million a year.",
+    "figure": "$3 million",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/page/ontario-made-manufacturing-investment-tax-credit-and-expanded-ontario-made-manufacturing",
+    "publisher": "Government of Ontario",
+    "quote": "The repayment would be required if the credit is claimed and within the next five years, the particular property:",
+    "figure": "five years",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/provincial-territorial-corporation-tax/ontario-provincial-corporation-tax/ontario-made-manufacturing-investment-tax-credit-en.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "File a completed Schedule 572, Ontario Made Manufacturing Investment Tax Credit, with your return.",
+    "figure": "572",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-regional-opportunities-credit",
+   "small-business-deduction"
+  ],
+  "done_by_kind": "a CPA"
+ },
+ {
+  "slug": "ontario-regional-opportunities-credit",
+  "name": "Ontario regional opportunities investment tax credit",
+  "short": "Ontario regional investment credit",
+  "jurisdiction": "ontario",
+  "kind": "refundable credit",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A CCPC that builds or buys commercial or industrial buildings in designated Ontario regions gets a 10% refundable credit, but only for spending by December 31, 2026.",
+  "answer": "The regional opportunities investment tax credit (ROITC) is a 10% refundable corporate credit on eligible spending between $50,000 and $500,000 a year on commercial or industrial buildings in designated regions of Ontario. The maximum is $45,000 a year. The credit is repealed from January 1, 2027, and spending must be incurred on or before December 31, 2026.",
+  "who": "A CCPC with a permanent establishment in Ontario that invests in an eligible building in a designated region, with the property available for use in the tax year. Residential buildings do not qualify.",
+  "amounts": [
+   {
+    "label": "Credit rate",
+    "value": "10%",
+    "source": 1
+   },
+   {
+    "label": "Eligible spending range per year",
+    "value": "$50,000 to $500,000",
+    "source": 4
+   },
+   {
+    "label": "Maximum credit per year",
+    "value": "$45,000",
+    "source": 2
+   },
+   {
+    "label": "Last day for eligible spending",
+    "value": "December 31, 2026",
+    "source": 3
+   }
+  ],
+  "deadline": {
+   "date": "2026-12-31",
+   "words": "Spending must be incurred on or before December 31, 2026. Claim it on the T2 return (due June 30, 2027 for a calendar 2026 year)",
+   "type": "year-end"
+  },
+  "done_by": "a professional",
+  "claim": {
+   "where": "T2 Schedule 570 (Ontario Regional Opportunities Investment Tax Credit). Done by a CPA.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2 Schedule 570"
+  },
+  "law": {
+   "cite": "Taxation Act, 2007 (Ontario), s. 97.1",
+   "url": "https://www.ontario.ca/laws/statute/07t11"
+  },
+  "steps": [
+   {
+    "step": "Check the region",
+    "detail": "The property must be wholly in a designated region, such as Northern Ontario or listed southern counties."
+   },
+   {
+    "step": "Check the building",
+    "detail": "It must be a commercial or industrial building or structure in CCA class 1 or 6."
+   },
+   {
+    "step": "Confirm timing",
+    "detail": "Spending must be incurred by December 31, 2026 and the property must be available for use in the tax year you claim."
+   },
+   {
+    "step": "File Schedule 570",
+    "detail": "Attach it to your T2 return."
+   }
+  ],
+  "needs": [
+   "Invoices for construction or purchase",
+   "Property address and region code",
+   "CCA class details"
+  ],
+  "watch_outs": [
+   "The credit ends. Spending after December 31, 2026 does not qualify.",
+   "The first $50,000 of spending earns nothing, and spending above $500,000 earns no extra credit.",
+   "The temporary 20% rate applied only to property that became available for use before 2024."
+  ],
+  "in_2027": {
+   "line": "The credit is repealed effective January 1, 2027.",
+   "status": "law",
+   "source": 3
+  },
+  "value": {
+   "scenario": "Your small CCPC has a calendar 2026 tax year and spends $200,000 on an eligible building in a designated region. The credit is 10% of the amount over $50,000. You claim it on the T2 return due June 30, 2027.",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 15000
+    }
+   ],
+   "note": "This is a corporate refund, the same at every personal income level. The legal maximum is $45,000 a year, shown in the amounts above.",
+   "person": "a small CCPC with a calendar 2026 tax year, T2 return due June 30, 2027"
+  },
+  "finance_measure": null,
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.ontario.ca/document/regional-opportunities-investment-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "It is a 10% refundable Corporate Income Tax credit for corporations that invest more than $50,000 to construct, renovate or acquire eligible commercial and industrial buildings in these regions.",
+    "figure": "10%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.ontario.ca/document/regional-opportunities-investment-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "The maximum tax credit a corporation may receive in a year is $45,000 in respect of all eligible investments.",
+    "figure": "$45,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.ontario.ca/document/regional-opportunities-investment-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "The Regional Opportunities Investment Tax Credit is repealed effective January 1, 2027, and expenditures must be incurred on or before December 31, 2026, in order to be eligible.",
+    "figure": "December 31, 2026",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.ontario.ca/document/regional-opportunities-investment-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "The tax credit amount applies to expenditures more than $50,000 up to a maximum of $500,000.",
+    "figure": "$500,000",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/document/regional-opportunities-investment-tax-credit",
+    "publisher": "Government of Ontario",
+    "quote": "10% of ($200,000 - $50,000)",
+    "figure": "$50,000",
+    "primary": true
+   }
+  ],
+  "related": [
+   "ontario-made-manufacturing-credit"
+  ],
+  "done_by_kind": "a CPA"
+ }
+]

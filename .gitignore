@@ -1,0 +1,15 @@
+# working files that stay on this machine
+cache/
+sources/*
+!sources/t1-final-stats.csv
+!sources/tax-expenditures.csv
+!sources/ontario-combined-marginal.csv
+scripts/
+shots/
+cpa-review/
+data/notes/
+other-ais-report.md
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
