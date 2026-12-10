@@ -60,6 +60,8 @@ python3 build/test_engine.py    # tests the tax calculator
 python3 build/check_entries.py --all --quiet   # re-checks every quote against its live government page
 ```
 
+`build/publish.sh` rebuilds the site and publishes the `site/` folder to the `gh-pages` branch, which GitHub serves at tax.rainazar.com.
+
 Entries live in `data/entries/`, one JSON file per topic. [`build/WRITERS.md`](build/WRITERS.md) explains the format.
 
 ## License
