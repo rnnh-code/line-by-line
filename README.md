@@ -4,7 +4,7 @@ Line by Line lists the federal and Ontario tax credits, deductions, benefits and
 
 Each entry gives the rule in plain words, who qualifies, the deadline, the steps, the watch-outs, and the government sentence it rests on. Most also show what the move is worth at five incomes, from $40,000 to $300,000.
 
-**Website:** https://rnnh-code.github.io/line-by-line/
+**Website:** https://tax.rainazar.com/
 
 ![The Line by Line home page](.github/screenshot.png)
 
@@ -12,7 +12,7 @@ Each entry gives the rule in plain words, who qualifies, the deadline, the steps
 
 This site is not finished and no tax professional has checked it.
 
-On December 9, 2026, three AI models audited it: GPT scored it 6 out of 10, Gemini 7 and Grok 8. The serious problems they found have been fixed. **41 problems are still open.** They are listed on the [Known problems page](https://rnnh-code.github.io/line-by-line/known-issues.html) and in [`site/known-issues.json`](site/known-issues.json). Each entry an open problem touches says so in a red box, and in the files for AI.
+On December 9, 2026, three AI models audited it: GPT scored it 6 out of 10, Gemini 7 and Grok 8. The serious problems they found have been fixed. **41 problems are still open.** They are listed on the [Known problems page](https://tax.rainazar.com/known-issues.html) and in [`site/known-issues.json`](site/known-issues.json). Each entry an open problem touches says so in a red box, and in the files for AI.
 
 Use it as a map of what to ask about, and confirm anything you act on with the CRA, Ontario, or a tax professional. It is general information, not tax advice.
 
@@ -30,13 +30,13 @@ The site was built to be read by AI assistants as well as people.
 | [`site/schema.md`](site/schema.md) | What each field means |
 | [`site/known-issues.json`](site/known-issues.json) | The open problems |
 
-The [For AI page](https://rnnh-code.github.io/line-by-line/agents.html) has a ready-made prompt. Paste it into ChatGPT, Claude or Gemini and it will interview you, then match your answers to the entries.
+The [For AI page](https://tax.rainazar.com/agents.html) has a ready-made prompt. Paste it into ChatGPT, Claude or Gemini and it will interview you, then match your answers to the entries.
 
 ## How the dollar figures are worked out
 
 A small calculator works out the 2026 tax bill of an example person with and without each move. The difference is the figure shown. By default the person is a single Ontario employee who claims only the basic personal amount. Entries about couples, children or a business name their own example person, and price each person on their own return.
 
-The calculator counts federal tax, Ontario tax, the Ontario surtax, the Ontario tax reduction, the Ontario Health Premium and Ontario's low-income workers credit. It leaves out CPP and EI and the Canada employment amount. The [method page](https://rnnh-code.github.io/line-by-line/how.html) lists every rate it uses, with sources, and rebuilds the five example tax bills line by line.
+The calculator counts federal tax, Ontario tax, the Ontario surtax, the Ontario tax reduction, the Ontario Health Premium and Ontario's low-income workers credit. It leaves out CPP and EI and the Canada employment amount. The [method page](https://tax.rainazar.com/how.html) lists every rate it uses, with sources, and rebuilds the five example tax bills line by line.
 
 ## How it was checked
 
