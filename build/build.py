@@ -1145,6 +1145,7 @@ def main():
     w("breaks.json", full)
     idx_s = head + ', "entries": [\n' + ",\n".join(json.dumps(y, ensure_ascii=False, separators=(",", ":")) for y in idx) + "\n]}\n"
     w("breaks-index.json", idx_s)
+    w("CNAME", "tax.rainazar.com\n")   # the custom domain GitHub Pages serves
     w(".nojekyll", "")   # GitHub Pages serves the files as they are
     w("known-issues.json", json.dumps({"about": "Problems found by an outside AI audit on December 9, 2026 that are not fixed yet. Each is a lead, not a confirmed error.", "issues": KNOWN}, ensure_ascii=False, indent=1))
     w("known-issues.html", build_known())
