@@ -1,0 +1,467 @@
+{
+ "about": "Problems found by an outside AI audit on December 9, 2026 that are not fixed yet. Each is a lead, not a confirmed error.",
+ "issues": [
+  {
+   "id": "K01",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/spousal-rrsp.html, $5,000 contribution",
+   "problem": "The $1,352 first-column result uses a single worker's LIFT calculation without stating the spouse's income. If the contributor earns $40,000 and the spouse earns $60,000, family income eliminates LIFT both ways and the same deduction defers $1,102.50, a $250 difference. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
+   "proposed_fix": "Name both incomes and credits, calculate the family-income test before and after the contribution, and show both returns.",
+   "entries": [
+    "spousal-rrsp"
+   ]
+  },
+  {
+   "id": "K02",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/newcomer-first-year.html, July 1 arrival",
+   "problem": "The example uses full basic personal amounts without stating the pre-arrival income needed to establish entitlement. At $40,000 the displayed after-tax bill is $5,111. With prorated basic amounts for 184 of 365 days, the same bill is about $6,578. The choice can also change the saving when surtax applies. (source: https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html)",
+   "proposed_fix": "Specify Canadian-source and world income before July 1, apply the corresponding credit entitlement and show the calculation on each side of the sale.",
+   "entries": [
+    "newcomer-first-year"
+   ]
+  },
+  {
+   "id": "K03",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/rental-property-expenses.html, $12,000 of condo expenses",
+   "problem": "The example gives no rent or wage amount and silently treats the income column as total income before expenses. A reader earning $40,000 in wages and receiving $12,000 rent gets $2,936 of relief for $12,000 of expenses under the stated method. The page shows $2,694.",
+   "proposed_fix": "Specify wages and gross rent separately and identify whether the column includes the rent. Use those inputs in both tax bills.",
+   "entries": [
+    "rental-property-expenses"
+   ]
+  },
+  {
+   "id": "K04",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/secondary-suite-and-short-term-rental-rules.html, Airbnb example",
+   "problem": "The $2,414 first-column result assumes $40,000 already includes rental income before expenses. With $40,000 wages plus $10,000 rent, allowing the same $10,000 of expenses gives $2,555. The comparison also needs the number of non-compliant days because the denial is proportional. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html)",
+   "proposed_fix": "Give gross rent, wages, total rental days and non-compliant days in the worked row. Price the two specified cases.",
+   "entries": [
+    "secondary-suite-and-short-term-rental-rules"
+   ]
+  },
+  {
+   "id": "K05",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/immediate-expensing.html, 'Tax saved' table",
+   "problem": "The $3,115 at $75,000 compares deducting the full $10,000 computer with claiming zero depreciation. Ordinary Class 50 depreciation already recovers part of the cost, and expensing it now reduces later deductions. The heading and JSON classify the whole first-year reduction as tax saved. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-10.html)",
+   "proposed_fix": "Show ordinary first-year CCA beside immediate expensing. Label the difference as tax deferred by acceleration and the $3,115 as total first-year relief against a zero-CCA baseline.",
+   "entries": [
+    "immediate-expensing"
+   ]
+  },
+  {
+   "id": "K06",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/ecological-and-cultural-gifts.html, $50,000 land gift",
+   "problem": "At $40,000, the working shows tax falling from $4,611 to $450, while the headline says $7,714 saved. The extra $3,553 assumes a taxable sale of the land; keeping the land would generate no current gain, and selling it and donating the cash would also earn a donation credit. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/gifts-shares-stock-options-other-capital-property.html)",
+   "proposed_fix": "Name the alternative transaction. Show both complete returns for that comparison and identify the donation credit separately from tax avoided on a realized gain.",
+   "entries": [
+    "ecological-and-cultural-gifts"
+   ]
+  },
+  {
+   "id": "K07",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/lowest-rate-cut.html, 'Most a two-income family saves'",
+   "problem": "The page calls $840 a family maximum while its own calculation gives $436.94 for one person at the minimum basic personal amount. Two such earners give $873.88 under the same BPA-only assumptions. (source: https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf) (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html)",
+   "proposed_fix": "Attribute $840 to Finance Canada's illustrative family estimate. Remove the claim that it is a ceiling.",
+   "entries": [
+    "lowest-rate-cut"
+   ]
+  },
+  {
+   "id": "K08",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/top-up-tax-credit.html, $129 example",
+   "problem": "A reader cannot derive the top-up from 'credits worth $10,000' alone. Section 118(11) specifies eligible credits and limits the donation component. Two people with $10,000 of total federal credits can have different entitlements. (source: https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html?txthl=act)",
+   "proposed_fix": "Identify $10,000 as eligible credit dollars under the statutory formula, give a qualifying mix and sufficient tax payable, then show 7.14% × ($10,000 − $8,193.22) = $129.00.",
+   "entries": [
+    "top-up-tax-credit"
+   ]
+  },
+  {
+   "id": "K09",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/pool-medical-and-donations.html, 'Use the same amounts on the Ontario form'",
+   "problem": "The same receipts can produce different federal and Ontario claim amounts. With $6,000 of costs and $120,000 of net income, the federal floor of $2,890 leaves $3,110, while Ontario's $2,940 floor leaves $3,060. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html) (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
+   "proposed_fix": "Tell readers to reuse the eligible receipts and calculate each jurisdiction's allowable claim separately. Supply both partners' incomes in the $6,300 pooling example.",
+   "entries": [
+    "pool-medical-and-donations"
+   ]
+  },
+  {
+   "id": "K10",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/flow-through-shares.html, first-year relief",
+   "problem": "At $40,000 the figure tagged 'tax saved' is $5,611, although the model person owes only $4,611. The final $1,000 is Ontario's refundable credit. The entry explains the split in prose, but the figure exported to agents and shown in the list combines the payment with the reduction of tax owed. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
+   "proposed_fix": "Publish separate amounts for tax reduced and the refundable credit, with a total labelled first-year relief. Preserve those components in the short export.",
+   "entries": [
+    "flow-through-shares"
+   ]
+  },
+  {
+   "id": "K11",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/canada-training-credit.html, 'Credit on the example, paid even if you owe no tax'",
+   "problem": "The displayed $645 is a net gain. The refundable claim is $750, and $105 is the value of displaced federal tuition credit under the example's assumption that the taxpayer can use it this year. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45350-canada-training-credit.html)",
+   "proposed_fix": "Show $750 as the refundable amount, $105 as the tuition-credit offset and $645 as the net change. Give each field its own label in the export.",
+   "entries": [
+    "canada-training-credit"
+   ]
+  },
+  {
+   "id": "K12",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/oas-clawback.html, $680",
+   "problem": "At $120,000 the gross OAS repayment falls by $1,500. The $680 is the residual after comparing the $4,561 combined improvement with a separate $3,881 RRSP illustration. Labelling $680 simply as tax saved conceals which quantity a reader can expect to retain. (source: https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html)",
+   "proposed_fix": "Show line 23400, the repayment, taxable income and income tax on both returns. Label $1,500 as pension repayment avoided and $680 as the incremental net effect against the specified RRSP comparison.",
+   "entries": [
+    "oas-clawback"
+   ]
+  },
+  {
+   "id": "K13",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/tax-loss-selling.html, money type",
+   "problem": "The $1,482 at $75,000 is a current-year tax reduction. The page also describes buying the investment back after the superficial-loss window, giving it a lower cost base. In that scenario the headline 'tax saved' treats a timing benefit as permanent. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/calculating-reporting-your-capital-gains-losses.html)",
+   "proposed_fix": "Specify whether the investor exits or re-establishes the position. Label the amount as current-year relief and identify the deferred portion in the repurchase case.",
+   "entries": [
+    "tax-loss-selling"
+   ]
+  },
+  {
+   "id": "K14",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/capital-loss-carryback.html, earlier-year refund",
+   "problem": "The first column uses 2026 rates to show $952 for a carryback that must affect an earlier year. If the gain was in 2025, the same $5,000 taxable gain above $40,000 costs $977.50 at 14.5% federal plus 5.05% Ontario, with net income unchanged. The stand-in is disclosed on the detail page but the advertised refund has no claim year. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html)",
+   "proposed_fix": "Choose an eligible prior year, run that year's return before and after the carryback, and identify the year beside the refund.",
+   "entries": [
+    "capital-loss-carryback"
+   ]
+  },
+  {
+   "id": "K15",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/non-capital-loss-carryback.html, $20,000 loss",
+   "problem": "The example expressly allows carryback to 2023 to 2025, yet every refund uses the 2026 schedule. The federal component alone on a $20,000 reduction wholly inside the first bracket differs by $100 between 2025 and 2026, before Ontario interactions. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html)",
+   "proposed_fix": "Price the loss against one named prior year and keep that year's net income unchanged when recalculating taxable income.",
+   "entries": [
+    "non-capital-loss-carryback"
+   ]
+  },
+  {
+   "id": "K16",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/adjust-past-returns.html, missed $2,000 deduction",
+   "problem": "The tax year and deduction line are both unspecified. Some deductions reduce net income as well as taxable income, which can change LIFT. The published $511 assumes both a particular type of deduction and the 2026 schedule for a past return. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html)",
+   "proposed_fix": "Use a concrete example such as missed union dues on a 2025 return, calculate the actual reassessment difference and name that line and year in the summary.",
+   "entries": [
+    "adjust-past-returns"
+   ]
+  },
+  {
+   "id": "K17",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/private-health-services-plan.html, spouse and two-child examples",
+   "problem": "Both examples price a family plan on one self-employed person's return. The spouse's income and credits are missing, as is the claimant for the children's Ontario tax reduction. Those facts can change the tax available to reduce. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
+   "proposed_fix": "Specify each spouse's income, identify who claims the family amounts, and show both returns for the $3,000 and $4,500 examples.",
+   "entries": [
+    "private-health-services-plan"
+   ]
+  },
+  {
+   "id": "K18",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/rdsp.html, $3,500 versus $1,000 grant",
+   "problem": "The example person can be either the beneficiary or a contributing relative. The note identifies the two-year lag, but the figures depend on the beneficiary's applicable family income, which can differ from the contributor's income. (source: https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html) (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html)",
+   "proposed_fix": "Choose a beneficiary age, identify whose 2024 adjusted family net income the columns represent, and specify available grant entitlement for the $1,500 contribution.",
+   "entries": [
+    "rdsp"
+   ]
+  },
+  {
+   "id": "K19",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/resp-withdrawal-planning.html, $10,000 education payment",
+   "problem": "The student's enrolment duration and the grant portion of the payment are unstated. The usual first-13-week full-time limit is $8,000, and the parent in the comparison would not automatically earn the grant portion as ordinary investment income outside the RESP. (source: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/resp-bulletin-1.html)",
+   "proposed_fix": "Use an eligible student past the initial limit and specify the growth and grant amounts. Price the tax comparison on comparable earnings and report any grant separately.",
+   "entries": [
+    "resp-withdrawal-planning"
+   ]
+  },
+  {
+   "id": "K20",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/pension-income-splitting.html, alternative half-pension row",
+   "problem": "The $2,005 alternative at $75,000 uses a spouse with zero starting income and a $37,500 transfer. The only per-person working on the page uses a spouse with $10,000 starting income and a $10,000 transfer, which reconciles to $1,499. A reader cannot audit the alternative row from that table.",
+   "proposed_fix": "Generate separate before-and-after working for each household scenario, including alternative rows in HTML, Markdown and JSON.",
+   "entries": [
+    "pension-income-splitting"
+   ]
+  },
+  {
+   "id": "K21",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "checks/tax-maths-tests.txt, child care $8,000 at $40,000",
+   "problem": "The report passes $1,790.11. The shipped entry shows $1,143, with tax falling from about $1,443 to $300 after the parent's eligible-dependant claim is included. The passing line cannot validate the published scenario.",
+   "proposed_fix": "Run the check from the released scenario record and compare the independently expected result against the exported and rendered cells. Identify the build in the report.",
+   "entries": []
+  },
+  {
+   "id": "K22",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "checks/tax-maths-tests.txt, marginal at $30,000",
+   "problem": "The report passes 19.05%. For the site's default employee, LIFT absorbs all $859.06 of basic Ontario tax and still absorbs the tax on the next dollar. The premium stays at $300, so that dollar costs 14 cents. The test validates a statutory bracket rate while the method also discusses the employee's effective rate. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html) (source: https://www.taxtips.ca/taxrates/on.htm)",
+   "proposed_fix": "Keep the statutory-rate comparison and label its exclusions. Separately test the change from $30,000 to $30,001 and both sides of the credit and health-premium thresholds.",
+   "entries": []
+  },
+  {
+   "id": "K23",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "how.html, coverage row for refundable taxes on private-company investment income",
+   "problem": "The row excludes this measure as outside small owner-managed companies. A Canadian-controlled private corporation can accumulate refundable tax on investment income and obtain a dividend refund when it pays qualifying taxable dividends. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-6-pages-6-7-t2-return.html)",
+   "proposed_fix": "Map the measure to an owner-managed company entry and show a worked dividend refund using a stated opening account balance, dividend type and amount.",
+   "entries": []
+  },
+  {
+   "id": "K28",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks.md and agents.html (Copy the prompt with all the data inside)",
+   "problem": "breaks.md strips worth.note (130 of 132 entries), worth.max_values (29 of 32), claim form/line numbers, and done_by_kind even though agents.html instructs pasted-data chat assistants not to open links for steps 1 to 5. That hides critical caveats such as single $40k earners getting $0 CWB and $0 OSTC, GST/HST housing rebate overlap, and rrsp-deduct-later gaining ~$766 rather than $3,881.",
+   "proposed_fix": "Add worth.note, claim.where, done_by_kind (when a professional is required), and deadline.exceptions to each breaks.md entry, and flag overlap between first-time-buyers-gst-rebate and gst-hst-new-housing-rebate.",
+   "entries": []
+  },
+  {
+   "id": "K29",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks.json, breaks-index.json, and proposed.html (in_2027.status and has_proposed_2027_change)",
+   "problem": "in_2027.status 'announced' lumps four unlegislated Budget 2026 RRSP/RRIF merge consultations (rrsp-withdrawals-in-low-income-years, rrsp-meltdown, rrif-at-65, rrif-younger-spouse) together with statutory CRA indexed limits and sets has_proposed_2027_change to false; productivity-mega-deduction has in_2027.status 'proposed' with has_proposed_2027_change false; and proposed.html labels 21 budget-only proposals as 'proposed in a bill'.",
+   "proposed_fix": "Keep statutory indexed figures distinct from policy proposals, mark all Budget 2026 consultations and proposals as proposed with has_proposed_2027_change true (including productivity-mega-deduction), and update proposed.html headings to distinguish bills from budget-only proposals.",
+   "entries": []
+  },
+  {
+   "id": "K30",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "schema.md (line 52) and breaks/*.html for 5 rebates (worth.nature: 'paid')",
+   "problem": "schema.md defines worth.nature 'paid' as 'set by income' and HTML entry pages print 'worked out from your income', which is false for five non-income-tested rebates tagged paid (first-time-buyers-gst-rebate, gst-hst-new-housing-rebate, ontario-land-transfer-tax-refund, nrst-rebate, employee-gst-hst-rebate).",
+   "proposed_fix": "Add a dedicated 'rebate' nature or remove 'set by income' / 'worked out from your income' from the paid definition and HTML note so agents do not invent income tests on property or GST rebates.",
+   "entries": []
+  },
+  {
+   "id": "K31",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks.md and breaks-index.json (rrif-younger-spouse illustrative text)",
+   "problem": "rrif-younger-spouse begins its illustrative text with 'Using the example above, the forced withdrawal falls by about $9,143 a year ($27,000 minus $17,857)', referencing a $500,000 RRIF and ages 72 vs 62 that appear only in answer/amounts in the full entry file.",
+   "proposed_fix": "State the $500,000 RRIF balance and ages 72 vs 62 directly inside value.illustrative so breaks.md and breaks-index.json are self-contained.",
+   "entries": []
+  },
+  {
+   "id": "K36",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "index.html parent slip at $75,000",
+   "problem": "The slip says not to add figures unless two lines say they come from the same fees, then shows the child-care deduction ($2,522) and the CARE credit ($3,280) without that sentence. Both entries say those two come from the same fees and add.",
+   "proposed_fix": "Print on those two lines that they come from the same child-care fees and add, and keep the warning for the other rows.",
+   "entries": []
+  },
+  {
+   "id": "K37",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "index.html, Lower income December starter",
+   "problem": "The only year-end card for Lower income is the RDSP, which needs a disability and a $1,500 contribution. The script adds no other December move for that chip.",
+   "proposed_fix": "If nothing general closes on December 31, say so and lead with the groceries benefit, the workers benefit and the Ontario credits. Offer the RDSP only when Disability is also selected.",
+   "entries": []
+  },
+  {
+   "id": "K24",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/canada-learning-bond.html, alternative $2,000 row",
+   "problem": "The entry explains that $2,000 is the accumulated lifetime entitlement, but the index presents it as 'up to $2,000' beside the selected income and first-year example. Those are different periods. (source: https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html)",
+   "proposed_fix": "Keep $500 in the first-eligible-year example and display $2,000 separately as the lifetime total, with the qualifying-year history.",
+   "entries": [
+    "canada-learning-bond"
+   ]
+  },
+  {
+   "id": "K25",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/taxpayer-relief.html, $500 money type",
+   "problem": "The scenario assumes $500 of interest and penalties is cancelled and tags the result as tax saved. The entry itself confirms that the assessed income tax is still payable.",
+   "proposed_fix": "Label the amount 'penalties and interest waived' in the table, index and agent data.",
+   "entries": [
+    "taxpayer-relief"
+   ]
+  },
+  {
+   "id": "K26",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/ontario-tax-reduction.html, Who qualifies",
+   "problem": "The entry gives year-end Ontario residence as the residency condition and omits Canadian residence at the beginning of the year. A newcomer can therefore appear to qualify for the displayed $864. (source: https://www.ontario.ca/page/ontario-tax-reduction)",
+   "proposed_fix": "State both residency dates in the eligibility text and make the example parent a full-year Canadian resident with employment income.",
+   "entries": [
+    "ontario-tax-reduction"
+   ]
+  },
+  {
+   "id": "K27",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks.json, worth.working dollar precision",
+   "problem": "Independently rounded tax bills cannot always reproduce the displayed saving. For the $75,000 RRSP example the working shows $14,015 less $12,382, which reads as $1,633, while the full-precision difference is $1,632.50 and the published value is $1,632.",
+   "proposed_fix": "Retain decimal precision in machine-readable working and state the final rounding convention. Round the headline once from the unrounded difference.",
+   "entries": []
+  },
+  {
+   "id": "K32",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/first-time-buyers-gst-rebate.html, gst-hst-new-housing-rebate.html, and small-business-deduction.html",
+   "problem": "HTML entry pages omit status_note on the 3 law entries where has_pending_note is false, while breaks.json, breaks.md, and per-entry Markdown include them (hiding Bill 97's July 1 Ontario SBD rate split and Ontario Reg 196/26 payment rollout on HTML).",
+   "proposed_fix": "Render status_note on HTML entry pages whenever status_note is non-empty.",
+   "entries": [
+    "first-time-buyers-gst-rebate"
+   ]
+  },
+  {
+   "id": "K33",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/*.html vs breaks/*.md (amounts[].calc, finance_measure cost, and condition)",
+   "problem": "HTML entry pages omit 48 derived amounts[].calc explanations shown in Markdown/JSON, Markdown entry pages omit 40 federal fiscal cost lines ('What it costs Ottawa') shown in HTML, and 34 condition strings appear in JSON and index.html while absent from breaks.md and entry pages.",
+   "proposed_fix": "Align the HTML and Markdown entry templates so derived calculations, conditions, and fiscal cost lines appear consistently in both.",
+   "entries": []
+  },
+  {
+   "id": "K34",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "agents.html (prompt step 4) and breaks.md (null-worth strategies and watch-out lines)",
+   "problem": "Prompt step 4 tells agents to quote 'the worked line that follows those words' for every 'no single figure' strategy, though 7 of 27 null-worth strategies have no dollar worked line; breaks.md also stutters 'no single figure. No single figure:' on 4 entries and repeats near-duplicate watch-out sentences under 'Also:' on 13 strategies.",
+   "proposed_fix": "Broaden prompt step 4 to 'the worked illustration or explanation that follows those words', strip duplicate 'No single figure:' prefixes in value.illustrative, and suppress 'Also:' in breaks.md when watch_outs[0] duplicates catch.",
+   "entries": []
+  },
+  {
+   "id": "K38",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "index.html lede",
+   "problem": "The lede says each break is backed by the government's own sentence. The dollar figures are the site's worked examples. The green seal says that, below the numbers.",
+   "proposed_fix": "Put the seal's sentence in the lede: the rules are quoted from government pages, and the dollars are worked examples.",
+   "entries": []
+  },
+  {
+   "id": "K39",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/ontario-care-credit.md, What it is worth",
+   "problem": "$4,720, $3,280 and $1,360 are 59%, 41% and 17% of an $8,000 claim, but the entry never states those rates, and the quoted pieces of the 2025 table do not contain them. The dollar does not trace to a sentence or a shown calculation.",
+   "proposed_fix": "Print the income band and the rate beside each figure, from the CRA table row that produces it.",
+   "entries": [
+    "ontario-care-credit"
+   ]
+  },
+  {
+   "id": "K40",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "index.html situation chips on a phone",
+   "problem": "Lower income, New to Canada, Disability and Caregiver sit behind More situations. The default slip is an employee and includes an RRSP deduction the newcomer entry says usually cannot be claimed on a first return.",
+   "proposed_fix": "Show Lower income and New to Canada on the phone row.",
+   "entries": []
+  },
+  {
+   "id": "K41",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/canada-workers-benefit.md, sources 2 and 3",
+   "problem": "The Finance quote gives phase-out thresholds of $28,104 and $32,064. The key amounts use $27,392 and $31,251 from the other column of the CRA indexation table, and the entry does not say which column is 2026.",
+   "proposed_fix": "Label both columns with their years and point the key amounts at the 2026 column.",
+   "entries": [
+    "canada-workers-benefit"
+   ]
+  },
+  {
+   "id": "K35",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "nit",
+   "where": "agents.html (What comes back table) and how.html (figure count)",
+   "problem": "The first two rows of the example table on agents.html join worth.scenario and 'Example person:' without a period, and how.html still states '825 published figures' when breaks.json currently contains 840.",
+   "proposed_fix": "Insert a period before 'Example person:' in the agents.html table generator and update how.html to report the current 840 figures.",
+   "entries": []
+  }
+ ]
+}
