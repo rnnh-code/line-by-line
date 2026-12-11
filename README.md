@@ -1,12 +1,14 @@
-# Line by Line: legal ways to pay less tax in Ontario, 2026
+# Ontario Tax Breaks for AI
 
-Line by Line lists the federal and Ontario tax credits, deductions, benefits and planning moves an Ontario resident can use for the 2026 tax year. There are 194 entries: 185 in law, 2 proposed, and 7 that have ended but that people still search for.
+Every way to save on your 2026 taxes in Ontario, in one list your AI can read. Give it to your AI with last year's return and it tells you which ones fit.
+
+This site lists the federal and Ontario tax credits, deductions, benefits and planning moves an Ontario resident can use for the 2026 tax year. There are 194 entries: 185 in law, 2 proposed, and 7 that have ended but that people still search for.
 
 Each entry gives the rule in plain words, who qualifies, the deadline, the steps, the watch-outs, and the government sentence it rests on. Most also show what the move is worth at five incomes, from $40,000 to $300,000.
 
 **Website:** https://tax.rainazar.com/
 
-![The Line by Line home page](.github/screenshot.png)
+![The home page](.github/screenshot.png)
 
 ## Status: work in progress
 

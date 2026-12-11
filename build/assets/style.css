@@ -1,4 +1,4 @@
-/* Line by Line. A tax return you read instead of fill in.
+/* Ontario Tax Breaks for AI. A tax return you read instead of fill in.
    Paper, form ink, pale field green, one stamp red. System fonts only. */
 :root {
   --paper: #fafbf8;
@@ -42,6 +42,8 @@ a:hover { text-decoration-color: var(--ink); }
 .hero h1 { font: 700 clamp(32px, 4.9vw, 58px)/1.04 var(--serif); letter-spacing: -0.02em; margin: 0 0 18px; max-width: 17ch; }
 .hero h1 span { display: block; }
 .hero p.lede { font-size: clamp(16.5px, 1.7vw, 19px); line-height: 1.45; max-width: 52ch; margin: 0; color: var(--ink); }
+.hero p.lede.ai { margin-top: 10px; }
+.hero p.lede.ai a { font-weight: 600; }
 /* the slip: the five biggest lines for the reader, laid out like a tax slip */
 .slip { border: 2px solid var(--ink); background: var(--field); position: relative; }
 .slip h2 { font: 700 15px/1.25 var(--sans); margin: 0; padding: 9px 14px; background: var(--ink); color: var(--paper); }

@@ -1,4 +1,4 @@
-/* Line by Line: income chips, filters, saved list. No dependencies, no tracking. */
+/* Ontario Tax Breaks for AI: income chips, filters, saved list. No dependencies, no tracking. */
 (function () {
   var LEVELS = [40000, 75000, 120000, 180000, 300000];
   var store = {

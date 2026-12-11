@@ -13,3 +13,5 @@ other-ais-report.md
 __pycache__/
 *.pyc
 .DS_Store
+website-options/
+substack-draft.md
