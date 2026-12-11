@@ -241,7 +241,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes that the Minister of Finance, not the regulations, would set these limits and rates, starting with the 2026 calendar year.",
    "status": "proposed",
-   "source": 6
+   "source": 6,
+   "stage": "bill"
   },
   "value": {
    "scenario": "You are self-employed with no job income, and your net business income before this expense is the income shown. Your car costs $10,000 a year to run and 60% of the kilometres are for business, so you deduct $6,000",
@@ -448,22 +449,46 @@
    "stage": "bill"
   },
   "value": {
-   "scenario": "You buy a $10,000 computer for your business and it is ready for use in December 2026 (Class 50). The 100% rule lets you deduct all $10,000 in 2026. Without it, the enhanced first-year claim is three times the normal 27.5%, or $8,250. The figure is the tax on the extra $1,750 deducted in 2026.",
+   "scenario": "You buy a $10,000 computer for your business and it is ready for use in December 2026 (Class 50). The 100% rule lets you deduct all $10,000 in 2026. Without it, the enhanced first-year claim is three times the normal 27.5%, or $8,250. The figure is the tax on the extra $1,750 deducted in 2026, after the $8,250 you could claim anyway.",
    "person": "self-employed, with business income at this level before the deduction",
-   "lift": false,
    "nature": "deferred",
    "components": [
     {
-     "kind": "deduction",
-     "amount": 1750
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "other": "level",
+       "deduction": 8250
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "other": "level",
+       "deduction": 10000
+      }
+     ]
     }
    ],
    "max": {
     "scenario": "Total first-year relief from deducting the whole $10,000 in 2026, compared with deducting nothing. Most of it comes from the enhanced claim you would get anyway, and all of it is timing",
     "components": [
      {
-      "kind": "deduction",
-      "amount": 10000
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "other": "level"
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "other": "level",
+        "deduction": 10000
+       }
+      ]
      }
     ]
    },
@@ -1025,7 +1050,7 @@
     }
    ],
    "max": {
-    "scenario": "A plan covering you, your spouse and two children under 18, at the $4,500 limit. You claim the children for Ontario's tax reduction",
+    "scenario": "A plan covering you, your spouse and two children under 18, at the $4,500 limit. The children go on the return of whichever of you has the higher net income for Ontario's tax reduction: your spouse at $40,000, you at the other incomes",
     "components": [
      {
       "kind": "household",
@@ -1033,11 +1058,28 @@
        {
         "label": "You",
         "other": "level",
-        "dependants": 2
+        "dependants": {
+         "by_income": [
+          0,
+          2,
+          2,
+          2,
+          2
+         ]
+        }
        },
        {
         "label": "Your spouse",
-        "employment": 50000
+        "employment": 50000,
+        "dependants": {
+         "by_income": [
+          2,
+          0,
+          0,
+          0,
+          0
+         ]
+        }
        }
       ],
       "after": [
@@ -1045,11 +1087,28 @@
         "label": "You",
         "other": "level",
         "deduction": 4500,
-        "dependants": 2
+        "dependants": {
+         "by_income": [
+          0,
+          2,
+          2,
+          2,
+          2
+         ]
+        }
        },
        {
         "label": "Your spouse",
-        "employment": 50000
+        "employment": 50000,
+        "dependants": {
+         "by_income": [
+          2,
+          0,
+          0,
+          0,
+          0
+         ]
+        }
        }
       ],
       "couple": true
@@ -1521,7 +1580,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes to move the filing and balance-due dates to May 15 for all individuals, starting with the 2027 tax year, so your 2027 return would be due in 2028.",
    "status": "proposed",
-   "source": 3
+   "source": 3,
+   "stage": "budget"
   },
   "value": {
    "illustrative": "This does not cut your tax. It gives you until June 15, 2027 to file while the payment date stays April 30, 2027. The benefit is more time to finish your records, not more time to pay."

@@ -1424,7 +1424,8 @@
   "in_2027": {
    "line": "Bill C-43 would allow immediate expensing of most depreciable property on a permanent basis. It has not passed, so the half-year rule above still applies.",
    "status": "proposed",
-   "source": 9
+   "source": 9,
+   "stage": "bill"
   },
   "value": {
    "scenario": "Your job pays the income shown. You also collect $18,000 of rent on a condo and deduct $12,000 of current expenses, so $6,000 of rental income is taxed instead of $18,000",

@@ -348,7 +348,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes to merge the two credits into one 14% credit on $6,000 from 2027. Hours from both kinds of service already count together toward the 200.",
    "status": "proposed",
-   "source": 3
+   "source": 3,
+   "stage": "bill"
   },
   "value": {
    "scenario": "You volunteer 200 or more hours and claim the $6,000 amount",
@@ -394,6 +395,14 @@
     "quote": "there may be deducted the amount determined by multiplying $6,000 by the appropriate percentage for the taxation year if the individual",
     "figure": "$6,000",
     "primary": true
+   },
+   {
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "combining the Volunteer Firefighters Tax Credit and Search and Rescue Volunteers Tax Credit",
+    "figure": "Volunteers Tax Credit",
+    "primary": true,
+    "n": 5
    }
   ],
   "related": [
@@ -719,7 +728,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes an optional flat $1,000 for each eligible month, up to $12,000 a year, instead of the detailed method.",
    "status": "proposed",
-   "source": 3
+   "source": 3,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You rent your home and pay $18,000 a year in rent and utilities, and your ministry pay equals your income",
@@ -907,6 +917,11 @@
     "label": "Share of premiums that must be for medical costs in a private health plan",
     "value": "90%",
     "source": 3
+   },
+   {
+    "label": "A tax-free gift must be for",
+    "value": "a special occasion",
+    "source": 8
    }
   ],
   "deadline": {
@@ -944,7 +959,7 @@
    "A record of gifts and awards received during the year"
   ],
   "watch_outs": [
-   "Cash and near-cash gifts, including most gift cards, are always taxable. Only the CRA's non-cash gift rules apply.",
+   "Cash and near-cash gifts, including most gift cards, are always taxable. Only the CRA's non-cash gift rules apply. Non-cash gifts are tax-free only for a special occasion, such as a birthday or a religious holiday, so gifts given instead of pay are taxable.",
    "The $500 limit is a combined total for the year. Only the amount over $500 is taxable.",
    "Tuition your employer pays for you is not taxable only when the course mainly benefits the employer. Then you cannot claim the tuition credit.",
    "A cell phone allowance is always taxable. Only a phone or plan your employer provides, and requires for work, can be tax free.",
@@ -952,14 +967,14 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "Your employer pays $2,000 a year for your health and dental plan and gives you $500 in non-cash gifts, instead of paying you $2,500 more in wages",
+   "scenario": "Your employer pays $2,000 a year for your health and dental plan instead of paying you $2,000 more in wages",
    "components": [
     {
      "kind": "exempt_income",
-     "amount": 2500
+     "amount": 2000
     }
    ],
-   "note": "The saving only applies if the benefits replace taxable pay. Employer-paid benefits you would not otherwise receive are a gain on their own."
+   "note": "The saving only applies if the plan replaces taxable pay. Employer-paid benefits you would not otherwise receive are a gain on their own. Gifts are not in the example: a non-cash gift is tax-free only for a special occasion such as a birthday or a religious holiday, so gifts given in place of pay are taxable."
   },
   "finance_measure": null,
   "sources": [
@@ -1018,6 +1033,14 @@
     "quote": "you can, once every five years, give your employee a non-cash long-service or anniversary award valued at $500 or less, tax free.",
     "figure": "$500",
     "primary": true
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/gifts-awards-social-events/gifts-awards-long-service-awards.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "A gift has to be for a special occasion such as a religious holiday, a birthday, a wedding, or the birth of a child.",
+    "figure": "special occasion",
+    "primary": true,
+    "n": 8
    }
   ],
   "related": [
@@ -1518,7 +1541,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes that employer or other arm's-length help with a program would no longer stop the program from qualifying for the exemption.",
    "status": "proposed",
-   "source": 3
+   "source": 3,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You are a full-time qualifying student and receive a $5,000 scholarship",

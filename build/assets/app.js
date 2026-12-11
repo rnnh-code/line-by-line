@@ -153,6 +153,7 @@
         // a planning move with no single honest figure still belongs in the second panel
         if (!r.dataset.v) { if (loose) { seen[slug] = 1; fit.push({ r: r, v: null }); } return; }
         var v = +(r.dataset.v.split(",")[level]) || 0; if (v < 1) return;
+        if (r.dataset.mask && r.dataset.mask.split(",")[level] === "0") return;
         seen[slug] = 1; fit.push({ r: r, v: v });
       }
       // one from each picked situation in turn, so no situation crowds out another

@@ -27,6 +27,8 @@ KIND_WORD = {"registered plan": "plan", "strategy": "move", "benefit": "cash", "
              "exemption": "rule", "deferral": "rule", "deduction": "rule", "credit": "rule", "refundable credit": "cash"}
 
 # Shown as "You are" buttons on the first screen. (filter value, label, phrase used in headings)
+# a move whose figure only adds anything when OAS is being repaid: the picked lists skip it at other incomes
+PICK_ONLY_WHEN_OAS = {"oas-clawback"}
 # on a phone only these show until "More situations" is pressed
 PHONE_CHIPS = {"employee", "parent", "home-buyer", "renter", "student", "senior", "low-income", "newcomer"}
 WHO_CHIPS = [("employee", "Employee", "an employee"), ("parent", "Parent", "a parent"), ("home-buyer", "Home buyer", "a home buyer"),
@@ -147,7 +149,7 @@ NEEDS = {
  "employment-expenses": "needs a T2200 signed by your employer",
  "home-office-employee": "needs a T2200 and required work from home",
  "canada-training-credit": "needs training credit room and tuition paid",
- "medical-expenses": "only the part above 3% of your income counts",
+ "medical-expenses": "only the part above $2,890 counts (Ontario: $2,940), or above 3% of your net income if that is less",
  "group-rrsp-employer-match": "only if your employer offers a match",
  "union-professional-dues": "only if you pay dues",
  "fhsa": "only if you have not owned a home recently",
@@ -176,7 +178,7 @@ NEEDS = {
  "ontario-senior-homeowners-grant": "needs to be 64 or older with a lower income",
  "spousal-rrsp": "needs a spouse who will be in a lower bracket in retirement",
  "newcomer-first-year": "only if you arrived in 2026 owning investments worth more than you paid",
- "oas-clawback": "only the extra from repaying less OAS; the RRSP's own saving is separate",
+ "oas-clawback": "the whole saving from the RRSP deduction, including OAS you no longer repay; at $40,000 and $75,000 no OAS is repaid, so it is just the RRSP saving",
 }
 # Real breaks that are one-off events or fit very few people. They stay in the list, carry a
 # "rare or one-off" tag, and sort after everything else when the list is ranked by dollars.
@@ -210,7 +212,7 @@ NATURE_TAG = {"deferred": "tax put off", "paid": "cash paid", "rebate": "rebate"
 # Figures that are the same money as another entry's figure. An entry can also set "figure_not_additional": true itself.
 SAME_MONEY = {"rrif-at-65": "pension-income-amount", "prpp": "rrsp-deduction", "rrsp-to-fhsa-transfer": "fhsa",
               "rrsp-deduct-later": "rrsp-deduction", "spousal-rrsp": "rrsp-deduction",
-              "first-time-buyers-gst-rebate": "gst-hst-new-housing-rebate"}
+              "first-time-buyers-gst-rebate": "gst-hst-new-housing-rebate", "oas-clawback": "rrsp-deduction"}
 def not_add(en):
     return en["slug"] in LANE_PLAIN or en["slug"] in SAME_MONEY or bool(en.get("figure_not_additional") or en["value"].get("figure_not_additional"))
 def not_add_words(en, names=None):
@@ -377,6 +379,7 @@ def when_of(en):
 # ---------- page shell ----------
 def page(title, body, depth=0, desc="", current="", canon=""):
     r = "../" * depth
+    if not canon and current and current != "index.html": canon = current
     nav = [("index.html", "All breaks", "Breaks"), ("deadlines.html", "Deadlines", ""), ("proposed.html", "Not law yet", "Proposed"),
            ("next-year.html", "2027", ""), ("how.html", "How this works", "Method"), ("agents.html", "For AI", "")]
     links = "".join(f'<a href="{r}{h}"{" aria-current=\"page\"" if h == current else ""}>'
@@ -394,7 +397,8 @@ def page(title, body, depth=0, desc="", current="", canon=""):
 <meta property="og:description" content="{e(desc or TAG)}">
 <meta name="twitter:card" content="summary_large_image">{f'''
 <meta property="og:image" content="{BASE_URL}assets/share.png">
-<link rel="canonical" href="{BASE_URL}{canon}">''' if BASE_URL else ""}
+<link rel="canonical" href="{BASE_URL}{canon}">
+<meta property="og:url" content="{BASE_URL}{canon}">''' if BASE_URL else ""}
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='6' width='28' height='20' fill='%23e4eee9' stroke='%23152238' stroke-width='3'/%3E%3Cpath d='M8 13h16M8 19h10' stroke='%230a6847' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="{r}assets/style.css?v={VER}">
 <link rel="alternate" type="application/json" href="{r}breaks.json" title="All entries as JSON">
@@ -531,7 +535,8 @@ def row(en, w, depth=0):
                + (f'<span class="nat">{NATURE_TAG[w["nature"]]}</span>' if w["nature"] in NATURE_TAG else "")
                + (f'<span class="need">{e(NEEDS[en["slug"]])}</span>' if en["slug"] in NEEDS else "")
                + (f'<span class="upto"{" data-fixed=\"1\"" if w.get("max_label") else ""}{" hidden" if w["max_values"][1] <= w["values"][1] + 1 and not w.get("max_label") else ""}>{e(w["max_label"]) if w.get("max_label") else "up to " + money(w["max_values"][1])}</span>' if w.get("max_values") else ""))
-        dv = f' data-v="{",".join(map(str, v))}"' + (f' data-m="{",".join(map(str, w["max_values"]))}"' if w.get("max_values") else "")
+        mask = [1 if (q.get("oas_repayment") or 0) > 0 else 0 for q in w.get("working") or []] if en["slug"] in PICK_ONLY_WHEN_OAS else []
+        dv = f' data-v="{",".join(map(str, v))}"' + (f' data-mask="{",".join(map(str, mask))}"' if mask else "") + (f' data-m="{",".join(map(str, w["max_values"]))}"' if w.get("max_values") else "")
     else:
         val = '<b class="amt none">' + ("no longer available" if en["status"] == "ended" else "depends on your case") + '</b>'; dv = ""; amt_m = ""
     return (f'<li class="row" data-slug="{en["slug"]}" data-topic="{e(en["topic"])}" data-who="{e(" ".join(x.replace(" ", "-") for x in en["for"]))}" '
@@ -815,7 +820,7 @@ def build_entry(en, w, by_slug, stats, cost):
 <ol class="sources">{src}</ol>
 {related}
 </div>"""
-    return page(f'{en["name"]} | {SITE}', body, depth=1, desc=en["summary"])
+    return page(f'{en["name"]} | {SITE}', body, depth=1, desc=en["summary"], canon=f'breaks/{en["slug"]}.html')
 
 
 def _stat_line(en):
@@ -1026,7 +1031,7 @@ def build_how(entries, W, fin_rows, cost):
     tally = (f'{sum(1 for x in entries if x["status"] == "law")} in law, {sum(1 for x in entries if x["status"] == "proposed")} proposed'
              f' and {sum(1 for x in entries if x["status"] == "ended")} ended')
     body = f"""<div class="wrap prose"><h1>How this works, and where it can be wrong</h1>
-<p class="y27"><b>The short version.</b> Every quoted sentence was matched to its government page by script. A second round of fact-checking then corrected about three entries in ten. Five rounds of review by AI critics followed. The last was an audit by three other AI models, which found errors in about one worked example in four, including a fault in the calculator itself. Those were fixed in a further round. A repeat audit then reproduced all 825 figures then published from their stated inputs and matched the five model tax bills. It also found a second layer: about 25 examples involving a couple, a child or a dependant were priced as if each person were single. A third round rebuilt the calculator to price each person in a household on their own return, with spouse credits, the family test on Ontario's low-income workers credit and the child amounts in Ontario's tax reduction, and repriced those examples. A third audit scored that version 6, 7 and 8 out of 10. It rebuilt the five model tax bills to the cent and raised 6 blocking faults and 32 major ones, mostly examples that say too little about the person, the year or the comparison behind a figure. Every blocking, major and minor fault it listed has since been fixed, as the known problems page shows, and those fixes have not been audited. The site now publishes {nfig} figures. Some errors surely remain. The dollar figures are this site's own worked examples. No tax professional has reviewed any of it yet.{REPORT}</p>
+<p class="y27"><b>The short version.</b> Every quoted sentence was matched to its government page by script. A second round of fact-checking then corrected about three entries in ten. Five rounds of review by AI critics followed. The last was an audit by three other AI models, which found errors in about one worked example in four, including a fault in the calculator itself. Those were fixed in a further round. A repeat audit then reproduced all 825 figures then published from their stated inputs and matched the five model tax bills. It also found a second layer: about 25 examples involving a couple, a child or a dependant were priced as if each person were single. A third round rebuilt the calculator to price each person in a household on their own return, with spouse credits, the family test on Ontario's low-income workers credit and the child amounts in Ontario's tax reduction, and repriced those examples. A third audit scored that version 6, 7 and 8 out of 10. It rebuilt the five model tax bills to the cent and raised 6 blocking faults and 32 major ones, mostly examples that say too little about the person, the year or the comparison behind a figure. All 41 faults it listed were fixed. A fourth audit, on December 10 by the same three models, scored the fixed site 6, 6 and 7 out of 10 and raised 10 blocking faults and 32 major ones, most of them new. The blocking ones and a few major ones are fixed; the rest are open on the known problems page. The site now publishes {nfig} figures. Some errors surely remain. The dollar figures are this site's own worked examples. No tax professional has reviewed any of it yet.{REPORT}</p>
 <p class="toc">On this page: <a href="#where-the-facts-come-from">the facts</a>, <a href="#law-proposed-ended">law or proposed</a>, <a href="#how-the-dollar-figures-are-worked-out">the maths</a>, <a href="#what-is-covered">what is covered</a>, <a href="#known-limits">known limits</a>.</p>
 <p>This site lists ways an Ontario resident can pay less tax or collect a benefit through the tax system for 2026: {tally.replace(" and ", ", plus ")} that people still look for. It was built in December 2026 by one person working with AI agents. Nobody is selling anything here. No tax professional has reviewed it yet, and you should treat it as a map, with the government's pages as the territory.</p>
 
@@ -1054,7 +1059,7 @@ def build_how(entries, W, fin_rows, cost):
 <ul>
 <li>Ontario's 2026 forms are not published until early 2027, so Ontario line numbers come from the 2025 forms.</li>{stale_li}
 <li>US citizens, green-card holders and people who may leave Canada are not covered. The United States does not treat a TFSA, FHSA, RESP or RDSP the way Canada does, and non-residents face their own rules.</li>
-<li>A 2027 change is labelled one of three ways. "In law" means a passed statute fixes it. "Announced" means the tax agency has published the figure under an indexing formula that is already law, or a government has announced it with no statute yet; the entry says which. "Proposed" means it sits in a bill that has not passed.</li>
+<li>A 2027 change is labelled one of three ways. "In law" means a passed statute fixes it. "Announced" means the tax agency has published the figure under an indexing formula that is already law. "Proposed" means it is not law yet: either it sits in a bill that has not passed, or it is only in a budget or plan; the entry says which.</li>
 <li>The care labels on planning moves (routine, needs care, get advice first) are this site's judgment, not a government rating. Routine means the tax agency describes the move itself. Needs care means it works only if you follow its conditions exactly. Get advice first means it involves borrowed money, anti-avoidance rules or restructuring a company.</li>
 <li>A deduction can save more than your marginal rate suggests. At $75,000, a $5,000 deduction also drops income below the $72,000 Ontario Health Premium step, which adds $150. That is a step in the premium, and the figures include it.</li>
 <li>The total-tax check against TaxTips is partly unresolved. TaxTips publishes four totals for a single Ontario employee. Two match this calculator to within a dollar: $80,000, and $20,000 after the workers benefit. The column headed $150,000 shows $54,656; this calculator gives $45,680 at $150,000 and $54,656 at $170,000. The column headed $600,000 shows $282,058; this calculator gives $280,452 at $600,000 and $282,058 at $603,000. In both cases TaxTips' own average-rate row (32.4% and 46.9% of net income) fits the higher income and not the printed heading. That points to the headings, but it is this site's inference and TaxTips has not confirmed it. None of the four is one of the five incomes shown here, where the outside check is on marginal rates only.</li>
@@ -1096,14 +1101,14 @@ def build_known():
         fl = "".join(f'<li id="{k["id"]}"><p><b>{k["id"]}, fixed on {e(datetime.date.fromisoformat(k["fixed_on"]).strftime("%B %-d, %Y"))}.</b> Entry: ' + ", ".join(f'<a href="breaks/{s}.html">{e(s.replace("-", " "))}</a>' for s in k["entries"]) + f'.</p><p>{e(k["problem"])}</p><p class="note">What changed: {e(k["fix"])}</p></li>' for k in FIXED)
         fixed_html = f'<h2 id="fixed">Fixed since the audit</h2><p>{len(FIXED)} problems from the same audit are fixed. Each fix was checked against the government page it cites. No tax professional has checked them either.</p><ol class="known">{fl}</ol>'
     if KNOWN:
-        OPEN_WORDS = (f'The serious problems they found have been fixed. The {len(KNOWN)} below are not fixed yet: {cnt["major"]} major, {cnt["minor"]} minor and {cnt["nit"]} small.</p>'
+        OPEN_WORDS = (f'Their serious problems have been fixed. The {len(KNOWN)} below are not fixed yet: {cnt["major"]} major, {cnt["minor"]} minor and {cnt["nit"]} small.</p>'
             '<p>Each one is a lead, not a confirmed error. The auditors are AI models, and no tax professional has checked their findings or this site. '
             'Most of the major ones say an example does not state enough about the person, the year or the comparison behind its figure. A few say a figure may be wrong. Entries with an open problem carry a red box that says so.')
     else:
         OPEN_WORDS = ('Every problem they listed has since been fixed, and the list below says what changed for each one. '
             'The fixes have not been audited, the auditors were AI models, and no tax professional has checked this site. If you find an error, treat the figure as unconfirmed.')
     body = f"""<div class="wrap prose"><h1>Known problems</h1>
-<p>This site is a work in progress. On December 9, 2026, three AI models (GPT, Gemini and Grok) audited it. They scored it 6, 7 and 8 out of 10. {OPEN_WORDS}</p>
+<p>This site is a work in progress. Three AI models (GPT, Gemini and Grok) audited it on December 9, 2026, and scored it 6, 7 and 8 out of 10. After those problems were fixed, the same models audited it again on December 10 and scored it 6, 6 and 7. {OPEN_WORDS}</p>
 <p>The same list is in <a href="known-issues.json">known-issues.json</a> for programs and AI assistants.</p>
 {f'<ol class="known">{"".join(items)}</ol>' if items else ""}{fixed_html}</div>"""
     return page(f"Known problems | {SITE}", body, desc="Problems found in this site, and what was fixed." if not KNOWN else "Problems found in this site that are not fixed yet.", canon="known-issues.html")

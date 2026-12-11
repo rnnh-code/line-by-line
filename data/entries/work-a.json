@@ -866,7 +866,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes that apprentice vehicle mechanics claim all their tool costs under their own deduction, and stop using the tradesperson's deduction for those tools.",
    "status": "proposed",
-   "source": 4
+   "source": 4,
+   "stage": "bill"
   },
   "value": {
    "scenario": "You buy $3,000 of new tools that your employer certifies you must provide",
@@ -937,6 +938,14 @@
     "quote": "If you do not want to claim the maximum deduction, you can carry forward the unused amount for use against income earned in a future year.",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "simplifying the Apprentice Vehicle Mechanics' Tools Deduction",
+    "figure": "Mechanics' Tools Deduction",
+    "primary": true,
+    "n": 7
    }
   ],
   "related": [
@@ -1038,7 +1047,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes an optional flat $1,500 a year in place of tracking actual costs, starting in 2027.",
    "status": "proposed",
-   "source": 5
+   "source": 5,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You work a temporary construction contract far from home, earn at least $12,000 there, and pay $6,000 for lodging, one round trip and meals",
@@ -1213,7 +1223,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes an optional flat $1,000 claim per relocation instead of tracking costs, starting in 2027.",
    "status": "proposed",
-   "source": 4
+   "source": 4,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You move 100 km closer to a new job and pay $4,000 of eligible costs, with at least $4,000 of pay at the new job",
@@ -1379,7 +1390,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes to drop the 20% cap and the board and lodging reduction, and to remove an employer-benefit limit on travel claims, from 2027.",
    "status": "proposed",
-   "source": 4
+   "source": 4,
+   "stage": "bill"
   },
   "value": {
    "scenario": "You live all year in a Zone A community in a self-contained home that no one else in your household claims. Your employment income is the income shown, and the deduction is 20% of it, up to $8,030",
@@ -1436,6 +1448,14 @@
     "quote": "If you received non-taxable benefits for board and lodging at a special work site (shown in box 31 of your T4 slip, Statement of Remuneration Paid, or box 124 of your T4A slip, Statement of Pension, Retirement, Annuity, and Other Income), your residency amounts will be reduced.",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "simplifying the Northern Residents Deductions",
+    "figure": "Northern Residents Deductions",
+    "primary": true,
+    "n": 6
    }
   ],
   "related": [

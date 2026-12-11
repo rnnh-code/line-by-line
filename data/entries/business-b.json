@@ -991,7 +991,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes to widen the IPP definition from January 1, 2027, with a 200% surplus limit and anti-avoidance rules from January 1, 2028.",
    "status": "proposed",
-   "source": 6
+   "source": 6,
+   "stage": "budget"
   },
   "value": {
    "illustrative": "What an IPP allows depends on your age, salary, years of service and investment assumptions. Whether an IPP allows larger deductible contributions than an RRSP depends on your age, salary, years of service and investment assumptions. It needs an actuary's estimate, so there is no standard figure."
@@ -1150,7 +1151,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes to expand SR&ED to cover regulatory-approval testing and the cost of registering intellectual property. It is not yet law.",
    "status": "proposed",
-   "source": 7
+   "source": 7,
+   "stage": "budget"
   },
   "value": {
    "scenario": "Your small qualifying CCPC has a calendar 2026 tax year and spends $200,000 on current SR&ED in Ontario, with no other government assistance and no proxy amount. You claim the 8% Ontario innovation credit, which is $16,000, and you renounce the 3.5% Ontario R&D credit. The innovation credit counts as government assistance, so the federal base is $184,000 and the 35% federal credit is $64,400. Together that is $80,400, both refundable. The T2 is due June 30, 2027 and the SR&ED forms by June 30, 2028",

@@ -1336,7 +1336,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes to make the credit refundable from 2027, so you could get it with little or no tax payable.",
    "status": "proposed",
-   "source": 9
+   "source": 9,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You have job income and support a parent with an infirmity whose net income is $15,000. You already claim their amount in Ontario's tax reduction, and no other credit for them.",
@@ -1548,7 +1549,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes an optional flat amount of $1,200 per adopted child instead of actual expenses.",
    "status": "proposed",
-   "source": 7
+   "source": 7,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You are a single adoptive parent with job income. You finalize an adoption in 2026 and pay $15,000 of eligible expenses. You already claim the eligible dependant amount and the child's amount in Ontario's tax reduction.",

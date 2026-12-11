@@ -88,7 +88,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes optional flat claims of $500 for incontinence products and $2,000 for a service dog, with no receipts needed.",
    "status": "proposed",
-   "source": 5
+   "source": 5,
+   "stage": "bill"
   },
   "value": {
    "scenario": "You pay $6,000 of eligible medical costs in a 12-month period",
@@ -1024,7 +1025,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes an optional flat $2,000 a year for service dog costs, claimable here or as a medical expense.",
    "status": "proposed",
-   "source": 5
+   "source": 5,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You pay $3,000 for a prescribed device you need to do your job",
@@ -1172,7 +1174,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes an optional one-time flat claim of $1,000 instead of actual expenses. The text gives no start year.",
    "status": "proposed",
-   "source": 5
+   "source": 5,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You spend $12,000 on a walk-in shower, grab bars and a ramp",
@@ -1698,7 +1701,8 @@
   "in_2027": {
    "line": "The temporary rule that lets a qualifying family member open a plan ends after 2026 unless Bill C-43, which has not passed, makes it permanent.",
    "status": "proposed",
-   "source": 6
+   "source": 6,
+   "stage": "bill"
   },
   "value": {
    "scenario": "The beneficiary is 30, has no spouse and is approved for the disability tax credit. Their own net income on their 2024 return, which sets the 2026 grant, was at this level. $1,500 goes into the plan in 2026, from them or a family member, and no unused grant from past years is claimed. The grant is paid into the plan, not to anyone. The bond, paid at lower incomes, is not counted",

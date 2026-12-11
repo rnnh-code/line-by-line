@@ -1402,7 +1402,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes to extend the 15% and 30% federal credits to agreements made on or before March 31, 2032, and to add antimony.",
    "status": "proposed",
-   "source": 7
+   "source": 7,
+   "stage": "bill"
   },
   "value": {
    "scenario": "You buy $20,000 of flow-through shares in an Ontario exploration company, which renounces $20,000 of qualifying mineral exploration spending. The figure is the drop in tax you owe in the first year: the $20,000 deduction plus the federal credit of 15% of $19,000, or $2,850",
@@ -1801,7 +1802,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes to raise the filing threshold to $200,000 and the simplified reporting limit to $500,000 for tax years ending after 2026.",
    "status": "proposed",
-   "source": 4
+   "source": 4,
+   "stage": "bill"
   },
   "value": {
    "illustrative": "This is a reporting duty with no tax saving. The cost of missing it is the penalty: $25 a day for up to 100 days, with a $100 minimum and a $2,500 maximum for late filing, and more if the CRA finds the failure was knowing or grossly negligent."
@@ -1871,6 +1873,14 @@
     "quote": "a share of the capital stock of a non-resident corporation held by you or an agent on your behalf",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "increasing the threshold above which the T1135 Foreign Income Verification Statement must be filed from $100,000 to $200,000",
+    "figure": "$100,000 to $200,000",
+    "primary": true,
+    "n": 9
    }
   ],
   "related": [

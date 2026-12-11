@@ -285,15 +285,45 @@
     }
    ],
    "max": {
-    "scenario": "Extra saved compared with selling the land and giving the $50,000 cash: no tax on the $30,000 gain. Selling and giving the cash would earn the same donation credit",
+    "scenario": "Tax saved this year compared with selling the land and giving the $50,000 cash: no tax on the $30,000 gain. Both sides claim the gift up to its limit (all of net income for the land, 75% for cash)",
     "components": [
      {
-      "kind": "exempt_gain",
-      "amount": 30000
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "employment": "level",
+        "gain": 30000,
+        "donation": {
+         "by_income": [
+          41250,
+          50000,
+          50000,
+          50000,
+          50000
+         ]
+        }
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "employment": "level",
+        "donation": {
+         "by_income": [
+          40000,
+          50000,
+          50000,
+          50000,
+          50000
+         ]
+        }
+       }
+      ]
      }
     ]
    },
-   "note": "Two different comparisons, so the rows are not added. Against keeping the land, the gift saves the credit in the first row. Against selling the land and giving the cash, the credit is the same and the saving is the tax on the gain in the second row. Unused credit carries forward 10 years, so a lower-income donor keeps the rest for later years."
+   "note": "Two different comparisons, so the rows are not added. Against keeping the land, the gift saves the credit in the first row. Against selling the land and giving the cash, the second row runs both full returns for this year. At lower incomes the credit already wipes out the income tax either way, so this year's difference is small; the land gift leaves more unused credit, which carries forward up to 10 years and is not counted here."
   },
   "finance_measure": "Non-taxation of capital gains on donations of ecologically sensitive land",
   "sources": [

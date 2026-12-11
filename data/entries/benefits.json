@@ -586,7 +586,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes a one-time supplement in early 2027 of up to $223 per adult, $117 per child and $117 for the single supplement. It is not yet in a bill.",
    "status": "proposed",
-   "source": 4
+   "source": 4,
+   "stage": "budget"
   },
   "value": {
    "scenario": "A single adult with no children, at this income. July 2027 to June 2028 payments, set by your 2026 return.",
@@ -784,7 +785,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes the Build Canada Workers Benefit for 2027: a $500 phase-in threshold and maximums of $1,859 for singles and $3,143 for families. It is not yet law.",
    "status": "proposed",
-   "source": 5
+   "source": 5,
+   "stage": "bill"
   },
   "value": {
    "scenario": "You are a one-earner couple with one child, all income is working income, and family net income is at this level",
@@ -860,6 +862,14 @@
     "quote": "| Minimum working income threshold | $3,000 | $3,000 | $3,000 | $3,000",
     "figure": "$3,000",
     "primary": true
+   },
+   {
+    "url": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading",
+    "publisher": "Parliament of Canada",
+    "quote": "phasing out the Advanced Canada Workers Benefit and enhancing the Build Canada Workers Benefit",
+    "figure": "Canada Workers Benefit",
+    "primary": true,
+    "n": 8
    }
   ],
   "related": [
@@ -1045,7 +1055,7 @@
   "status_note": "",
   "summary": "Ontario lowers the income tax of low-income workers by up to $875 for 2026, worked out from your employment income.",
   "answer": "The Low-income Individuals and Families Tax (LIFT) credit gives workers a credit of 5.05% of their employment income, up to $875. It then shrinks by 5 cents for each dollar of income above $32,500 for a single person, or above $65,000 for a family. A single worker's credit ends at $50,000. It only reduces Ontario tax, so it cannot create a refund.",
-  "who": "Ontario residents with employment income whose adjusted individual net income is below about $50,000 and whose adjusted family net income is below about $82,500. Both tests apply, so if either one is too high you get nothing. The form works out both limits for you.",
+  "who": "People resident in Canada on January 1 and in Ontario on December 31, with employment income, adjusted individual net income below about $50,000 and adjusted family net income below about $82,500. Either test can cancel it. A newcomer who arrived during the year cannot claim it, nor can someone who spent more than six months of the year in prison.",
   "amounts": [
    {
     "label": "Maximum credit",
@@ -1077,6 +1087,16 @@
     "value": "$50,000",
     "derived": true,
     "calc": "$32,500 + $875 / 0.05 = $50,000"
+   },
+   {
+    "label": "Resident in Canada at the",
+    "value": "start of the tax year",
+    "source": 3
+   },
+   {
+    "label": "Most time in prison in the year",
+    "value": "six months",
+    "source": 4
    }
   ],
   "deadline": {
@@ -1154,6 +1174,22 @@
     "quote": "Low-income individuals and families tax (LIFT) credit (complete Schedule ON428-A) 62140 - • 85",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://www.ontario.ca/page/low-income-workers-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "you must be a Canadian resident in any province or territory at the start of the tax year",
+    "figure": "start of the tax year",
+    "primary": true,
+    "n": 3
+   },
+   {
+    "url": "https://www.ontario.ca/page/low-income-workers-tax-credit",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "you must not have spent more than six months in prison during the year",
+    "figure": "six months",
+    "primary": true,
+    "n": 4
    }
   ],
   "related": [
@@ -1696,7 +1732,8 @@
   "in_2027": {
    "line": "Bill C-31 would let the CRA file returns for some lower-income people after a 90-day review notice. It is in Senate committee and is not law.",
    "status": "proposed",
-   "source": 4
+   "source": 4,
+   "stage": "bill"
   },
   "value": {
    "illustrative": "A single adult with no income who files collects $445 a year of the Canada Groceries and Essentials Benefit and up to $378 of the Ontario sales tax credit. With income of $25,000 to $45,000 the groceries benefit is $679 for a single adult. Without a return, they get neither."

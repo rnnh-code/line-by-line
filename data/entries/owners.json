@@ -373,7 +373,8 @@
   "in_2027": {
    "line": "Bill C-31, not yet law, would suspend the operating company's dividend refund when it pays an affiliated company whose balance-due day is later, for tax years beginning on or after Budget Day, November 4, 2025.",
    "status": "proposed",
-   "source": 9
+   "source": 9,
+   "stage": "bill"
   },
   "value": {
    "illustrative": "A holding company defers personal tax and keeps cash outside the operating company. It does not reduce the total tax, because Part IV tax can claw back the operating company's refund. Any benefit comes from investing the deferred tax dollars. Worked line, a deferral and not a saving: the operating company has a calendar 2026 tax year and earns $100,000 of active business income that qualifies for the small business rate. Ontario prorates its rate cut by days, so the combined rate is about 11.696% (federal 9% plus an Ontario rate of about 2.696%, from 181 days at 3.2% and 184 days at 2.2%). It pays about $11,696 of corporate tax and has about $88,304 left. It pays that $88,304 to the holding company as a dividend, and the holding company deducts it, so no corporate tax is charged at that step and the money can be invested there. Your personal tax on it is postponed until the holding company pays you. It assumes the holding company controls the operating company, no Part IV tax applies because the operating company gets no dividend refund, and section 55(2) does not apply."
@@ -923,7 +924,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes to drop the requirement to file a certified copy of the directors' resolution with a capital dividend election. It is not yet law.",
    "status": "proposed",
-   "source": 6
+   "source": 6,
+   "stage": "budget"
   },
   "value": {
    "illustrative": "The result depends on your age and health, the policy price, the policy's adjusted cost basis and your marginal rate. The company pays premiums from profit taxed at corporate rates, and the death benefit above the policy's adjusted cost basis leaves as a tax-free capital dividend. Whether that beats owning cover personally turns on those inputs."
@@ -1282,7 +1284,8 @@
   "in_2027": {
    "line": "Bill C-31, not yet law, would widen the 21-year anti-avoidance rule to indirect transfers of trust property to other trusts, for transfers on or after Budget Day, November 4, 2025.",
    "status": "proposed",
-   "source": 9
+   "source": 9,
+   "stage": "bill"
   },
   "value": {
    "illustrative": "There is no single saving. The frozen preferred shares keep today's value in your estate, and growth after the freeze belongs to family or a trust. The benefit depends on how much the company grows, each family member's tax rate, and whether tax on split income applies. Worked line, the reach of the exemption and not a tax saving: if the common shares given to two adult children qualify as small business shares when sold, you and each child could claim the 2026 limit of $1,275,000. That is 3 x $1,275,000 = $3,825,000 of gains that could be sheltered, against $1,275,000 for you alone. It assumes the growth happens, the shares qualify at the time of sale, each child owns the shares directly, and tax on split income does not apply."

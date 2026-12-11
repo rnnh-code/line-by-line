@@ -794,7 +794,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes extending the farm and fishing rollover to nieces, nephews, grandnieces and grandnephews for transfers from January 1, 2027, and Bill C-43 would do it.",
    "status": "proposed",
-   "source": 5
+   "source": 5,
+   "stage": "bill"
   },
   "value": {
    "scenario": "You sell qualifying farmland at a $600,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain",
@@ -1694,7 +1695,8 @@
   "in_2027": {
    "line": "Budget 2026 proposes giving you the year of sale plus three more calendar years to buy replacement shares, for sales from January 1, 2027.",
    "status": "proposed",
-   "source": 7
+   "source": 7,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You sell eligible small business shares for $100,000 at a $60,000 gain and reinvest the whole $100,000",

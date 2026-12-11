@@ -217,7 +217,7 @@ def household(people, income, idx, couple=False):
             on_amt += max(0.0, min(ON_SPOUSE_MAX, ON_SPOUSE_MAX + ON_SPOUSE_START - dep_net))
         r = tax(gross, deduction=A("deduction") + repay, ti_deduction=A("ti_deduction"), fed_amt=fed_amt, on_amt=on_amt,
                        fed_dollars=A("tax_credit_fed"), on_dollars=A("tax_credit_on"), donation=A("donation"), medical=A("medical"),
-                       employment=A("employment"), family_net=fam, dependants=int(p.get("dependants", 0)),
+                       employment=A("employment"), family_net=fam, dependants=int(A("dependants")),
                        resident=p.get("resident", True), bpa_share=p.get("days_resident", 365) / 365)
         r["oas_repayment"] = repay; r["total"] += repay
         out.append(r)
