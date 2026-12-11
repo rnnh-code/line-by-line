@@ -25,7 +25,7 @@
         if (out) out.textContent = t; if (om) om.textContent = t; if (mt) mt.dataset.n = meter(v[level]);
       }
       var m = el.dataset.m ? el.dataset.m.split(",").map(Number) : null, up = $(".upto", el);
-      if (up && m) { up.textContent = "up to " + money(m[level]); up.hidden = m[level] <= v[level] + 1; }
+      if (up && m && !up.dataset.fixed) { up.textContent = "up to " + money(m[level]); up.hidden = m[level] <= v[level] + 1; }
     });
     $$(".worth").forEach(function (t) {
       $$("tr", t).forEach(function (tr) { $$("th,td", tr).forEach(function (c, i) { c.classList.toggle("on", i === level + 1); }); });

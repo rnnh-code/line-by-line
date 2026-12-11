@@ -11,6 +11,7 @@
 - Where to claim: T1 line 21200 (Ontario follows automatically through net income)
 - Law: [Income Tax Act, s. 8(1)(i)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html)
 - Returns that used line 21200: 6,415,980 for 2024, counting every kind of claim on that line
+- Needed for the figure: only if you pay dues
 
 You can deduct yearly dues you pay because of your job: trade union dues, professional board dues, professional liability insurance premiums your profession requires, and similar required dues. The amount comes off your income, so it cuts both federal and Ontario tax at your marginal rate. Your employer usually shows the dues in box 44 of your T4. There is no dollar cap, but initiation fees, special assessments and pension charges do not count.
 

@@ -26,7 +26,7 @@ A Canadian-resident individual selling qualified small business corporation shar
 
 ## What it is worth
 
-No single figure: the result depends on your gain, your cost base, how much of the gain the lifetime exemption covers and whether the section 84.1 exception applies. If the exception applies, the gain is taxed as a capital gain, and qualified small business corporation shares may use the lifetime capital gains exemption. If section 84.1 applies instead, part of the price is a deemed dividend, taxed at higher rates with no exemption. The difference depends on the gain and your adjusted cost base.
+The result depends on your gain, your cost base, how much of the gain the lifetime exemption covers and whether the section 84.1 exception applies. If the exception applies, the gain is taxed as a capital gain, and qualified small business corporation shares may use the lifetime capital gains exemption. If section 84.1 applies instead, part of the price is a deemed dividend, taxed at higher rates with no exemption. The difference depends on the gain and your adjusted cost base.
 
 ## How to claim it
 

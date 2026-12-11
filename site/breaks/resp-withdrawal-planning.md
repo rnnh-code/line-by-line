@@ -10,6 +10,8 @@
 - Who does it: you
 - Where to claim: The student reports T4A box 042 on line 13000. Contributions returned to you are not reported
 - Law: [Income Tax Act, s. 146.1](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.1.html)
+- What it costs Ottawa: $590 million projected for 2026
+- Needed for the figure: needs a student with an RESP
 
 RESP money leaves the plan in two ways. Your own contributions can be returned tax-free. The grants and growth leave as education payments, which the student reports as income, usually at little or no tax. Planning means taking the taxable payments in school years when the student has little other income. For full-time study, the first 13 consecutive weeks are capped at $8,000 of education payments, then no cap applies.
 

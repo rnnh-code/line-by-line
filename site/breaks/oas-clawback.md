@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 lines 23500 and 42200 (repayment), using the Federal Worksheet. Form T1213(OAS) asks Service Canada to withhold less
 - Law: [Income Tax Act, s. 180.2](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-180.2.html)
+- Needed for the figure: only the extra from repaying less OAS; the RRSP's own saving is separate
 
 Old Age Security is clawed back through a 15% recovery tax once your net income is above a yearly threshold: $95,323 for 2026. For each dollar over the line you repay 15 cents, up to the whole pension. You report the repayment on lines 23500 and 42200, and Service Canada also withholds it from your monthly OAS payments starting the following July. Lowering net income, for example with an RRSP deduction or pension splitting, reduces the repayment by 15 cents per dollar.
 

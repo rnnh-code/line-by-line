@@ -11,6 +11,7 @@
 - Where to claim: T1 line 21700 (allowable amount) and line 21699 (gross loss), with the Capital Gains Worksheet and Schedule 3
 - Law: [Income Tax Act, s. 39(1)(c)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-39.html)
 - Returns that used line 21700: 6,060 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $15 million projected for 2026
 
 A business investment loss comes from selling, or being treated as selling, shares or a loan of a small business corporation at a loss, often after the company goes bankrupt. Half of the loss, called the allowable business investment loss, comes off any income you have, such as salary, not only capital gains. If it is more than your income, the rest becomes a non-capital loss you can carry back three years and forward 10 years.
 

@@ -11,6 +11,7 @@
 - Where to claim: T1 line 22900, with the labour mobility section on page 2 of Form T777
 - Law: [Income Tax Act, s. 8(1)(t) and s. 8(14)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html)
 - Returns that used line 22900: 1,481,240 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $1 million projected for 2026
 
 If you are a construction tradesperson or apprentice who takes a temporary job far from home, you can deduct up to $10,000 a year in lodging, one round trip and meals for 2026. The limit rose from $4,000 and the distance test dropped from 150 to 120 kilometres under a law passed in June 2026. For each relocation, the deduction cannot exceed 50% of what you earned at that site.
 

@@ -11,6 +11,8 @@
 - Where to claim: T1 line 31285, using the Federal Worksheet
 - Law: [Income Tax Act, s. 118.041, as amended by S.C. 2026, c. 3, s. 42](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.041.html)
 - Returns that used line 31285: 33,450 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $25 million projected for 2026
+- Needed for the figure: needs a senior or a person with a disability in the home
 
 You get a non-refundable federal credit of 14% on up to $20,000 of eligible renovation costs per year, a maximum of $2,800. The renovation must make a home safer or easier to use for someone who is 65 or older or approved for the disability tax credit. Family members who own the home with them can claim too. Since 2026, an expense claimed as a medical expense cannot also be claimed here.
 

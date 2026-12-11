@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 line 22100, using the Federal Worksheet
 - Law: [Income Tax Act, s. 20(1)(c)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html)
+- Needed for the figure: needs home equity, investments and a strong stomach
 
 Interest on a mortgage for your home is not deductible. Interest on money borrowed to earn investment income is. This idea is widely called the Smith manoeuvre. The simple version is to sell non-registered investments, pay down the mortgage, then borrow to reinvest. The CRA traces borrowed money to its current use, so records matter. Selling can trigger capital gains tax, and the idea works only with taxable accounts. Ask a tax professional before you start.
 

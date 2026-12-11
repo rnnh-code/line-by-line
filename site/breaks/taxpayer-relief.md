@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form RC4288, sent by CRA My Account (Submit documents) or by mail
 - Law: [Income Tax Act, s. 220(3.1)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-220.html)
-- KNOWN PROBLEM, NOT FIXED (K25, minor): The scenario assumes $500 of interest and penalties is cancelled and tags the result as tax saved. The entry itself confirms that the assessed income tax is still payable. Suggested fix: Label the amount 'penalties and interest waived' in the table, index and agent data.
 
 The CRA can cancel or waive penalties and interest when events outside your control kept you from filing or paying on time. Examples are serious illness, a disaster, a CRA error or financial hardship. You ask with Form RC4288 or a letter. For penalties, the tax year must end in one of the 10 calendar years before the year you ask, so a request made in 2026 covers tax years ending 2016 or later. The decision is discretionary.
 
@@ -30,7 +29,7 @@ Individuals, and also businesses, who were charged penalties or interest because
 |---|---:|---:|---:|---:|---:|
 | The CRA cancels $500 of late-filing penalties and interest. This is an illustrative amount, not one you can expect to receive | $500 | $500 | $500 | $500 | $500 |
 
-What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
+What the figure is: penalties and interest waived; the tax itself is still owed. Example person: a single Ontario employee who claims only the basic personal amount.
 The $500 is penalties and interest cancelled. The income tax itself is still payable. The CRA decides each request, so the amount granted can be anything from nothing to all of the penalties and interest.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.

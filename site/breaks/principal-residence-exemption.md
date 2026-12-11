@@ -11,6 +11,7 @@
 - Where to claim: Schedule 3 (Part 1 and Part 2) and Form T2091(IND), with capital gains on T1 line 12700
 - Law: [Income Tax Act, s. 40(2)(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html)
 - Returns that used line 12700: 3,159,460 for 2024, counting every kind of claim on that line
+- Needed for the figure: only in a year you sell your home
 
 If your home was your principal residence for every year you owned it, you owe no tax on the gain when you sell. You still have to report the sale on Schedule 3 and designate the home on Form T2091(IND), or the CRA will not allow the exemption. Only one home per family can be designated for each year. A home you owned for less than 365 days is generally taxed as business income.
 

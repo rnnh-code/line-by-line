@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form ON479 line 2 (box 63050) with Schedule ON479-A, on the 2025 form. Ontario: ON479 line 63050
 - Law: [Taxation Act, 2007 (Ontario), s. 103.0.2](https://www.ontario.ca/laws/statute/07t11)
-- KNOWN PROBLEM, NOT FIXED (K39, minor): $4,720, $3,280 and $1,360 are 59%, 41% and 17% of an $8,000 claim, but the entry never states those rates, and the quoted pieces of the 2025 table do not contain them. The dollar does not trace to a sentence or a shown calculation. Suggested fix: Print the income band and the rate beside each figure, from the CRA table row that produces it.
 
 Ontario's CARE credit pays you back a share of the child care expenses you deduct federally. The share is 75% at family income up to $20,000 and drops in steps to 0% above $150,000. That means up to $6,000 for a child under 7, $3,750 for a child aged 7 to 16 and $8,250 for a child with a severe disability. It is refundable, so you get it even if you owe no tax. You must be able to claim the child care expenses deduction.
 
@@ -25,6 +24,9 @@ Ontario residents on the last day of the year who can claim the child care expen
 - Maximum per child aged 7 to 16: $3,750 [2]
 - Maximum per child with a severe disability: $8,250 [2]
 - Credit ends at family income above: $150,000 [3]
+- Rate for family income over $37,500, up to $40,000: 59% [8]
+- Rate for family income over $74,400, up to $78,000: 41% [9]
+- Rate for family income over $117,600, up to $121,200: 17% [10]
 
 ## What it is worth
 
@@ -34,7 +36,7 @@ Ontario residents on the last day of the year who can claim the child care expen
 | One child who qualifies for the disability tax credit, with $11,000 of child care | $6,490 | $4,510 | $1,870 | $0 | $0 |
 
 What the figure is: a refundable credit, paid even if you owe no tax. Example person: a single parent.
-The CARE credit is extra, on top of the child care deduction. Both come from the same $8,000 of fees, so the tax saved in the child care expenses entry and this credit add up for those fees.
+Each figure is the rate from the CRA's CARE table for that family income, times the fees. At $40,000 the rate is 59% (over $37,500, up to $40,000): 59% of $8,000 is $4,720. At $75,000 it is 41% (over $74,400, up to $78,000): $3,280. At $120,000 it is 17% (over $117,600, up to $121,200): $1,360. Above $150,000 there is no credit. The rates come from the 2025 form, the latest published, and the site assumes the 2026 table is the same. The CARE credit is extra, on top of the child care deduction. Both come from the same $8,000 of fees, so the tax saved in the child care expenses entry and this credit add up for those fees.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
 
@@ -73,5 +75,8 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 [5] Canada Revenue Agency: "$50,000 $55,000 53% $99,600 $103,200 27% $146,400 $150,000 1% $55,000 $60,000 51% $103,200 $106,800 25% $150,000 0%" https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf
 [6] Canada Revenue Agency: "Child care expenses deduction from line 21400 of the return + 63045 + 2" https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf
 [7] Ontario Ministry of Finance: "child care services provided by the eligible child's parent or a person under 18 years of age who is connected by a blood relationship (such as a sibling)" https://www.ontario.ca/page/ontario-child-care-tax-credit
+[8] Canada Revenue Agency: "$37,500 $40,000 59% $88,800 $92,400 33% $135,600 $139,200 7%" https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf
+[9] Canada Revenue Agency: "$27,500 $30,000 67% $74,400 $78,000 41% $121,200 $124,800 15%" https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf
+[10] Canada Revenue Agency: "$25,000 $27,500 69% $70,800 $74,400 43% $117,600 $121,200 17%" https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

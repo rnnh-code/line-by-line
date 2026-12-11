@@ -11,6 +11,7 @@
 - Where to claim: Schedule 3: report the gain, then the deferral on line 16100 (2025 form)
 - Law: [Income Tax Act, s. 44.1](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-44.1.html)
 - Returns that used line 12700: 3,159,460 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $15 million projected for 2026
 
 If you sell shares of an eligible small business corporation and put the money into new eligible shares, you can defer tax on the gain. The deferred gain is deducted from the cost of the new shares, so tax is due when you sell those. You must have held the old shares for more than 185 days, and the company's assets cannot exceed $100 million. You must buy the replacement shares in the year of sale or the next calendar year.
 

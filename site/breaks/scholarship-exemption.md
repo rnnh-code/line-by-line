@@ -11,6 +11,7 @@
 - Where to claim: T1 line 13010 (report only the taxable part). The T4A box 105 total is the starting point
 - Law: [Income Tax Act, s. 56(1)(n) and s. 56(3)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-56.html)
 - Returns that used line 13010: 231,110 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $720 million projected for 2026
 
 Scholarships, fellowships and bursaries for a post-secondary program are generally fully exempt if you are a full-time qualifying student. Part-time students can exempt their tuition fees and required program materials, plus a basic $500. If you are not a qualifying student, only the part above $500 is taxable. You still get a T4A with the full amount in box 105, and you only report the taxable part on line 13010.
 

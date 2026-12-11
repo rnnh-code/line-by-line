@@ -11,6 +11,7 @@
 - Where to claim: T1 line 32300, with Schedule 11
 - Law: [Income Tax Act, s. 118.5](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.5.html)
 - Returns that used line 32300: 2,024,020 for 2024, counting every kind of claim on that line
+- Needed for the figure: needs tuition paid in 2026
 
 You can claim a federal non-refundable credit equal to 14% of eligible tuition fees paid to a Canadian university, college or certified skills school. Fees must be more than $100 from each school, and your school gives you a Form T2202 to prove them. The education and textbook credits ended in 2017, and Ontario ended its own tuition credit in 2017. You must file Schedule 11 even if you owe no tax, so unused amounts are recorded.
 

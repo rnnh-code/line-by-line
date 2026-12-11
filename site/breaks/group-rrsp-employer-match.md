@@ -11,6 +11,7 @@
 - Where to claim: T1 line 20800 for group RRSP receipts (a DPSP shows only as a pension adjustment on line 20600)
 - Law: [Income Tax Act, s. 147 (deferred profit sharing plans)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-147.html)
 - Returns that used line 20800: 6,470,880 for 2024, counting every kind of claim on that line
+- Needed for the figure: only if your employer offers a match
 
 Employer contributions to a group RRSP show up as income on your T4, but you get an RRSP receipt and deduct the same amount on line 20800, so you owe no tax on the match now. A deferred profit sharing plan works differently. Only your employer pays in, you are not taxed on the contribution, and tax comes when money leaves the plan. Both use up retirement room. The employer DPSP limit is $17,695 for 2026.
 

@@ -11,6 +11,7 @@
 - Where to claim: T1 line 31270
 - Law: [Income Tax Act, s. 118.05](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.05.html)
 - Returns that used line 31270: 203,900 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $240 million projected for 2026
 
 If you buy a qualifying home in 2026 and have not lived in a home you or your spouse owned in the year of purchase or the four years before, you can claim up to $10,000 on line 31270. The law multiplies that $10,000 by the lowest federal rate, which is 14% for 2026, so the credit is worth up to $1,400 off your federal tax. It is non-refundable and there is no Ontario version.
 

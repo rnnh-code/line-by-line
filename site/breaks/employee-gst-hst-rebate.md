@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 line 45700, with Form GST370
 - Law: [Excise Tax Act, s. 253](https://laws-lois.justice.gc.ca/eng/acts/E-15/section-253.html)
+- What it costs Ottawa: $55 million projected for 2026
 
 If you deduct employment expenses such as a vehicle, supplies or union dues and your employer is a GST/HST registrant, you can claim a rebate of the GST or HST you paid on those costs. In Ontario the rebate is 13/113 of the eligible expenses, so about $460 on $4,000. You apply on Form GST370 with your return and enter the result on line 45700. The rebate is taxable income in the year you receive it.
 

@@ -11,7 +11,6 @@
 - Where to claim: T1 line 45300, with Schedule 6 (advance payments are reported on line 41500)
 - Law: [Income Tax Act, s. 122.7](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.7.html)
 - Returns that used line 45300: 2,912,610 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K41, minor): The Finance quote gives phase-out thresholds of $28,104 and $32,064. The key amounts use $27,392 and $31,251 from the other column of the CRA indexation table, and the entry does not say which column is 2026. Suggested fix: Label both columns with their years and point the key amounts at the 2026 column.
 
 The Canada Workers Benefit pays cash to people who work and earn a low income, even if they owe no tax. For 2026 the most is $1,665 for a single person with no children and $2,869 for a family. It starts to shrink at adjusted net income of $27,392 for a single person and $31,251 for a family, by 15 cents per dollar. You claim it on Schedule 6, and up to 50% can come early as advance payments.
 
@@ -21,10 +20,10 @@ Residents of Canada for the whole year with working income of more than $3,000, 
 
 ## Key amounts
 
-- Maximum, single with no children: $1,665 [1]
-- Maximum, family: $2,869 [1]
-- Shrinking starts, single (adjusted net income): $27,392 [2]
-- Shrinking starts, family (adjusted family net income): $31,251 [2]
+- Maximum in 2026, single with no children ($1,709 in the 2027 column): $1,665 [1]
+- Maximum in 2026, family ($2,943 in the 2027 column): $2,869 [1]
+- Shrinking starts in 2026, single (adjusted net income; the CRA table's 2026 column, $28,104 is 2027): $27,392 [2]
+- Shrinking starts in 2026, family (adjusted family net income; the CRA table's 2026 column, $32,064 is 2027): $31,251 [2]
 - Reduction rate: 15 cents per dollar [3]
 - Single benefit ends near: $38,492 (worked out by this site: $27,392 + $1,665 / 0.15 = $38,492)
 

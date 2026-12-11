@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Report RRIF income on T1 line 11500, then claim the credit on line 31400; Ontario line 58360 on Form ON428 (2025 form). Ontario: ON428 line 58360 on the 2025 form
 - Law: [Income Tax Act, s. 146.3 and s. 118(3)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.3.html)
+- Needed for the figure: needs to be 65 or older with no other pension income
 
 RRIF payments you receive at 65 or older are eligible pension income. That makes you eligible for the $2,000 federal and $1,796 Ontario pension income amounts, and for pension income splitting. There is no required payment in the year you open a RRIF, so you can take as little as $2,000 to claim the full credit. The credit is worth about $280 federally and $91 in Ontario. If you have no other eligible pension income, it is a simple way to start using it.
 

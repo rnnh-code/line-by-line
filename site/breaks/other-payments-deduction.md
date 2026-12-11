@@ -11,6 +11,7 @@
 - Where to claim: T1 line 25000 (amount from line 14700)
 - Law: [Income Tax Act, s. 110(1)(f)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html)
 - Returns that used line 25000: 4,843,790 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $985 million projected for 2026
 
 If you received workers' compensation benefits, social assistance payments or net federal supplements, you report them as income on lines 14400, 14500 and 14600. The total, on line 14700, is then deducted on line 25000, so you owe no tax on it, federally or in Ontario. The payments still count in your net income. The CRA uses net income for every income-tested benefit, so these payments can shrink those benefits.
 

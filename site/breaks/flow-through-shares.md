@@ -11,6 +11,7 @@
 - Where to claim: T1 line 22400 with Form T1229. Federal credit on line 41200 with Form T2038(IND). Ontario credit on Form ON479 with Form T1221. Ontario: ON479 line 17 on the 2025 form
 - Law: [Income Tax Act, s. 66(12.6)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-66.html)
 - Returns that used line 22400: 26,760 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $45 million projected for 2026
 
 A mining exploration company can pass its exploration spending to you when you buy flow-through shares. You deduct the renounced expenses on line 22400. Ontario adds a refundable 5% credit for Ontario spending. The federal Mineral Exploration Tax Credit is 15% of the spending left after that Ontario credit, and the critical mineral version is 30%. You add both credits to next year's income. The shares cost nil for tax, so the full sale price is a capital gain.
 

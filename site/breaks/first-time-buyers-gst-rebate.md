@@ -10,7 +10,7 @@
 - Who does it: you
 - Where to claim: Form GST190 (home bought from a builder) or Form GST191 (owner-built home). The builder can credit the rebate at closing
 - Law: [Excise Tax Act, s. 254(2.1)](https://laws-lois.justice.gc.ca/eng/acts/E-15/section-254.html)
-- KNOWN PROBLEM, NOT FIXED (K32, minor): HTML entry pages omit status_note on the 3 law entries where has_pending_note is false, while breaks.json, breaks.md, and per-entry Markdown include them (hiding Bill 97's July 1 Ontario SBD rate split and Ontario Reg 196/26 payment rollout on HTML). Suggested fix: Render status_note on HTML entry pages whenever status_note is non-empty.
+- What it costs Ottawa: $590 million projected for 2026
 
 If you buy or build your first home, new or substantially renovated, the federal rebate returns up to 100% of the GST (or the federal 5% part of the HST), up to $50,000. It is full for homes valued at $1 million or less, shrinks between $1 million and $1.5 million and is zero at $1.5 million or more. Ontario's own first-time buyers' rebate covers up to $80,000 of the 8% provincial part. It follows the same eligibility conditions.
 

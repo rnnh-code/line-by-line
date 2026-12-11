@@ -23,7 +23,7 @@ Owners of a private corporation who need insurance to fund a buyout, cover estat
 
 ## What it is worth
 
-No single figure: the result depends on your age and health, the policy price, the policy's adjusted cost basis and your marginal rate. The company pays premiums from profit taxed at corporate rates, and the death benefit above the policy's adjusted cost basis leaves as a tax-free capital dividend. Whether that beats owning cover personally turns on those inputs.
+The result depends on your age and health, the policy price, the policy's adjusted cost basis and your marginal rate. The company pays premiums from profit taxed at corporate rates, and the death benefit above the policy's adjusted cost basis leaves as a tax-free capital dividend. Whether that beats owning cover personally turns on those inputs.
 
 ## How to claim it
 

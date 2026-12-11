@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 line 45200, using the Federal Worksheet
 - Law: [Income Tax Act, s. 122.51](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.51.html)
+- What it costs Ottawa: $245 million projected for 2026
 
 This is a cash top-up for working people with low family income and high medical or disability support costs. It equals 25% of your allowable medical expenses plus 25% of your disability supports deduction, up to $1,534 for 2026. It shrinks by 5% of adjusted family net income above $33,960 and ends when income is high enough. You need at least $4,478 of work income. It is paid even if you owe no tax.
 

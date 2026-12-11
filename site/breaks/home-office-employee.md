@@ -11,6 +11,7 @@
 - Where to claim: T1 line 22900, with Form T777 and a signed Form T2200 kept on file
 - Law: [Income Tax Act, s. 8(13)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html)
 - Returns that used line 22900: 1,481,240 for 2024, counting every kind of claim on that line
+- Needed for the figure: needs a T2200 and required work from home
 
 Employees who work from home can deduct part of their home costs under the detailed method. You need your employer to require home work, to have worked more than 50% of the time from your home work space for at least four consecutive weeks, and to hold a signed Form T2200. You claim a share of rent, utilities, internet, minor repairs and supplies for those periods. Mortgage interest, furniture and equipment are not allowed. The flat rate method is gone.
 

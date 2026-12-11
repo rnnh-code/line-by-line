@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 lines 12000, 12010 and 40425; Ontario credit worked out on Worksheet ON428. Ontario: ON428 line 61520 (line 57 on the 2025 form)
 - Law: [Income Tax Act, s. 121](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html)
+- What it costs Ottawa: $350 million projected for 2026
 
 Eligible dividends are reported at 138% of the cash you receive, then the federal credit (15.0198% of that amount) and the Ontario credit (10%) are subtracted. In the lowest federal and Ontario brackets the credits are bigger than the tax, so the combined rate is below zero. The dividends pay no tax and can absorb tax on other income. This holds only while your taxable income stays in the first brackets. The credits never create a refund.
 

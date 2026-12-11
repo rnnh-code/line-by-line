@@ -11,6 +11,7 @@
 - Where to claim: T1 line 22900, with Form T777 and a signed Form T2200 kept on file
 - Law: [Income Tax Act, s. 8(1)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html)
 - Returns that used line 22900: 1,481,240 for 2024, counting every kind of claim on that line
+- Needed for the figure: needs a T2200 signed by your employer
 
 Most employees cannot deduct work costs. You can when your contract makes you pay them, your employer has not repaid you, and your employer signs Form T2200. Eligible costs include vehicle and travel costs when you must work away from your employer's place, supplies, parking at work sites and extra help you hire. Commission employees can deduct more, up to the commission they earned. The deduction lowers federal and Ontario tax at your marginal rate.
 

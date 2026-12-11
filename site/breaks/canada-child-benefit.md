@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Not claimed on the return. Apply once in CRA My Account or with Form RC66. The CRA recalculates each July from your filed return
 - Law: [Income Tax Act, ss. 122.6 and 122.61](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.61.html)
+- Needed for the figure: single parent, one child under 6; paid July 2027 to June 2028, set by your 2026 return
 
 The Canada child benefit is a tax-free monthly payment for families raising children under 18. Your 2026 return sets the payments from July 2027 to June 2028: up to $8,369 a year for each child under 6 and $7,062 for ages 6 to 17, as announced in the CRA's indexation table. Until June 2027 the maximums are $8,157 and $6,883, based on your 2025 return. The reduction starts at adjusted family net income of $39,231 from July 2027 ($38,237 now). You apply once, and you and your partner each file every year.
 

@@ -11,6 +11,7 @@
 - Where to claim: Sole proprietor or partner: T1 line 41200, with Form T2038(IND). Corporation: T2 line 652, with parts 19 to 21 of Schedule 31
 - Law: [Income Tax Act, s. 127(9), 'apprenticeship expenditure'](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.html)
 - Returns that used line 41200: 17,670 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $120 million projected for 2026
 
 If you employ an apprentice in a Red Seal trade during the first two years of their registered apprenticeship, you can claim a non-refundable credit of 10% of their wages, to a maximum of $2,000 per apprentice per year. The credit comes off your federal tax. If you cannot use it all, you can carry it back 3 years or forward 20 years. The wage amount is reduced by any government assistance you receive for those wages. A sole proprietor claims it on the personal return. A corporation claims it on its T2 return.
 

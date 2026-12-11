@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 line 20800 for an RRSP deduction, line 21400 for child care. The benefit change follows automatically from line 23600
 - Law: [Income Tax Act, s. 122.61](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.61.html)
+- Needed for the figure: needs children under 18 and family income in the phase-out range
 
 The Canada child benefit shrinks as your adjusted family net income rises, and that income is measured after deductions. So an RRSP contribution or a child care deduction cuts your tax and also raises next year's benefit. Between $39,231 and $85,001 of family income, every $1,000 you deduct brings back $70 with one child, $135 with two, $190 with three and $230 with four or more. These are the July 2027 to June 2028 amounts, the payments your 2026 deductions change. Until June 2027 the range is $38,237 to $82,847.
 

@@ -11,6 +11,7 @@
 - Where to claim: T1 line 20805, with Schedule 15
 - Law: [Income Tax Act, s. 146.6](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.6.html)
 - Returns that used line 20805: 834,360 for 2024, counting every kind of claim on that line
+- Needed for the figure: only if you have not owned a home recently
 
 A first home savings account gives you an RRSP-style deduction going in and a tax-free withdrawal coming out. You can contribute up to $8,000 a year, and you can carry forward up to $8,000 of unused contribution room. Deductions are a separate matter: contributions you make but do not deduct yet carry forward to later years, even after the account closes. Over your lifetime the most you can deduct is $40,000. Withdrawals to buy a qualifying first home are not taxed and need not be repaid.
 

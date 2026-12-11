@@ -11,6 +11,7 @@
 - Where to claim: T1 line 40425 (federal credit); Ontario credit worked out on Worksheet ON428. Ontario: ON428 line 61520 (line 57 on the 2025 form)
 - Law: [Income Tax Act, s. 121; Taxation Act, 2007 (Ontario), s. 19.1](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html)
 - Returns that used line 40425: 4,000,240 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $350 million projected for 2026
 
 When a taxable Canadian corporation pays you a dividend, you report more than you received: 138% of an eligible dividend, or 115% of any other dividend. You then claim a federal credit and an Ontario credit that offset most of that extra tax. The result is a lower tax rate than on interest, and the gap is widest for eligible dividends. The credits come from your T5 or T3 slips and only apply to dividends from Canadian corporations held outside registered plans.
 

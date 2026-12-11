@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 line 31300; Ontario line 58330 on the 2025 form. Ontario: ON428 line 58330
 - Law: [Income Tax Act, s. 118.01](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.01.html)
+- What it costs Ottawa: $2 million projected for 2026
 
 When you adopt a child under 18, you can claim a credit on the costs of the adoption. For 2026 the federal credit covers up to $19,972 of eligible expenses for each child, and Ontario's covers up to $15,846. You claim all the expenses for the whole adoption period in one year, the tax year in which the adoption period ends, even if the process took longer than a year. Reimbursements and other assistance reduce what you can claim.
 
