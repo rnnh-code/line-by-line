@@ -62,7 +62,7 @@ Working: the figure is worked out apart from the model person's tax bill, in the
 
 ## What changes in 2027
 
-Ontario plans to end its new housing rebate for new purchases and transactions that begin on or after April 1, 2027, when the temporary enhanced rebate also ends. (announced)
+Ontario plans to end its new housing rebate for new purchases and transactions that begin on or after April 1, 2027, when the temporary enhanced rebate also ends. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

@@ -68,7 +68,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes an optional flat $1,000 claim per relocation instead of tracking costs, starting in 2027. (proposed)
+Budget 2026 proposes an optional flat $1,000 claim per relocation instead of tracking costs, starting in 2027. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

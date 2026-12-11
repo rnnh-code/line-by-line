@@ -47,6 +47,17 @@ Working:
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $1,297 | $9,121 | $22,780 | $47,921 | $107,358 |
+| Less federal tax | $2,240 | $3,280 | $3,443 | $4,160 | $5,280 |
+| Less Ontario tax | $864 | $1,464 | $2,380 | $3,035 | $3,285 |
+| Lower Ontario Health Premium | $210 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Open an FHSA** A bank, credit union or other authorized issuer opens it. Open it in a year you want the room to start building.

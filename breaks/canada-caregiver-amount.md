@@ -67,7 +67,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes to make the credit refundable from 2027, so you could get it with little or no tax payable. (proposed)
+Budget 2026 proposes to make the credit refundable from 2027, so you could get it with little or no tax payable. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

@@ -50,7 +50,7 @@ A holding company defers personal tax and keeps cash outside the operating compa
 
 ## What changes in 2027
 
-Bill C-31, not yet law, would suspend the operating company's dividend refund when it pays an affiliated company whose balance-due day is later, for tax years beginning on or after Budget Day, November 4, 2025. (proposed)
+Bill C-31, not yet law, would suspend the operating company's dividend refund when it pays an affiliated company whose balance-due day is later, for tax years beginning on or after Budget Day, November 4, 2025. (proposed in a bill that has not passed)
 
 ## Related
 

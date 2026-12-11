@@ -49,6 +49,21 @@ Working:
 | Lower Ontario Health Premium | $90 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| You: tax without the example | $3,747 | $14,015 | $28,603 | $55,117 | $115,923 |
+| You: tax with the example | $2,967 | $12,530 | $26,734 | $53,093 | $113,514 |
+| Your spouse: tax without the example | $7,166 | $7,166 | $7,166 | $7,166 | $7,166 |
+| Your spouse: tax with the example | $7,166 | $7,166 | $7,166 | $7,166 | $7,166 |
+| Tax before the example | $10,912 | $21,181 | $35,769 | $62,282 | $123,089 |
+| Tax after the example | $10,132 | $19,696 | $33,900 | $60,259 | $120,680 |
+| Less federal tax | $630 | $922 | $1,085 | $1,170 | $1,485 |
+| Less Ontario tax | $0 | $412 | $783 | $854 | $924 |
+| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Check the income test** In 2026 or 2025, your net self-employment income must be more than 50% of your total income, or your other income must be $10,000 or less.

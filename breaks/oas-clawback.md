@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: T1 lines 23500 and 42200 (repayment), using the Federal Worksheet. Form T1213(OAS) asks Service Canada to withhold less
 - Law: [Income Tax Act, s. 180.2](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-180.2.html)
-- KNOWN PROBLEM, NOT FIXED (K12, major): At $120,000 the gross OAS repayment falls by $1,500. The $680 is the residual after comparing the $4,561 combined improvement with a separate $3,881 RRSP illustration. Labelling $680 simply as tax saved conceals which quantity a reader can expect to retain. (source: https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html) Suggested fix: Show line 23400, the repayment, taxable income and income tax on both returns. Label $1,500 as pension repayment avoided and $680 as the incremental net effect against the specified RRSP comparison.
 
 Old Age Security is clawed back through a 15% recovery tax once your net income is above a yearly threshold: $95,323 for 2026. For each dollar over the line you repay 15 cents, up to the whole pension. You report the repayment on lines 23500 and 42200, and Service Canada also withholds it from your monthly OAS payments starting the following July. Lowering net income, for example with an RRSP deduction or pension splitting, reduces the repayment by 15 cents per dollar.
 
@@ -31,12 +30,34 @@ Anyone who receives OAS and whose net income before adjustments is above the thr
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You are 66, get the full OAS pension and have no employment income. Your net income before adjustments is the level shown, and you cut it by $10,000 with an RRSP deduction. The figure is only the extra you keep from repaying less OAS above the $95,323 threshold, after counting that the repayment is itself deductible on line 23500. | $0 | $0 | $680 | $0 | $0 |
+| You are 66, get $9,150 of OAS a year (the October to December 2026 rate for 12 months) and have no employment income. Your net income before the OAS repayment (line 23400) is the level shown, and you cut it by $10,000 with an RRSP deduction. The figure is all of it: lower income tax plus less OAS repaid | $2,055 | $3,115 | $4,561 | $4,497 | $5,353 |
+| The same $10,000 RRSP deduction for someone with the same income and no OAS to repay, for comparison. The gap between the rows is what the OAS repayment adds | $2,055 | $3,115 | $3,881 | $4,497 | $5,353 |
 
-What the figure is: tax saved. Example person: a single person aged 66 with the full OAS pension and no employment income.
-The figure is the extra from a smaller repayment. The RRSP's own tax saving comes on top and is in the RRSP deduction entry. At $120,000 the repayment falls by $1,500, but the line 23500 deduction shrinks by the same $1,500, so taxable income falls by $8,500 and not $10,000. The whole move is worth $4,561 there: $3,881 is the RRSP's own saving and $680 is this extra. The extra is $0 at $40,000 and $75,000 because no OAS is repaid, and at $180,000 and $300,000 because all of the OAS is repaid with or without the RRSP deduction.
+What the figure is: tax put off until the money comes out, not saved for good. Example person: a single person aged 66 with $9,150 of OAS inside the income shown and no employment income.
+At $120,000 on line 23400 you repay $3,702 of OAS before the deduction and $2,202 after, so $1,500 less OAS is repaid. The repayment is deducted on line 23500, so net and taxable income fall from $116,298 to $107,798: $8,500, not $10,000. Income tax falls by $3,061, so the move is worth $4,561 in all, against $3,881 for the same deduction with no OAS: the OAS adds $680. At $40,000 and $75,000 no OAS is repaid, and at $180,000 and $300,000 all of it is repaid either way, so both rows match. The RRSP part is tax put off until you withdraw, and a later withdrawal can bring the repayment back. The figure ignores the age amount, which also changes.
 
-Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $5,111 | $14,015 | $30,739 | $60,152 | $120,175 |
+| Tax after the example | $3,056 | $10,900 | $26,177 | $55,655 | $114,822 |
+| Less federal tax | $1,400 | $2,050 | $1,742 | $2,600 | $3,300 |
+| Less Ontario tax | $505 | $915 | $1,319 | $1,897 | $2,053 |
+| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+| Less OAS repaid (recovery tax, line 42200) | $0 | $0 | $1,500 | $0 | $0 |
+
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $5,111 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $3,056 | $10,900 | $24,722 | $50,620 | $110,570 |
+| Less federal tax | $1,400 | $2,050 | $2,213 | $2,600 | $3,300 |
+| Less Ontario tax | $505 | $915 | $1,668 | $1,897 | $2,053 |
+| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

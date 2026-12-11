@@ -55,7 +55,7 @@ The saving is the gap between the rate on this year's withdrawal and the rate th
 
 ## What changes in 2027
 
-Budget 2026 announces plans to merge the RRSP and RRIF into one RRSP for life, which would remove the age 71 conversion. It is a proposal under consultation, not law. (announced)
+Budget 2026 announces plans to merge the RRSP and RRIF into one RRSP for life, which would remove the age 71 conversion. It is a proposal under consultation, not law. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

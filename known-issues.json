@@ -2,106 +2,6 @@
  "about": "Problems found by an outside AI audit on December 9, 2026 that are not fixed yet. Each is a lead, not a confirmed error.",
  "issues": [
   {
-   "id": "K02",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/newcomer-first-year.html, July 1 arrival",
-   "problem": "The example uses full basic personal amounts without stating the pre-arrival income needed to establish entitlement. At $40,000 the displayed after-tax bill is $5,111. With prorated basic amounts for 184 of 365 days, the same bill is about $6,578. The choice can also change the saving when surtax applies. (source: https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html)",
-   "proposed_fix": "Specify Canadian-source and world income before July 1, apply the corresponding credit entitlement and show the calculation on each side of the sale.",
-   "entries": [
-    "newcomer-first-year"
-   ]
-  },
-  {
-   "id": "K12",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/oas-clawback.html, $680",
-   "problem": "At $120,000 the gross OAS repayment falls by $1,500. The $680 is the residual after comparing the $4,561 combined improvement with a separate $3,881 RRSP illustration. Labelling $680 simply as tax saved conceals which quantity a reader can expect to retain. (source: https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html)",
-   "proposed_fix": "Show line 23400, the repayment, taxable income and income tax on both returns. Label $1,500 as pension repayment avoided and $680 as the incremental net effect against the specified RRSP comparison.",
-   "entries": [
-    "oas-clawback"
-   ]
-  },
-  {
-   "id": "K14",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/capital-loss-carryback.html, earlier-year refund",
-   "problem": "The first column uses 2026 rates to show $952 for a carryback that must affect an earlier year. If the gain was in 2025, the same $5,000 taxable gain above $40,000 costs $977.50 at 14.5% federal plus 5.05% Ontario, with net income unchanged. The stand-in is disclosed on the detail page but the advertised refund has no claim year. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html)",
-   "proposed_fix": "Choose an eligible prior year, run that year's return before and after the carryback, and identify the year beside the refund.",
-   "entries": [
-    "capital-loss-carryback"
-   ]
-  },
-  {
-   "id": "K15",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/non-capital-loss-carryback.html, $20,000 loss",
-   "problem": "The example expressly allows carryback to 2023 to 2025, yet every refund uses the 2026 schedule. The federal component alone on a $20,000 reduction wholly inside the first bracket differs by $100 between 2025 and 2026, before Ontario interactions. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html)",
-   "proposed_fix": "Price the loss against one named prior year and keep that year's net income unchanged when recalculating taxable income.",
-   "entries": [
-    "non-capital-loss-carryback"
-   ]
-  },
-  {
-   "id": "K20",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/pension-income-splitting.html, alternative half-pension row",
-   "problem": "The $2,005 alternative at $75,000 uses a spouse with zero starting income and a $37,500 transfer. The only per-person working on the page uses a spouse with $10,000 starting income and a $10,000 transfer, which reconciles to $1,499. A reader cannot audit the alternative row from that table.",
-   "proposed_fix": "Generate separate before-and-after working for each household scenario, including alternative rows in HTML, Markdown and JSON.",
-   "entries": [
-    "pension-income-splitting"
-   ]
-  },
-  {
-   "id": "K21",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "checks/tax-maths-tests.txt, child care $8,000 at $40,000",
-   "problem": "The report passes $1,790.11. The shipped entry shows $1,143, with tax falling from about $1,443 to $300 after the parent's eligible-dependant claim is included. The passing line cannot validate the published scenario.",
-   "proposed_fix": "Run the check from the released scenario record and compare the independently expected result against the exported and rendered cells. Identify the build in the report.",
-   "entries": []
-  },
-  {
-   "id": "K22",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "checks/tax-maths-tests.txt, marginal at $30,000",
-   "problem": "The report passes 19.05%. For the site's default employee, LIFT absorbs all $859.06 of basic Ontario tax and still absorbs the tax on the next dollar. The premium stays at $300, so that dollar costs 14 cents. The test validates a statutory bracket rate while the method also discusses the employee's effective rate. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html) (source: https://www.taxtips.ca/taxrates/on.htm)",
-   "proposed_fix": "Keep the statutory-rate comparison and label its exclusions. Separately test the change from $30,000 to $30,001 and both sides of the credit and health-premium thresholds.",
-   "entries": []
-  },
-  {
-   "id": "K23",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "how.html, coverage row for refundable taxes on private-company investment income",
-   "problem": "The row excludes this measure as outside small owner-managed companies. A Canadian-controlled private corporation can accumulate refundable tax on investment income and obtain a dividend refund when it pays qualifying taxable dividends. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-6-pages-6-7-t2-return.html)",
-   "proposed_fix": "Map the measure to an owner-managed company entry and show a worked dividend refund using a stated opening account balance, dividend type and amount.",
-   "entries": []
-  },
-  {
-   "id": "K29",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks.json, breaks-index.json, and proposed.html (in_2027.status and has_proposed_2027_change)",
-   "problem": "in_2027.status 'announced' lumps four unlegislated Budget 2026 RRSP/RRIF merge consultations (rrsp-withdrawals-in-low-income-years, rrsp-meltdown, rrif-at-65, rrif-younger-spouse) together with statutory CRA indexed limits and sets has_proposed_2027_change to false; productivity-mega-deduction has in_2027.status 'proposed' with has_proposed_2027_change false; and proposed.html labels 21 budget-only proposals as 'proposed in a bill'.",
-   "proposed_fix": "Keep statutory indexed figures distinct from policy proposals, mark all Budget 2026 consultations and proposals as proposed with has_proposed_2027_change true (including productivity-mega-deduction), and update proposed.html headings to distinguish bills from budget-only proposals.",
-   "entries": []
-  },
-  {
    "id": "K24",
    "found_by": "GPT-6.2",
    "found_on": "2026-12-09",
@@ -504,6 +404,124 @@
    "entries": [],
    "fixed_on": "2026-12-10",
    "fix": "The December card for Lower income no longer shows the RDSP. It says nothing most lower-income people can use closes December 31, and to file the 2026 return even with no tax owing."
+  },
+  {
+   "id": "K02",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/newcomer-first-year.html, July 1 arrival",
+   "problem": "The example uses full basic personal amounts without stating the pre-arrival income needed to establish entitlement. At $40,000 the displayed after-tax bill is $5,111. With prorated basic amounts for 184 of 365 days, the same bill is about $6,578. The choice can also change the saving when surtax applies. (source: https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html)",
+   "proposed_fix": "Specify Canadian-source and world income before July 1, apply the corresponding credit entitlement and show the calculation on each side of the sale.",
+   "entries": [
+    "newcomer-first-year"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The example now says the newcomer earned only foreign income before July 1, so the basic personal amounts are prorated to 184 of 365 days on both sides, per the CRA's newcomer rules. At $40,000 the tax after is $6,578, matching the audit."
+  },
+  {
+   "id": "K12",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/oas-clawback.html, $680",
+   "problem": "At $120,000 the gross OAS repayment falls by $1,500. The $680 is the residual after comparing the $4,561 combined improvement with a separate $3,881 RRSP illustration. Labelling $680 simply as tax saved conceals which quantity a reader can expect to retain. (source: https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/repayment.html)",
+   "proposed_fix": "Show line 23400, the repayment, taxable income and income tax on both returns. Label $1,500 as pension repayment avoided and $680 as the incremental net effect against the specified RRSP comparison.",
+   "entries": [
+    "oas-clawback"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The tax engine now works out the OAS repayment. The figure is the whole effect of the $10,000 RRSP deduction for an OAS pensioner, the working shows the $1,500 of OAS repayment avoided as its own line, and a second row gives the same deduction with no OAS ($3,881), so the $680 gap is visible. The note gives line 23400, the repayment and taxable income on both returns."
+  },
+  {
+   "id": "K14",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/capital-loss-carryback.html, earlier-year refund",
+   "problem": "The first column uses 2026 rates to show $952 for a carryback that must affect an earlier year. If the gain was in 2025, the same $5,000 taxable gain above $40,000 costs $977.50 at 14.5% federal plus 5.05% Ontario, with net income unchanged. The stand-in is disclosed on the detail page but the advertised refund has no claim year. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html)",
+   "proposed_fix": "Choose an eligible prior year, run that year's return before and after the carryback, and identify the year beside the refund.",
+   "entries": [
+    "capital-loss-carryback"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The engine now has 2025 rates. The refund is priced on the 2025 return at 2025 rates and the heading names the year: $978 at $40,000, matching the audit's $977.50."
+  },
+  {
+   "id": "K15",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/non-capital-loss-carryback.html, $20,000 loss",
+   "problem": "The example expressly allows carryback to 2023 to 2025, yet every refund uses the 2026 schedule. The federal component alone on a $20,000 reduction wholly inside the first bracket differs by $100 between 2025 and 2026, before Ontario interactions. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html)",
+   "proposed_fix": "Price the loss against one named prior year and keep that year's net income unchanged when recalculating taxable income.",
+   "entries": [
+    "non-capital-loss-carryback"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The loss is now carried back to 2025 and priced at 2025 rates, with 2025 net income unchanged. The heading names the year."
+  },
+  {
+   "id": "K20",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/pension-income-splitting.html, alternative half-pension row",
+   "problem": "The $2,005 alternative at $75,000 uses a spouse with zero starting income and a $37,500 transfer. The only per-person working on the page uses a spouse with $10,000 starting income and a $10,000 transfer, which reconciles to $1,499. A reader cannot audit the alternative row from that table.",
+   "proposed_fix": "Generate separate before-and-after working for each household scenario, including alternative rows in HTML, Markdown and JSON.",
+   "entries": [
+    "pension-income-splitting"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "Every second row now has its own before-and-after working, on the HTML page, in the entry's Markdown file and in the exported data. The pension-splitting alternative reconciles to $2,005."
+  },
+  {
+   "id": "K21",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "checks/tax-maths-tests.txt, child care $8,000 at $40,000",
+   "problem": "The report passes $1,790.11. The shipped entry shows $1,143, with tax falling from about $1,443 to $300 after the parent's eligible-dependant claim is included. The passing line cannot validate the published scenario.",
+   "proposed_fix": "Run the check from the released scenario record and compare the independently expected result against the exported and rendered cells. Identify the build in the report.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "The test report now names the code version and re-works published figures from the shipped entry records, comparing each with a hand figure, with site/breaks.json and with the entry page. Child care at $40,000 is checked at $1,143."
+  },
+  {
+   "id": "K22",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "checks/tax-maths-tests.txt, marginal at $30,000",
+   "problem": "The report passes 19.05%. For the site's default employee, LIFT absorbs all $859.06 of basic Ontario tax and still absorbs the tax on the next dollar. The premium stays at $300, so that dollar costs 14 cents. The test validates a statutory bracket rate while the method also discusses the employee's effective rate. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html) (source: https://www.taxtips.ca/taxrates/on.htm)",
+   "proposed_fix": "Keep the statutory-rate comparison and label its exclusions. Separately test the change from $30,000 to $30,001 and both sides of the credit and health-premium thresholds.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "The bracket-rate test is now labelled as excluding LIFT and the health premium. New tests check what the next dollar costs the default employee on both sides of the LIFT and health premium thresholds, including 14 cents at $30,000. Publishing now stops if any test fails."
+  },
+  {
+   "id": "K23",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "how.html, coverage row for refundable taxes on private-company investment income",
+   "problem": "The row excludes this measure as outside small owner-managed companies. A Canadian-controlled private corporation can accumulate refundable tax on investment income and obtain a dividend refund when it pays qualifying taxable dividends. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-6-pages-6-7-t2-return.html)",
+   "proposed_fix": "Map the measure to an owner-managed company entry and show a worked dividend refund using a stated opening account balance, dividend type and amount.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "The coverage row now links to the keep-profits-in-the-company entry, which adds a worked dividend refund: no opening balance, $10,000 of interest, $3,066.67 into the non-eligible account, refunded on an $8,000 non-eligible dividend."
+  },
+  {
+   "id": "K29",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks.json, breaks-index.json, and proposed.html (in_2027.status and has_proposed_2027_change)",
+   "problem": "in_2027.status 'announced' lumps four unlegislated Budget 2026 RRSP/RRIF merge consultations (rrsp-withdrawals-in-low-income-years, rrsp-meltdown, rrif-at-65, rrif-younger-spouse) together with statutory CRA indexed limits and sets has_proposed_2027_change to false; productivity-mega-deduction has in_2027.status 'proposed' with has_proposed_2027_change false; and proposed.html labels 21 budget-only proposals as 'proposed in a bill'.",
+   "proposed_fix": "Keep statutory indexed figures distinct from policy proposals, mark all Budget 2026 consultations and proposals as proposed with has_proposed_2027_change true (including productivity-mega-deduction), and update proposed.html headings to distinguish bills from budget-only proposals.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "Budget 2026 consultations and other plans with no statute are now marked proposed, not announced. Every proposed 2027 change carries a stage, bill or budget, and has_proposed_2027_change is true for it, including the productivity mega deduction. The Not law yet page splits changes in a bill from budget-only proposals."
   }
  ]
 }

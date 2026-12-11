@@ -72,7 +72,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 announces plans to merge the core features of the RRSP and RRIF into one plan. The proposal is not law. (announced)
+Budget 2026 announces plans to merge the core features of the RRSP and RRIF into one plan. The proposal is not law. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

@@ -70,7 +70,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes to drop the 20% cap and the board and lodging reduction, and to remove an employer-benefit limit on travel claims, from 2027. (proposed)
+Budget 2026 proposes to drop the 20% cap and the board and lodging reduction, and to remove an employer-benefit limit on travel claims, from 2027. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

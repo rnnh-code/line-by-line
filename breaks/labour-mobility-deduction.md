@@ -47,6 +47,17 @@ Working:
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $2,197 | $10,900 | $24,722 | $50,620 | $110,570 |
+| Less federal tax | $1,400 | $2,050 | $2,213 | $2,600 | $3,300 |
+| Less Ontario tax | $864 | $915 | $1,668 | $1,897 | $2,053 |
+| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Check the distance test** Your ordinary home must be at least 120 kilometres farther from the work site than your temporary lodging is. Each lodging must pass.
@@ -71,7 +82,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes an optional flat $1,500 a year in place of tracking actual costs, starting in 2027. (proposed)
+Budget 2026 proposes an optional flat $1,500 a year in place of tracking actual costs, starting in 2027. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

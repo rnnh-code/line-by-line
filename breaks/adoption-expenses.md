@@ -45,6 +45,17 @@ Working:
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $1,443 | $11,155 | $25,431 | $51,944 | $112,978 |
+| Tax after the example | $450 | $7,558 | $21,546 | $47,900 | $108,933 |
+| Less federal tax | $993 | $2,796 | $2,796 | $2,796 | $2,796 |
+| Less Ontario tax | $0 | $800 | $1,089 | $1,248 | $1,248 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Find the adoption period** It ends when the adoption order is issued or recognized, or when the child first lives with you permanently, whichever is later.
@@ -67,7 +78,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes an optional flat amount of $1,200 per adopted child instead of actual expenses. (proposed)
+Budget 2026 proposes an optional flat amount of $1,200 per adopted child instead of actual expenses. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

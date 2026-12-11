@@ -46,6 +46,17 @@ Working:
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $4,370 | $13,718 | $28,169 | $54,667 | $115,387 |
+| Less federal tax | $140 | $205 | $260 | $260 | $330 |
+| Less Ontario tax | $100 | $92 | $174 | $190 | $205 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Ask your employer to certify the tools** Your employer completes question 12 of Part C of Form T2200 and you attach a list of tools and receipts. Apprentice mechanics use question 13.
@@ -69,7 +80,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes that apprentice vehicle mechanics claim all their tool costs under their own deduction, and stop using the tradesperson's deduction for those tools. (proposed)
+Budget 2026 proposes that apprentice vehicle mechanics claim all their tool costs under their own deduction, and stop using the tradesperson's deduction for those tools. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

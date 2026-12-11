@@ -11,7 +11,6 @@
 - Where to claim: T1 line 21000 for the partner who gives up income and line 11600 for the partner who receives it, with Form T1032
 - Law: [Income Tax Act, s. 60.03](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.03.html)
 - Returns that used line 21000: 1,494,460 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K20, major): The $2,005 alternative at $75,000 uses a spouse with zero starting income and a $37,500 transfer. The only per-person working on the page uses a spouse with $10,000 starting income and a $10,000 transfer, which reconciles to $1,499. A reader cannot audit the alternative row from that table. Suggested fix: Generate separate before-and-after working for each household scenario, including alternative rows in HTML, Markdown and JSON.
 
 You and your spouse or common-law partner can choose to report up to 50% of one partner's eligible pension income on the other partner's return. The partner who gives up the income deducts it, and the partner who receives it reports it, so more income is taxed at lower rates. It helps most when one of you has much more income than the other. You both sign Form T1032 and file it with your returns. Old Age Security and CPP cannot be split.
 
@@ -47,6 +46,21 @@ Working:
 | Less federal tax | $0 | $650 | $813 | $1,200 | $2,127 |
 | Less Ontario tax | $289 | $699 | $1,392 | $1,621 | $1,777 |
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| You: tax without the example | $2,251 | $11,155 | $25,431 | $51,944 | $112,978 |
+| You: tax with the example | $605 | $4,575 | $9,417 | $18,462 | $41,626 |
+| Your spouse: tax without the example | $0 | $0 | $0 | $0 | $0 |
+| Your spouse: tax with the example | $605 | $4,575 | $9,417 | $18,462 | $41,626 |
+| Tax before the example | $2,251 | $11,155 | $25,431 | $51,944 | $112,978 |
+| Tax after the example | $1,210 | $9,149 | $18,834 | $36,924 | $83,251 |
+| Less federal tax | $0 | $1,071 | $3,967 | $7,267 | $15,913 |
+| Less Ontario tax | $591 | $964 | $3,080 | $8,503 | $14,413 |
+| Lower Ontario Health Premium | $450 | -$30 | -$450 | -$750 | -$600 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it

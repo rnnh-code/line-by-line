@@ -62,7 +62,7 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 
 ## What changes in 2027
 
-The temporary rule that lets a qualifying family member open a plan ends after 2026 unless Bill C-43, which has not passed, makes it permanent. (proposed)
+The temporary rule that lets a qualifying family member open a plan ends after 2026 unless Bill C-43, which has not passed, makes it permanent. (proposed in a bill that has not passed)
 
 ## Related
 

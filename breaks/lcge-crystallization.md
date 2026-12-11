@@ -57,7 +57,7 @@ Crystallizing the full 2026 limit of $1,275,000 uses up that room now. At the on
 
 ## What changes in 2027
 
-Budget 2026 proposes a separate Canada Growth Incentive exemption of up to $15 million per person for each qualifying business. It is not law. Ask whether it would suit your business better before you crystallize. (proposed)
+Budget 2026 proposes a separate Canada Growth Incentive exemption of up to $15 million per person for each qualifying business. It is not law. Ask whether it would suit your business better before you crystallize. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

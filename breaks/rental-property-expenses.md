@@ -68,7 +68,7 @@ Working:
 
 ## What changes in 2027
 
-Bill C-43 would allow immediate expensing of most depreciable property on a permanent basis. It has not passed, so the half-year rule above still applies. (proposed)
+Bill C-43 would allow immediate expensing of most depreciable property on a permanent basis. It has not passed, so the half-year rule above still applies. (proposed in a bill that has not passed)
 
 ## Related
 

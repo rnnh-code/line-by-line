@@ -49,6 +49,21 @@ Working:
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| You: tax without the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| You: tax with the example | $2,729 | $9,862 | $21,017 | $40,584 | $97,824 |
+| Your spouse: tax without the example | $2,431 | $3,056 | $3,056 | $3,056 | $3,056 |
+| Your spouse: tax with the example | $2,197 | $3,056 | $3,056 | $3,056 | $3,056 |
+| Tax before the example | $7,042 | $17,071 | $31,659 | $58,172 | $118,979 |
+| Tax after the example | $4,926 | $12,918 | $24,073 | $43,640 | $100,880 |
+| Less federal tax | $1,008 | $2,768 | $4,591 | $8,424 | $11,157 |
+| Less Ontario tax | $958 | $1,235 | $2,995 | $6,109 | $6,941 |
+| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Ask your partner to open a spousal RRSP** Your partner is the plan owner (the annuitant). You are the contributor. A bank or broker can set it up as a spousal plan.

@@ -48,6 +48,17 @@ Working:
 | Lower Ontario Health Premium | $450 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $0 | $5,314 | $18,671 | $43,273 | $102,367 |
+| Less federal tax | $3,297 | $6,721 | $7,113 | $8,050 | $9,450 |
+| Less Ontario tax | $864 | $1,830 | $2,820 | $3,794 | $4,106 |
+| Lower Ontario Health Premium | $450 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $1,000 | $1,000 | $1,000 | $1,000 | $1,000 |
+
 ## How to claim it
 
 1. **Buy under a flow-through share agreement** The company must incur the exploration expenses within 24 months after the month of the agreement and then renounce them to you.
@@ -73,7 +84,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes to extend the 15% and 30% federal credits to agreements made on or before March 31, 2032, and to add antimony. (proposed)
+Budget 2026 proposes to extend the 15% and 30% federal credits to agreements made on or before March 31, 2032, and to add antimony. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

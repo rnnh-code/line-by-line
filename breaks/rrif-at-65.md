@@ -67,7 +67,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 announces an intention to merge the RRSP and RRIF into one 'RRSP for life', which would end the conversion at 71. It is a consultation only, not law, with comments due January 8, 2027, and the age-71 rule is unchanged for 2026. (announced)
+Budget 2026 announces an intention to merge the RRSP and RRIF into one 'RRSP for life', which would end the conversion at 71. It is a consultation only, not law, with comments due January 8, 2027, and the age-71 rule is unchanged for 2026. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

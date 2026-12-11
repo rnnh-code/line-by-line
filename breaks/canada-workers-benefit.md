@@ -61,7 +61,7 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 
 ## What changes in 2027
 
-Budget 2026 proposes the Build Canada Workers Benefit for 2027: a $500 phase-in threshold and maximums of $1,859 for singles and $3,143 for families. It is not yet law. (proposed)
+Budget 2026 proposes the Build Canada Workers Benefit for 2027: a $500 phase-in threshold and maximums of $1,859 for singles and $3,143 for families. It is not yet law. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

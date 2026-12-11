@@ -39,6 +39,17 @@ The first row is the $750 paid to you in cash. The fees it covers no longer coun
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $750. It does not shrink with income in this example. It cannot go below zero.
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $4,716 | $14,120 | $28,708 | $55,222 | $116,028 |
+| Less federal tax | -$105 | -$105 | -$105 | -$105 | -$105 |
+| Less Ontario tax | $0 | $0 | $0 | $0 | $0 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $750 | $750 | $750 | $750 | $750 |
+
 ## How to claim it
 
 1. **Find your room** Check your latest notice of assessment or CRA My Account for your Canada training credit limit.
