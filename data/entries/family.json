@@ -2048,6 +2048,21 @@
     "label": "Credit ends at family income above",
     "value": "$150,000",
     "source": 3
+   },
+   {
+    "label": "Rate for family income over $37,500, up to $40,000",
+    "value": "59%",
+    "source": 8
+   },
+   {
+    "label": "Rate for family income over $74,400, up to $78,000",
+    "value": "41%",
+    "source": 9
+   },
+   {
+    "label": "Rate for family income over $117,600, up to $121,200",
+    "value": "17%",
+    "source": 10
    }
   ],
   "deadline": {
@@ -2131,7 +2146,7 @@
      }
     ]
    },
-   "note": "The CARE credit is extra, on top of the child care deduction. Both come from the same $8,000 of fees, so the tax saved in the child care expenses entry and this credit add up for those fees."
+   "note": "Each figure is the rate from the CRA's CARE table for that family income, times the fees. At $40,000 the rate is 59% (over $37,500, up to $40,000): 59% of $8,000 is $4,720. At $75,000 it is 41% (over $74,400, up to $78,000): $3,280. At $120,000 it is 17% (over $117,600, up to $121,200): $1,360. Above $150,000 there is no credit. The rates come from the 2025 form, the latest published, and the site assumes the 2026 table is the same. The CARE credit is extra, on top of the child care deduction. Both come from the same $8,000 of fees, so the tax saved in the child care expenses entry and this credit add up for those fees."
   },
   "finance_measure": null,
   "sources": [
@@ -2190,6 +2205,30 @@
     "quote": "child care services provided by the eligible child's parent or a person under 18 years of age who is connected by a blood relationship (such as a sibling)",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "$37,500 $40,000 59% $88,800 $92,400 33% $135,600 $139,200 7%",
+    "figure": "59%",
+    "primary": true,
+    "n": 8
+   },
+   {
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "$27,500 $30,000 67% $74,400 $78,000 41% $121,200 $124,800 15%",
+    "figure": "41%",
+    "primary": true,
+    "n": 9
+   },
+   {
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tca/5006-tca-25e.pdf",
+    "publisher": "Canada Revenue Agency",
+    "quote": "$25,000 $27,500 69% $70,800 $74,400 43% $117,600 $121,200 17%",
+    "figure": "17%",
+    "primary": true,
+    "n": 10
    }
   ],
   "related": [
@@ -2366,7 +2405,7 @@
   "status_note": "",
   "summary": "Ontario cuts or wipes out your provincial tax if it is small: $300 plus $554 for each dependent child, all doubled, minus your tax.",
   "answer": "The Ontario tax reduction removes or trims provincial tax for low-income filers and families. For 2026 you get $300 plus $554 for each dependent child aged 18 or under and each dependant with an impairment, and $554 more for a child with an impairment. The total is doubled and your Ontario tax is subtracted from it. If the result is positive, that is your reduction. A parent with two children can owe no Ontario tax at about $40,000 of income.",
-  "who": "Ontario residents at year end who owe little Ontario tax. Only one person can claim the amounts for a child or an impaired dependant. When there is a spouse, the one with the higher net income claims them. You cannot claim it if you pay Ontario additional tax for minimum tax purposes.",
+  "who": "People resident in Canada on January 1 and in Ontario on December 31 who owe little Ontario tax, so a newcomer who arrived during the year cannot claim it. Only one person claims the amounts for a child or an impaired dependant: with a spouse, the higher earner. You cannot claim it if you pay Ontario additional tax for minimum tax purposes.",
   "amounts": [
    {
     "label": "Basic amount for 2026",
@@ -2382,6 +2421,11 @@
     "label": "Total is multiplied by",
     "value": "2",
     "source": 2
+   },
+   {
+    "label": "Residency test: resident in Canada on",
+    "value": "January 1",
+    "source": 6
    }
   ],
   "deadline": {
@@ -2427,7 +2471,7 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "A parent with two dependent children under 19 and no other credits, at this income",
+   "scenario": "A parent who lived in Ontario all year, earns the income shown from a job, and has two dependent children under 19 and no other credits",
    "person": "a parent with two dependent children",
    "components": [
     {
@@ -2486,6 +2530,14 @@
     "quote": "Amount for each dependant under age 18......................................................... $575",
     "figure": "$575",
     "primary": true
+   },
+   {
+    "url": "https://www.ontario.ca/page/ontario-tax-reduction",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "You must be a Canadian resident on January 1 and an Ontario resident on December 31 of that same tax year to qualify.",
+    "figure": "January 1",
+    "primary": true,
+    "n": 6
    }
   ],
   "related": [

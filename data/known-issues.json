@@ -1,139 +1,6 @@
 {
  "about": "Problems found by an outside AI audit on December 9, 2026 that are not fixed yet. Each is a lead, not a confirmed error: no tax professional has checked them.",
- "issues": [
-  {
-   "id": "K24",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "breaks/canada-learning-bond.html, alternative $2,000 row",
-   "problem": "The entry explains that $2,000 is the accumulated lifetime entitlement, but the index presents it as 'up to $2,000' beside the selected income and first-year example. Those are different periods. (source: https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html)",
-   "proposed_fix": "Keep $500 in the first-eligible-year example and display $2,000 separately as the lifetime total, with the qualifying-year history.",
-   "entries": [
-    "canada-learning-bond"
-   ]
-  },
-  {
-   "id": "K25",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "breaks/taxpayer-relief.html, $500 money type",
-   "problem": "The scenario assumes $500 of interest and penalties is cancelled and tags the result as tax saved. The entry itself confirms that the assessed income tax is still payable.",
-   "proposed_fix": "Label the amount 'penalties and interest waived' in the table, index and agent data.",
-   "entries": [
-    "taxpayer-relief"
-   ]
-  },
-  {
-   "id": "K26",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "breaks/ontario-tax-reduction.html, Who qualifies",
-   "problem": "The entry gives year-end Ontario residence as the residency condition and omits Canadian residence at the beginning of the year. A newcomer can therefore appear to qualify for the displayed $864. (source: https://www.ontario.ca/page/ontario-tax-reduction)",
-   "proposed_fix": "State both residency dates in the eligibility text and make the example parent a full-year Canadian resident with employment income.",
-   "entries": [
-    "ontario-tax-reduction"
-   ]
-  },
-  {
-   "id": "K27",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "breaks.json, worth.working dollar precision",
-   "problem": "Independently rounded tax bills cannot always reproduce the displayed saving. For the $75,000 RRSP example the working shows $14,015 less $12,382, which reads as $1,633, while the full-precision difference is $1,632.50 and the published value is $1,632.",
-   "proposed_fix": "Retain decimal precision in machine-readable working and state the final rounding convention. Round the headline once from the unrounded difference.",
-   "entries": []
-  },
-  {
-   "id": "K32",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "breaks/first-time-buyers-gst-rebate.html, gst-hst-new-housing-rebate.html, and small-business-deduction.html",
-   "problem": "HTML entry pages omit status_note on the 3 law entries where has_pending_note is false, while breaks.json, breaks.md, and per-entry Markdown include them (hiding Bill 97's July 1 Ontario SBD rate split and Ontario Reg 196/26 payment rollout on HTML).",
-   "proposed_fix": "Render status_note on HTML entry pages whenever status_note is non-empty.",
-   "entries": [
-    "first-time-buyers-gst-rebate"
-   ]
-  },
-  {
-   "id": "K33",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "breaks/*.html vs breaks/*.md (amounts[].calc, finance_measure cost, and condition)",
-   "problem": "HTML entry pages omit 48 derived amounts[].calc explanations shown in Markdown/JSON, Markdown entry pages omit 40 federal fiscal cost lines ('What it costs Ottawa') shown in HTML, and 34 condition strings appear in JSON and index.html while absent from breaks.md and entry pages.",
-   "proposed_fix": "Align the HTML and Markdown entry templates so derived calculations, conditions, and fiscal cost lines appear consistently in both.",
-   "entries": []
-  },
-  {
-   "id": "K34",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "agents.html (prompt step 4) and breaks.md (null-worth strategies and watch-out lines)",
-   "problem": "Prompt step 4 tells agents to quote 'the worked line that follows those words' for every 'no single figure' strategy, though 7 of 27 null-worth strategies have no dollar worked line; breaks.md also stutters 'no single figure. No single figure:' on 4 entries and repeats near-duplicate watch-out sentences under 'Also:' on 13 strategies.",
-   "proposed_fix": "Broaden prompt step 4 to 'the worked illustration or explanation that follows those words', strip duplicate 'No single figure:' prefixes in value.illustrative, and suppress 'Also:' in breaks.md when watch_outs[0] duplicates catch.",
-   "entries": []
-  },
-  {
-   "id": "K38",
-   "found_by": "Grok 4.7",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "index.html lede",
-   "problem": "The lede says each break is backed by the government's own sentence. The dollar figures are the site's worked examples. The green seal says that, below the numbers.",
-   "proposed_fix": "Put the seal's sentence in the lede: the rules are quoted from government pages, and the dollars are worked examples.",
-   "entries": []
-  },
-  {
-   "id": "K39",
-   "found_by": "Grok 4.7",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "breaks/ontario-care-credit.md, What it is worth",
-   "problem": "$4,720, $3,280 and $1,360 are 59%, 41% and 17% of an $8,000 claim, but the entry never states those rates, and the quoted pieces of the 2025 table do not contain them. The dollar does not trace to a sentence or a shown calculation.",
-   "proposed_fix": "Print the income band and the rate beside each figure, from the CRA table row that produces it.",
-   "entries": [
-    "ontario-care-credit"
-   ]
-  },
-  {
-   "id": "K40",
-   "found_by": "Grok 4.7",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "index.html situation chips on a phone",
-   "problem": "Lower income, New to Canada, Disability and Caregiver sit behind More situations. The default slip is an employee and includes an RRSP deduction the newcomer entry says usually cannot be claimed on a first return.",
-   "proposed_fix": "Show Lower income and New to Canada on the phone row.",
-   "entries": []
-  },
-  {
-   "id": "K41",
-   "found_by": "Grok 4.7",
-   "found_on": "2026-12-09",
-   "severity": "minor",
-   "where": "breaks/canada-workers-benefit.md, sources 2 and 3",
-   "problem": "The Finance quote gives phase-out thresholds of $28,104 and $32,064. The key amounts use $27,392 and $31,251 from the other column of the CRA indexation table, and the entry does not say which column is 2026.",
-   "proposed_fix": "Label both columns with their years and point the key amounts at the 2026 column.",
-   "entries": [
-    "canada-workers-benefit"
-   ]
-  },
-  {
-   "id": "K35",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-09",
-   "severity": "nit",
-   "where": "agents.html (What comes back table) and how.html (figure count)",
-   "problem": "The first two rows of the example table on agents.html join worth.scenario and 'Example person:' without a period, and how.html still states '825 published figures' when breaks.json currently contains 840.",
-   "proposed_fix": "Insert a period before 'Example person:' in the agents.html table generator and update how.html to report the current 840 figures.",
-   "entries": []
-  }
- ],
+ "issues": [],
  "fixed": [
   {
    "id": "K05",
@@ -522,6 +389,162 @@
    "entries": [],
    "fixed_on": "2026-12-10",
    "fix": "Budget 2026 consultations and other plans with no statute are now marked proposed, not announced. Every proposed 2027 change carries a stage, bill or budget, and has_proposed_2027_change is true for it, including the productivity mega deduction. The Not law yet page splits changes in a bill from budget-only proposals."
+  },
+  {
+   "id": "K24",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/canada-learning-bond.html, alternative $2,000 row",
+   "problem": "The entry explains that $2,000 is the accumulated lifetime entitlement, but the index presents it as 'up to $2,000' beside the selected income and first-year example. Those are different periods. (source: https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html)",
+   "proposed_fix": "Keep $500 in the first-eligible-year example and display $2,000 separately as the lifetime total, with the qualifying-year history.",
+   "entries": [
+    "canada-learning-bond"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The list now labels the second figure \"$2,000 over a lifetime\" and keeps it fixed when the income changes. The first row stays the $500 first-year payment."
+  },
+  {
+   "id": "K25",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/taxpayer-relief.html, $500 money type",
+   "problem": "The scenario assumes $500 of interest and penalties is cancelled and tags the result as tax saved. The entry itself confirms that the assessed income tax is still payable.",
+   "proposed_fix": "Label the amount 'penalties and interest waived' in the table, index and agent data.",
+   "entries": [
+    "taxpayer-relief"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The $500 is now its own kind of money, \"penalties and interest waived; the tax itself is still owed\", on the page, in the list and in the AI files."
+  },
+  {
+   "id": "K26",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/ontario-tax-reduction.html, Who qualifies",
+   "problem": "The entry gives year-end Ontario residence as the residency condition and omits Canadian residence at the beginning of the year. A newcomer can therefore appear to qualify for the displayed $864. (source: https://www.ontario.ca/page/ontario-tax-reduction)",
+   "proposed_fix": "State both residency dates in the eligibility text and make the example parent a full-year Canadian resident with employment income.",
+   "entries": [
+    "ontario-tax-reduction"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "Who qualifies now gives both dates, resident in Canada on January 1 and in Ontario on December 31, quoted from Ontario's page, and says a newcomer cannot claim it. The example parent lived in Ontario all year and earns from a job."
+  },
+  {
+   "id": "K27",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks.json, worth.working dollar precision",
+   "problem": "Independently rounded tax bills cannot always reproduce the displayed saving. For the $75,000 RRSP example the working shows $14,015 less $12,382, which reads as $1,633, while the full-precision difference is $1,632.50 and the published value is $1,632.",
+   "proposed_fix": "Retain decimal precision in machine-readable working and state the final rounding convention. Round the headline once from the unrounded difference.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "The working in breaks.json now keeps cents ($14,014.75 less $12,382.25), so a program can redo the sum. The headline is rounded once from that unrounded saving."
+  },
+  {
+   "id": "K32",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/first-time-buyers-gst-rebate.html, gst-hst-new-housing-rebate.html, and small-business-deduction.html",
+   "problem": "HTML entry pages omit status_note on the 3 law entries where has_pending_note is false, while breaks.json, breaks.md, and per-entry Markdown include them (hiding Bill 97's July 1 Ontario SBD rate split and Ontario Reg 196/26 payment rollout on HTML).",
+   "proposed_fix": "Render status_note on HTML entry pages whenever status_note is non-empty.",
+   "entries": [
+    "first-time-buyers-gst-rebate"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "Every status note now shows on the HTML page, including the three entries whose change has passed."
+  },
+  {
+   "id": "K33",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/*.html vs breaks/*.md (amounts[].calc, finance_measure cost, and condition)",
+   "problem": "HTML entry pages omit 48 derived amounts[].calc explanations shown in Markdown/JSON, Markdown entry pages omit 40 federal fiscal cost lines ('What it costs Ottawa') shown in HTML, and 34 condition strings appear in JSON and index.html while absent from breaks.md and entry pages.",
+   "proposed_fix": "Align the HTML and Markdown entry templates so derived calculations, conditions, and fiscal cost lines appear consistently in both.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "Entry pages now show how each worked-out amount was calculated. Entry Markdown files now carry the cost to Ottawa and what the figure needs, and breaks.md carries what the figure needs too."
+  },
+  {
+   "id": "K34",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "agents.html (prompt step 4) and breaks.md (null-worth strategies and watch-out lines)",
+   "problem": "Prompt step 4 tells agents to quote 'the worked line that follows those words' for every 'no single figure' strategy, though 7 of 27 null-worth strategies have no dollar worked line; breaks.md also stutters 'no single figure. No single figure:' on 4 entries and repeats near-duplicate watch-out sentences under 'Also:' on 13 strategies.",
+   "proposed_fix": "Broaden prompt step 4 to 'the worked illustration or explanation that follows those words', strip duplicate 'No single figure:' prefixes in value.illustrative, and suppress 'Also:' in breaks.md when watch_outs[0] duplicates catch.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "Prompt step 4 now asks for the worked illustration or explanation. The four doubled \"No single figure\" lines are gone, and near-duplicate \"Also:\" warnings are dropped."
+  },
+  {
+   "id": "K38",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "index.html lede",
+   "problem": "The lede says each break is backed by the government's own sentence. The dollar figures are the site's worked examples. The green seal says that, below the numbers.",
+   "proposed_fix": "Put the seal's sentence in the lede: the rules are quoted from government pages, and the dollars are worked examples.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "The homepage lede now says the rules are quoted from government pages and the dollar figures are the site's worked examples."
+  },
+  {
+   "id": "K39",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/ontario-care-credit.md, What it is worth",
+   "problem": "$4,720, $3,280 and $1,360 are 59%, 41% and 17% of an $8,000 claim, but the entry never states those rates, and the quoted pieces of the 2025 table do not contain them. The dollar does not trace to a sentence or a shown calculation.",
+   "proposed_fix": "Print the income band and the rate beside each figure, from the CRA table row that produces it.",
+   "entries": [
+    "ontario-care-credit"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "Each CARE figure now has its rate and income band from the CRA table: 59% at $40,000, 41% at $75,000, 17% at $120,000, each quoted from the 2025 form's table row."
+  },
+  {
+   "id": "K40",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "index.html situation chips on a phone",
+   "problem": "Lower income, New to Canada, Disability and Caregiver sit behind More situations. The default slip is an employee and includes an RRSP deduction the newcomer entry says usually cannot be claimed on a first return.",
+   "proposed_fix": "Show Lower income and New to Canada on the phone row.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "On a phone, Lower income and New to Canada now show in the first row of situations."
+  },
+  {
+   "id": "K41",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "minor",
+   "where": "breaks/canada-workers-benefit.md, sources 2 and 3",
+   "problem": "The Finance quote gives phase-out thresholds of $28,104 and $32,064. The key amounts use $27,392 and $31,251 from the other column of the CRA indexation table, and the entry does not say which column is 2026.",
+   "proposed_fix": "Label both columns with their years and point the key amounts at the 2026 column.",
+   "entries": [
+    "canada-workers-benefit"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "Each CWB key amount now says it is the 2026 column of the CRA table and gives the 2027 figure beside it."
+  },
+  {
+   "id": "K35",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "nit",
+   "where": "agents.html (What comes back table) and how.html (figure count)",
+   "problem": "The first two rows of the example table on agents.html join worth.scenario and 'Example person:' without a period, and how.html still states '825 published figures' when breaks.json currently contains 840.",
+   "proposed_fix": "Insert a period before 'Example person:' in the agents.html table generator and update how.html to report the current 840 figures.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "The agents page table now has a full stop before \"Example person:\", and the method page counts the published figures when it builds instead of a fixed number."
   }
  ]
 }

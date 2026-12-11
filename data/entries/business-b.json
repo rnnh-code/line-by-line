@@ -835,7 +835,7 @@
   ],
   "in_2027": null,
   "value": {
-   "illustrative": "No single figure: the result depends on whether an exclusion applies and on the family member's other income. If TOSI does not apply, dividends paid to a family member with no other income can be taxed at that person's lower brackets. If it applies, the dividend is taxed at the highest individual rate. The difference depends on the recipient's other income."
+   "illustrative": "The result depends on whether an exclusion applies and on the family member's other income. If TOSI does not apply, dividends paid to a family member with no other income can be taxed at that person's lower brackets. If it applies, the dividend is taxed at the highest individual rate. The difference depends on the recipient's other income."
   },
   "finance_measure": null,
   "sources": [
@@ -994,7 +994,7 @@
    "source": 6
   },
   "value": {
-   "illustrative": "No single figure: what an IPP allows depends on your age, salary, years of service and investment assumptions. Whether an IPP allows larger deductible contributions than an RRSP depends on your age, salary, years of service and investment assumptions. It needs an actuary's estimate, so there is no standard figure."
+   "illustrative": "What an IPP allows depends on your age, salary, years of service and investment assumptions. Whether an IPP allows larger deductible contributions than an RRSP depends on your age, salary, years of service and investment assumptions. It needs an actuary's estimate, so there is no standard figure."
   },
   "finance_measure": "Registered Pension Plans",
   "sources": [
@@ -1373,7 +1373,7 @@
   ],
   "in_2027": null,
   "value": {
-   "illustrative": "No single figure: the result depends on your gain, your cost base, how much of the gain the lifetime exemption covers and whether the section 84.1 exception applies. If the exception applies, the gain is taxed as a capital gain, and qualified small business corporation shares may use the lifetime capital gains exemption. If section 84.1 applies instead, part of the price is a deemed dividend, taxed at higher rates with no exemption. The difference depends on the gain and your adjusted cost base."
+   "illustrative": "The result depends on your gain, your cost base, how much of the gain the lifetime exemption covers and whether the section 84.1 exception applies. If the exception applies, the gain is taxed as a capital gain, and qualified small business corporation shares may use the lifetime capital gains exemption. If section 84.1 applies instead, part of the price is a deemed dividend, taxed at higher rates with no exemption. The difference depends on the gain and your adjusted cost base."
   },
   "finance_measure": null,
   "sources": [

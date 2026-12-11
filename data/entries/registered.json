@@ -1864,7 +1864,8 @@
     ]
    },
    "note": "The bond is paid into the child's RESP, not to you. In the first row, only the $40,000 column is under the 2026 to 2027 income limit of $58,523 for one to three children. The second row is a lifetime total, so it is the same at every income. Each year's amount is earned in a year the family qualified, and a missed year can be claimed later.",
-   "person": "a parent of one to three children, with family net income at the level shown"
+   "person": "a parent of one to three children, with family net income at the level shown",
+   "max_label": "$2,000 over a lifetime"
   },
   "finance_measure": "Registered Education Savings Plans",
   "sources": [

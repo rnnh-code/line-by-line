@@ -155,6 +155,7 @@ a:hover { text-decoration-color: var(--ink); }
 .facts dd { margin: 2px 0 0; font-weight: 600; }
 .facts dd sup a { font-weight: 400; text-decoration: none; color: var(--muted); }
 .facts dd.big { font: 700 22px/1.15 var(--serif); }
+.facts dd.calc { margin-top: 4px; font: 400 14px/1.4 var(--sans); color: var(--muted); }
 ol.steps { padding-left: 0; list-style: none; counter-reset: s; }
 ol.steps li { counter-increment: s; position: relative; padding: 0 0 14px 46px; }
 ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border: 1.5px solid var(--ink); display: grid; place-items: center; font-weight: 700; background: var(--field); }

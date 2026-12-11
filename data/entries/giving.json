@@ -1099,7 +1099,8 @@
      "amount": 500
     }
    ],
-   "note": "The $500 is penalties and interest cancelled. The income tax itself is still payable. The CRA decides each request, so the amount granted can be anything from nothing to all of the penalties and interest."
+   "note": "The $500 is penalties and interest cancelled. The income tax itself is still payable. The CRA decides each request, so the amount granted can be anything from nothing to all of the penalties and interest.",
+   "nature": "waived"
   },
   "finance_measure": null,
   "sources": [

@@ -705,22 +705,22 @@
   "who": "Residents of Canada for the whole year with working income of more than $3,000, aged 19 or older (or living with a spouse or child). Full-time students for more than 13 weeks do not qualify unless they have an eligible dependant.",
   "amounts": [
    {
-    "label": "Maximum, single with no children",
+    "label": "Maximum in 2026, single with no children ($1,709 in the 2027 column)",
     "value": "$1,665",
     "source": 1
    },
    {
-    "label": "Maximum, family",
+    "label": "Maximum in 2026, family ($2,943 in the 2027 column)",
     "value": "$2,869",
     "source": 1
    },
    {
-    "label": "Shrinking starts, single (adjusted net income)",
+    "label": "Shrinking starts in 2026, single (adjusted net income; the CRA table's 2026 column, $28,104 is 2027)",
     "value": "$27,392",
     "source": 2
    },
    {
-    "label": "Shrinking starts, family (adjusted family net income)",
+    "label": "Shrinking starts in 2026, family (adjusted family net income; the CRA table's 2026 column, $32,064 is 2027)",
     "value": "$31,251",
     "source": 2
    },
