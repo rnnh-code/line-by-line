@@ -11,7 +11,6 @@
 - Where to claim: Form T776, Statement of Real Estate Rentals. The net amount goes on T1 line 12600
 - Law: [Income Tax Act, s. 20(1)(a)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html)
 - Returns that used line 12600: 1,962,400 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K03, major): The example gives no rent or wage amount and silently treats the income column as total income before expenses. A reader earning $40,000 in wages and receiving $12,000 rent gets $2,936 of relief for $12,000 of expenses under the stated method. The page shows $2,694. Suggested fix: Specify wages and gross rent separately and identify whether the column includes the rent. Use those inputs in both tax bills.
 
 You are taxed on net rental income, so you deduct what it costs to earn the rent. Current expenses, such as repairs that keep the property as it was, come off in the year you pay them. Capital costs, such as buying or improving the property, are deducted over several years as capital cost allowance (CCA). CCA cannot create or increase a rental loss, and when you sell you may have to add back recaptured CCA.
 
@@ -28,20 +27,20 @@ Anyone who earns rent from real estate in Canada, including co-owners and partne
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You rent out a condo and deduct $12,000 of current expenses against your rent | $2,694 | $3,708 | $4,559 | $5,396 | $6,424 |
+| Your job pays the income shown. You also collect $18,000 of rent on a condo and deduct $12,000 of current expenses, so $6,000 of rental income is taxed instead of $18,000 | $2,804 | $3,558 | $5,209 | $5,792 | $6,424 |
 
-What the figure is: tax saved. Example person: An employee who also rents out a condo.
-These deductions only lower tax when your rent is more than your expenses or you have other income to offset a loss.
+What the figure is: tax saved. Example person: an Ontario employee who also rents out a condo for $18,000 a year.
+The income columns are job income only. The rent sits on top in both returns, so the expenses come off income above the level shown. These deductions lower tax only when you have rent or other income to offset; a rental loss can also offset job income.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $1,917 | $10,307 | $24,044 | $49,720 | $109,499 |
-| Less federal tax | $1,680 | $2,460 | $2,623 | $3,120 | $3,960 |
-| Less Ontario tax | $864 | $1,098 | $1,936 | $2,276 | $2,464 |
-| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Tax before the example | $8,858 | $19,352 | $36,416 | $63,757 | $125,558 |
+| Tax after the example | $6,054 | $15,794 | $31,207 | $57,965 | $119,135 |
+| Less federal tax | $1,680 | $2,460 | $3,120 | $3,515 | $3,960 |
+| Less Ontario tax | $974 | $1,098 | $2,089 | $2,276 | $2,464 |
+| Lower Ontario Health Premium | $150 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it

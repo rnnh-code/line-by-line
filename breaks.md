@@ -2,7 +2,7 @@
 
 187 current federal and Ontario entries for tax year 2026 (185 in law, 2 proposed), plus 7 that have ended. Quotes checked against government pages on December 9, 2026. General information, not tax advice. No tax professional has reviewed it yet. Amounts are in Canadian dollars.
 
-WORK IN PROGRESS: 27 known problems from an outside audit are not fixed yet (known-issues.json). An entry they touch has a line starting KNOWN PROBLEM. Treat its figures as unconfirmed.
+WORK IN PROGRESS: 21 known problems from an outside audit are not fixed yet (known-issues.json). An entry they touch has a line starting KNOWN PROBLEM. Treat its figures as unconfirmed.
 
 Not covered: other provinces, non-residents, estates and trusts, large-company measures, and the US filing duties of US citizens and green-card holders. Ontario line numbers come from the 2025 forms, because the 2026 forms are not out until early 2027.
 
@@ -28,11 +28,10 @@ kind: strategy | status: law | care: routine | for: employee, self-employed, sen
 You deduct money you put into your spouse's or partner's RRSP, and your partner pays the tax later, often at a lower rate.
 Who: Anyone with RRSP deduction room who has a spouse or common-law partner. You can contribute until December of the year your partner turns 71, even if you are older. It works best when your partner expects lower income in retirement.
 2027 (announced): The RRSP dollar limit rises to $35,390 for 2027.
-Worth (tax put off until the money comes out, not saved for good): $1,352 / $1,632 / $2,058 / $2,248 / $2,676. Example: You contribute and deduct $5,000 in your spouse's RRSP. Example person: an Ontario employee who contributes to a spouse's RRSP, priced on the contributor's own return. Do not add this figure to other entries' figures. It uses the same room or the same credit as rrsp-deduction, so it is the same money.
-Second row: You contribute 18% of your income, up to the $33,810 limit, to a spousal RRSP. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions. $1,882 / $4,153 / $7,586 / $14,533 / $18,098.
-Note on the figure: This is tax put off until your partner withdraws, not tax saved. The deduction is the same as for your own RRSP. The extra gain comes later, when your partner withdraws at a lower tax rate.
+Worth (tax put off until the money comes out, not saved for good): $1,587 / $1,633 / $2,058 / $2,248 / $2,676. Example: You contribute and deduct $5,000 in your spouse's RRSP. You earn the income shown from a job and your spouse earns $30,000 from a job. Each of you claims only the basic personal amount. The figure is the couple's tax before and after, with the Ontario low-income credit tested on family income. Example person: an Ontario couple, both employees: the contributor at the income shown and a spouse at $30,000. Do not add this figure to other entries' figures. It uses the same room or the same credit as rrsp-deduction, so it is the same money.
+Second row: You contribute 18% of your income, up to the $33,810 limit. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions. $2,116 / $4,153 / $7,586 / $14,533 / $18,098.
+Note on the figure: This is tax put off until your spouse withdraws, not tax saved. At $40,000 the figure is higher than on your return alone: family net income falls from $70,000 to $65,000, which restores part of the Ontario low-income credit for both of you. The extra gain from a spousal plan comes later, when your spouse withdraws at a lower tax rate.
 Where to claim: T1 line 20800, with Schedule 7.
-KNOWN PROBLEM, NOT FIXED (K01): The $1,352 first-column result uses a single worker's LIFT calculation without stating the spouse's income. If the contributor earns $40,000 and the spouse earns $60,000, family income eliminates LIFT both ways and the same deduction defers $1,102.50, a $250 difference. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html).
 Deadline: March 1, 2027 for the 2026 tax year. Act by 2027-03-01. Exception: for a contributor whose spouse or partner turns 71 in 2026 the date is 2026-12-31, because the spouse's RRSP must be closed by December 31 of the year they turn 71. First step: Ask your partner to open a spousal RRSP. Watch out: The same deduction as your own RRSP, not an extra one. Early withdrawals by your partner are taxed to you. Also: This is the same deduction as your own RRSP, not an extra one.
 
 ### [Contribute to an RRSP now, deduct in a higher-income year](breaks/rrsp-deduct-later.md)
@@ -258,20 +257,19 @@ kind: deduction | status: law | for: landlord | federal and ontario
 You pay tax on rental profit, not rent. Deduct current expenses in full and write off the building over time with capital cost allowance.
 Who: Anyone who earns rent from real estate in Canada, including co-owners and partners. Rented-out parts of your own home count too. Rent charged to family below market value is treated differently.
 2027 (proposed): Bill C-43 would allow immediate expensing of most depreciable property on a permanent basis. It has not passed, so the half-year rule above still applies.
-Worth (tax saved): $2,694 / $3,708 / $4,559 / $5,396 / $6,424. Example: You rent out a condo and deduct $12,000 of current expenses against your rent. Example person: An employee who also rents out a condo.
-Note on the figure: These deductions only lower tax when your rent is more than your expenses or you have other income to offset a loss.
+Worth (tax saved): $2,804 / $3,558 / $5,209 / $5,792 / $6,424. Example: Your job pays the income shown. You also collect $18,000 of rent on a condo and deduct $12,000 of current expenses, so $6,000 of rental income is taxed instead of $18,000. Example person: an Ontario employee who also rents out a condo for $18,000 a year.
+Note on the figure: The income columns are job income only. The rent sits on top in both returns, so the expenses come off income above the level shown. These deductions lower tax only when you have rent or other income to offset; a rental loss can also offset job income.
 Where to claim: Form T776, Statement of Real Estate Rentals. The net amount goes on T1 line 12600.
-KNOWN PROBLEM, NOT FIXED (K03): The example gives no rent or wage amount and silently treats the income column as total income before expenses. A reader earning $40,000 in wages and receiving $12,000 rent gets $2,936 of relief for $12,000 of expenses under the stated method. The page shows $2,694.
 Deadline: April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed). First step: Track rent and expenses. Watch out: CCA cannot create or increase a rental loss, so a claim is limited to your net rental income.
 
 ### [Short-term rental expense denial: stay compliant to keep deductions](breaks/secondary-suite-and-short-term-rental-rules.md)
 kind: strategy | status: law | care: needs care | for: landlord, homeowner | federal and ontario
 Expenses on a short-term rental are not deductible for the days it breaks local licence or permit rules, so register before you take bookings.
 Who: Anyone who rents or offers a house, apartment, condo, cottage, secondary suite or part of one for periods under 90 consecutive days, in a province or municipality that bans the rental or requires registration, a licence or a permit.
-Worth (tax saved): $2,414 / $3,115 / $3,881 / $4,497 / $5,353. Example: You rent a condo on Airbnb and have $10,000 of expenses. Staying compliant keeps all of it deductible. Example person: An employee who also rents out a condo on a short-term basis.
-Note on the figure: If the rental were non-compliant all year, none of the $10,000 would be deductible.
+Worth (tax saved): $2,251 / $2,967 / $4,341 / $4,826 / $5,353. Example: Your job pays the income shown. You also collect $20,000 of short-term rent over 200 rental days and have $10,000 of expenses. The figure compares staying compliant all 200 days with being non-compliant all 200 days, when none of the $10,000 is deductible. Example person: an Ontario employee who also rents out a condo short-term, 200 days in 2026.
+Second row: Compared instead with being non-compliant for 100 of the 200 days, when $10,000 x 100 / 200 = $5,000 is denied. $998 / $1,482 / $2,170 / $2,413 / $2,676.
+Note on the figure: The income columns are job income only; the rent sits on top in both returns. The denied share is the expenses times the non-compliant days divided by all the short-term rental days, so a partly compliant year loses part of the deduction.
 Where to claim: Form T776: short-term rental portion on line 9365, Chart A and line 9366 for expenses, Chart B and line 9367 for CCA.
-KNOWN PROBLEM, NOT FIXED (K04): The $2,414 first-column result assumes $40,000 already includes rental income before expenses. With $40,000 wages plus $10,000 rent, allowing the same $10,000 of expenses gives $2,555. The comparison also needs the number of non-compliant days because the denial is proportional. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html).
 Deadline: Each day counts. Get any licence or registration before the first booking. First step: Check your local rules. Watch out: If your short-term rental breaks local rules, you cannot deduct its expenses at all. Also: A 2024 transition rule treated a rental as compliant for all of 2024 if it was compliant by December 31, 2024.
 
 ### [GST/HST rebates for new rental housing](breaks/rental-housing-gst-rebates.md)
@@ -1371,11 +1369,10 @@ Deadline: June 15, 2027 for the self-employed (any balance owing is still due Ap
 kind: deduction | status: law | for: self-employed | federal and ontario
 Premiums for a private health or dental plan can come off your business income, up to $1,500 per adult and $750 per child if you have no staff.
 Who: Self-employed people actively engaged in their business, where self-employment income is over 50% of total income or other income is $10,000 or less, in the year or the year before. Plans must be held through an insurer, trust company, administrator or tax-exempt organization.
-Worth (tax saved): $662 / $1,040 / $1,300 / $1,349 / $1,606. Example: You are self-employed with no job income, and your net business income before this expense is the income shown. You have no employees and pay $3,000 a year for a plan that covers you and your spouse. Example person: self-employed, no employment income.
-Second row: A plan covering you, your spouse and two children under 18 with no employees, at the $4,500 limit. $1,007 / $1,484 / $1,868 / $2,024 / $2,409.
-Note on the figure: The deduction lowers your business income. It also lowers the profit your CPP is based on, a saving this figure leaves out.
+Worth (tax saved): $662 / $1,040 / $1,300 / $1,349 / $1,606. Example: You are self-employed with no job income, and your net business income before this expense is the income shown. Your spouse earns $50,000 from a job. You have no employees and pay $3,000 a year for a plan that covers you and your spouse. The figure is the couple's tax before and after. Example person: a self-employed person with no employment income, whose spouse earns $50,000 from a job.
+Second row: A plan covering you, your spouse and two children under 18, at the $4,500 limit. You claim the children for Ontario's tax reduction. $780 / $1,484 / $1,868 / $2,024 / $2,409.
+Note on the figure: The deduction lowers your business income, so only your return changes; your spouse's tax is the same both ways. With two children, Ontario's tax reduction already cuts your tax at lower incomes, so the deduction has less tax to reduce. It also lowers the profit your CPP is based on, a saving this figure leaves out.
 Where to claim: Form T2125 as a business expense. CRA's Guide T4002 explains the claim under 'Premiums to a private health services plan' and does not name one T2125 line, so check before you file.
-KNOWN PROBLEM, NOT FIXED (K17): Both examples price a family plan on one self-employed person's return. The spouse's income and credits are missing, as is the claimant for the children's Ontario tax reduction. Those facts can change the tax available to reduce. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html).
 Deadline: June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027). First step: Check the income test. Watch out: You cannot deduct premiums that another person deducted, or that you or anyone else claimed as a medical expense.
 
 ### [Pay a salary to a spouse or child who works in the business](breaks/pay-family-a-salary.md)

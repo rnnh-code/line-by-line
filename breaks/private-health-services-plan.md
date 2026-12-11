@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form T2125 as a business expense. CRA's Guide T4002 explains the claim under 'Premiums to a private health services plan' and does not name one T2125 line, so check before you file
 - Law: [Income Tax Act, s. 20.01](https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-20.01.html)
-- KNOWN PROBLEM, NOT FIXED (K17, major): Both examples price a family plan on one self-employed person's return. The spouse's income and credits are missing, as is the claimant for the children's Ontario tax reduction. Those facts can change the tax available to reduce. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html) Suggested fix: Specify each spouse's income, identify who claims the family amounts, and show both returns for the $3,000 and $4,500 examples.
 
 If you run an unincorporated business, you can deduct premiums for a private health services plan that covers you, your spouse or common-law partner and your household. With no employees the yearly limit is $1,500 for you, $1,500 for your spouse and each adult in your household, and $750 for each child under 18. If you have qualifying employees, the limit is the cost of equivalent cover for them.
 
@@ -29,18 +28,22 @@ Self-employed people actively engaged in their business, where self-employment i
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You are self-employed with no job income, and your net business income before this expense is the income shown. You have no employees and pay $3,000 a year for a plan that covers you and your spouse | $662 | $1,040 | $1,300 | $1,349 | $1,606 |
-| A plan covering you, your spouse and two children under 18 with no employees, at the $4,500 limit | $1,007 | $1,484 | $1,868 | $2,024 | $2,409 |
+| You are self-employed with no job income, and your net business income before this expense is the income shown. Your spouse earns $50,000 from a job. You have no employees and pay $3,000 a year for a plan that covers you and your spouse. The figure is the couple's tax before and after | $662 | $1,040 | $1,300 | $1,349 | $1,606 |
+| A plan covering you, your spouse and two children under 18, at the $4,500 limit. You claim the children for Ontario's tax reduction | $780 | $1,484 | $1,868 | $2,024 | $2,409 |
 
-What the figure is: tax saved. Example person: self-employed, no employment income.
-The deduction lowers your business income. It also lowers the profit your CPP is based on, a saving this figure leaves out.
+What the figure is: tax saved. Example person: a self-employed person with no employment income, whose spouse earns $50,000 from a job.
+The deduction lowers your business income, so only your return changes; your spouse's tax is the same both ways. With two children, Ontario's tax reduction already cuts your tax at lower incomes, so the deduction has less tax to reduce. It also lowers the profit your CPP is based on, a saving this figure leaves out.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $5,111 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $4,449 | $12,975 | $27,303 | $53,767 | $114,317 |
+| You: tax without the example | $5,111 | $14,015 | $28,603 | $55,117 | $115,923 |
+| You: tax with the example | $4,449 | $12,975 | $27,303 | $53,767 | $114,317 |
+| Your spouse: tax without the example | $7,166 | $7,166 | $7,166 | $7,166 | $7,166 |
+| Your spouse: tax with the example | $7,166 | $7,166 | $7,166 | $7,166 | $7,166 |
+| Tax before the example | $12,277 | $21,181 | $35,769 | $62,282 | $123,089 |
+| Tax after the example | $11,615 | $20,141 | $34,469 | $60,933 | $121,483 |
 | Less federal tax | $420 | $615 | $778 | $780 | $990 |
 | Less Ontario tax | $152 | $274 | $522 | $569 | $616 |
 | Lower Ontario Health Premium | $90 | $150 | $0 | $0 | $0 |
