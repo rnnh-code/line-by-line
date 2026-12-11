@@ -11,6 +11,7 @@
 - Where to claim: Form GST190 and Form RC7190-ON (home bought from a builder), or Form GST191 and Form RC7191-ON (owner-built). The builder can credit it at closing
 - Law: [Excise Tax Act, s. 254(2)](https://laws-lois.justice.gc.ca/eng/acts/E-15/section-254.html)
 - What it costs Ottawa: $70 million projected for 2026
+- KNOWN PROBLEM, NOT FIXED (K78, major): States as enacted fact that 'Ontario's new housing rebate is being eliminated for agreements signed on or after April 1, 2027. Sign by March 31, 2027 to keep it,' contradicting its own in_2027 label ('Proposed, not yet in a bill') and the site's royal-assent rule. Suggested fix: Rewrite watch_outs[2] to distinguish the enacted March 31, 2027 end of the enhanced rebate from Ontario's proposed (unlegislated) elimination of the legacy rebate on April 1, 2027.
 
 On a new or substantially renovated home that is your or a relation's main residence, the federal rebate returns 36% of the GST or federal part of the HST, up to $6,300, and fades out between $350,000 and $450,000. Ontario's rebates return up to $80,000 of the 8% provincial part. The Ontario new home affordability payment then returns the federal part, up to $50,000, less any federal rebate you can claim. The Ontario relief needs an agreement signed April 1, 2026 to March 31, 2027, with construction started by December 31, 2028 and substantially complete by December 31, 2031.
 

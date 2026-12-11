@@ -10,6 +10,7 @@
 - Who does it: automatic
 - Where to claim: No line to claim. File your return and the CRA works it out. Payments from July 2027 use your 2026 return
 - Law: [Taxation Act, 2007 (Ontario)](https://www.ontario.ca/laws/statute/07t11)
+- KNOWN PROBLEM, NOT FIXED (K73, major): for includes parent. The groceries who-text and the worked example are a single adult with no children. The sales-tax credit is for any Ontario filer, and the note says a single person gets nothing at these five incomes. The prompt never says whether for is a hint or a rule, or that the Who sentence wins. A tag filter drops the renter's benefits or demands a child. Suggested fix: State in the breaks.md header that Who is eligibility and for is a hint matched with OR. Remove parent from both entries.
 
 The Ontario sales tax credit pays up to $378 a year for each adult and each child in a family, based on your 2025 return. A single person's credit shrinks by 4% of income above $29,047. A single parent or couple's credit shrinks by 4% of family income above $36,309. You do not apply for it. The CRA pays it as part of the Ontario Trillium Benefit once you file.
 

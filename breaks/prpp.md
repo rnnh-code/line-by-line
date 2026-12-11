@@ -11,6 +11,7 @@
 - Where to claim: T1 line 20800 for your own contributions, and line 20810 for employer contributions (information only)
 - Law: [Income Tax Act, s. 147.5 (pooled registered pension plans)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-147.5.html)
 - Returns that used line 20800: 6,470,880 for 2024, counting every kind of claim on that line
+- KNOWN PROBLEM, NOT FIXED (K68, major): The age-71 exception says the last day moves to 31 December 2026 because an RRSP must be closed. The same entry says a PRPP is not an RRSP and that contributions run 60 days into the next year. A 71-year-old is told the wrong plan has to close. Suggested fix: Write the exception from the PRPP rule and the cited section, or delete it if the 60-day window still applies at 71.
 
 A pooled registered pension plan is a registered retirement plan open to employees whose employer offers one and to self-employed people. Your own contributions are deducted on line 20800. You and your employer share one limit, your RRSP deduction limit, so employer contributions leave less room for you. You report employer contributions on line 20810. They are not taxed to you and you cannot deduct them. You can contribute from January 1 until 60 days into the next year.
 

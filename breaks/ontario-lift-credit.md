@@ -15,7 +15,7 @@ The Low-income Individuals and Families Tax (LIFT) credit gives workers a credit
 
 ## Who qualifies
 
-Ontario residents with employment income whose adjusted individual net income is below about $50,000 and whose adjusted family net income is below about $82,500. Both tests apply, so if either one is too high you get nothing. The form works out both limits for you.
+People resident in Canada on January 1 and in Ontario on December 31, with employment income, adjusted individual net income below about $50,000 and adjusted family net income below about $82,500. Either test can cancel it. A newcomer who arrived during the year cannot claim it, nor can someone who spent more than six months of the year in prison.
 
 ## Key amounts
 
@@ -25,6 +25,8 @@ Ontario residents with employment income whose adjusted individual net income is
 - Reduction starts, family net income: $65,000 [1]
 - Reduction rate: 5% [1]
 - Credit ends at, single worker: $50,000 (worked out by this site: $32,500 + $875 / 0.05 = $50,000)
+- Resident in Canada at the: start of the tax year [3]
+- Most time in prison in the year: six months [4]
 
 ## What it is worth
 
@@ -64,5 +66,7 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 
 [1] Government of Ontario: "Tax filers who have employment income may claim a credit calculated as 5.05 per cent of their employment income, to a maximum of $875. The amount claimed is reduced by 5 per cent of the greater of adjusted individual net income over $32,500, and adjusted family net income over $65,000." https://budget.ontario.ca/2026/fallstatement/provisions.html
 [2] Canada Revenue Agency: "Low-income individuals and families tax (LIFT) credit (complete Schedule ON428-A) 62140 - • 85" https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf
+[3] Ontario Ministry of Finance: "you must be a Canadian resident in any province or territory at the start of the tax year" https://www.ontario.ca/page/low-income-workers-tax-credit
+[4] Ontario Ministry of Finance: "you must not have spent more than six months in prison during the year" https://www.ontario.ca/page/low-income-workers-tax-credit
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

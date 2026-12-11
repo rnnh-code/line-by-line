@@ -69,7 +69,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes that the Minister of Finance, not the regulations, would set these limits and rates, starting with the 2026 calendar year. (proposed in a budget or plan, not yet in any bill)
+Budget 2026 proposes that the Minister of Finance, not the regulations, would set these limits and rates, starting with the 2026 calendar year. (proposed in a bill that has not passed)
 
 ## Related
 

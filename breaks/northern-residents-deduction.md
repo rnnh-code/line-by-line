@@ -71,7 +71,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes to drop the 20% cap and the board and lodging reduction, and to remove an employer-benefit limit on travel claims, from 2027. (proposed in a budget or plan, not yet in any bill)
+Budget 2026 proposes to drop the 20% cap and the board and lodging reduction, and to remove an employer-benefit limit on travel claims, from 2027. (proposed in a bill that has not passed)
 
 ## Related
 
@@ -86,5 +86,6 @@ Budget 2026 proposes to drop the 20% cap and the board and lodging reduction, an
 [3] Canada Revenue Agency: "You can claim $5.50 for each day that you lived in Vanrena (292 days) and an additional residency amount of $5.50 per day as you maintained and lived in a house" https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25500-northern-residents-deductions.html
 [4] Department of Finance Canada: "The amount of the residency deduction is reduced by the amount of non-taxable employer-provided benefits received by the taxpayer for board and lodging at special work sites in the north. The residency deduction cannot exceed 20 per cent of the individual's net income. Budget 2026 proposes to eliminate both of these restrictions." https://budget.canada.ca/2026/report-rapport/tm-mf-en.html
 [5] Canada Revenue Agency: "If you received non-taxable benefits for board and lodging at a special work site (shown in box 31 of your T4 slip, Statement of Remuneration Paid, or box 124 of your T4A slip, Statement of Pension, Retirement, Annuity, and Other Income), your residency amounts will be reduced." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-25500-northern-residents-deductions.html
+[6] Parliament of Canada: "simplifying the Northern Residents Deductions" https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

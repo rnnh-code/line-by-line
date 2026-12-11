@@ -12,6 +12,7 @@
 - Law: [Income Tax Act, s. 40(2)(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html)
 - Returns that used line 12700: 3,159,460 for 2024, counting every kind of claim on that line
 - Needed for the figure: only in a year you sell your home
+- KNOWN PROBLEM, NOT FIXED (K62, major): The working repeats $55,285 and says the person's own tax bill is outside the sum. That figure is precisely the change in the person's tax when $150,000 of taxable gain is added to $40,000 of employment income. The full JSON records identical before and after bills and puts the entire difference in other. The same rendering affects several exempt-income and exempt-gain examples. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-26000-taxable-income.html) Suggested fix: For every tax-on-added-income or exempt-gain row, publish the two taxable incomes, actual tax bills, and federal, Ontario and premium differences. Reserve the payment-only explanation for payments calculated independently of tax.
 
 If your home was your principal residence for every year you owned it, you owe no tax on the gain when you sell. You still have to report the sale on Schedule 3 and designate the home on Form T2091(IND), or the CRA will not allow the exemption. Only one home per family can be designated for each year. A home you owned for less than 365 days is generally taxed as business income.
 

@@ -10,6 +10,7 @@
 - Who does it: a CPA
 - Where to claim: T1 line 25400, with Form T657 (and Form T936 if you have investment losses). Done by a CPA
 - Law: [Income Tax Act, s. 110.6](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html)
+- KNOWN PROBLEM, NOT FIXED (K82, major): Headlines $516,535 (up to $2,657,719) on EOT and $115,063 (up to $322,490) on LCGE as 'tax saved' while omitting Alternative Minimum Tax from the table, even though both exemptions carry 30% AMT inclusion (per budget.canada.ca) creating roughly $86k to $900k of year-one AMT on the worked examples. Suggested fix: Add a visible condition label on the table ('before Alternative Minimum Tax') and state an estimated year-one AMT bite right beside the headline figure.
 
 If you sell shares of a qualifying small business corporation, you can shelter up to $1,275,000 of capital gains from tax in 2026. That limit is a lifetime total, shared with farm and fishing property, and it rises with inflation again from 2026. The shares must belong to a Canadian-controlled private corporation, and you or a related person must have owned them for the 24 months before the sale. Over half of the company's assets must be used in an active business during those 24 months, and the company must still be a small business corporation when you sell.
 

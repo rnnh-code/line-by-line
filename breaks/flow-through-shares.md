@@ -85,7 +85,7 @@ Working for the second row:
 
 ## What changes in 2027
 
-Budget 2026 proposes to extend the 15% and 30% federal credits to agreements made on or before March 31, 2032, and to add antimony. (proposed in a budget or plan, not yet in any bill)
+Budget 2026 proposes to extend the 15% and 30% federal credits to agreements made on or before March 31, 2032, and to add antimony. (proposed in a bill that has not passed)
 
 ## Related
 

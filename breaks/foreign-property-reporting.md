@@ -52,7 +52,7 @@ This is a reporting duty with no tax saving. The cost of missing it is the penal
 
 ## What changes in 2027
 
-Budget 2026 proposes to raise the filing threshold to $200,000 and the simplified reporting limit to $500,000 for tax years ending after 2026. (proposed in a budget or plan, not yet in any bill)
+Budget 2026 proposes to raise the filing threshold to $200,000 and the simplified reporting limit to $500,000 for tax years ending after 2026. (proposed in a bill that has not passed)
 
 ## Related
 
@@ -69,5 +69,6 @@ Budget 2026 proposes to raise the filing threshold to $200,000 and the simplifie
 [6] Justice Laws Website: "the total of all amounts each of which is the cost amount to the entity of a specified foreign property of the entity exceeds $100,000." https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-233.3.html
 [7] Canada Revenue Agency: "When failing to file is done knowingly or under circumstances amounting to gross negligence, the penalty is $500 per month for up to 24 months (maximum $12,000), less any penalties already levied." https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/penalties.html
 [8] Canada Revenue Agency: "a share of the capital stock of a non-resident corporation held by you or an agent on your behalf" https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/5000-g.html
+[9] Parliament of Canada: "increasing the threshold above which the T1135 Foreign Income Verification Statement must be filed from $100,000 to $200,000" https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

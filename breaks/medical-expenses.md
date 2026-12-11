@@ -10,7 +10,7 @@
 - Who does it: you
 - Where to claim: T1 line 33099 (line 33199 for other dependants); Ontario line 58689 on the 2025 form. Ontario: ON428 line 58689 (2025 form)
 - Law: [Income Tax Act, s. 118.2](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.2.html)
-- Needed for the figure: only the part above 3% of your income counts
+- Needed for the figure: only the part above $2,890 counts (Ontario: $2,940), or above 3% of your net income if that is less
 
 You can claim eligible medical costs you paid in any 12-month period that ends in 2026, for yourself, your spouse or common-law partner and your children under 18. Only the part above the lesser of 3% of your net income and $2,890 counts federally. The federal credit is 14% of that part. Ontario adds 5.05% of the part above the lesser of 3% of net income and $2,940. There is no dollar cap on the amount you claim, but you need receipts.
 
@@ -68,7 +68,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes optional flat claims of $500 for incontinence products and $2,000 for a service dog, with no receipts needed. (proposed in a budget or plan, not yet in any bill)
+Budget 2026 proposes optional flat claims of $500 for incontinence products and $2,000 for a service dog, with no receipts needed. (proposed in a bill that has not passed)
 
 ## Related
 

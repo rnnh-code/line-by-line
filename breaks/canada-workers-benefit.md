@@ -60,7 +60,7 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 
 ## What changes in 2027
 
-Budget 2026 proposes the Build Canada Workers Benefit for 2027: a $500 phase-in threshold and maximums of $1,859 for singles and $3,143 for families. It is not yet law. (proposed in a budget or plan, not yet in any bill)
+Budget 2026 proposes the Build Canada Workers Benefit for 2027: a $500 phase-in threshold and maximums of $1,859 for singles and $3,143 for families. It is not yet law. (proposed in a bill that has not passed)
 
 ## Related
 
@@ -77,5 +77,6 @@ Budget 2026 proposes the Build Canada Workers Benefit for 2027: a $500 phase-in 
 [5] Department of Finance Canada: "reduce the phase-in threshold to $500; ... increase the maximum benefit amounts to $1,859 for single individuals without children and to $3,143 for families" https://budget.canada.ca/2026/report-rapport/tm-mf-en.html
 [6] Canada Revenue Agency: "If you are entitled to receive the CWB, you will get up to 50% of your CWB in advanced payments under what is referred to as the Advanced Canada workers benefit (ACWB)." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45300-canada-workers-benefit-cwb/how-much-you-can-get.html
 [7] Canada Revenue Agency: "| Minimum working income threshold | $3,000 | $3,000 | $3,000 | $3,000" https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html
+[8] Parliament of Canada: "phasing out the Advanced Canada Workers Benefit and enhancing the Build Canada Workers Benefit" https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.
