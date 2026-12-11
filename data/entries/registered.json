@@ -86,27 +86,69 @@
    "source": 5
   },
   "value": {
-   "scenario": "You contribute and deduct $5,000 in your spouse's RRSP",
+   "scenario": "You contribute and deduct $5,000 in your spouse's RRSP. You earn the income shown from a job and your spouse earns $30,000 from a job. Each of you claims only the basic personal amount. The figure is the couple's tax before and after, with the Ontario low-income credit tested on family income",
+   "person": "an Ontario couple, both employees: the contributor at the income shown and a spouse at $30,000",
    "components": [
     {
-     "kind": "deduction",
-     "amount": 5000
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "employment": "level"
+      },
+      {
+       "label": "Your spouse",
+       "employment": 30000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "employment": "level",
+       "deduction": 5000
+      },
+      {
+       "label": "Your spouse",
+       "employment": 30000
+      }
+     ],
+     "couple": true
     }
    ],
    "max": {
-    "scenario": "You contribute 18% of your income, up to the $33,810 limit, to a spousal RRSP. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions",
+    "scenario": "You contribute 18% of your income, up to the $33,810 limit. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions",
     "components": [
      {
-      "kind": "deduction",
-      "amount": {
-       "pct_income": 0.18,
-       "cap": 33810
-      }
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "employment": "level"
+       },
+       {
+        "label": "Your spouse",
+        "employment": 30000
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "employment": "level",
+        "deduction": {
+         "pct_income": 0.18,
+         "cap": 33810
+        }
+       },
+       {
+        "label": "Your spouse",
+        "employment": 30000
+       }
+      ],
+      "couple": true
      }
     ]
    },
-   "note": "This is tax put off until your partner withdraws, not tax saved. The deduction is the same as for your own RRSP. The extra gain comes later, when your partner withdraws at a lower tax rate.",
-   "person": "an Ontario employee who contributes to a spouse's RRSP, priced on the contributor's own return"
+   "note": "This is tax put off until your spouse withdraws, not tax saved. At $40,000 the figure is higher than on your return alone: family net income falls from $70,000 to $65,000, which restores part of the Ontario low-income credit for both of you. The extra gain from a spousal plan comes later, when your spouse withdraws at a lower tax rate."
   },
   "finance_measure": "Registered Retirement Savings Plans",
   "sources": [

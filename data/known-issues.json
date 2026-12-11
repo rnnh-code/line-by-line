@@ -2,18 +2,6 @@
  "about": "Problems found by an outside AI audit on December 9, 2026 that are not fixed yet. Each is a lead, not a confirmed error: no tax professional has checked them.",
  "issues": [
   {
-   "id": "K01",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/spousal-rrsp.html, $5,000 contribution",
-   "problem": "The $1,352 first-column result uses a single worker's LIFT calculation without stating the spouse's income. If the contributor earns $40,000 and the spouse earns $60,000, family income eliminates LIFT both ways and the same deduction defers $1,102.50, a $250 difference. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
-   "proposed_fix": "Name both incomes and credits, calculate the family-income test before and after the contribution, and show both returns.",
-   "entries": [
-    "spousal-rrsp"
-   ]
-  },
-  {
    "id": "K02",
    "found_by": "GPT-6.2",
    "found_on": "2026-12-09",
@@ -23,30 +11,6 @@
    "proposed_fix": "Specify Canadian-source and world income before July 1, apply the corresponding credit entitlement and show the calculation on each side of the sale.",
    "entries": [
     "newcomer-first-year"
-   ]
-  },
-  {
-   "id": "K03",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/rental-property-expenses.html, $12,000 of condo expenses",
-   "problem": "The example gives no rent or wage amount and silently treats the income column as total income before expenses. A reader earning $40,000 in wages and receiving $12,000 rent gets $2,936 of relief for $12,000 of expenses under the stated method. The page shows $2,694.",
-   "proposed_fix": "Specify wages and gross rent separately and identify whether the column includes the rent. Use those inputs in both tax bills.",
-   "entries": [
-    "rental-property-expenses"
-   ]
-  },
-  {
-   "id": "K04",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/secondary-suite-and-short-term-rental-rules.html, Airbnb example",
-   "problem": "The $2,414 first-column result assumes $40,000 already includes rental income before expenses. With $40,000 wages plus $10,000 rent, allowing the same $10,000 of expenses gives $2,555. The comparison also needs the number of non-compliant days because the denial is proportional. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html)",
-   "proposed_fix": "Give gross rent, wages, total rental days and non-compliant days in the worked row. Price the two specified cases.",
-   "entries": [
-    "secondary-suite-and-short-term-rental-rules"
    ]
   },
   {
@@ -83,18 +47,6 @@
    "proposed_fix": "Price the loss against one named prior year and keep that year's net income unchanged when recalculating taxable income.",
    "entries": [
     "non-capital-loss-carryback"
-   ]
-  },
-  {
-   "id": "K17",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/private-health-services-plan.html, spouse and two-child examples",
-   "problem": "Both examples price a family plan on one self-employed person's return. The spouse's income and credits are missing, as is the claimant for the children's Ontario tax reduction. Those facts can change the tax available to reduce. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
-   "proposed_fix": "Specify each spouse's income, identify who claims the family amounts, and show both returns for the $3,000 and $4,500 examples.",
-   "entries": [
-    "private-health-services-plan"
    ]
   },
   {
@@ -147,26 +99,6 @@
    "where": "breaks.json, breaks-index.json, and proposed.html (in_2027.status and has_proposed_2027_change)",
    "problem": "in_2027.status 'announced' lumps four unlegislated Budget 2026 RRSP/RRIF merge consultations (rrsp-withdrawals-in-low-income-years, rrsp-meltdown, rrif-at-65, rrif-younger-spouse) together with statutory CRA indexed limits and sets has_proposed_2027_change to false; productivity-mega-deduction has in_2027.status 'proposed' with has_proposed_2027_change false; and proposed.html labels 21 budget-only proposals as 'proposed in a bill'.",
    "proposed_fix": "Keep statutory indexed figures distinct from policy proposals, mark all Budget 2026 consultations and proposals as proposed with has_proposed_2027_change true (including productivity-mega-deduction), and update proposed.html headings to distinguish bills from budget-only proposals.",
-   "entries": []
-  },
-  {
-   "id": "K36",
-   "found_by": "Grok 4.7",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "index.html parent slip at $75,000",
-   "problem": "The slip says not to add figures unless two lines say they come from the same fees, then shows the child-care deduction ($2,522) and the CARE credit ($3,280) without that sentence. Both entries say those two come from the same fees and add.",
-   "proposed_fix": "Print on those two lines that they come from the same child-care fees and add, and keep the warning for the other rows.",
-   "entries": []
-  },
-  {
-   "id": "K37",
-   "found_by": "Grok 4.7",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "index.html, Lower income December starter",
-   "problem": "The only year-end card for Lower income is the RDSP, which needs a disability and a $1,500 contribution. The script adds no other December move for that chip.",
-   "proposed_fix": "If nothing general closes on December 31, say so and lead with the groceries benefit, the workers benefit and the Ontario credits. Offer the RDSP only when Disability is also selected.",
    "entries": []
   },
   {
@@ -492,6 +424,86 @@
    "entries": [],
    "fixed_on": "2026-12-10",
    "fix": "The example now states the $500,000 balance and the ages 72 and 62 inside its own text."
+  },
+  {
+   "id": "K01",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/spousal-rrsp.html, $5,000 contribution",
+   "problem": "The $1,352 first-column result uses a single worker's LIFT calculation without stating the spouse's income. If the contributor earns $40,000 and the spouse earns $60,000, family income eliminates LIFT both ways and the same deduction defers $1,102.50, a $250 difference. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
+   "proposed_fix": "Name both incomes and credits, calculate the family-income test before and after the contribution, and show both returns.",
+   "entries": [
+    "spousal-rrsp"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The example now names both incomes: the contributor at the income shown and a spouse earning $30,000, priced as a couple with the Ontario low-income credit tested on family income. At $40,000 the figure is $1,587, and the note explains why it is above the single-return figure."
+  },
+  {
+   "id": "K03",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/rental-property-expenses.html, $12,000 of condo expenses",
+   "problem": "The example gives no rent or wage amount and silently treats the income column as total income before expenses. A reader earning $40,000 in wages and receiving $12,000 rent gets $2,936 of relief for $12,000 of expenses under the stated method. The page shows $2,694.",
+   "proposed_fix": "Specify wages and gross rent separately and identify whether the column includes the rent. Use those inputs in both tax bills.",
+   "entries": [
+    "rental-property-expenses"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The income columns are now job income only, with $18,000 of rent on top in both returns. The figure is the tax on the couple of returns before and after the $12,000 of expenses: $2,804 at $40,000."
+  },
+  {
+   "id": "K04",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/secondary-suite-and-short-term-rental-rules.html, Airbnb example",
+   "problem": "The $2,414 first-column result assumes $40,000 already includes rental income before expenses. With $40,000 wages plus $10,000 rent, allowing the same $10,000 of expenses gives $2,555. The comparison also needs the number of non-compliant days because the denial is proportional. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html)",
+   "proposed_fix": "Give gross rent, wages, total rental days and non-compliant days in the worked row. Price the two specified cases.",
+   "entries": [
+    "secondary-suite-and-short-term-rental-rules"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The example now has job income plus $20,000 of short-term rent over 200 days. The main row compares compliant all 200 days with non-compliant all 200 days; a second row shows 100 non-compliant days, when half the expenses are denied, using the CRA's days formula."
+  },
+  {
+   "id": "K17",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/private-health-services-plan.html, spouse and two-child examples",
+   "problem": "Both examples price a family plan on one self-employed person's return. The spouse's income and credits are missing, as is the claimant for the children's Ontario tax reduction. Those facts can change the tax available to reduce. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
+   "proposed_fix": "Specify each spouse's income, identify who claims the family amounts, and show both returns for the $3,000 and $4,500 examples.",
+   "entries": [
+    "private-health-services-plan"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "Both rows now price the household: a spouse earning $50,000 from a job, and in the family row the self-employed person claims the two children for Ontario's tax reduction."
+  },
+  {
+   "id": "K36",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "index.html parent slip at $75,000",
+   "problem": "The slip says not to add figures unless two lines say they come from the same fees, then shows the child-care deduction ($2,522) and the CARE credit ($3,280) without that sentence. Both entries say those two come from the same fees and add.",
+   "proposed_fix": "Print on those two lines that they come from the same child-care fees and add, and keep the warning for the other rows.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "When the child care deduction and the CARE credit both show on the homepage, each line now says they come from the same child-care fees and add."
+  },
+  {
+   "id": "K37",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "index.html, Lower income December starter",
+   "problem": "The only year-end card for Lower income is the RDSP, which needs a disability and a $1,500 contribution. The script adds no other December move for that chip.",
+   "proposed_fix": "If nothing general closes on December 31, say so and lead with the groceries benefit, the workers benefit and the Ontario credits. Offer the RDSP only when Disability is also selected.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "The December card for Lower income no longer shows the RDSP. It says nothing most lower-income people can use closes December 31, and to file the 2026 return even with no tax owing."
   }
  ]
 }

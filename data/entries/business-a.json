@@ -994,25 +994,68 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You are self-employed with no job income, and your net business income before this expense is the income shown. You have no employees and pay $3,000 a year for a plan that covers you and your spouse",
+   "scenario": "You are self-employed with no job income, and your net business income before this expense is the income shown. Your spouse earns $50,000 from a job. You have no employees and pay $3,000 a year for a plan that covers you and your spouse. The figure is the couple's tax before and after",
+   "person": "a self-employed person with no employment income, whose spouse earns $50,000 from a job",
    "components": [
     {
-     "kind": "deduction",
-     "amount": 3000
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "other": "level"
+      },
+      {
+       "label": "Your spouse",
+       "employment": 50000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "other": "level",
+       "deduction": 3000
+      },
+      {
+       "label": "Your spouse",
+       "employment": 50000
+      }
+     ],
+     "couple": true
     }
    ],
    "max": {
-    "scenario": "A plan covering you, your spouse and two children under 18 with no employees, at the $4,500 limit",
+    "scenario": "A plan covering you, your spouse and two children under 18, at the $4,500 limit. You claim the children for Ontario's tax reduction",
     "components": [
      {
-      "kind": "deduction",
-      "amount": 4500
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "other": "level",
+        "dependants": 2
+       },
+       {
+        "label": "Your spouse",
+        "employment": 50000
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "other": "level",
+        "deduction": 4500,
+        "dependants": 2
+       },
+       {
+        "label": "Your spouse",
+        "employment": 50000
+       }
+      ],
+      "couple": true
      }
     ]
    },
-   "note": "The deduction lowers your business income. It also lowers the profit your CPP is based on, a saving this figure leaves out.",
-   "lift": false,
-   "person": "self-employed, no employment income"
+   "note": "The deduction lowers your business income, so only your return changes; your spouse's tax is the same both ways. With two children, Ontario's tax reduction already cuts your tax at lower incomes, so the deduction has less tax to reduce. It also lowers the profit your CPP is based on, a saving this figure leaves out."
   },
   "finance_measure": null,
   "sources": [

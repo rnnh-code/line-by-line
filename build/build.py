@@ -67,10 +67,12 @@ YEAR_END = {
  "landlord": [],
  "caregiver": ["home-accessibility-tax-credit"],
  "disability": ["rdsp", "home-accessibility-tax-credit"],
- "low-income": ["rdsp"],
+ "low-income": [],   # nothing most lower-income people can use closes December 31; the RDSP shows under Disability
  "renter": ["fhsa"],
  "newcomer": ["fhsa"],
 }
+# Two figures that come from the same fees and do add. The homepage slip says so when both lines show.
+ADDS_WITH = {"child-care-expenses": "ontario-care-credit", "ontario-care-credit": "child-care-expenses"}
 # Planning moves worth a look per situation. The second panel shows three, each with its first watch-out.
 BOLD = {
  "employee": ["rrsp-deduct-later", "household-expense-swap", "adjust-past-returns", "spousal-rrsp", "prescribed-rate-spousal-loan", "pool-medical-and-donations", "fund-a-spouse-tfsa"],
@@ -509,7 +511,7 @@ def row(en, w, depth=0):
     else:
         val = '<b class="amt none">' + ("no longer available" if en["status"] == "ended" else "depends on your case") + '</b>'; dv = ""; amt_m = ""
     return (f'<li class="row" data-slug="{en["slug"]}" data-topic="{e(en["topic"])}" data-who="{e(" ".join(x.replace(" ", "-") for x in en["for"]))}" '
-            f'data-when="{t}" data-date="{date}" data-status="{en["status"]}" data-kind="{e(en["kind"])}"{f' data-catch="{e(catch_of(en))}" data-risk="{RISK.get(en["slug"], 2)}"' if en["kind"] == "strategy" and en["watch_outs"] else ""} data-jur="{en["jurisdiction"]}" data-name="{e(en["name"].lower())}" data-text="{e(text)}"{dv}{' data-narrow="1"' if en["slug"] in NARROW or en["slug"] in CORPORATE else ""}{f' data-need="{e(NEEDS[en["slug"]])}"' if en["slug"] in NEEDS else ""}>'
+            f'data-when="{t}" data-date="{date}" data-status="{en["status"]}" data-kind="{e(en["kind"])}"{f' data-catch="{e(catch_of(en))}" data-risk="{RISK.get(en["slug"], 2)}"' if en["kind"] == "strategy" and en["watch_outs"] else ""} data-jur="{en["jurisdiction"]}" data-name="{e(en["name"].lower())}" data-text="{e(text)}"{dv}{' data-narrow="1"' if en["slug"] in NARROW or en["slug"] in CORPORATE else ""}{f' data-need="{e(NEEDS[en["slug"]])}"' if en["slug"] in NEEDS else ""}{f' data-adds="{ADDS_WITH[en["slug"]]}"' if en["slug"] in ADDS_WITH else ""}>'
             f'<span class="lineno{" word" if word else ""}" title="{"No line on the return" if word else "Line " + e(box) + " on your tax return"}">{e(box)}</span>'
             f'<a class="row-main" href="{r}breaks/{en["slug"]}.html"><span class="row-top"><span class="row-name">{e(en["name"])}</span>{amt_m}</span>'
             f'<span class="row-sum">{e(en["summary"])}</span><span class="row-sum-s">{e(one_line(en))}</span>{tags(en)}</a>'

@@ -180,7 +180,7 @@
       w.appendChild(a); w.appendChild(sm); if (ex) w.appendChild(ex);
       if (!catchLine && x.r.dataset.need) { var cd = document.createElement("small"); cd.className = "cond"; cd.textContent = x.r.dataset.need; w.appendChild(cd); }
       if (!catchLine) li.appendChild($(".lineno", x.r).cloneNode(true));
-      li.appendChild(w); li.appendChild(b); return li;
+      li.dataset.slug = x.r.dataset.slug; li.appendChild(w); li.appendChild(b); return li;
     }
     function paintSlip() {
       var ol = $("#top5"), ye = $("#top-ye"), b3 = $("#top3"); if (!ol) return;
@@ -188,9 +188,20 @@
       // a lower income gets no padding from the employee list: a charitable gift is not their December job
       var first = $("#ye-block").hidden ? [] : choose(ye, 3, seen, pick.indexOf("low-income") < 0);
       ye.textContent = ""; first.forEach(function (x) { ye.appendChild(line(x)); });
+      var lowOnly = !first.length && pick.indexOf("low-income") >= 0 && !$("#ye-block").hidden;
+      if (lowOnly) { var nl = document.createElement("li"); nl.className = "none"; nl.textContent = "Nothing most people with a lower income can use closes on December 31. The payments and credits below come when you file your 2026 return, so file even if you owe no tax."; ye.appendChild(nl); }
       var fit = choose(ol, Math.max(3, 4 - first.length), seen, false);
-      $("#ye-block").classList.toggle("empty", !first.length);
+      $("#ye-block").classList.toggle("empty", !first.length && !lowOnly);
       ol.textContent = ""; fit.forEach(function (x) { ol.appendChild(line(x)); });
+      // two lines that come from the same fees add up: say so on both
+      var shown = $$("li[data-slug]", ye).concat($$("li[data-slug]", ol));
+      shown.forEach(function (li) {
+        var r = bySlug[li.dataset.slug], other = r && r.dataset.adds;
+        if (!other || !shown.some(function (m) { return m.dataset.slug === other; })) return;
+        var s = document.createElement("small"); s.className = "cond";
+        s.textContent = "Comes from the same child-care fees as " + $(".row-name", bySlug[other]).textContent + ". These two add.";
+        $(".what", li).appendChild(s);
+      });
       if (!fit.length) { var li = document.createElement("li"); li.className = "none"; li.textContent = "At this income the usual claims here are phased out or have no worked figure. The full list below still shows what fits you."; ol.appendChild(li); }
       var bold = choose(b3, 6, {}, true, true);
       var plain = JSON.parse(b3.dataset.plain || "[]");
