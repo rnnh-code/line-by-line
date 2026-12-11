@@ -40,6 +40,11 @@
     "label": "Years you can carry unclaimed gifts forward",
     "value": "5 years",
     "source": 5
+   },
+   {
+    "label": "Ontario medical floor for 2026: lesser of 3% of net income and",
+    "value": "$2,940",
+    "source": 9
    }
   ],
   "deadline": {
@@ -73,7 +78,7 @@
    },
    {
     "step": "Enter the claims",
-    "detail": "Medical goes on line 33099, gifts on line 34900. Use the same amounts on the Ontario form."
+    "detail": "Medical goes on line 33099, gifts on line 34900. Use the same receipts on the Ontario form, but work out the Ontario claim on its own: Ontario's floor is the lesser of 3% of net income and $2,940, not $2,890, so the two claims can differ."
    }
   ],
   "needs": [
@@ -94,7 +99,7 @@
    "source": 3
   },
   "value": {
-   "illustrative": "The saving depends on how far apart your two net incomes are and how much tax each of you owes. The CRA's own example shows a $6,300 family total giving a $5,040 claim on the lower-income partner's return and $4,650 on the higher one."
+   "illustrative": "The saving depends on how far apart your two net incomes are and how much tax each of you owes. In the CRA's own 2025 example the family total is $6,300. Richard's net income is $42,000, so his floor is 3%, or $1,260, and he could claim $5,040. Pauline's is $55,000, so her floor is $1,650 and she could claim $4,650. Richard claiming gives $390 more of claim. On the Ontario return the floor is the lesser of 3% and $2,940, so at higher incomes the federal and Ontario claims differ: with $6,000 of costs and $120,000 of net income, the federal claim is $3,110 and the Ontario claim $3,060."
   },
   "finance_measure": null,
   "sources": [
@@ -161,6 +166,22 @@
     "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://budget.ontario.ca/2026/fallstatement/provisions.html",
+    "publisher": "Ontario Ministry of Finance",
+    "quote": "The credit is calculated as 5.05 per cent of eligible expenses over the lesser of $2,940 and 3 per cent of the individual's net income for the year.",
+    "figure": "$2,940",
+    "primary": true,
+    "n": 9
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/lines-33099-33199-eligible-medical-expenses-you-claim-on-your-tax-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Richard's net income is $42,000. He calculates 3% of that amount, which is $1,260.",
+    "figure": "$42,000",
+    "primary": true,
+    "n": 10
    }
   ],
   "related": [

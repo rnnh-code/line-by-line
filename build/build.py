@@ -193,16 +193,18 @@ ALSO_DEFERRED = {"severance-to-rrsp", "rrsp-deduct-later", "spousal-rrsp", "rrsp
 NATURE_HEAD = {"saved": "Tax saved on the example, at an income of",
                "deferred": "Tax put off on the example, at an income of",
                "paid": "Cash paid to you on the example, at an income of",
+               "rebate": "Rebate on the example, the same at any income, shown at an income of",
                "refund": "Credit on the example, paid even if you owe no tax, at an income of",
                "plan": "Paid into the plan on the example, at an income of",
                "corporate": "Company tax saved or credited on the example (the same at any personal income)"}
-NATURE_WORDS = {"saved": "tax saved", "deferred": "tax put off until the money comes out, not saved for good", "paid": "cash paid to you",
+NATURE_WORDS = {"saved": "tax saved", "deferred": "tax put off until the money comes out, not saved for good", "paid": "cash paid to you, set by income", "rebate": "a rebate paid to you or credited at purchase, not income-tested",
                 "refund": "a refundable credit, paid even if you owe no tax", "plan": "a grant or bond paid into the plan, not to you",
                 "corporate": "tax inside a corporation; personal tax still applies when the money is paid out"}
-NATURE_TAG = {"deferred": "tax put off", "paid": "cash paid", "refund": "refundable credit", "plan": "paid into the plan", "corporate": "company tax"}
+NATURE_TAG = {"deferred": "tax put off", "paid": "cash paid", "rebate": "rebate", "refund": "refundable credit", "plan": "paid into the plan", "corporate": "company tax"}
 # Figures that are the same money as another entry's figure. An entry can also set "figure_not_additional": true itself.
 SAME_MONEY = {"rrif-at-65": "pension-income-amount", "prpp": "rrsp-deduction", "rrsp-to-fhsa-transfer": "fhsa",
-              "rrsp-deduct-later": "rrsp-deduction", "spousal-rrsp": "rrsp-deduction"}
+              "rrsp-deduct-later": "rrsp-deduction", "spousal-rrsp": "rrsp-deduction",
+              "first-time-buyers-gst-rebate": "gst-hst-new-housing-rebate"}
 def not_add(en):
     return en["slug"] in LANE_PLAIN or en["slug"] in SAME_MONEY or bool(en.get("figure_not_additional") or en["value"].get("figure_not_additional"))
 def not_add_words(en, names=None):
@@ -219,7 +221,8 @@ def nature_of(en):
     if sl in PLAN_GRANT: return "plan"
     if sl in ALSO_DEFERRED or en["kind"] == "deferral": return "deferred"
     if (en.get("finance_measure") or "").strip().lower() in DEFER_MEASURES and sl not in NOT_DEFERRED and en["kind"] != "strategy": return "deferred"
-    if en["kind"] in ("benefit", "rebate"): return "paid"
+    if en["kind"] == "rebate": return "rebate"
+    if en["kind"] == "benefit": return "paid"
     if en["kind"] == "refundable credit": return "refund"
     return "saved"
 DEFAULT_PERSON = "a single Ontario employee who claims only the basic personal amount"
@@ -685,6 +688,7 @@ def build_entry(en, w, by_slug, stats, cost):
         nat_note = {"deferred": "This is tax put off, not tax saved for good. Tax is due when the money comes out, at your rate then.",
                     "plan": "This money goes into the plan. It is not paid to you and it does not change your tax bill.",
                     "paid": "This is a payment to you, worked out from your income. It is not a cut in your tax bill.",
+                    "rebate": "This is a rebate paid to you or credited by the seller. It does not depend on your income and it is not a cut in your income tax.",
                     "refund": "This credit is paid in full even if you owe no tax."}.get(w["nature"], "")
         std = "Federal tax, Ontario tax, surtax, the Ontario Health Premium and, where the person has employment income, the low-income workers credit are counted."
         rows_ = f'<tr><td>{e(w["scenario"])}</td>' + "".join(f'<td class="v" data-l="{money(lv)}">{money(v)}</td>' for lv, v in zip(LEVELS, w["values"])) + "</tr>"
@@ -992,7 +996,7 @@ def build_how(entries, W, fin_rows, cost):
 {trow("Federal tax", "federal")}{trow("Ontario tax, with surtax and low-income credit", "ontario")}{trow("Ontario Health Premium", "health_premium")}{trow("Total", "total")}{marg}
 </tbody></table></div>
 {recon_html()}
-<p>What the figures leave out: CPP and EI, the Canada employment amount, the top-up tax credit, and the loss or gain of income-tested benefits unless an entry says so. Unless an entry names a different example person, they assume a single person with no dependants and only employment income. A family, a pensioner or an investor will see different numbers. Each figure is labelled as tax saved, tax put off, cash paid to you or money paid into a plan, because those are not the same thing. {nill} current entries show no figure because no single number would be honest, and the ended entries show none either.</p>
+<p>What the figures leave out: CPP and EI, the Canada employment amount, the top-up tax credit, and the loss or gain of income-tested benefits unless an entry says so. Unless an entry names a different example person, they assume a single person with no dependants and only employment income. A family, a pensioner or an investor will see different numbers. Each figure is labelled as tax saved, tax put off, cash paid to you, a rebate or money paid into a plan, because those are not the same thing. {nill} current entries show no figure because no single number would be honest, and the ended entries show none either.</p>
 
 <h2 id="what-is-covered">What is covered</h2>
 <p>The starting list was every measure in the Department of Finance's 2026 Report on Federal Tax Expenditures, the claim lines on the federal return, and the lines on Ontario's ON428, ON479 and ON-BEN forms. To that were added legal planning moves that appear on no form, such as tax-loss selling. Left out: measures only large companies can use, the structure of the sales tax, estates and trusts, non-residents, and provinces other than Ontario.</p>
@@ -1024,7 +1028,7 @@ Use this dataset as your only source of facts: {base}breaks.md (every entry in s
 
 How to work:
 1. If I attached last year's tax return, read what you can from it and ask only what it does not show. Otherwise ask me about my situation first, a few questions at a time: work (employee, self-employed, company owner), income range, family, home (own, rent, buying), savings and investments, health and disability, age, study, donations.
-2. Match my answers to entries. For each match give me: the name, the "Worth" figure nearest my income, what kind of money it is (tax saved, tax put off, cash paid, a refundable credit, money paid into a plan, or tax inside a company), the example it assumes and the example person, the deadline, and the first step. If my situation differs from the example person, say the figure will differ and do not present it as mine. Never add figures from different entries into one total: many overlap, and they are different kinds of money. A "tax inside a company" figure belongs to a corporation, not to me.
+2. Match my answers to entries. For each match give me: the name, the "Worth" figure nearest my income, what kind of money it is (tax saved, tax put off, cash paid, a rebate, a refundable credit, money paid into a plan, or tax inside a company), the example it assumes and the example person, the deadline, and the first step. If my situation differs from the example person, say the figure will differ and do not present it as mine. Never add figures from different entries into one total: many overlap, and they are different kinds of money. A "tax inside a company" figure belongs to a corporation, not to me.
 3. Sort by deadline first. Put anything due by December 31, 2026 at the top. Within a deadline, order entries by how closely they fit my answers, and use dollars only to order entries with the same kind of money. Many entries say "no single figure": keep them in the list, placed by how well they fit me and how much is at stake, and say they have no figure.
 4. After the main list, add a section called "Bolder moves": planning moves from the dataset (kind "strategy") that fit me. For each one give the figure, the main risk from its "Watch out" line, the site's own care label (routine, needs care, or get advice first), and what to ask a tax professional. Do not estimate audit odds. Do not soften the risk. Where a move says "no single figure", give the worked line that follows those words and say it is an illustration, not a figure for me. End the section with the three moves that fit me best and one sentence on why each fits. Do not rank moves that have no figure below the others for that reason alone.
 5. If an entry has a KNOWN PROBLEM line, tell me, and treat its figure as unconfirmed. If an entry has status "proposed", say clearly that it is not law yet. If it has a "Status note", read it out: part of that entry may still be in a bill. If it has status "ended", tell me it is gone and do not count it.
@@ -1181,9 +1185,13 @@ def main():
             if v:
                 md.append(f'{"IF IT BECOMES LAW, worth" if x["status"] == "proposed" else "Worth"} ({v["nature_words"]}): ' + " / ".join(money(a) for a in v["values"]) + f'. Example: {dot(v["scenario"])}' + (f' Example person: {dot(v["person"])}' if x["value"].get("person") else "")
                           + (" " + not_add_words(x) if not_add(x) else ""))
+                if v.get("max_values"): md.append(f'Second row: {dot(v["max_scenario"])} ' + " / ".join(money(a) for a in v["max_values"]) + ".")
+                if v.get("note"): md.append("Note on the figure: " + dot(v["note"]))
             elif x["status"] != "ended":
                 md.append("Worth: no single figure. " + dot(x["value"]["illustrative"]))
             a_ = act_of(x)
+            if (x.get("claim") or {}).get("where"): md.append("Where to claim: " + dot(x["claim"]["where"]))
+            if x["done_by"] == "a professional": md.append("Who must do it: " + dot(x.get("done_by_kind") or "a tax professional, such as a CPA or tax lawyer"))
             for k in ISSUES_BY.get(x["slug"], []): md.append(f'KNOWN PROBLEM, NOT FIXED ({k["id"]}): {dot(k["problem"])}')
             md.append(f'Deadline: {dot(x["deadline"]["words"])}' + (f' Act by {a_["act_by"]}.' if a_["act_by"] else "") + (" " + exception_words(x) if exception_words(x) else "") + f' First step: {dot(x["steps"][0]["step"])} Watch out: {dot(catch_of(x) if x["kind"] == "strategy" else first_sentence(x["watch_outs"][0]))}' + (f' Also: {dot(first_sentence(x["watch_outs"][0]))}' if x["kind"] == "strategy" and first_sentence(x["watch_outs"][0]).strip().rstrip(".") != catch_of(x).strip().rstrip(".") else ""))
             md.append("")
@@ -1208,7 +1216,7 @@ Status: work in progress. {len(KNOWN)} known problems are not fixed yet; see [kn
 - [breaks.json](breaks.json): everything, about {len(full.encode()) / 1048576:.1f} MB. Too large for most context windows: fetch the index, then single entries.
 - [schema.md](schema.md): what every field means
 
-How to read a figure: "worth.values" are dollars at incomes of $40,000, $75,000, $120,000, $180,000 and $300,000 for the example in "worth.scenario" and the person in "worth.person". "worth.nature" says whether it is tax saved, tax put off, cash paid, a refundable credit, money paid into a plan, or tax inside a corporation. Do not add figures across entries. An entry with a "status_note" may have a part that is still in a bill.
+How to read a figure: "worth.values" are dollars at incomes of $40,000, $75,000, $120,000, $180,000 and $300,000 for the example in "worth.scenario" and the person in "worth.person". "worth.nature" says whether it is tax saved, tax put off, cash paid, a rebate, a refundable credit, money paid into a plan, or tax inside a corporation. Do not add figures across entries. An entry with a "status_note" may have a part that is still in a bill.
 
 ## Pages
 - [All breaks](index.html)

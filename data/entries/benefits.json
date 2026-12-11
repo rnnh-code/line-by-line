@@ -186,7 +186,7 @@
   "status": "law",
   "status_note": "",
   "summary": "The lowest federal rate is 14% on your first $58,523 for 2026. Finance's up to $420 example is against the old 15%, and about half of it arrived on 2025 returns.",
-  "answer": "Bill C-4 cut the lowest federal tax rate from 15% to 14.5% for 2025 and to 14% from 2026. For 2026 it applies to the first $58,523 of taxable income. Finance Canada says the cut saves an individual up to $420 and a two-income family up to $840 in 2026. Those figures compare 2026 with the old 15% rate. 2025 returns already used 14.5%, so about half, or $210, already arrived last year. You do nothing: payroll deductions and tax software apply it. Federal credits are also worth 14% now, so the saving is smaller than 1% of income.",
+  "answer": "Bill C-4 cut the lowest federal tax rate from 15% to 14.5% for 2025 and to 14% from 2026. For 2026 it applies to the first $58,523 of taxable income. Finance Canada expects the cut to save individuals up to $420 and a two-income family up to $840 in 2026, against the old 15% rate. Both are examples, not limits: two earners on the minimum basic personal amount save $873.88. 2025 returns already used 14.5%, so about half, or $210, already arrived last year. You do nothing: payroll deductions and tax software apply it. Federal credits are also worth 14% now, so the saving is smaller than 1% of income.",
   "who": "Every person who pays federal income tax. The saving is largest for people with taxable income of $58,523 or more. Lower earners save less because the cut applies only to income they have.",
   "amounts": [
    {
@@ -210,7 +210,7 @@
     "source": 3
    },
    {
-    "label": "Most a two-income family saves in 2026, against the old 15% rate",
+    "label": "Finance Canada's example saving for a two-income family in 2026, against the old 15% rate (an example, not a limit)",
     "value": "$840",
     "source": 3
    },
@@ -260,7 +260,7 @@
    "source": 4
   },
   "value": {
-   "illustrative": "Finance Canada's $420 compares 2026 at 14% with 2026 at the old 15%, for a person with $60,000 of income who claims only the $16,452 basic personal amount. The saving is 1% of the $58,523 taxed at the lowest rate, less 1% of the $16,452 credit: 1% x ($58,523 - $16,452) = $420.71, which Finance shows as $420. A person whose basic personal amount is the $14,829 minimum, such as the $300,000 column on this site, saves 1% x ($58,523 - $14,829) = $436.94, so $420 is Finance's example. It is not a ceiling. 2025 returns used 14.5%, half a point below 15%, so about half of the 2026 saving, roughly $210, already showed on 2025 returns. That halving is an approximation, because 2025 returns had lower brackets and credit amounts."
+   "illustrative": "Finance Canada's $420 compares 2026 at 14% with 2026 at the old 15%, for a person with $60,000 of income who claims only the $16,452 basic personal amount. The saving is 1% of the $58,523 taxed at the lowest rate, less 1% of the $16,452 credit: 1% x ($58,523 - $16,452) = $420.71, which Finance shows as $420. A person whose basic personal amount is the $14,829 minimum, such as the $300,000 column on this site, saves 1% x ($58,523 - $14,829) = $436.94, so $420 is Finance's example. It is not a ceiling. Two such earners save $873.88, so Finance's $840 for a two-income family is an example too. 2025 returns used 14.5%, half a point below 15%, so about half of the 2026 saving, roughly $210, already showed on 2025 returns. That halving is an approximation, because 2025 returns had lower brackets and credit amounts."
   },
   "finance_measure": null,
   "sources": [
@@ -382,6 +382,11 @@
     "label": "Multiplier in the formula, 2026 to 2030",
     "value": "7.14%",
     "source": 2
+   },
+   {
+    "label": "Most of the donation credit that counts: the credit on the first",
+    "value": "$200",
+    "source": 6
    }
   ],
   "deadline": {
@@ -426,7 +431,7 @@
   ],
   "in_2027": null,
   "value": {
-   "illustrative": "The credit is 7.14% of the dollar value of your credits above $8,193 (14% of $58,523). For example, credits worth $10,000 in federal tax would earn a top-up of about $129. Most filers claim far less and get nothing."
+   "illustrative": "The credit is 7.14% of your eligible federal credits, in dollars, above $8,193.22 (14% of $58,523). Section 118(11) of the Income Tax Act lists the eligible credits: the basic personal and other personal amounts, CPP and EI, the Canada employment amount, medical, disability, tuition and others. Donations count only for the 14% credit on the first $200, or $28. Example: a person whose eligible credits come to $10,000 of federal tax, such as the basic personal amount plus large medical and tuition claims, and who owes enough federal tax to use them all, gets 7.14% x ($10,000 - $8,193.22) = $129.00. Most filers claim far less and get nothing."
   },
   "finance_measure": "Top-Up Tax Credit",
   "sources": [
@@ -469,6 +474,14 @@
     "quote": "the government introduced a Top-Up Tax Credit for the 2025 to 2030 taxation years through Bill C-15, which received Royal Assent on March 26, 2026.",
     "figure": "2025 to 2030",
     "primary": true
+   },
+   {
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(b) $200 multiplied by the appropriate percentage for the year;",
+    "figure": "$200",
+    "primary": true,
+    "n": 6
    }
   ],
   "related": [

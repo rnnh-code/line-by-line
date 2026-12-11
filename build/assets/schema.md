@@ -34,7 +34,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 - `care` (planning moves that are law): the site's own label, `routine`, `needs care` or `get advice first`. `catch` is the main risk in one sentence.
 - `narrow`: true for one-off events and breaks that fit very few people.
 - `condition`: a short condition shown beside the figure on the site.
-- `figure_not_additional`: true where the figure repeats or overlaps another entry's figure, for example two plans that share the same RRSP room, or one credit reached by two routes. Do not total it. The entry's own page and Markdown file carry the same warning. This flag is about overlap only. Whether a figure is a deferral, a grant or company tax is in `worth.nature`, and only `saved`, `paid` and `refund` figures are money a person keeps this year.
+- `figure_not_additional`: true where the figure repeats or overlaps another entry's figure, for example two plans that share the same RRSP room, or one credit reached by two routes. Do not total it. The entry's own page and Markdown file carry the same warning. This flag is about overlap only. Whether a figure is a deferral, a grant or company tax is in `worth.nature`, and only `saved`, `paid`, `rebate` and `refund` figures are money a person keeps this year.
 - `line_stats`: returns that used the entry's federal line, for the year given, counting every kind of claim on that line.
 
 ## The worked example: `value` and `worth`
@@ -50,6 +50,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
   - `saved`: tax reduced.
   - `deferred`: tax put off until money leaves a plan or a later year. Not a permanent saving.
   - `paid`: cash paid to the person, set by income. Not a cut in tax.
+  - `rebate`: a rebate paid to the person or credited at purchase, such as a GST/HST or land transfer tax rebate. Not income-tested and not a cut in income tax.
   - `refund`: a refundable credit, paid even when no tax is owed.
   - `plan`: a grant or bond paid into a registered plan, not to the person.
   - `corporate`: tax inside a corporation. Personal tax still applies on payout. The income columns mean nothing for these.

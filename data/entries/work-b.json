@@ -1669,18 +1669,27 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You have $750 of credit room and pay $2,000 in eligible tuition. The credit pays you $750 and cuts your tuition credit for the same fees by $105 (14% of $750), so the net gain is $645",
+   "scenario": "You have $750 of credit room and pay $2,000 in eligible tuition. The figure is the refundable credit paid to you: $750",
    "components": [
     {
      "kind": "refundable",
      "amount": 750
-    },
-    {
-     "kind": "credit",
-     "fed": -750
     }
    ],
-   "note": "The $750 is paid to you in cash. The fees it covers no longer count for the tuition credit, which costs you $105 federally, so you keep $645. Ontario has no current-year tuition credit. This assumes you have enough tax to use the tuition credit."
+   "note": "The first row is the $750 paid to you in cash. The fees it covers no longer count for the tuition credit, which costs you $105 federally, so the second row is the net change: $645. Ontario has no current-year tuition credit. The $105 assumes you have enough federal tax to use the tuition credit this year.",
+   "max": {
+    "scenario": "Net change after the tuition credit you give up on the same fees: $750 paid, less $105 (14% of $750) of federal tuition credit",
+    "components": [
+     {
+      "kind": "refundable",
+      "amount": 750
+     },
+     {
+      "kind": "credit",
+      "fed": -750
+     }
+    ]
+   }
   },
   "finance_measure": null,
   "sources": [

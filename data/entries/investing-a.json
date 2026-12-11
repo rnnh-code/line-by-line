@@ -232,14 +232,14 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You sold shares for a $10,000 gain earlier this year, then sell another holding at a $10,000 loss. The figure is this year's reduction in tax.",
+   "scenario": "You sold shares for a $10,000 gain earlier this year, then sell another holding at a $10,000 loss and do not buy it back. The figure is this year's reduction in tax.",
    "components": [
     {
      "kind": "exempt_gain",
      "amount": 10000
     }
    ],
-   "note": "This year's reduction applies only if you have gains to cancel, this year or in the past three years. If you buy the same investment back after the 30 days, its lower cost means a bigger gain when you sell it, so the tax is put off, not erased."
+   "note": "This is current-year relief, and it needs gains to cancel, this year or in the past three years. If you buy the same investment back after the 30 days, its lower cost means a bigger gain when you sell it later, so in that case the whole figure is tax put off, not tax saved."
   },
   "finance_measure": null,
   "sources": [
