@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Open an RDSP with a bank or other issuer. Withdrawals are reported on your return (T4A box 131, line 12500). Contributions are not deducted
 - Law: [Income Tax Act, s. 146.4 (with the Canada Disability Savings Act)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.4.html)
-- KNOWN PROBLEM, NOT FIXED (K18, major): The example person can be either the beneficiary or a contributing relative. The note identifies the two-year lag, but the figures depend on the beneficiary's applicable family income, which can differ from the contributor's income. (source: https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html) (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html) Suggested fix: Choose a beneficiary age, identify whose 2024 adjusted family net income the columns represent, and specify available grant entitlement for the $1,500 contribution.
 
 The Registered Disability Savings Plan is a long-term savings account for a person approved for the disability tax credit. The government matches contributions with a grant of up to $3,500 a year ($70,000 lifetime) and pays a bond of up to $1,000 a year ($20,000 lifetime) to lower-income families. Contributions are not deductible. Growth is tax-deferred. You can catch up on missed grants and bonds from the past 10 years.
 
@@ -26,15 +25,16 @@ A person approved for the DTC. Grants and bonds are paid up to December 31 of th
 - Lifetime contribution limit: $200,000 [1]
 - Bond starts to shrink at income of: $38,237 [2]
 - Grant rate falls above family income of: $117,045 [2]
+- Age from which the beneficiary's own income, plus a spouse's, sets the grant and bond: 19 [8]
 
 ## What it is worth
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You contribute $1,500 in 2026. The grant is paid into the plan, not to you. The bond is extra for lower incomes and is not counted. | $3,500 | $3,500 | $1,000 | $1,000 | $1,000 |
+| The beneficiary is 30, has no spouse and is approved for the disability tax credit. Their own net income on their 2024 return, which sets the 2026 grant, was at this level. $1,500 goes into the plan in 2026, from them or a family member, and no unused grant from past years is claimed. The grant is paid into the plan, not to anyone. The bond, paid at lower incomes, is not counted | $3,500 | $3,500 | $1,000 | $1,000 | $1,000 |
 
-What the figure is: a grant or bond paid into the plan, not to you. Example person: a person with a disability, or a family member who contributes.
-The grant uses family income from two years earlier. It is deposited into the plan and taxed only when withdrawn.
+What the figure is: a grant or bond paid into the plan, not to you. Example person: a 30-year-old beneficiary with no spouse, whose own 2024 net income was at this level.
+At family income up to $117,045, $1,500 earns $3 for each of the first $500 and $2 for each of the next $1,000, or $3,500. Above it, $1 for each of the first $1,000, or $1,000. For a beneficiary 18 or under, the parents' combined income sets the grant instead. Catch-up grants from up to 10 past years can add more. The grant is taxed only when withdrawn.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
 
@@ -79,5 +79,6 @@ The temporary rule that lets a qualifying family member open a plan ends after 2
 [5] Employment and Social Development Canada: "The last time you received a grant or bond in your account was more than 10 years ago" https://www.canada.ca/en/employment-social-development/programs/disability/savings/withdraw.html
 [6] Department of Finance Canada: "a temporary measure is in place up to the end of 2026 to allow a qualifying family member of the individual to open an RDSP and" https://budget.canada.ca/2026/report-rapport/tm-mf-en.html
 [7] Parliament of Canada: "(g) making the Registered Disability Savings Plan qualifying family member provision permanent;" https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading
+[8] Employment and Social Development Canada: "Starting the year the beneficiary turns 19, and every year after that, their grant and bond amounts are calculated using their own income plus their spouse's income (if applicable)." https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

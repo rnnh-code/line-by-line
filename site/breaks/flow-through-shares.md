@@ -11,7 +11,6 @@
 - Where to claim: T1 line 22400 with Form T1229. Federal credit on line 41200 with Form T2038(IND). Ontario credit on Form ON479 with Form T1221. Ontario: ON479 line 17 on the 2025 form
 - Law: [Income Tax Act, s. 66(12.6)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-66.html)
 - Returns that used line 22400: 26,760 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K10, major): At $40,000 the figure tagged 'tax saved' is $5,611, although the model person owes only $4,611. The final $1,000 is Ontario's refundable credit. The entry explains the split in prose, but the figure exported to agents and shown in the list combines the payment with the reduction of tax owed. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html) Suggested fix: Publish separate amounts for tax reduced and the refundable credit, with a total labelled first-year relief. Preserve those components in the short export.
 
 A mining exploration company can pass its exploration spending to you when you buy flow-through shares. You deduct the renounced expenses on line 22400. Ontario adds a refundable 5% credit for Ontario spending. The federal Mineral Exploration Tax Credit is 15% of the spending left after that Ontario credit, and the critical mineral version is 30%. You add both credits to next year's income. The shares cost nil for tax, so the full sale price is a capital gain.
 
@@ -32,10 +31,11 @@ Ontario residents with enough tax to use a large deduction who accept the risk o
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You buy $20,000 of flow-through shares in an Ontario exploration company, which renounces $20,000 of qualifying mineral exploration spending. The Ontario credit is 5%, or $1,000, and the federal credit is 15% of the other $19,000, or $2,850. This is first-year relief only | $5,611 | $9,701 | $10,932 | $12,844 | $14,556 |
+| You buy $20,000 of flow-through shares in an Ontario exploration company, which renounces $20,000 of qualifying mineral exploration spending. The figure is the drop in tax you owe in the first year: the $20,000 deduction plus the federal credit of 15% of $19,000, or $2,850 | $4,611 | $8,701 | $9,932 | $11,844 | $13,556 |
+| Total first-year relief, adding Ontario's 5% refundable credit of $1,000, which is paid even if you owe no tax | $5,611 | $9,701 | $10,932 | $12,844 | $14,556 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
-First year only. The figure has three parts: the tax saved by the $20,000 deduction ($4,114 at $40,000 income, $5,851 at $75,000, $7,082 at $120,000, $8,994 at $180,000 and $10,706 at $300,000), the federal credit ($2,850, but only as far as it reduces your federal tax, so $497 at $40,000), and the $1,000 Ontario refundable credit. Next year you add the credits to your income, which gives back part of this relief. Unused federal credit carries back or forward. The shares cost nil for tax, so a sale triggers a gain.
+First year only. The first row is tax reduced: the deduction, plus the federal credit only as far as it cuts your federal tax, so at $40,000 the row equals all the tax the person owes. The second row adds the $1,000 Ontario refundable credit, which is a payment, not a cut in tax owed. Next year you add both credits to your income, which gives back part of this relief. Unused federal credit carries back 3 years or forward 20. The shares cost nil for tax, so a sale triggers a gain.
 
 Working:
 
@@ -46,7 +46,7 @@ Working:
 | Less federal tax | $3,297 | $6,721 | $7,113 | $8,050 | $9,450 |
 | Less Ontario tax | $864 | $1,830 | $2,820 | $3,794 | $4,106 |
 | Lower Ontario Health Premium | $450 | $150 | $0 | $0 | $0 |
-| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $1,000 | $1,000 | $1,000 | $1,000 | $1,000 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

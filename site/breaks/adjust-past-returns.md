@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: CRA My Account (Change my return), tax software (ReFILE) or Form T1-ADJ by mail
 - Law: [Income Tax Act, s. 152(4.2)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-152.html)
-- KNOWN PROBLEM, NOT FIXED (K16, major): The tax year and deduction line are both unspecified. Some deductions reduce net income as well as taxable income, which can change LIFT. The published $511 assumes both a particular type of deduction and the 2026 schedule for a past return. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html) Suggested fix: Use a concrete example such as missed union dues on a 2025 return, calculate the actual reassessment difference and name that line and year in the summary.
 
 If you left a deduction, credit or tax slip off an old return, ask the CRA to change it. You can use Change my return in CRA My Account, ReFILE in tax software, or Form T1-ADJ by mail. A refund can be issued only if you ask within 10 calendar years after the end of that tax year. A request made in 2026 can reach the 2016 tax year, so 2016 closes on December 31, 2026. Your Ontario tax is recalculated from the same changes.
 
@@ -27,23 +26,7 @@ Anyone whose return has already been assessed and who needs to add income, claim
 
 ## What it is worth
 
-| Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
-|---|---:|---:|---:|---:|---:|
-| You find a $2,000 deduction you never claimed on a past return, in a year when your income was at this level | $511 | $593 | $868 | $899 | $1,071 |
-
-What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
-Uses 2026 rates as a stand-in. The refund depends on the rates and income of the year you fix.
-
-Working:
-
-| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
-|---|---:|---:|---:|---:|---:|
-| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $4,100 | $13,422 | $27,735 | $54,217 | $114,852 |
-| Less federal tax | $280 | $410 | $520 | $520 | $660 |
-| Less Ontario tax | $201 | $183 | $348 | $379 | $411 |
-| Lower Ontario Health Premium | $30 | $0 | $0 | $0 | $0 |
-| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+The refund is the tax you overpaid in the year you fix, worked out with that year's rates and your income that year, so no single figure fits every reader. Each year had its own brackets and credits. A deduction that lowers net income, such as union dues on line 21200, can also change income-tested credits for that year, which a simple rate times amount sum misses. The CRA works out the refund when it reassesses the return.
 
 ## How to claim it
 

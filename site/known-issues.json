@@ -50,30 +50,6 @@
    ]
   },
   {
-   "id": "K05",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/immediate-expensing.html, 'Tax saved' table",
-   "problem": "The $3,115 at $75,000 compares deducting the full $10,000 computer with claiming zero depreciation. Ordinary Class 50 depreciation already recovers part of the cost, and expensing it now reduces later deductions. The heading and JSON classify the whole first-year reduction as tax saved. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-10.html)",
-   "proposed_fix": "Show ordinary first-year CCA beside immediate expensing. Label the difference as tax deferred by acceleration and the $3,115 as total first-year relief against a zero-CCA baseline.",
-   "entries": [
-    "immediate-expensing"
-   ]
-  },
-  {
-   "id": "K06",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/ecological-and-cultural-gifts.html, $50,000 land gift",
-   "problem": "At $40,000, the working shows tax falling from $4,611 to $450, while the headline says $7,714 saved. The extra $3,553 assumes a taxable sale of the land; keeping the land would generate no current gain, and selling it and donating the cash would also earn a donation credit. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/gifts-shares-stock-options-other-capital-property.html)",
-   "proposed_fix": "Name the alternative transaction. Show both complete returns for that comparison and identify the donation credit separately from tax avoided on a realized gain.",
-   "entries": [
-    "ecological-and-cultural-gifts"
-   ]
-  },
-  {
    "id": "K07",
    "found_by": "GPT-6.2",
    "found_on": "2026-12-09",
@@ -107,18 +83,6 @@
    "proposed_fix": "Tell readers to reuse the eligible receipts and calculate each jurisdiction's allowable claim separately. Supply both partners' incomes in the $6,300 pooling example.",
    "entries": [
     "pool-medical-and-donations"
-   ]
-  },
-  {
-   "id": "K10",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/flow-through-shares.html, first-year relief",
-   "problem": "At $40,000 the figure tagged 'tax saved' is $5,611, although the model person owes only $4,611. The final $1,000 is Ontario's refundable credit. The entry explains the split in prose, but the figure exported to agents and shown in the list combines the payment with the reduction of tax owed. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
-   "proposed_fix": "Publish separate amounts for tax reduced and the refundable credit, with a total labelled first-year relief. Preserve those components in the short export.",
-   "entries": [
-    "flow-through-shares"
    ]
   },
   {
@@ -182,18 +146,6 @@
    ]
   },
   {
-   "id": "K16",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/adjust-past-returns.html, missed $2,000 deduction",
-   "problem": "The tax year and deduction line are both unspecified. Some deductions reduce net income as well as taxable income, which can change LIFT. The published $511 assumes both a particular type of deduction and the 2026 schedule for a past return. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html)",
-   "proposed_fix": "Use a concrete example such as missed union dues on a 2025 return, calculate the actual reassessment difference and name that line and year in the summary.",
-   "entries": [
-    "adjust-past-returns"
-   ]
-  },
-  {
    "id": "K17",
    "found_by": "GPT-6.2",
    "found_on": "2026-12-09",
@@ -203,30 +155,6 @@
    "proposed_fix": "Specify each spouse's income, identify who claims the family amounts, and show both returns for the $3,000 and $4,500 examples.",
    "entries": [
     "private-health-services-plan"
-   ]
-  },
-  {
-   "id": "K18",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/rdsp.html, $3,500 versus $1,000 grant",
-   "problem": "The example person can be either the beneficiary or a contributing relative. The note identifies the two-year lag, but the figures depend on the beneficiary's applicable family income, which can differ from the contributor's income. (source: https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html) (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html)",
-   "proposed_fix": "Choose a beneficiary age, identify whose 2024 adjusted family net income the columns represent, and specify available grant entitlement for the $1,500 contribution.",
-   "entries": [
-    "rdsp"
-   ]
-  },
-  {
-   "id": "K19",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/resp-withdrawal-planning.html, $10,000 education payment",
-   "problem": "The student's enrolment duration and the grant portion of the payment are unstated. The usual first-13-week full-time limit is $8,000, and the parent in the comparison would not automatically earn the grant portion as ordinary investment income outside the RESP. (source: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/resp-bulletin-1.html)",
-   "proposed_fix": "Use an eligible student past the initial limit and specify the growth and grant amounts. Price the tax comparison on comparable earnings and report any grant separately.",
-   "entries": [
-    "resp-withdrawal-planning"
    ]
   },
   {
@@ -462,6 +390,92 @@
    "problem": "The first two rows of the example table on agents.html join worth.scenario and 'Example person:' without a period, and how.html still states '825 published figures' when breaks.json currently contains 840.",
    "proposed_fix": "Insert a period before 'Example person:' in the agents.html table generator and update how.html to report the current 840 figures.",
    "entries": []
+  }
+ ],
+ "fixed": [
+  {
+   "id": "K05",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/immediate-expensing.html, 'Tax saved' table",
+   "problem": "The $3,115 at $75,000 compares deducting the full $10,000 computer with claiming zero depreciation. Ordinary Class 50 depreciation already recovers part of the cost, and expensing it now reduces later deductions. The heading and JSON classify the whole first-year reduction as tax saved. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-10.html)",
+   "proposed_fix": "Show ordinary first-year CCA beside immediate expensing. Label the difference as tax deferred by acceleration and the $3,115 as total first-year relief against a zero-CCA baseline.",
+   "entries": [
+    "immediate-expensing"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The figure now shows only the extra $1,750 the 100% rule deducts in 2026, beyond the enhanced first-year claim of three times the normal rate, labelled as tax put off. A second row shows total first-year relief against a zero baseline."
+  },
+  {
+   "id": "K06",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/ecological-and-cultural-gifts.html, $50,000 land gift",
+   "problem": "At $40,000, the working shows tax falling from $4,611 to $450, while the headline says $7,714 saved. The extra $3,553 assumes a taxable sale of the land; keeping the land would generate no current gain, and selling it and donating the cash would also earn a donation credit. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/gifts-shares-stock-options-other-capital-property.html)",
+   "proposed_fix": "Name the alternative transaction. Show both complete returns for that comparison and identify the donation credit separately from tax avoided on a realized gain.",
+   "entries": [
+    "ecological-and-cultural-gifts"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The figure now compares the gift with keeping the land (donation credit only). A second row shows the extra saving against selling the land and giving the cash, which is the tax on the gain. The rows are labelled as separate comparisons."
+  },
+  {
+   "id": "K10",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/flow-through-shares.html, first-year relief",
+   "problem": "At $40,000 the figure tagged 'tax saved' is $5,611, although the model person owes only $4,611. The final $1,000 is Ontario's refundable credit. The entry explains the split in prose, but the figure exported to agents and shown in the list combines the payment with the reduction of tax owed. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
+   "proposed_fix": "Publish separate amounts for tax reduced and the refundable credit, with a total labelled first-year relief. Preserve those components in the short export.",
+   "entries": [
+    "flow-through-shares"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The figure now shows tax reduced only. A second row adds the $1,000 Ontario refundable credit as total first-year relief, and both rows are in the files for AI."
+  },
+  {
+   "id": "K16",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/adjust-past-returns.html, missed $2,000 deduction",
+   "problem": "The tax year and deduction line are both unspecified. Some deductions reduce net income as well as taxable income, which can change LIFT. The published $511 assumes both a particular type of deduction and the 2026 schedule for a past return. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html)",
+   "proposed_fix": "Use a concrete example such as missed union dues on a 2025 return, calculate the actual reassessment difference and name that line and year in the summary.",
+   "entries": [
+    "adjust-past-returns"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The figure is removed. The page explains that the refund depends on the year, the line and that year's income."
+  },
+  {
+   "id": "K18",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/rdsp.html, $3,500 versus $1,000 grant",
+   "problem": "The example person can be either the beneficiary or a contributing relative. The note identifies the two-year lag, but the figures depend on the beneficiary's applicable family income, which can differ from the contributor's income. (source: https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html) (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4460/registered-disability-savings-plan.html)",
+   "proposed_fix": "Choose a beneficiary age, identify whose 2024 adjusted family net income the columns represent, and specify available grant entitlement for the $1,500 contribution.",
+   "entries": [
+    "rdsp"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The example now names a 30-year-old beneficiary with no spouse, whose own 2024 net income sets the grant, and claims no catch-up grant."
+  },
+  {
+   "id": "K19",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/resp-withdrawal-planning.html, $10,000 education payment",
+   "problem": "The student's enrolment duration and the grant portion of the payment are unstated. The usual first-13-week full-time limit is $8,000, and the parent in the comparison would not automatically earn the grant portion as ordinary investment income outside the RESP. (source: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/resp-bulletin-1.html)",
+   "proposed_fix": "Use an eligible student past the initial limit and specify the growth and grant amounts. Price the tax comparison on comparable earnings and report any grant separately.",
+   "entries": [
+    "resp-withdrawal-planning"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The example now uses a student past the first 13 weeks, splits the $10,000 into $6,000 of growth and $4,000 of grant, prices the comparison on the $6,000 of growth only and reports the grant apart."
   }
  ]
 }
