@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: T1 line 20800, with Schedule 7
 - Law: [Income Tax Act, s. 146(5.1) and s. 146(8.3)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html)
-- KNOWN PROBLEM, NOT FIXED (K01, major): The $1,352 first-column result uses a single worker's LIFT calculation without stating the spouse's income. If the contributor earns $40,000 and the spouse earns $60,000, family income eliminates LIFT both ways and the same deduction defers $1,102.50, a $250 difference. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html) Suggested fix: Name both incomes and credits, calculate the family-income test before and after the contribution, and show both returns.
 
 A spousal RRSP lets you contribute to an RRSP owned by your spouse or common-law partner and deduct the contribution on your own return. It uses your deduction limit, not theirs. The aim is to build retirement income in the lower earner's name so it is taxed at a lower rate later. If your partner withdraws in the year you contribute or in either of the two calendar years after, the withdrawal, up to what you contributed in that year and the two before it, is taxed to you.
 
@@ -28,21 +27,25 @@ Anyone with RRSP deduction room who has a spouse or common-law partner. You can 
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You contribute and deduct $5,000 in your spouse's RRSP | $1,352 | $1,632 | $2,058 | $2,248 | $2,676 |
-| You contribute 18% of your income, up to the $33,810 limit, to a spousal RRSP. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions | $1,882 | $4,153 | $7,586 | $14,533 | $18,098 |
+| You contribute and deduct $5,000 in your spouse's RRSP. You earn the income shown from a job and your spouse earns $30,000 from a job. Each of you claims only the basic personal amount. The figure is the couple's tax before and after, with the Ontario low-income credit tested on family income | $1,587 | $1,633 | $2,058 | $2,248 | $2,676 |
+| You contribute 18% of your income, up to the $33,810 limit. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions | $2,116 | $4,153 | $7,586 | $14,533 | $18,098 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: an Ontario employee who contributes to a spouse's RRSP, priced on the contributor's own return.
-This is tax put off until your partner withdraws, not tax saved. The deduction is the same as for your own RRSP. The extra gain comes later, when your partner withdraws at a lower tax rate.
+What the figure is: tax put off until the money comes out, not saved for good. Example person: an Ontario couple, both employees: the contributor at the income shown and a spouse at $30,000.
+This is tax put off until your spouse withdraws, not tax saved. At $40,000 the figure is higher than on your return alone: family net income falls from $70,000 to $65,000, which restores part of the Ontario low-income credit for both of you. The extra gain from a spousal plan comes later, when your spouse withdraws at a lower tax rate.
 Do not add this figure to other entries' figures. It uses the same room or the same credit as rrsp-deduction, so it is the same money.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $3,258 | $12,382 | $26,545 | $52,868 | $113,246 |
+| You: tax without the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| You: tax with the example | $3,258 | $12,382 | $26,545 | $52,868 | $113,246 |
+| Your spouse: tax without the example | $2,431 | $3,056 | $3,056 | $3,056 | $3,056 |
+| Your spouse: tax with the example | $2,197 | $3,056 | $3,056 | $3,056 | $3,056 |
+| Tax before the example | $7,042 | $17,071 | $31,659 | $58,172 | $118,979 |
+| Tax after the example | $5,455 | $15,438 | $29,601 | $55,924 | $116,302 |
 | Less federal tax | $700 | $1,025 | $1,188 | $1,300 | $1,650 |
-| Less Ontario tax | $503 | $458 | $870 | $948 | $1,026 |
+| Less Ontario tax | $737 | $458 | $870 | $948 | $1,026 |
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 

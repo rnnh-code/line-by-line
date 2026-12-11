@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form T776: short-term rental portion on line 9365, Chart A and line 9366 for expenses, Chart B and line 9367 for CCA
 - Law: [Income Tax Act, s. 67.7](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.7.html)
-- KNOWN PROBLEM, NOT FIXED (K04, major): The $2,414 first-column result assumes $40,000 already includes rental income before expenses. With $40,000 wages plus $10,000 rent, allowing the same $10,000 of expenses gives $2,555. The comparison also needs the number of non-compliant days because the denial is proportional. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html) Suggested fix: Give gross rent, wages, total rental days and non-compliant days in the worked row. Price the two specified cases.
 
 If you rent a home out for stays under 90 consecutive days, such as on Airbnb, you cannot deduct expenses for the days the rental was not allowed or was missing a required registration, licence or permit. This covers all expenses, including capital cost allowance. The denied share is your total expenses times the non-compliant days divided by the total short-term rental days.
 
@@ -22,25 +21,27 @@ Anyone who rents or offers a house, apartment, condo, cottage, secondary suite o
 
 - Rental period that counts as short-term: Less than 90 consecutive days [1]
 - Denied share of expenses: A x B / C (see the formula in the rules) [2]
+- Expenses denied when non-compliant for part of the year: expenses x non-compliant days / short-term rental days: non-compliant days [7]
 
 ## What it is worth
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You rent a condo on Airbnb and have $10,000 of expenses. Staying compliant keeps all of it deductible | $2,414 | $3,115 | $3,881 | $4,497 | $5,353 |
+| Your job pays the income shown. You also collect $20,000 of short-term rent over 200 rental days and have $10,000 of expenses. The figure compares staying compliant all 200 days with being non-compliant all 200 days, when none of the $10,000 is deductible | $2,251 | $2,967 | $4,341 | $4,826 | $5,353 |
+| Compared instead with being non-compliant for 100 of the 200 days, when $10,000 x 100 / 200 = $5,000 is denied | $998 | $1,482 | $2,170 | $2,413 | $2,676 |
 
-What the figure is: tax saved. Example person: An employee who also rents out a condo on a short-term basis.
-If the rental were non-compliant all year, none of the $10,000 would be deductible.
+What the figure is: tax saved. Example person: an Ontario employee who also rents out a condo short-term, 200 days in 2026.
+The income columns are job income only; the rent sits on top in both returns. The denied share is the expenses times the non-compliant days divided by all the short-term rental days, so a partly compliant year loses part of the deduction.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $2,197 | $10,900 | $24,722 | $50,620 | $110,570 |
-| Less federal tax | $1,400 | $2,050 | $2,213 | $2,600 | $3,300 |
-| Less Ontario tax | $864 | $915 | $1,668 | $1,897 | $2,053 |
-| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Tax before the example | $9,417 | $19,947 | $37,285 | $64,722 | $126,629 |
+| Tax after the example | $7,166 | $16,980 | $32,944 | $59,896 | $121,276 |
+| Less federal tax | $1,496 | $2,050 | $2,600 | $2,929 | $3,300 |
+| Less Ontario tax | $755 | $917 | $1,741 | $1,897 | $2,053 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
@@ -77,5 +78,6 @@ Working:
 [4] Canada Revenue Agency: "If a short-term rental is compliant with all applicable provincial or municipal registration, licensing and permit requirements for operating a short-term rental by December 31, 2024, the short-term rental is deemed compliant for the entire 2024 tax year. This exception only applies to persons (including corporations) and partnerships for the 2024 tax year." https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html
 [5] Canada Revenue Agency: "You cannot deduct the non-compliant amount of expenses related to non-compliant short-term rentals" https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4036/t4036-25e.pdf
 [6] Canada Revenue Agency: "This includes documentation confirming that the residential property was located in a province or municipality that permits the operation of short-term rentals and that the rental of the property complied with all provincial and municipal registration, licensing and permit requirements for operating the short-term rental." https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2025/changes-rules-eligible-deductions-short-term-rental-income.html
+[7] Canada Revenue Agency: "B is the number of days in the tax year that the residential property was a non-compliant short-term rental" https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-5.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.
