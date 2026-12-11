@@ -398,14 +398,15 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You have a $10,000 capital loss, which is a $5,000 net capital loss, and carry it back against a $10,000 capital gain from an earlier year. That gain had $5,000 of taxable gain, so all $5,000 is used",
+   "scenario": "You have a $10,000 capital loss in 2026, which is a $5,000 net capital loss, and carry it back to 2025, when you had a $10,000 capital gain, so $5,000 of taxable gain. Your 2025 income before that gain is the level shown, and all $5,000 is used",
    "components": [
     {
      "kind": "gain_deduction",
      "amount": 10000
     }
    ],
-   "note": "Your refund is figured at the earlier year's tax rates and income. The site uses 2026 rates as a stand-in. The earlier year's net income stays the same."
+   "note": "The refund is on your 2025 return, worked out at 2025 rates: 14.5% for the first federal bracket that year. Your 2025 net income stays the same, because the loss comes off taxable income on line 25300, so credits and benefits based on 2025 net income do not change.",
+   "year": 2025
   },
   "finance_measure": "Capital loss carry-overs",
   "sources": [
@@ -456,6 +457,14 @@
     "quote": "(b) net capital losses for taxation years preceding and the three taxation years immediately following the year;",
     "figure": "three",
     "primary": true
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The federal tax rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025.",
+    "figure": "14.5%",
+    "primary": true,
+    "n": 7
    }
   ],
   "related": [

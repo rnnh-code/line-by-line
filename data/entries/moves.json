@@ -815,8 +815,9 @@
   ],
   "in_2027": {
    "line": "Budget 2026 announces plans to merge the core features of the RRSP and RRIF into one plan. The proposal is not law.",
-   "status": "announced",
-   "source": 8
+   "status": "proposed",
+   "source": 8,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You take $20,000 from your RRSP. The figure compares taking it in a low year, when you earn $15,000 from a job, with taking it in a normal year, when you earn the income shown from a job. The $20,000 is added on top of that year's pay each time.",

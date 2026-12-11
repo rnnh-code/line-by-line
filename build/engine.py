@@ -26,11 +26,35 @@ ON_LIFT_MAX, ON_LIFT_RATE, ON_LIFT_START, ON_LIFT_PHASE = 875, 0.0505, 32500, 0.
 ON_TAX_REDUCTION_BASIC = 300
 ON_TAX_REDUCTION_DEPENDANT = 554          # each dependent child 18 or under, and each dependant with an impairment
 ON_LIFT_FAMILY_START = 65000              # family test on the low-income workers credit
-ON_SPOUSE_MAX, ON_SPOUSE_START = 11029, 1103   # Ontario spouse and eligible dependant amount: falls to zero at 12,132 of their net income
+ON_SPOUSE_MAX, ON_SPOUSE_START = 11029, 1103
+OAS_THRESHOLD, OAS_RATE = 95323, 0.15     # OAS recovery tax on 2026 net income (line 23400) above the threshold   # Ontario spouse and eligible dependant amount: falls to zero at 12,132 of their net income
 
 DON_FED = (0.14, 0.29, 0.33)      # first $200, above $200, share of gift matched to income over the top bracket
 DON_ON = (0.0505, 0.1116)
 MED_FED_FLOOR, MED_ON_FLOOR = 2890, 2940
+
+# Earlier years, for a carryback refund that lands on an earlier return. Only what differs from 2026.
+# 2025 federal: CRA last-year rates page (14.5% for 2025, footnote: 15% to 14% on July 1, 2025) and the CRA indexation
+# table (basic personal amount $14,538 + $1,591 enhanced = $16,129). 2025 Ontario: CRA last-year rates page (brackets),
+# Ontario 2025 Fall Economic Statement provisions (basic personal credit $12,747, tax reduction $294 and $544, LIFT),
+# CRA T4127 payroll formulas effective January 1, 2025 (surtax over $5,710 and $7,307).
+YEARS = {
+ 2025: dict(FED_BRACKETS=[(0, 0.145), (57375, 0.205), (114750, 0.26), (177882, 0.29), (253414, 0.33)],
+            FED_BPA_MAX=16129, FED_BPA_MIN=14538, FED_BPA_START=177882, FED_BPA_END=253414, FED_CREDIT_RATE=0.145,
+            ON_BRACKETS=[(0, 0.0505), (52886, 0.0915), (105775, 0.1116), (150000, 0.1216), (220000, 0.1316)],
+            ON_BPA=12747, ON_SURTAX=[(5710, 0.20), (7307, 0.36)], ON_TAX_REDUCTION_BASIC=294, ON_TAX_REDUCTION_DEPENDANT=544,
+            DON_FED=(0.145, 0.29, 0.33)),
+}
+
+
+class year:
+    """with year(2025): ... prices everything inside at that year's rates; year(None) or year(2026) changes nothing."""
+    def __init__(self, y): self.y, self.saved = y, {}
+    def __enter__(self):
+        for k, v in YEARS.get(self.y, {}).items():
+            self.saved[k] = globals()[k]; globals()[k] = v
+    def __exit__(self, *a):
+        globals().update(self.saved)
 
 
 def _bracket_tax(x, brackets):
@@ -66,7 +90,7 @@ def health_premium(ti):
 
 def tax(income, deduction=0.0, fed_amt=0.0, on_amt=0.0, fed_dollars=0.0, on_dollars=0.0,
         donation=0.0, medical=0.0, extras=True, ti_deduction=0.0, lift_on=True,
-        employment=None, family_net=None, dependants=0, resident=True):
+        employment=None, family_net=None, dependants=0, resident=True, bpa_share=1.0):
     """Total federal + Ontario tax on `income` of employment income.
 
     deduction    comes off income before tax
@@ -81,13 +105,15 @@ def tax(income, deduction=0.0, fed_amt=0.0, on_amt=0.0, fed_dollars=0.0, on_doll
     family_net   net income of the person and their partner together, for LIFT's family test (default: own net income)
     dependants   dependent children 18 or under plus dependants with an impairment, for Ontario's tax reduction
     resident     False for someone who was not resident in Canada at the start of the year: no LIFT
+    bpa_share    share of the basic personal amounts allowed: days resident / days in the year for a newcomer whose
+                 Canadian-source income before arriving was under 90% of their world income for that part of the year
     """
     net = max(0.0, income - deduction)
     # deductions on lines 24400 to 25600 come off taxable income only: net income, and every test that reads it, is unchanged
     ti = max(0.0, net - ti_deduction)
 
-    fed_credits = FED_CREDIT_RATE * (fed_bpa(net) + fed_amt)
-    on_credits = ON_CREDIT_RATE * (ON_BPA + on_amt)
+    fed_credits = FED_CREDIT_RATE * (fed_bpa(net) * bpa_share + fed_amt)
+    on_credits = ON_CREDIT_RATE * (ON_BPA * bpa_share + on_amt)
 
     if medical > 0:
         fed_credits += FED_CREDIT_RATE * max(0.0, medical - min(MED_FED_FLOOR, 0.03 * net))
@@ -144,12 +170,18 @@ def _amount(spec, income, idx):
 
 
 PERSON_KEYS = {"label", "employment", "other", "gain", "deduction", "ti_deduction", "credit_fed", "credit_on", "tax_credit_fed",
-               "tax_credit_on", "donation", "medical", "claims_spouse", "eligible_dependant", "dependants", "resident"}
+               "tax_credit_on", "donation", "medical", "claims_spouse", "eligible_dependant", "dependants", "resident", "days_resident", "oas"}
+
+
+def _oas_repayment(p, line_23400, income, idx):
+    """OAS recovery tax: 15% of line 23400 net income over the threshold, up to the OAS received."""
+    return min(_amount(p.get("oas", 0), income, idx), OAS_RATE * max(0.0, line_23400 - OAS_THRESHOLD))
 
 
 def _person_net(p, income, idx):
     A = lambda k: _amount(p.get(k, 0), income, idx)
-    return max(0.0, A("employment") + A("other") + A("gain") / 2 - A("deduction"))
+    n234 = max(0.0, A("employment") + A("other") + A("oas") + A("gain") / 2 - A("deduction"))
+    return n234 - _oas_repayment(p, n234, income, idx)   # line 23600: the repayment is deducted on line 23500
 
 
 def household(people, income, idx, couple=False):
@@ -159,7 +191,8 @@ def household(people, income, idx, couple=False):
     deduction, ti_deduction, credit_fed / credit_on (amounts), tax_credit_fed / tax_credit_on (dollars), donation, medical,
     claims_spouse (true: claims the spouse amount for the other person), eligible_dependant (the dependant's net income:
     claims the eligible dependant amount), dependants (children 18 or under and impaired dependants, for Ontario's tax
-    reduction; in a couple put them on the higher earner), resident (false: not resident in Canada on January 1, so no LIFT).
+    reduction; in a couple put them on the higher earner), resident (false: not resident in Canada on January 1, so no LIFT),
+    days_resident (a newcomer's days resident in the year: the basic personal amounts are prorated to that share of 365).
     couple=True links two people: each one's spouse amount reads the other's net income, and LIFT uses family net income.
     """
     for p in people:
@@ -170,7 +203,8 @@ def household(people, income, idx, couple=False):
     out = []
     for i, p in enumerate(people):
         A = lambda k: _amount(p.get(k, 0), income, idx)
-        gross = A("employment") + A("other") + A("gain") / 2
+        gross = A("employment") + A("other") + A("oas") + A("gain") / 2
+        repay = _oas_repayment(p, max(0.0, gross - A("deduction")), income, idx)
         fed_amt, on_amt = A("credit_fed"), A("credit_on")
         dep_net = None
         if p.get("claims_spouse"):
@@ -181,10 +215,12 @@ def household(people, income, idx, couple=False):
         if dep_net is not None:
             fed_amt += max(0.0, fed_bpa(nets[i]) - dep_net)
             on_amt += max(0.0, min(ON_SPOUSE_MAX, ON_SPOUSE_MAX + ON_SPOUSE_START - dep_net))
-        out.append(tax(gross, deduction=A("deduction"), ti_deduction=A("ti_deduction"), fed_amt=fed_amt, on_amt=on_amt,
+        r = tax(gross, deduction=A("deduction") + repay, ti_deduction=A("ti_deduction"), fed_amt=fed_amt, on_amt=on_amt,
                        fed_dollars=A("tax_credit_fed"), on_dollars=A("tax_credit_on"), donation=A("donation"), medical=A("medical"),
                        employment=A("employment"), family_net=fam, dependants=int(p.get("dependants", 0)),
-                       resident=p.get("resident", True)))
+                       resident=p.get("resident", True), bpa_share=p.get("days_resident", 365) / 365)
+        r["oas_repayment"] = repay; r["total"] += repay
+        out.append(r)
     return out
 
 
@@ -194,6 +230,7 @@ def _household_delta(c, income, idx):
     S = lambda rows, k: sum(r[k] for r in rows)
     return {"tax_before": S(b, "total"), "tax_after": S(a, "total"), "federal": S(b, "federal") - S(a, "federal"),
             "ontario": S(b, "ontario") - S(a, "ontario"), "health_premium": S(b, "health_premium") - S(a, "health_premium"),
+            "oas_repayment": S(b, "oas_repayment") - S(a, "oas_repayment"),
             "people": [{"label": p.get("label", f"Person {i + 1}"), "before": b[i]["total"] if i < len(b) else 0.0, "after": a[i]["total"]}
                        for i, p in enumerate(c["after"])]}
 
@@ -253,7 +290,9 @@ def _parts(components, income, idx, lift=True):
     return kw, extra
 
 
-def saving(components, income, idx=None, lift=True):
+def saving(components, income, idx=None, lift=True, yr=None):
+    if yr is not None:
+        with year(yr): return saving(components, income, idx, lift)
     """Dollars saved in one year by a set of value components at `income`.
 
     Component kinds:
@@ -282,16 +321,20 @@ def saving(components, income, idx=None, lift=True):
     return base - tax(income, **kw)["total"] + extra + hh
 
 
-def breakdown(components, income, idx=None, lift=True):
+def breakdown(components, income, idx=None, lift=True, yr=None):
     """The same saving, split into where it comes from, so a page can show its working."""
+    if yr is not None:
+        with year(yr): return breakdown(components, income, idx, lift)
     if idx is None:
         idx = LEVELS.index(income) if income in LEVELS else 0
     kw, extra = _parts(components, income, idx, lift)
     hs = [_household_delta(c, income, idx) for c in components if c["kind"] == "household"]
     if hs:   # the example names its own people: show their tax bills, not the default employee's
         h = hs[0]
-        return {"tax_before": h["tax_before"], "tax_after": h["tax_after"], "federal": h["federal"], "ontario": h["ontario"],
-                "health_premium": h["health_premium"], "other": extra, "people": h["people"]}
+        out = {"tax_before": h["tax_before"], "tax_after": h["tax_after"], "federal": h["federal"], "ontario": h["ontario"],
+               "health_premium": h["health_premium"], "other": extra, "people": h["people"]}
+        if h["oas_repayment"]: out["oas_repayment"] = h["oas_repayment"]
+        return out
     a, b = tax(income, lift_on=lift), tax(income, **kw)
     return {"tax_before": a["total"], "tax_after": b["total"], "federal": a["federal"] - b["federal"],
             "ontario": a["ontario"] - b["ontario"], "health_premium": a["health_premium"] - b["health_premium"], "other": extra}

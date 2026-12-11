@@ -794,8 +794,9 @@
   ],
   "in_2027": {
    "line": "Ontario plans to end its new housing rebate for new purchases and transactions that begin on or after April 1, 2027, when the temporary enhanced rebate also ends.",
-   "status": "announced",
-   "source": 6
+   "status": "proposed",
+   "source": 6,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You are not a first-time buyer. You sign an agreement with a builder on or after April 1, 2026 (and by March 31, 2027) for a new $700,000 Ontario home to live in. Construction starts by December 31, 2028, is substantially complete by December 31, 2031, and the HST becomes payable by December 31, 2032. The HST is $91,000. The Ontario rebates return the 8% provincial part ($56,000). The Ontario payment returns the 5% federal part ($35,000). No federal rebate applies at this price.",

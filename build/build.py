@@ -232,7 +232,14 @@ CORP_PERSON = "a Canadian-controlled private corporation with a calendar 2026 ta
 def person_of(en): return (en["value"].get("person") or (CORP_PERSON if en["slug"] in CORPORATE else DEFAULT_PERSON)).rstrip(".")
 NOTE_ALL_LAW = {"small-business-deduction", "gst-hst-new-housing-rebate", "first-time-buyers-gst-rebate"}   # note explains a change that has passed
 def has_note(en): return en["status"] == "law" and bool((en.get("status_note") or "").strip()) and en["slug"] not in NOTE_ALL_LAW
-def pending_2027(en): return en["status"] == "law" and (en.get("in_2027") or {}).get("status") == "proposed"
+def pending_2027(en): return en["status"] != "ended" and (en.get("in_2027") or {}).get("status") == "proposed"
+def stage_2027(en):
+    """For a proposed 2027 change: "bill" when it sits in a bill before Parliament, "budget" when it is only in a budget,
+    a consultation or a government announcement."""
+    i = en.get("in_2027") or {}
+    if i.get("status") != "proposed": return None
+    return i.get("stage") or ("bill" if re.search(r"\bBill C-\d+", i.get("line", "")) else "budget")
+STAGE_WORDS = {"bill": "proposed in a bill that has not passed", "budget": "proposed in a budget or plan, not yet in any bill"}
 DEADLINE_EXCEPTIONS = {
  "rrsp-deduction": [{"applies_to": "anyone who turns 71 in 2026", "act_by": "2026-12-31",
                      "why": "an RRSP must be closed by December 31 of the year you turn 71, so the first 60 days of 2027 are not available"}],
@@ -309,16 +316,19 @@ def worth(en):
     if "illustrative" in v:
         return None
     lift = v.get("lift", True)   # false when the example person has no employment income, or family income is past the credit
-    out = {"scenario": v["scenario"], "values": [round(engine.saving(v["components"], lv, i, lift)) for i, lv in enumerate(LEVELS)]}
+    yr = v.get("year")   # a refund on an earlier return is priced at that year's rates
+    out = {"scenario": v["scenario"], "values": [round(engine.saving(v["components"], lv, i, lift, yr)) for i, lv in enumerate(LEVELS)]}
+    if yr: out["year"] = yr
     rnd = lambda x: [{"label": q["label"], "before": round(q["before"]), "after": round(q["after"])} for q in x] if isinstance(x, list) else round(x)
-    out["working"] = [{k: rnd(x) for k, x in engine.breakdown(v["components"], lv, i, lift).items()} for i, lv in enumerate(LEVELS)]
+    out["working"] = [{k: rnd(x) for k, x in engine.breakdown(v["components"], lv, i, lift, yr).items()} for i, lv in enumerate(LEVELS)]
     if v.get("max"):
         out["max_scenario"] = v["max"]["scenario"]
-        out["max_values"] = [round(engine.saving(v["max"]["components"], lv, i, lift)) for i, lv in enumerate(LEVELS)]
+        out["max_values"] = [round(engine.saving(v["max"]["components"], lv, i, lift, yr)) for i, lv in enumerate(LEVELS)]
+        out["max_working"] = [{k: rnd(x) for k, x in engine.breakdown(v["max"]["components"], lv, i, lift, yr).items()} for i, lv in enumerate(LEVELS)]
     if v.get("note"):
         out["note"] = v["note"]
     out["nature"] = nature_of(en); out["nature_words"] = NATURE_WORDS[out["nature"]]; out["person"] = person_of(en)
-    if en["slug"] in CORPORATE: out.pop("working", None)   # personal tax lines mean nothing for a corporate credit
+    if en["slug"] in CORPORATE: out.pop("working", None); out.pop("max_working", None)   # personal tax lines mean nothing for a corporate credit
     return out
 
 
@@ -640,15 +650,19 @@ def rule_words(en):
     return rules
 
 
-def working_html(en, w):
+def working_html(en, w, second=False):
     """Tax before and after the example at each income, split into its parts, so a reader can redo the sum."""
+    if second:   # the second row gets its own table, built the same way from its own example
+        if not w.get("max_working"): return ""
+        return working_html(en, {**w, "working": w["max_working"], "values": w["max_values"]}).replace(
+            "<summary>Show the working</summary>", "<summary>Show the working for the second row</summary>")
     k = w.get("working")
     if not k or en["slug"] in CORPORATE: return ""
     direct = all(x["tax_before"] == x["tax_after"] for x in k)   # nothing changes in the tax calculation itself
     foot = (f'<p class="note">The example is for {e(w["person"])}. Each line is rounded to the dollar, so the parts can differ from the total by $1. <a href="../how.html">How the numbers are worked out</a>.</p></details>')
     def tr(label, key, always=True):
-        if not always and not any(x[key] for x in k): return ""
-        return f'<tr><td>{label}</td>' + "".join(f'<td data-l="{money(lv)}">{money(x[key]) if x[key] >= 0 else "-" + money(-x[key])}</td>' for lv, x in zip(LEVELS, k)) + "</tr>"
+        if not always and not any(x.get(key, 0) for x in k): return ""
+        return f'<tr><td>{label}</td>' + "".join(f'<td data-l="{money(lv)}">{money(x.get(key, 0)) if x.get(key, 0) >= 0 else "-" + money(-x[key])}</td>' for lv, x in zip(LEVELS, k)) + "</tr>"
     hp = [f"at {money(lv)}, {money(x['health_premium'])} of the figure is a lower Ontario Health Premium" for lv, x in zip(LEVELS, k) if x["health_premium"] > 0]
     hp_note = (f'<p class="note">{"A" + "; ".join(hp)[1:]}. The premium falls in steps as taxable income drops, so the figure can be more than the amount times your tax rate.</p>' if hp else "")
     head = "".join(f"<th>{money(lv)}</th>" for lv in LEVELS)
@@ -668,6 +682,7 @@ def working_html(en, w):
             + ppl + tr("Tax before the example (federal, Ontario, health premium)" + (", everyone together" if ppl else ""), "tax_before") + tr("Tax after the example" + (", everyone together" if ppl else ""), "tax_after")
             + tr("Less federal tax", "federal") + tr("Less Ontario tax, with surtax and the low-income credit", "ontario")
             + tr("Lower Ontario Health Premium", "health_premium", False)
+            + tr("Less OAS repaid (recovery tax, line 42200)", "oas_repayment", False)
             + tr("Worked outside that subtraction: a payment or grant, or the tax on income that is moved, added or exempt", "other", False)
             + tot + '</tbody></table></div>' + foot)
 
@@ -686,7 +701,8 @@ def build_entry(en, w, by_slug, stats, cost):
     sup = lambda n: f'<sup><a href="#s{n}">[{n}]</a></sup>' if n in srcs else ""
     if w:
         head = "".join(f"<th>{money(lv)}</th>" for lv in LEVELS)
-        wh = ("Not law. If it passes as proposed, the example saves" if en["status"] == "proposed" else NATURE_HEAD[w["nature"]])
+        wh = ("Not law. If it passes as proposed, the example saves" if en["status"] == "proposed" else
+              f'Refund on your {w["year"]} return, at {w["year"]} rates, if your {w["year"]} income was' if w.get("year") else NATURE_HEAD[w["nature"]])
         nat_note = {"deferred": "This is tax put off, not tax saved for good. Tax is due when the money comes out, at your rate then.",
                     "plan": "This money goes into the plan. It is not paid to you and it does not change your tax bill.",
                     "paid": "This is a payment to you, worked out from your income. It is not a cut in your tax bill.",
@@ -697,7 +713,7 @@ def build_entry(en, w, by_slug, stats, cost):
         if w.get("max_values"):
             rows_ += f'<tr><td>{e(w["max_scenario"])}</td>' + "".join(f'<td class="v" data-l="{money(lv)}">{money(v)}</td>' for lv, v in zip(LEVELS, w["max_values"])) + "</tr>"
         worth_html = (f'<div class="scroll"><table class="worth"><thead><tr><th>{wh}</th>{head}</tr></thead><tbody>{rows_}</tbody></table></div>'
-                      + working_html(en, w)
+                      + working_html(en, w) + working_html(en, w, second=True)
                       + (f'<p class="note">{e(w["note"])}</p>' if w.get("note") else "")
                       + (f'<p class="note nat">{nat_note}</p>' if nat_note else "")
                       + (f'<p class="note nat">{e(not_add_words(en, {k: v["name"] for k, v in by_slug.items()}))}</p>' if not_add(en) else "")
@@ -727,7 +743,7 @@ def build_entry(en, w, by_slug, stats, cost):
     y27 = ""
     if en.get("in_2027"):
         i = en["in_2027"]
-        lab = {"law": "In law", "proposed": "Proposed, not law yet", "announced": "Announced"}.get(i.get("status"), "")
+        lab = {"law": "In law", "proposed": ("Proposed in a bill, not law yet" if stage_2027(en) == "bill" else "Proposed in a budget or plan, not yet in a bill"), "announced": "Announced under a formula already in law"}.get(i.get("status"), "")
         y27 = f'<h2>What changes in 2027</h2><p class="y27">{e(i["line"])}{sup(i.get("source"))} <b>{lab}.</b></p>'
     steps = "".join(f'<li><b>{e(s["step"])}</b>{e(s.get("detail", ""))}</li>' for s in en["steps"])
     needs = ("<h2>What to have ready</h2><ul class='plain'>" + "".join(f"<li>{e(x)}</li>" for x in en["needs"]) + "</ul>") if en.get("needs") else ""
@@ -813,9 +829,10 @@ def entry_md(en, w):
         if w.get("working") and all(x["tax_before"] == x["tax_after"] for x in w["working"]):
             rw = rule_words(en)   # a payment or grant: the person's tax bill is not part of the sum
             L += ["", ("Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill." if rw else "Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.") + (" The rule used: " + " ".join(rw) if rw else "")]
-        elif w.get("working"):
-            k = w["working"]; cell = lambda key: " | ".join(money(x[key]) if x[key] >= 0 else "-" + money(-x[key]) for x in k)
-            L += ["", "Working:", "", "| | " + " | ".join(money(x) for x in LEVELS) + " |", "|---|" + "---:|" * 5]
+        for wk, title in (("working", "Working:"), ("max_working", "Working for the second row:")):
+            if not w.get(wk) or all(x["tax_before"] == x["tax_after"] for x in w[wk]): continue   # no table when the tax bill does not change
+            k = w[wk]; cell = lambda key, k=k: " | ".join(money(x.get(key, 0)) if x.get(key, 0) >= 0 else "-" + money(-x[key]) for x in k)
+            L += ["", title, "", "| | " + " | ".join(money(x) for x in LEVELS) + " |", "|---|" + "---:|" * 5]
             if k[0].get("people") and len(k[0]["people"]) > 1:
                 for j, q in enumerate(k[0]["people"]):
                     L += [f'| {q["label"]}: tax without the example | ' + " | ".join(money(x["people"][j]["before"]) for x in k) + " |",
@@ -824,12 +841,14 @@ def entry_md(en, w):
                   f'| Tax before the example | {cell("tax_before")} |', f'| Tax after the example | {cell("tax_after")} |',
                   f'| Less federal tax | {cell("federal")} |', f'| Less Ontario tax | {cell("ontario")} |', f'| Lower Ontario Health Premium | {cell("health_premium")} |',
                   f'| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | {cell("other")} |']
+            if any(x.get("oas_repayment") for x in k): L.append(f'| Less OAS repaid (recovery tax, line 42200) | {cell("oas_repayment")} |')
+            if w.get("year"): L.append(f'All figures above are at {w["year"]} rates, on the {w["year"]} return.')
     else:
         L.append(en["value"]["illustrative"])
     L += ["", "## How to claim it", ""] + [f'{i}. **{s["step"]}** {s.get("detail", "")}' for i, s in enumerate(en["steps"], 1)]
     if en.get("needs"): L += ["", "## What to have ready", ""] + [f"- {x}" for x in en["needs"]]
     L += ["", "## Watch out", ""] + [f"- {x}" for x in en["watch_outs"]]
-    if en.get("in_2027"): L += ["", "## What changes in 2027", "", f'{en["in_2027"]["line"]} ({en["in_2027"].get("status", "")})']
+    if en.get("in_2027"): L += ["", "## What changes in 2027", "", f'{en["in_2027"]["line"]} ({STAGE_WORDS[stage_2027(en)] if stage_2027(en) else en["in_2027"].get("status", "")})']
     if en.get("related"): L += ["", "## Related", ""] + [f"- [{r}]({r}.md)" for r in en["related"]]
     L += ["", "## Sources", ""] + [f'[{s["n"]}] {s["publisher"]}: "{s["quote"]}" {s["url"]}' for s in en["sources"]]
     L += ["", f"General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on {CHECKED}. A quote with \"...\" or \"|\" joins pieces that are not side by side on the page."]
@@ -859,6 +878,7 @@ def build_deadlines(entries, W):
 def build_proposed(entries, W):
     es = [x for x in entries if x["status"] == "proposed"]
     ch = [x for x in entries if x["status"] != "proposed" and (x.get("in_2027") or {}).get("status") == "proposed"]
+    chb = [x for x in ch if stage_2027(x) == "bill"]; chp = [x for x in ch if stage_2027(x) == "budget"]
     an = [x for x in entries if x["status"] != "proposed" and (x.get("in_2027") or {}).get("status") == "announced"]
     nt = [x for x in entries if has_note(x) and x not in ch]
     nt_html = (f'<section class="daygroup"><h2>In law today, with a note about a bill or a change<small>{count_word(len(nt))}</small></h2><p class="note">Each of these is law, and its page opens with a note on a part that is still in a bill or that changed during the year.</p><ul class="rows">{"".join(row(x, W[x["slug"]]) for x in nt)}</ul></section>') if nt else ""
@@ -867,19 +887,20 @@ def build_proposed(entries, W):
 <p>The CRA often administers proposed tax changes before they pass, so a proposal can still affect your 2026 return. Check the status again before you rely on one.</p>
 {chips()}</div><div class="wrap">
 <section class="daygroup"><h2>Proposed breaks<small>{count_word(len(es))} not law yet</small></h2><ul class="rows">{"".join(row(x, W[x["slug"]]) for x in es)}</ul></section>
-<section class="daygroup"><h2>In law today, with a change proposed in a bill<small>{count_word(len(ch))}</small></h2><ul class="rows">{"".join(row(x, W[x["slug"]]) for x in ch)}</ul></section>
+<section class="daygroup"><h2>In law today, with a change proposed in a bill<small>{count_word(len(chb))}</small></h2><p class="note">The change is in a bill before Parliament that has not passed.</p><ul class="rows">{"".join(row(x, W[x["slug"]]) for x in chb)}</ul></section>
+<section class="daygroup"><h2>In law today, with a change proposed only in a budget or plan<small>{count_word(len(chp))}</small></h2><p class="note">The change is in Budget 2026, a consultation or a government announcement, and is not yet in any bill. It is less certain than a change in a bill.</p><ul class="rows">{"".join(row(x, W[x["slug"]]) for x in chp)}</ul></section>
 {nt_html}
-<section class="daygroup"><h2>In law today, with a 2027 figure announced<small>{count_word(len(an))}</small></h2><p class="note">Mostly yearly indexing: the formula is in law and the tax agency has published the 2027 number. A few are government announcements with no statute yet, and the entry says which.</p><ul class="rows">{"".join(row(x, W[x["slug"]]) for x in an)}</ul></section>
+<section class="daygroup"><h2>In law today, with a 2027 figure announced<small>{count_word(len(an))}</small></h2><p class="note">Yearly indexing or a published rate: the formula is in law and the tax agency has published the 2027 number. Nothing more needs to pass.</p><ul class="rows">{"".join(row(x, W[x["slug"]]) for x in an)}</ul></section>
 </div>"""
     return page(f"Not law yet | {SITE}", body, desc="Canadian tax measures that are announced but not yet law, as of December 2026.", current="proposed.html")
 
 
 def build_2027(entries):
     es = [x for x in entries if x.get("in_2027")]
-    rows_ = "".join(f'<tr><td><a href="breaks/{x["slug"]}.html">{e(x["name"])}</a></td><td>{e(x["in_2027"]["line"])}</td><td>{ {"law": "In law", "proposed": "Proposed", "announced": "Announced"}.get(x["in_2027"].get("status"), "") }</td></tr>' for x in es)
+    rows_ = "".join(f'<tr><td><a href="breaks/{x["slug"]}.html">{e(x["name"])}</a></td><td>{e(x["in_2027"]["line"])}</td><td>{ {"law": "In law", "proposed": "Proposed in a bill" if stage_2027(x) == "bill" else "Proposed, not yet in a bill", "announced": "Announced"}.get(x["in_2027"].get("status"), "") }</td></tr>' for x in es)
     body = f"""<div class="wrap prose"><h1>What changes for 2027</h1>
 <p>{len(es)} of the breaks on this site change next year. Federal amounts rise 2.6% with indexation and Ontario's rise 2.1%. The bigger changes are below.</p>
-<p><b>In law</b> means the change has passed. <b>Proposed</b> means it sits in a bill or budget that has not passed. <b>Announced</b> means a government page has published the 2027 figure or plan. An indexed amount needs nothing more to pass. A plan under consultation may never happen. Each line says which it is.</p>
+<p><b>In law</b> means the change has passed. <b>Proposed in a bill</b> means it sits in a bill before Parliament that has not passed. <b>Proposed, not yet in a bill</b> means it is only in a budget, a consultation or an announcement, and may never happen. <b>Announced</b> means the tax agency has published the 2027 figure under a formula already in law, so nothing more needs to pass.</p>
 <div class="scroll"><table><thead><tr><th>Break</th><th>What changes</th><th>Status</th></tr></thead><tbody>{rows_}</tbody></table></div></div>"""
     return page(f"2027 changes | {SITE}", body, desc="Tax changes for 2027 that affect Ontario residents.", current="next-year.html")
 
@@ -1141,8 +1162,8 @@ def main():
             "done_by": y["done_by"], "care": y.get("care"), "catch": y.get("catch"), "narrow": y["narrow"], "condition": y.get("condition"),
             "figure_not_additional": y["figure_not_additional"], "who": y["who"],
             "has_pending_note": y["has_pending_note"], "has_proposed_2027_change": y["has_proposed_2027_change"],
-            "in_2027": ({"line": y["in_2027"]["line"], "status": y["in_2027"]["status"]} if y.get("in_2027") else None),
-            "worth": ({k: y["worth"][k] for k in ("incomes", "values", "scenario", "person", "nature", "nature_words", "note", "max_values", "max_scenario") if k in y["worth"]} if y["worth"] else None),
+            "in_2027": ({"line": y["in_2027"]["line"], "status": y["in_2027"]["status"], **({"stage": stage_2027(y)} if stage_2027(y) else {})} if y.get("in_2027") else None),
+            "worth": ({k: y["worth"][k] for k in ("incomes", "values", "scenario", "person", "nature", "nature_words", "note", "max_values", "max_scenario", "year") if k in y["worth"]} if y["worth"] else None),
             "illustrative": (y["value"].get("illustrative") if not y["worth"] else None),
             "known_issues": [k["id"] for k in y["known_issues"]], "first_step": y["steps"][0]["step"], "main_watch_out": first_sentence(y["watch_outs"][0]), "markdown": y["markdown"], "url": y["url"]} for y in out]
     meta = {"name": SITE, "about": TAG, "tax_year": 2026, "province": "Ontario", "checked": CHECKED, "count": len(out),
@@ -1183,7 +1204,7 @@ def main():
             md.append(dot(x["summary"]) + st)
             md.append("Who: " + dot(x["who"]))
             if x.get("status_note"): md.append("Status note: " + dot(x["status_note"]))
-            if x.get("in_2027"): md.append(f'2027 ({x["in_2027"]["status"]}): ' + dot(x["in_2027"]["line"]))
+            if x.get("in_2027"): md.append(f'2027 ({STAGE_WORDS[stage_2027(x)] if stage_2027(x) else x["in_2027"]["status"]}): ' + dot(x["in_2027"]["line"]))
             if v:
                 md.append(f'{"IF IT BECOMES LAW, worth" if x["status"] == "proposed" else "Worth"} ({v["nature_words"]}): ' + " / ".join(money(a) for a in v["values"]) + f'. Example: {dot(v["scenario"])}' + (f' Example person: {dot(v["person"])}' if x["value"].get("person") else "")
                           + (" " + not_add_words(x) if not_add(x) else ""))

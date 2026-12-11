@@ -1,11 +1,13 @@
 """Checks the tax function against the published combined marginal rates
 (sources/ontario-combined-marginal.csv, cross-checked there against TaxTips.ca)."""
-import csv, os, sys
+import csv, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from engine import tax, marginal, saving, LEVELS, health_premium
+from engine import tax, marginal, saving, breakdown, household, LEVELS, health_premium
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 fails = 0
+ver = subprocess.run(["git", "describe", "--always", "--dirty"], cwd=ROOT, capture_output=True, text=True).stdout.strip() or "unknown"
+print(f"Tax maths tests. Code version: {ver} ('-dirty' means uncommitted changes were tested). Site files read from site/, built just before this run.\n")
 
 def check(name, got, want, tol):
     global fails
@@ -23,7 +25,8 @@ for r in rows:
     mid = max(lo + 50, (lo + hi) / 2)
     if mid < 30000:
         mid = 30000          # stay above the Ontario tax reduction zone
-    check(f"marginal at {mid:,.0f}", marginal(mid) * 100, float(r["ordinary_income_pct"]), 0.011)
+    # statutory bracket rate only: federal + Ontario + surtax, without the LIFT credit or the health premium (see section 10)
+    check(f"statutory marginal rate, no LIFT or health premium, at {mid:,.0f}", marginal(mid) * 100, float(r["ordinary_income_pct"]), 0.011)
     check(f"  vs TaxTips at {mid:,.0f}", marginal(mid) * 100, float(r["taxtips_ordinary"]), 0.011)
     # capital gains: half the gain is taxable
     cg = (tax(mid + 2, extras=False)["total"] - tax(mid, extras=False)["total"]) / 4 * 100
@@ -113,6 +116,44 @@ check("shares given in kind vs sold then given, at 40,000", saving(hh([{"employm
 check("shares given in kind vs sold then given, at 120,000", saving(hh([{"employment": "level", "gain": 6000, "donation": 10000}],
       [{"employment": "level", "donation": 10000}]), 120000), 1234, 1.0)
 check("the default person is unchanged by the household code, at 40,000", tax(40000)["total"], 4610.78, 0.01)
+
+# 10. What the next dollar really costs the site's default employee, LIFT and health premium included, on both sides
+#     of each threshold. Expected rates are worked by hand from the 2026 rules: federal 14%; Ontario basic tax 5.05%;
+#     LIFT $875 until it is used up, then cut by 5% of net income over $32,500; premium flat at $300 from $25,000 to
+#     $36,000, then 6% of the excess. At $30,000 LIFT ($875) still covers all Ontario basic tax ($859.06), so only
+#     federal tax is paid on the next dollar.
+for lo, want, why in ((30000, 0.14, "LIFT covers all Ontario tax"), (31000, 0.1905, "LIFT used up, before its phase-out"),
+                      (32400, 0.1905, "just below the LIFT phase-out"), (32600, 0.2405, "just above the LIFT phase-out"),
+                      (35900, 0.2405, "just below the premium step"), (36100, 0.3005, "just above the premium step")):
+    check(f"next dollar for the default employee at {lo:,} ({why})", (tax(lo + 1)["total"] - tax(lo)["total"]), want, 0.0001)
+
+# 11. Earlier-year refunds, prorated personal amounts and the OAS repayment.
+check("capital loss carryback to 2025, $10,000 gain at 40,000 (14.5% + 5.05%)", saving([{"kind": "gain_deduction", "amount": 10000}], 40000, None, True, 2025), 977.50, 0.01)
+nc = [{"employment": 40000, "resident": False, "days_resident": 184}]
+check("newcomer from July 1, prorated personal amounts, tax after at 40,000", household(nc, 40000, 0)[0]["total"], 6578, 1.0)
+oas = {"other": {"level": 1, "plus": -9150}, "oas": 9150}
+r = household([oas], 120000, 2)[0]
+check("OAS repaid at 120,000 of line 23400 income, $9,150 of OAS", r["oas_repayment"], 0.15 * (120000 - 95323), 0.01)
+
+# 12. The published scenarios themselves: each figure is worked from the shipped entry record, compared with a figure
+#     worked by hand outside this code, and with the number in site/breaks.json and on the entry's page.
+entries = {}
+for f in os.listdir(os.path.join(ROOT, "data", "entries")):
+    for e in json.load(open(os.path.join(ROOT, "data", "entries", f))): entries[e["slug"]] = e
+shipped = {e["slug"]: e for e in json.load(open(os.path.join(ROOT, "site", "breaks.json")))["entries"]}
+# (slug, income index, hand figure, where the hand figure comes from)
+HAND = [("child-care-expenses", 0, 1143, "single parent with eligible dependant at $40,000: tax about $1,443 before, $300 after (outside audit)"),
+        ("capital-loss-carryback", 0, 978, "$5,000 taxable gain at 2025 rates, 14.5% + 5.05% (outside audit, $977.50)"),
+        ("oas-clawback", 2, 4561, "$1,500 less OAS repaid plus $3,061 less income tax at $120,000"),
+        ("newcomer-first-year", 0, 9631 - 6578, "prorated personal amounts: tax $9,631 with the gain, $6,578 without (outside audit)")]
+for slug, i, want, why in HAND:
+    v = entries[slug]["value"]
+    got = saving(v["components"], LEVELS[i], i, v.get("lift", True), v.get("year"))
+    check(f"{slug} from its entry record at {LEVELS[i]:,} vs hand figure: {why}", got, want, 1.0)
+    check(f"  {slug}: site/breaks.json shows the same figure", shipped[slug]["worth"]["values"][i], round(got), 0)
+    page = open(os.path.join(ROOT, "site", "breaks", slug + ".html")).read()
+    cell = re.search(r'<td class="v" data-l="\$' + f"{LEVELS[i]:,}" + r'">\$([0-9,]+)</td>', page)
+    check(f"  {slug}: the entry page shows the same figure", float(cell.group(1).replace(",", "")) if cell else -1, round(got), 0)
 
 print("\nALL OK" if not fails else f"\n{fails} FAILED")
 sys.exit(1 if fails else 0)

@@ -1450,15 +1450,16 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You carry a $20,000 business loss back to a year when your income was at this level. The loss comes off that year's taxable income on line 25200.",
-   "person": "a person who was a single Ontario employee in the earlier year and now has a business loss",
+   "scenario": "You carry a $20,000 business loss from 2026 back to 2025, when you were a single Ontario employee earning the level shown. The loss comes off your 2025 taxable income on line 25200",
+   "person": "a person who was a single Ontario employee in 2025 and has a business loss in 2026",
    "components": [
     {
      "kind": "deduction_ti",
      "amount": 20000
     }
    ],
-   "note": "Uses 2026 rates as a stand-in. The refund comes from the earlier year's tax at that year's rates. The carryback lowers taxable income, not net income, so benefits and credits that were set by that year's net income do not change."
+   "note": "The refund is on your 2025 return, worked out at 2025 rates: 14.5% for the first federal bracket that year. You could carry the loss to 2023 or 2024 instead, and the refund would differ at those years' rates and income. The carryback lowers taxable income, not net income, so benefits and credits set by 2025 net income do not change.",
+   "year": 2025
   },
   "finance_measure": null,
   "sources": [
@@ -1525,6 +1526,14 @@
     "quote": "Form to ask for the application of a loss from the current year, to any of the three previous years.",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The federal tax rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025.",
+    "figure": "14.5%",
+    "primary": true,
+    "n": 9
    }
   ],
   "related": [

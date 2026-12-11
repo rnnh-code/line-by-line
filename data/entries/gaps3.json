@@ -94,8 +94,8 @@
    "source": 17
   },
   "value": {
-   "scenario": "You become a resident of Canada on July 1, 2026. The job income shown is what you earn in Canada after you arrive. You arrive with shares that cost you $50,000 abroad and are worth $80,000 that day, then sell them in 2026 for $80,000. The $30,000 gain from before you arrived is not taxed in Canada.",
-   "person": "a newcomer who became resident on July 1, 2026, single, earning the job income shown in Canada after arriving",
+   "scenario": "You become a resident of Canada on July 1, 2026, so you are resident 184 of 365 days. Before arriving you earned income abroad and none in Canada, so your federal and Ontario basic personal amounts are prorated to 184/365. The job income shown is what you earn in Canada after you arrive. You arrive with shares that cost you $50,000 abroad and are worth $80,000 that day, then sell them in 2026 for $80,000. The $30,000 gain from before you arrived is not taxed in Canada.",
+   "person": "a newcomer who became resident on July 1, 2026, single, with only foreign income before arriving and the job income shown in Canada after",
    "components": [
     {
      "kind": "household",
@@ -104,20 +104,22 @@
        "label": "You",
        "employment": "level",
        "gain": 30000,
-       "resident": false
+       "resident": false,
+       "days_resident": 184
       }
      ],
      "after": [
       {
        "label": "You",
        "employment": "level",
-       "resident": false
+       "resident": false,
+       "days_resident": 184
       }
      ],
      "couple": false
     }
    ],
-   "note": "This is tax you never owe, not a deferral, and it applies only to property worth more than you paid. A newcomer who arrives part-way through the year gets no Ontario low-income workers credit, so the figure leaves it out. It uses full-year rates as a simplification for a part-year resident, and another country may still tax the gain."
+   "note": "This is tax you never owe, not a deferral, and it applies only to property worth more than you paid. The basic personal amounts are prorated on both sides because your Canadian-source income before July 1 was under 90% of your world income for that part of the year; if it was 90% or more you would get them in full, and the figure could differ. A newcomer who arrives part-way through the year gets no Ontario low-income workers credit, so the figure leaves it out, and another country may still tax the gain."
   },
   "finance_measure": null,
   "sources": [

@@ -615,8 +615,9 @@
   ],
   "in_2027": {
    "line": "Budget 2026 announces an intention to merge the RRSP and RRIF into one 'RRSP for life', which would end the conversion at 71. It is a consultation only, not law, with comments due January 8, 2027, and the age-71 rule is unchanged for 2026.",
-   "status": "announced",
-   "source": 6
+   "status": "proposed",
+   "source": 6,
+   "stage": "budget"
   },
   "value": {
    "scenario": "You are 66 and take $2,000 from a RRIF, with no other eligible pension income",
@@ -782,8 +783,9 @@
   ],
   "in_2027": {
    "line": "Budget 2026 proposes merging the RRSP and RRIF into one 'RRSP for life'. It is a consultation only, with comments due January 8, 2027.",
-   "status": "announced",
-   "source": 5
+   "status": "proposed",
+   "source": 5,
+   "stage": "budget"
   },
   "value": {
    "illustrative": "This is tax put off, not tax saved. Take a $500,000 RRIF owned by someone aged 72 with a spouse aged 62. Using the owner's age, the factor is 0.0540 and the minimum is $27,000. Using the spouse's age, the factor is 1 divided by 28 and the minimum is about $17,857. The forced withdrawal falls by about $9,143 a year. That much less income is taxed this year, which delays tax of about $2,700 at a 30% combined rate. The saving depends on your own rate and on whether you would have taken the money anyway."
@@ -1095,24 +1097,59 @@
    "source": 1
   },
   "value": {
-   "scenario": "You are 66, get the full OAS pension and have no employment income. Your net income before adjustments is the level shown, and you cut it by $10,000 with an RRSP deduction. The figure is only the extra you keep from repaying less OAS above the $95,323 threshold, after counting that the repayment is itself deductible on line 23500.",
+   "scenario": "You are 66, get $9,150 of OAS a year (the October to December 2026 rate for 12 months) and have no employment income. Your net income before the OAS repayment (line 23400) is the level shown, and you cut it by $10,000 with an RRSP deduction. The figure is all of it: lower income tax plus less OAS repaid",
+   "person": "a single person aged 66 with $9,150 of OAS inside the income shown and no employment income",
    "components": [
     {
-     "kind": "fixed",
-     "amount": {
-      "by_income": [
-       0,
-       0,
-       680,
-       0,
-       0
-      ]
-     }
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "other": {
+        "level": 1,
+        "plus": -9150
+       },
+       "oas": 9150
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "other": {
+        "level": 1,
+        "plus": -9150
+       },
+       "oas": 9150,
+       "deduction": 10000
+      }
+     ],
+     "couple": false
     }
    ],
-   "note": "The figure is the extra from a smaller repayment. The RRSP's own tax saving comes on top and is in the RRSP deduction entry. At $120,000 the repayment falls by $1,500, but the line 23500 deduction shrinks by the same $1,500, so taxable income falls by $8,500 and not $10,000. The whole move is worth $4,561 there: $3,881 is the RRSP's own saving and $680 is this extra. The extra is $0 at $40,000 and $75,000 because no OAS is repaid, and at $180,000 and $300,000 because all of the OAS is repaid with or without the RRSP deduction.",
-   "lift": false,
-   "person": "a single person aged 66 with the full OAS pension and no employment income"
+   "max": {
+    "scenario": "The same $10,000 RRSP deduction for someone with the same income and no OAS to repay, for comparison. The gap between the rows is what the OAS repayment adds",
+    "components": [
+     {
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "other": "level"
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "other": "level",
+        "deduction": 10000
+       }
+      ],
+      "couple": false
+     }
+    ]
+   },
+   "note": "At $120,000 on line 23400 you repay $3,702 of OAS before the deduction and $2,202 after, so $1,500 less OAS is repaid. The repayment is deducted on line 23500, so net and taxable income fall from $116,298 to $107,798: $8,500, not $10,000. Income tax falls by $3,061, so the move is worth $4,561 in all, against $3,881 for the same deduction with no OAS: the OAS adds $680. At $40,000 and $75,000 no OAS is repaid, and at $180,000 and $300,000 all of it is repaid either way, so both rows match. The RRSP part is tax put off until you withdraw, and a later withdrawal can bring the repayment back. The figure ignores the age amount, which also changes.",
+   "nature": "deferred"
   },
   "finance_measure": null,
   "sources": [

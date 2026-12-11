@@ -77,7 +77,8 @@
   "in_2027": {
    "line": "The write-off is proposed as permanent, so it would also cover eligible property you acquire in 2027 and later.",
    "status": "proposed",
-   "source": 1
+   "source": 1,
+   "stage": "bill"
   },
   "value": {
    "illustrative": "Illustrative only. Under the proposal you would deduct the whole cost of eligible equipment in the first year. Today you deduct only part of it in year one. The total deducted over the asset's life is the same, so the saving is mostly earlier tax relief."

@@ -104,8 +104,9 @@
   ],
   "in_2027": {
    "line": "Budget 2026 announces plans to merge the RRSP and RRIF into one RRSP for life, which would remove the age 71 conversion. It is a proposal under consultation, not law.",
-   "status": "announced",
-   "source": 13
+   "status": "proposed",
+   "source": 13,
+   "stage": "budget"
   },
   "value": {
    "illustrative": "The saving is the gap between the rate on this year's withdrawal and the rate the same money would meet later. Per $10,000 withdrawn, combined federal and Ontario tax is $1,905 at 19.05% and $5,353 at 53.53%, a gap of $3,448 between those two rates. The gap is real only if your later income would be that high. It shrinks if later income stays low, and OAS recovery or lost benefits can eat part of it."
