@@ -461,3 +461,5 @@ details.working { margin-top: 10px; } details.working summary { cursor: pointer;
 ol.known { padding-left: 0; list-style: none; }
 ol.known li { border-top: 1px solid var(--rule); padding: 12px 0; }
 ol.known li p { margin: 0 0 6px; }
+
+ol.known p { overflow-wrap: anywhere; }
