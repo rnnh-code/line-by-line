@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: The student reports T4A box 042 on line 13000. Contributions returned to you are not reported
 - Law: [Income Tax Act, s. 146.1](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.1.html)
-- KNOWN PROBLEM, NOT FIXED (K19, major): The student's enrolment duration and the grant portion of the payment are unstated. The usual first-13-week full-time limit is $8,000, and the parent in the comparison would not automatically earn the grant portion as ordinary investment income outside the RESP. (source: https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/resp-bulletin-1.html) Suggested fix: Use an eligible student past the initial limit and specify the growth and grant amounts. Price the tax comparison on comparable earnings and report any grant separately.
 
 RESP money leaves the plan in two ways. Your own contributions can be returned tax-free. The grants and growth leave as education payments, which the student reports as income, usually at little or no tax. Planning means taking the taxable payments in school years when the student has little other income. For full-time study, the first 13 consecutive weeks are capped at $8,000 of education payments, then no cap applies.
 
@@ -24,30 +23,31 @@ RESP subscribers and students in a qualifying program: post-secondary level, at 
 - Education payment cap, part-time, per 13 week period: $4,000 [1]
 - Extra tax on accumulated income payments to the subscriber: 20% [3]
 - Lifetime RRSP offset available on accumulated income payments: $50,000 [3]
+- Weeks of full-time study after which education payments have no cap: 13 [8]
 
 ## What it is worth
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| $10,000 of RESP growth and grants is paid to a student as an education payment. The student also earns $5,000 from a part-time job and claims no tuition credit. The figure compares the student's tax on it with a parent, who earns the income shown from a job, paying tax on the same $10,000 of ordinary investment income. | $2,555 | $2,965 | $4,341 | $4,779 | $5,353 |
+| The student is in a second year of full-time study, past the first 13 weeks, so the $8,000 cap no longer applies. The RESP pays a $10,000 education payment: $6,000 of growth and $4,000 of Canada Education Savings Grant. The student also earns $5,000 from a part-time job and claims no tuition credit. The figure compares that with the parent, who earns the income shown from a job, paying tax on the same $6,000 of growth earned outside an RESP in one year. | $1,443 | $1,779 | $2,605 | $2,848 | $3,212 |
 
-What the figure is: tax saved. Example person: a parent with job income and a student who earns $5,000 from a part-time job.
-The figure is the parent's tax avoided because the student pays none on $15,000. Taking the growth out to the subscriber instead, as an accumulated income payment, is a different case with an extra 20% tax. The model counts only the student's basic personal amount. Tuition credits can shrink the student's tax further.
+What the figure is: tax saved. Example person: a parent with job income and a full-time student who earns $5,000 from a part-time job.
+The student pays no tax on $15,000 here, so the figure is the parent's tax on the $6,000 of growth. The $4,000 grant is not in the figure: it exists only inside an RESP, and the student pays no tax on it at this income. Growth outside an RESP is often taxed year by year as capital gains or dividends at lower rates, so this figure is an upper estimate. Taking the growth out to the subscriber instead, as an accumulated income payment, is a different case with an extra 20% tax.
 Do not add this figure to other entries' figures. It overlaps another entry or is not extra money on its own.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| The parent: tax without the example | $7,166 | $16,980 | $32,944 | $59,896 | $121,276 |
+| The parent: tax without the example | $6,054 | $15,794 | $31,207 | $57,965 | $119,135 |
 | The parent: tax with the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
 | The student: tax without the example | $0 | $0 | $0 | $0 | $0 |
 | The student: tax with the example | $0 | $0 | $0 | $0 | $0 |
-| Tax before the example | $7,166 | $16,980 | $32,944 | $59,896 | $121,276 |
+| Tax before the example | $6,054 | $15,794 | $31,207 | $57,965 | $119,135 |
 | Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Less federal tax | $1,400 | $2,050 | $2,600 | $2,882 | $3,300 |
-| Less Ontario tax | $1,005 | $915 | $1,741 | $1,897 | $2,053 |
-| Lower Ontario Health Premium | $150 | $0 | $0 | $0 | $0 |
+| Less federal tax | $840 | $1,230 | $1,560 | $1,710 | $1,980 |
+| Less Ontario tax | $603 | $549 | $1,045 | $1,138 | $1,232 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
@@ -86,5 +86,6 @@ Working:
 [5] Canada Revenue Agency: "Subject to the terms and conditions of the RESP, the promoter can return your contributions to you tax free when the contract ends or at any time before." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/payments-resp.html
 [6] Employment and Social Development Canada: "If contributions are withdrawn when no beneficiary in the RESP is eligible for an EAP, it may trigger the repayment of the CESG and the SAGES as these incentives are paid based on contributions." https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/infocapsules/withdrawals.html
 [7] Canada Revenue Agency: "registered education savings plan (RESP) payments (box 040 or box 042 of your T4A slip)(see line 41800)" https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-13000-other-income.html
+[8] Canada Revenue Agency: "After the student has completed the 13 consecutive weeks, there is no limit on the amount of EAPs that can be paid if the student continues to qualify to receive them." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/payments-resp.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

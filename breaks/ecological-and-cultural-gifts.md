@@ -11,7 +11,6 @@
 - Where to claim: Schedule 9, line 34200, then line 34900 of your T1; report the land gain on Form T1170; Ontario Form ON428 line 58969 (2025 form). Ontario: ON428 line 58969 (2025 form)
 - Law: [Income Tax Act, s. 118.1 (total ecological gifts and total cultural gifts)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.1.html)
 - Returns that used line 34900: 5,087,700 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K06, major): At $40,000, the working shows tax falling from $4,611 to $450, while the headline says $7,714 saved. The extra $3,553 assumes a taxable sale of the land; keeping the land would generate no current gain, and selling it and donating the cash would also earn a donation credit. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/gifts-shares-stock-options-other-capital-property.html) Suggested fix: Name the alternative transaction. Show both complete returns for that comparison and identify the donation credit separately from tax avoided on a realized gain.
 
 If you give certified ecologically sensitive land, or certified cultural property of outstanding significance, to an approved recipient, you get the usual donation credit without the 75% of net income limit. The capital gain on certified land is taxed at an inclusion rate of zero, and you realize no capital gain on certified cultural property. Unused credit carries forward 10 years for ecological land and 5 years for other gifts. Government certification of the gift and its value comes first.
 
@@ -31,10 +30,11 @@ Owners of land that Environment and Climate Change Canada certifies as ecologica
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You give certified ecologically sensitive land worth $50,000 that cost you $20,000 | $7,714 | $17,712 | $27,387 | $30,348 | $32,846 |
+| You give certified ecologically sensitive land worth $50,000 that cost you $20,000. The figure is the donation credit, compared with keeping the land. | $4,161 | $13,265 | $20,875 | $23,156 | $24,816 |
+| Extra saved compared with selling the land and giving the $50,000 cash: no tax on the $30,000 gain. Selling and giving the cash would earn the same donation credit | $3,553 | $4,447 | $6,511 | $7,192 | $8,029 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
-Unused credit carries forward, so a low-income donor keeps the rest for later years.
+Two different comparisons, so the rows are not added. Against keeping the land, the gift saves the credit in the first row. Against selling the land and giving the cash, the credit is the same and the saving is the tax on the gain in the second row. Unused credit carries forward 10 years, so a lower-income donor keeps the rest for later years.
 
 Working:
 
@@ -45,7 +45,7 @@ Working:
 | Less federal tax | $3,297 | $9,268 | $14,470 | $14,470 | $16,131 |
 | Less Ontario tax | $864 | $3,997 | $6,405 | $8,686 | $8,686 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
-| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $3,553 | $4,447 | $6,511 | $7,192 | $8,029 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

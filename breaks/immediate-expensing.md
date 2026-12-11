@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form T2125, capital cost allowance chart (Area A), with the total on line 9936
 - Law: [Income Tax Regulations, s. 1104(4.01) and s. 1100(2), as amended by the Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3)](https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/section-106.html?wbdisable=true)
-- KNOWN PROBLEM, NOT FIXED (K05, major): The $3,115 at $75,000 compares deducting the full $10,000 computer with claiming zero depreciation. Ordinary Class 50 depreciation already recovers part of the cost, and expensing it now reduces later deductions. The heading and JSON classify the whole first-year reduction as tax saved. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-10.html) Suggested fix: Show ordinary first-year CCA beside immediate expensing. Label the difference as tax deferred by acceleration and the $3,115 as total first-year relief against a zero-CCA baseline.
 
 Law passed in March 2026 lets you deduct the full cost of patents (Class 44), data network equipment (Class 46) and computers and systems software (Class 50) in the first year. You must acquire them after April 15, 2024 and have them available for use before 2027. Other new equipment gets an enhanced first-year allowance, called the reaccelerated investment incentive, which is larger than normal and short of the full cost. A permanent 100% write-off for most property, the Productivity Mega Deduction, is only proposed in Bill C-43, which has not passed.
 
@@ -26,25 +25,28 @@ Self-employed people and partners who buy new depreciable property for the busin
 - Phase-out of the incentive begins for property available for use after: 2029 [7]
 - Proposed permanent write-off applies to property acquired on or after: September 15, 2026 [2]
 - Where Bill C-43 stands on December 8, 2026: Second reading and referral to committee, December 7, 2026 [5]
+- Without the 100% rule, first-year claim on new property normally under the half-year rule, 2026 (reaccelerated incentive): Up to 3x normal rate [12]
+- Normal CCA rate for Class 50 computers: 55% [13]
 
 ## What it is worth
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You buy a $10,000 computer for your business and it is ready for use in December 2026. You deduct the full $10,000 on your 2026 return (Class 50). | $2,055 | $3,115 | $3,881 | $4,497 | $5,353 |
+| You buy a $10,000 computer for your business and it is ready for use in December 2026 (Class 50). The 100% rule lets you deduct all $10,000 in 2026. Without it, the enhanced first-year claim is three times the normal 27.5%, or $8,250. The figure is the tax on the extra $1,750 deducted in 2026. | $348 | $519 | $760 | $787 | $937 |
+| Total first-year relief from deducting the whole $10,000 in 2026, compared with deducting nothing. Most of it comes from the enhanced claim you would get anyway, and all of it is timing | $2,055 | $3,115 | $3,881 | $4,497 | $5,353 |
 
-What the figure is: tax saved. Example person: self-employed, with business income at this level before the deduction.
-This is the whole first-year deduction. The same $10,000 can be deducted only once, so the saving is mostly timing: without the 100% rule you would deduct part of the cost in 2026 and the rest in later years. The proposed Productivity Mega Deduction would widen this to most other equipment but is not law.
+What the figure is: tax put off until the money comes out, not saved for good. Example person: self-employed, with business income at this level before the deduction.
+Normal first-year CCA on Class 50 is half of 55%, or 27.5%, because of the half-year rule. The reaccelerated incentive suspends that rule and allows up to three times the normal claim, so $8,250 of the $10,000 could be deducted in 2026 even without the 100% rule. The 100% rule adds only $1,750 in 2026. You deduct the same $10,000 in total either way, so this is tax put off: later years get less CCA. The proposed Productivity Mega Deduction would widen the 100% rule to most other equipment but is not law.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | Tax before the example | $5,111 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $3,056 | $10,900 | $24,722 | $50,620 | $110,570 |
-| Less federal tax | $1,400 | $2,050 | $2,213 | $2,600 | $3,300 |
-| Less Ontario tax | $505 | $915 | $1,668 | $1,897 | $2,053 |
-| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Tax after the example | $4,762 | $13,496 | $27,843 | $54,330 | $114,986 |
+| Less federal tax | $245 | $359 | $455 | $455 | $578 |
+| Less Ontario tax | $88 | $160 | $305 | $332 | $359 |
+| Lower Ontario Health Premium | $15 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
@@ -93,5 +95,7 @@ Under current law the 100% write-off for Classes 44, 46 and 50 ends for property
 [9] House of Commons of Canada: "(a) providing temporary immediate expensing for eligible manufacturing or processing buildings;" https://www.parl.ca/DocumentViewer/en/45-1/bill/C-31/third-reading
 [10] Parliament of Canada (LEGISinfo): "At consideration in committee in the Senate" https://www.parl.ca/legisinfo/en/bill/45-1/c-31
 [11] Canada Revenue Agency: "Allowing businesses to immediately write off the full cost of classes 44, 46 and 50 assets that were acquired and became available for use by the business after April 15, 2024, and before 2027 ... A 100% first-year deduction applies for new additions of property that is acquired after April 15, 2024, and becomes available for use before 2027" https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html
+[12] Department of Finance Canada: "2026 | Up to 2x normal rate | Up to 3x normal rate" https://budget.canada.ca/update-miseajour/2024/report-rapport/tm-mf-en.html
+[13] Canada Revenue Agency: "| Class 50 | 55%" https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-10.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.
