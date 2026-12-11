@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 line 34990, using the Federal Worksheet
 - Law: [Income Tax Act, s. 118(11)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html)
+- What it costs Ottawa: $15 million projected for 2026
 
 The lower 14% rate also cut the value of federal credits from 15%. For nearly everyone the rate cut saves more than the credits lose. The top-up tax credit covers the rare case where your claimed credit amounts go past the first bracket threshold, $58,523 for 2026. It keeps a 15% rate on the amounts above that line. You do not apply. You complete the chart on your Federal Worksheet, and tax software does the maths.
 

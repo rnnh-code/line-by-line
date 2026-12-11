@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form ON479: contributions on line 63110 and credit on line 16 (2025 form), using Worksheet ON479. Ontario: ON479 line 16 (2025 form)
 - Law: [Taxation Act, 2007 (Ontario), s. 102](https://www.ontario.ca/laws/statute/07t11)
+- Needed for the figure: only if you give to an Ontario party or candidate
 
 If you live in Ontario on December 31, you can claim a credit for gifts to a registered Ontario party, constituency association, leadership contestant or candidate. For 2026 the credit is 75% of the first $509.42, 50% of the portion up to $1,698.08, and 33.33% of the portion up to $3,863.33, for a maximum credit of $1,698.08. It is refundable, so you are paid the credit even if you owe no tax.
 

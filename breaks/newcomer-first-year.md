@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Date of entry on page 1 of the T1; benefits on Form RC151 (groceries and essentials) or Form RC66 with RC66SCH (child benefit)
 - Law: [Income Tax Act, s. 128.1(1)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-128.1.html)
+- Needed for the figure: only if you arrived in 2026 owning investments worth more than you paid
 
 Canada taxes your income from all countries, but only from the day you became a resident. Most credits are prorated by the days you lived here. Property you owned on arrival gets a new cost equal to its value that day, so gains from before you arrived are never taxed in Canada. Apply for the Canada Child Benefit and the groceries and essentials benefit as soon as you arrive, before your first return. TFSA room starts only in the year you arrive. An RRSP deduction generally waits past your first return. Moving costs into Canada are generally not deductible.
 

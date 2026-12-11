@@ -11,6 +11,7 @@
 - Where to claim: T1 line 41300 (net cost of shares) and line 41400 (credit)
 - Law: [Income Tax Act, s. 127.4](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.4.html)
 - Returns that used line 41400: 438,120 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $205 million projected for 2026
 
 The federal credit is 15% of up to $5,000 invested in approved shares of a provincially registered labour-sponsored venture capital corporation, worth at most $750. The CRA says it applies to a provincially registered fund only if a provincial credit is also available for those shares. A 2013 federal budget document says Ontario eliminated its credit. The fund found that still earns the credit sells only to Quebec residents. Do not buy a fund for this credit alone.
 

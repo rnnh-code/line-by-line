@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form T2125, line 9060 (salaries, wages and benefits)
 - Law: [Income Tax Act, s. 67](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.html)
+- Needed for the figure: needs a business and real work done at a fair wage
 
 If your spouse, common-law partner or child does real work your business needs, you can deduct the salary you pay them. They report it as income, often at a lower tax rate than yours. CRA allows the deduction when you pay the salary, the work is necessary to earn business income, and the amount is reasonable for the person's age and equals what you would pay someone else. Report it on a T4 slip like any other employee.
 

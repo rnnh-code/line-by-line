@@ -42,7 +42,7 @@ Working:
 | Your adult child: tax with the example | $3,258 | $3,258 | $3,258 | $3,258 | $3,258 |
 | Tax before the example | $8,010 | $17,694 | $32,970 | $59,679 | $120,796 |
 | Tax after the example | $7,869 | $17,273 | $31,861 | $58,375 | $119,181 |
-| Less federal tax | $0 | $325 | $600 | $717 | $950 |
+| Less federal tax | $-0 | $325 | $600 | $717 | $950 |
 | Less Ontario tax | $141 | $96 | $509 | $587 | $665 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |

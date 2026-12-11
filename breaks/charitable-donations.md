@@ -11,6 +11,8 @@
 - Where to claim: T1 line 34900, with Schedule 9; Ontario Form ON428 line 58969 (2025 form). Ontario: ON428 line 58969 (2025 form)
 - Law: [Income Tax Act, s. 118.1](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.1.html)
 - Returns that used line 34900: 5,087,700 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $60 million projected for 2026
+- Needed for the figure: what comes back from a $1,000 gift
 
 You get a non-refundable tax credit for gifts to registered charities and other qualified donees. The federal credit is 14% on the first $200 of gifts in a year and 29% on the rest, or 33% on gifts that match taxable income above $258,482. Ontario adds 5.05% on the first $200 and 11.16% above it. You can claim gifts up to 75% of your net income, carry unclaimed gifts forward 5 years, and pool your receipts with your spouse or common-law partner's on one return. You need an official receipt.
 

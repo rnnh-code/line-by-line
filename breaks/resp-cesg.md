@@ -10,6 +10,8 @@
 - Who does it: you
 - Where to claim: No line on your tax return. Contributions are not deductible. The grant is paid into the RESP
 - Law: [Canada Education Savings Act, s. 5](https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-5.html)
+- What it costs Ottawa: $590 million projected for 2026
+- Needed for the figure: needs a child under 18 and an RESP
 
 A registered education savings plan grows tax-free, and the Canada Education Savings Grant adds 20% of your contributions: up to $500 a year on $2,500, or up to $1,000 a year if you have unused grant room from earlier years. Lower and middle family incomes get an extra $100 or $50 on the first $500 contributed. The grant stops at $7,200 per child and ends after the year the child turns 17. Contributions are not deductible and are limited to $50,000 per child over a lifetime.
 

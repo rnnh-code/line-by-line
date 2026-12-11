@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 line 21500, using Form T929
 - Law: [Income Tax Act, s. 64](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-64.html)
+- What it costs Ottawa: $3 million projected for 2026
 
 If you have an impairment in physical or mental functions, you can deduct what you paid for supports that let you work, run a business, go to school or do funded research. Examples include a prescribed device, voice recognition software, tutoring, note-taking, job coaching, real-time captioning and a service animal. A deduction cuts taxable income, so it saves more than a credit at higher incomes. It is limited to your earned income, with extra room for students.
 

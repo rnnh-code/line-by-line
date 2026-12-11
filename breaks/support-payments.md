@@ -11,6 +11,7 @@
 - Where to claim: T1 line 21999 (total paid) and line 22000 (deductible part)
 - Law: [Income Tax Act, s. 60(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html)
 - Returns that used line 22000: 51,360 for 2024, counting every kind of claim on that line
+- Needed for the figure: needs a court order or written agreement
 
 If you pay support to a current or former spouse or common-law partner under a court order or written agreement, the deductible part comes off your income, which also cuts your Ontario tax. Child support is not deductible. You report the total support paid on line 21999 and only the deductible part on line 22000. In the CRA's example, $18,000 of payments included $6,000 of spousal support, so $6,000 was deductible. Register the order or agreement with the CRA.
 

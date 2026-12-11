@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Schedule 3, then T1 line 12700
 - Law: [Income Tax Act, ss. 40(2)(g)(i) and 54 (superficial loss)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-54.html)
+- Needed for the figure: needs investments below cost outside registered plans; trade by December 30
 
 If you made capital gains this year, you can sell other investments at a loss and use those losses to cancel the gains. Each dollar of loss cancels a dollar of gain. A trade only counts for 2026 if it settles in 2026, so the last trade date is Wednesday, December 30, 2026. The loss is denied if you or an affiliated person buy the same security in the 30 days before or after the sale and still own it 30 days after the sale.
 

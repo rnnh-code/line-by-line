@@ -11,6 +11,7 @@
 - Where to claim: T1 line 40500 with Form T2209; Ontario credit with Form T2036. Ontario: ON428 line 82 on the 2025 form
 - Law: [Income Tax Act, s. 126](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-126.html)
 - Returns that used line 40500: 2,091,160 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $55 million projected for 2026
 
 If you paid tax to another country on foreign income that you report in Canada, you can claim a foreign tax credit. It reduces your federal tax. If it covers less than the foreign tax you paid, Ontario offers a second credit for the gap. For income from property, such as US dividends, the federal credit is capped at 15% of your net income from that property. Foreign tax above that cap can be deducted instead.
 

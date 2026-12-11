@@ -11,6 +11,8 @@
 - Where to claim: T1 line 45355, with Schedule 12
 - Law: [Income Tax Act, s. 122.92, with the s. 248(1) definition of appropriate percentage](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.92.html)
 - Returns that used line 45355: 2,460 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $25 million projected for 2026
+- Needed for the figure: needs a second unit built for a senior or adult with a disability
 
 If you spend money to create a secondary unit so a senior or an adult with the disability tax credit can live with a qualifying relative, you get a refundable federal credit. It is the lowest federal rate on up to $50,000 of qualifying costs. For 2026 that is 14%, so up to $7,000. You claim it in the year the renovation is completed. It is refundable, so it pays out even if you owe no tax.
 

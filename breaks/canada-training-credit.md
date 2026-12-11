@@ -11,6 +11,7 @@
 - Where to claim: T1 line 45350, with Schedule 11
 - Law: [Income Tax Act, s. 122.91](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.91.html)
 - Returns that used line 45350: 643,900 for 2024, counting every kind of claim on that line
+- Needed for the figure: needs training credit room and tuition paid
 
 Each year you file a return and meet the income tests, you add $250 of Canada training credit room, up to $5,000 in a lifetime. When you pay eligible tuition or exam fees, you can claim a refundable credit equal to the lesser of your room and 50% of those fees. You must be 26 to 65 at the end of the year. Your room is on your notice of assessment. The fees it pays for no longer count for the tuition credit. In an example, a $750 refund is paid to you, your federal tuition credit falls by $105, and your net gain is $645.
 

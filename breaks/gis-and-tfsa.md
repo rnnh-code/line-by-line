@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Not claimed on your return. File your return each year and Service Canada sets GIS from your net income
 - Law: [Old Age Security Act, s. 11](https://laws-lois.justice.gc.ca/eng/acts/O-9/section-11.html)
+- What it costs Ottawa: $455 million projected for 2026
 
 The Guaranteed Income Supplement (GIS) is a tax-free monthly top-up for low-income people who get Old Age Security. It is reduced by $1 for every $2 of other net income, and RRSP withdrawals count as income. TFSA withdrawals and TFSA earnings do not, so spending from a TFSA keeps your GIS higher. The first $5,000 of employment income is also ignored, plus half of the next $10,000. For October to December 2026, a single person can get GIS with income under $23,112.
 

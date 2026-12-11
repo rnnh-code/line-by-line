@@ -11,6 +11,7 @@
 - Where to claim: T1 line 40900 (total contributions) and line 41000 (credit), with the Federal Worksheet
 - Law: [Income Tax Act, s. 127(3)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.html)
 - Returns that used line 41000: 153,340 for 2024, counting every kind of claim on that line
+- Needed for the figure: only if you give to a federal party or candidate
 
 You get a federal tax credit for money you give to a registered federal party, electoral district association or candidate. The credit is 75% of the first $400, then $300 plus 50% of the amount from $400 to $750, then $475 plus 33 1/3% of the amount above $750, capped at $650. A total of $1,275 reaches the cap. The credit only reduces tax you owe, and you need the signed receipt. Ontario has its own credit for Ontario political gifts.
 

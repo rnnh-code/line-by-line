@@ -10,7 +10,7 @@
 - Who does it: you
 - Where to claim: No line on your tax return. You must file returns and be eligible for the Canada child benefit. Request it through an RESP
 - Law: [Canada Education Savings Act, s. 6](https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-6.html)
-- KNOWN PROBLEM, NOT FIXED (K24, minor): The entry explains that $2,000 is the accumulated lifetime entitlement, but the index presents it as 'up to $2,000' beside the selected income and first-year example. Those are different periods. (source: https://www.canada.ca/en/services/benefits/education/education-savings/estimating-amounts.html) Suggested fix: Keep $500 in the first-eligible-year example and display $2,000 separately as the lifetime total, with the qualifying-year history.
+- What it costs Ottawa: $590 million projected for 2026
 
 The Canada Learning Bond adds up to $2,000 to a child's RESP when family income is low enough. The first eligible year pays $500, then $100 for each later eligible year up to and including age 15. You do not have to put in any money, and past years you missed can be claimed later. For July 2026 to June 2027, the income limit for one to three children is adjusted family income of $58,523 or less.
 

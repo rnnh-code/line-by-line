@@ -11,6 +11,8 @@
 - Where to claim: Form T1170 and Schedule 3, then Schedule 9 and T1 line 34900. Ontario: line 58969 on the 2025 form
 - Law: [Income Tax Act, s. 38(a.1)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html)
 - Returns that used line 34900: 5,087,700 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $190 million projected for 2026
+- Needed for the figure: needs shares or funds that have gone up
 
 If you donate publicly listed shares, or mutual fund units, directly to a registered charity, none of the capital gain is taxed. You still get a receipt for the full market value, so you get the same donation tax credit as a cash gift. Selling first and giving the cash would put half the gain into your income. You can claim gifts up to 75% of your net income, and unused amounts carry forward five years.
 

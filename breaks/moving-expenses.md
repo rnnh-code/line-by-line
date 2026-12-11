@@ -11,6 +11,8 @@
 - Where to claim: T1 line 21900, with Form T1-M
 - Law: [Income Tax Act, s. 62](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-62.html)
 - Returns that used line 21900: 86,140 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $125 million projected for 2026
+- Needed for the figure: needs a move of 40 km or more for work or school
 
 You can deduct eligible moving costs when your new home is at least 40 kilometres closer to your new work location or full-time post-secondary school. The deduction comes off income earned at the new location, or taxable scholarships and similar awards for students. Costs include travel, moving and storing belongings, up to 15 days of meals and lodging near the old or new home, lease cancellation and selling costs. Unused costs carry forward, never back.
 

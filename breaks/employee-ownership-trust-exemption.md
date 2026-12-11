@@ -10,6 +10,7 @@
 - Who does it: a CPA and a tax lawyer
 - Where to claim: T1 line 25395, with Form T2048. File the joint election on Form T24EOT first. Done by a CPA and a tax lawyer
 - Law: [Income Tax Act, s. 110.61](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.61.html)
+- What it costs Ottawa: $15 million projected for 2026
 
 If you sell the shares of your private corporation to an employee ownership trust, or to a worker co-operative, the first $10 million of capital gain is exempt from tax. The trust must be set up for your employees, and you must give up control of the business. The exemption was due to end after 2026. Bill C-30 became law on June 18, 2026 and made it permanent. Sellers can also spread the gain over up to 10 years with a reserve.
 

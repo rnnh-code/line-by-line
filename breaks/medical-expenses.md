@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 line 33099 (line 33199 for other dependants); Ontario line 58689 on the 2025 form. Ontario: ON428 line 58689 (2025 form)
 - Law: [Income Tax Act, s. 118.2](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.2.html)
+- Needed for the figure: only the part above 3% of your income counts
 
 You can claim eligible medical costs you paid in any 12-month period that ends in 2026, for yourself, your spouse or common-law partner and your children under 18. Only the part above the lesser of 3% of your net income and $2,890 counts federally. The federal credit is 14% of that part. Ontario adds 5.05% of the part above the lesser of 3% of net income and $2,940. There is no dollar cap on the amount you claim, but you need receipts.
 

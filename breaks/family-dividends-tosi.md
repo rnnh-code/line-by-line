@@ -26,7 +26,7 @@ Family members who receive dividends from a corporation run by a relative. The e
 
 ## What it is worth
 
-No single figure: the result depends on whether an exclusion applies and on the family member's other income. If TOSI does not apply, dividends paid to a family member with no other income can be taxed at that person's lower brackets. If it applies, the dividend is taxed at the highest individual rate. The difference depends on the recipient's other income.
+The result depends on whether an exclusion applies and on the family member's other income. If TOSI does not apply, dividends paid to a family member with no other income can be taxed at that person's lower brackets. If it applies, the dividend is taxed at the highest individual rate. The difference depends on the recipient's other income.
 
 ## How to claim it
 

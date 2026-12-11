@@ -10,6 +10,8 @@
 - Who does it: you
 - Where to claim: Open an RDSP with a bank or other issuer. Withdrawals are reported on your return (T4A box 131, line 12500). Contributions are not deducted
 - Law: [Income Tax Act, s. 146.4 (with the Canada Disability Savings Act)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.4.html)
+- What it costs Ottawa: $150 million projected for 2026
+- Needed for the figure: needs the disability tax credit
 
 The Registered Disability Savings Plan is a long-term savings account for a person approved for the disability tax credit. The government matches contributions with a grant of up to $3,500 a year ($70,000 lifetime) and pays a bond of up to $1,000 a year ($20,000 lifetime) to lower-income families. Contributions are not deductible. Growth is tax-deferred. You can catch up on missed grants and bonds from the past 10 years.
 

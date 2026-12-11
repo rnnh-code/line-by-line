@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Lender reports the interest on T1 line 12100. Borrower deducts it on line 22100
 - Law: [Income Tax Act, s. 74.5(2)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.5.html)
+- Needed for the figure: needs a spouse in a lower bracket and cash to lend
 
 Income from money you give or lend to your spouse is normally taxed back to you. A loan at the CRA prescribed rate switches that off. The rate in force on the day you make the loan applies for the whole loan. It is 3% for loans made from October 1 to December 31, 2026, and 3% for January 1 to March 31, 2027. Your spouse invests the money and pays you the interest by January 30 each year.
 
@@ -42,7 +43,7 @@ Working:
 | Your spouse: tax with the example | $4,174 | $4,199 | $4,199 | $4,199 | $4,199 |
 | Tax before the example | $10,578 | $20,629 | $36,868 | $63,917 | $125,402 |
 | Tax after the example | $10,403 | $19,993 | $35,406 | $62,164 | $123,333 |
-| Less federal tax | $0 | $390 | $720 | $918 | $1,140 |
+| Less federal tax | $-0 | $390 | $720 | $918 | $1,140 |
 | Less Ontario tax | $25 | $246 | $742 | $835 | $929 |
 | Lower Ontario Health Premium | $150 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |

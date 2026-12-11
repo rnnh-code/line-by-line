@@ -10,25 +10,25 @@
 - Who does it: you
 - Where to claim: Form ON428 lines 74 to 80, with number of children at box 60969 and impaired dependants at box 60970 (2025 form). Ontario: ON428 line 80
 - Law: [Taxation Act, 2007 (Ontario), s. 20](https://www.ontario.ca/laws/statute/07t11)
-- KNOWN PROBLEM, NOT FIXED (K26, minor): The entry gives year-end Ontario residence as the residency condition and omits Canadian residence at the beginning of the year. A newcomer can therefore appear to qualify for the displayed $864. (source: https://www.ontario.ca/page/ontario-tax-reduction) Suggested fix: State both residency dates in the eligibility text and make the example parent a full-year Canadian resident with employment income.
 
 The Ontario tax reduction removes or trims provincial tax for low-income filers and families. For 2026 you get $300 plus $554 for each dependent child aged 18 or under and each dependant with an impairment, and $554 more for a child with an impairment. The total is doubled and your Ontario tax is subtracted from it. If the result is positive, that is your reduction. A parent with two children can owe no Ontario tax at about $40,000 of income.
 
 ## Who qualifies
 
-Ontario residents at year end who owe little Ontario tax. Only one person can claim the amounts for a child or an impaired dependant. When there is a spouse, the one with the higher net income claims them. You cannot claim it if you pay Ontario additional tax for minimum tax purposes.
+People resident in Canada on January 1 and in Ontario on December 31 who owe little Ontario tax, so a newcomer who arrived during the year cannot claim it. Only one person claims the amounts for a child or an impaired dependant: with a spouse, the higher earner. You cannot claim it if you pay Ontario additional tax for minimum tax purposes.
 
 ## Key amounts
 
 - Basic amount for 2026: $300 [1]
 - Per dependent child aged 18 or under, or dependant with an impairment: $554 [1]
 - Total is multiplied by: 2 [2]
+- Residency test: resident in Canada on: January 1 [6]
 
 ## What it is worth
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| A parent with two dependent children under 19 and no other credits, at this income | $864 | $0 | $0 | $0 | $0 |
+| A parent who lived in Ontario all year, earns the income shown from a job, and has two dependent children under 19 and no other credits | $864 | $0 | $0 | $0 | $0 |
 
 What the figure is: tax saved. Example person: a parent with two dependent children.
 Worked from the Ontario tax and LIFT credit in the model. It helps most at the lowest incomes and fades out.
@@ -67,5 +67,6 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 [3] Canada Revenue Agency: "If you had a spouse or common-law partner on December 31, 2025, only the spouse or common-law partner with the higher net income from line 23600 of their return can claim the amounts on lines 75 and 76." https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html
 [4] Canada Revenue Agency: "You cannot claim the tax reduction if you were subject to the Ontario additional tax for minimum tax purposes." https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html
 [5] Canada Revenue Agency: "Amount for each dependant under age 18......................................................... $575" https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html
+[6] Ontario Ministry of Finance: "You must be a Canadian resident on January 1 and an Ontario resident on December 31 of that same tax year to qualify." https://www.ontario.ca/page/ontario-tax-reduction
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

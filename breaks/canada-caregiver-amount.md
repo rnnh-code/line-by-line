@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: T1 lines 30425, 30450 or 30500, with Schedule 5; Ontario line 58185 on the 2025 form. Ontario: ON428 line 58185
 - Law: [Income Tax Act, s. 118(1)(d)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html)
+- What it costs Ottawa: $300 million projected for 2026
 
 If you support a family member with a physical or mental infirmity, you may claim a caregiver amount. For 2026 the federal amount is up to $8,773 for an infirm adult relative such as a parent, grandchild or sibling, reduced by their net income above $20,601. A $2,740 amount applies to an infirm child under 18, an infirm spouse or an infirm eligible dependant. Ontario adds up to $6,122 for an adult relative.
 
@@ -39,7 +40,7 @@ Working:
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | Tax before the example | $4,267 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $2,519 | $12,477 | $26,892 | $53,406 | $114,212 |
+| Tax after the example | $2,518 | $12,477 | $26,892 | $53,406 | $114,212 |
 | Less federal tax | $1,228 | $1,228 | $1,228 | $1,228 | $1,228 |
 | Less Ontario tax | $520 | $309 | $482 | $482 | $482 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |

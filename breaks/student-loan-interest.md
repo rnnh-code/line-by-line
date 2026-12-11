@@ -11,6 +11,8 @@
 - Where to claim: T1 line 31900, and line 58520 on the 2025 Ontario Form ON428. Ontario: ON428 line 58520 on the 2025 form
 - Law: [Income Tax Act, s. 118.62](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.62.html)
 - Returns that used line 31900: 322,590 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $25 million projected for 2026
+- Needed for the figure: government student loans only
 
 If you paid interest on a government student loan, you can claim a credit for it. The federal credit is 14% of the interest and the Ontario credit is 5.05%, so about 19 cents per dollar. You can claim interest paid this year or in any of the previous five years. Canada Student Loans no longer charge interest, but the Ontario part of an integrated loan still does, and that interest is what you can claim.
 

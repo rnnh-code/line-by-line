@@ -11,6 +11,7 @@
 - Where to claim: T1 line 21400, with Form T778
 - Law: [Income Tax Act, s. 63](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-63.html)
 - Returns that used line 21400: 1,432,130 for 2024, counting every kind of claim on that line
+- Needed for the figure: the figure assumes you are the one who claims; in a couple that is usually the lower earner
 
 If you pay someone to look after your child so you can earn income, go to school or do funded research, you can deduct the cost. The yearly limit per child is $8,000 under age 7, $5,000 for other children, and $11,000 for a child who qualifies for the disability tax credit. Your total claim cannot top two thirds of your earned income. In most couples the partner with the lower net income must claim it, and the deduction also cuts Ontario tax.
 

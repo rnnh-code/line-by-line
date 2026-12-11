@@ -11,6 +11,7 @@
 - Where to claim: Schedule 9, line 34200, then line 34900 of your T1; report the land gain on Form T1170; Ontario Form ON428 line 58969 (2025 form). Ontario: ON428 line 58969 (2025 form)
 - Law: [Income Tax Act, s. 118.1 (total ecological gifts and total cultural gifts)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.1.html)
 - Returns that used line 34900: 5,087,700 for 2024, counting every kind of claim on that line
+- What it costs Ottawa: $5 million projected for 2026
 
 If you give certified ecologically sensitive land, or certified cultural property of outstanding significance, to an approved recipient, you get the usual donation credit without the 75% of net income limit. The capital gain on certified land is taxed at an inclusion rate of zero, and you realize no capital gain on certified cultural property. Unused credit carries forward 10 years for ecological land and 5 years for other gifts. Government certification of the gift and its value comes first.
 

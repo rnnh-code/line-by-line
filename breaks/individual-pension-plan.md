@@ -25,7 +25,7 @@ Owner-managers who are paid salary by their corporation and want it to fund a pe
 
 ## What it is worth
 
-No single figure: what an IPP allows depends on your age, salary, years of service and investment assumptions. Whether an IPP allows larger deductible contributions than an RRSP depends on your age, salary, years of service and investment assumptions. It needs an actuary's estimate, so there is no standard figure.
+What an IPP allows depends on your age, salary, years of service and investment assumptions. Whether an IPP allows larger deductible contributions than an RRSP depends on your age, salary, years of service and investment assumptions. It needs an actuary's estimate, so there is no standard figure.
 
 ## How to claim it
 

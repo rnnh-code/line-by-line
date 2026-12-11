@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Salary on a T4 (T1 line 10100); dividends on a T5 (T1 line 12000 for all taxable dividends, line 12010 for dividends other than eligible, credit on line 40425)
 - Law: [Income Tax Act, s. 82 and s. 121](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html)
+- What it costs Ottawa: $350 million projected for 2026
 
 As an owner-manager you can pay yourself salary, dividends, or a mix. Salary is deductible to the corporation, creates RRSP room and costs CPP contributions. Dividends are paid from after-tax profit and carry a gross-up and a dividend tax credit, so the total tax is close to salary but not equal. Dividends add no RRSP room and no CPP. The best mix depends on your need for RRSP room, CPP and cash.
 

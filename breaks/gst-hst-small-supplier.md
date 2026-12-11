@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Register for a GST/HST account through CRA My Business Account. Elect the quick method in My Business Account or on Form GST74
 - Law: [Excise Tax Act, s. 148 (small suppliers)](https://laws-lois.justice.gc.ca/eng/acts/E-15/section-148.html)
+- What it costs Ottawa: $270 million projected for 2026
 
 If your worldwide taxable sales are $30,000 or less in any single calendar quarter and in the last four quarters, you are a small supplier and do not have to register or charge GST/HST. Once you are registered, the quick method lets you remit a flat percentage of your sales, 8.8% for most Ontario service businesses, instead of tracking input tax credits. You can use it if your annual sales, tax included, are $400,000 or less.
 
