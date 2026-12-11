@@ -32,7 +32,7 @@ Residents of Canada aged 19 or older, or younger with a spouse or partner or a c
 |---|---:|---:|---:|---:|---:|
 | A single adult with no children, at this income. July 2027 to June 2028 payments, set by your 2026 return. | $697 | $0 | $0 | $0 | $0 |
 
-What the figure is: cash paid to you. Example person: A single adult with no children.
+What the figure is: cash paid to you, set by income. Example person: A single adult with no children.
 Amounts are the CRA's indexed figures for July 2027: $457 adult plus $240 single supplement (derived: $697). A couple with two children could get up to $1,394 (derived: $914 plus two times $240), shrinking by the same 5% above $47,639. The 5% rate is taken as unchanged.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $697. It falls by 5 cents for each dollar of income over $47,639. It cannot go below zero.

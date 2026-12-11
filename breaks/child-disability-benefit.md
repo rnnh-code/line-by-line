@@ -33,7 +33,7 @@ Families who get the Canada child benefit for a child under 18 with a severe and
 | A family with one child under 18 who qualifies for the DTC, at this family net income. July 2027 to June 2028 payments, set by your 2026 return. | $3,570 | $3,570 | $2,450 | $530 | $0 |
 | A family with two children who both qualify for the DTC. July 2027 to June 2028 payments, set by your 2026 return. | $7,140 | $7,140 | $5,145 | $1,725 | $0 |
 
-What the figure is: cash paid to you. Example person: a family with a child who has an approved disability tax credit.
+What the figure is: cash paid to you, set by income. Example person: a family with a child who has an approved disability tax credit.
 Every figure here is for July 2027 to June 2028 payments, the ones your 2026 return sets. They sit on top of the Canada child benefit. The CRA's 2027 table lists the $3,570 maximum and the $85,001 threshold only, so the 3.2% and 5.7% rates are taken as unchanged.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $3,570. It falls by 3.2 cents for each dollar of income over $85,001. It cannot go below zero.

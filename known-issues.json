@@ -50,54 +50,6 @@
    ]
   },
   {
-   "id": "K07",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/lowest-rate-cut.html, 'Most a two-income family saves'",
-   "problem": "The page calls $840 a family maximum while its own calculation gives $436.94 for one person at the minimum basic personal amount. Two such earners give $873.88 under the same BPA-only assumptions. (source: https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf) (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html)",
-   "proposed_fix": "Attribute $840 to Finance Canada's illustrative family estimate. Remove the claim that it is a ceiling.",
-   "entries": [
-    "lowest-rate-cut"
-   ]
-  },
-  {
-   "id": "K08",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/top-up-tax-credit.html, $129 example",
-   "problem": "A reader cannot derive the top-up from 'credits worth $10,000' alone. Section 118(11) specifies eligible credits and limits the donation component. Two people with $10,000 of total federal credits can have different entitlements. (source: https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html?txthl=act)",
-   "proposed_fix": "Identify $10,000 as eligible credit dollars under the statutory formula, give a qualifying mix and sufficient tax payable, then show 7.14% × ($10,000 − $8,193.22) = $129.00.",
-   "entries": [
-    "top-up-tax-credit"
-   ]
-  },
-  {
-   "id": "K09",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/pool-medical-and-donations.html, 'Use the same amounts on the Ontario form'",
-   "problem": "The same receipts can produce different federal and Ontario claim amounts. With $6,000 of costs and $120,000 of net income, the federal floor of $2,890 leaves $3,110, while Ontario's $2,940 floor leaves $3,060. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html) (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
-   "proposed_fix": "Tell readers to reuse the eligible receipts and calculate each jurisdiction's allowable claim separately. Supply both partners' incomes in the $6,300 pooling example.",
-   "entries": [
-    "pool-medical-and-donations"
-   ]
-  },
-  {
-   "id": "K11",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/canada-training-credit.html, 'Credit on the example, paid even if you owe no tax'",
-   "problem": "The displayed $645 is a net gain. The refundable claim is $750, and $105 is the value of displaced federal tuition credit under the example's assumption that the taxpayer can use it this year. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45350-canada-training-credit.html)",
-   "proposed_fix": "Show $750 as the refundable amount, $105 as the tuition-credit offset and $645 as the net change. Give each field its own label in the export.",
-   "entries": [
-    "canada-training-credit"
-   ]
-  },
-  {
    "id": "K12",
    "found_by": "GPT-6.2",
    "found_on": "2026-12-09",
@@ -107,18 +59,6 @@
    "proposed_fix": "Show line 23400, the repayment, taxable income and income tax on both returns. Label $1,500 as pension repayment avoided and $680 as the incremental net effect against the specified RRSP comparison.",
    "entries": [
     "oas-clawback"
-   ]
-  },
-  {
-   "id": "K13",
-   "found_by": "GPT-6.2",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks/tax-loss-selling.html, money type",
-   "problem": "The $1,482 at $75,000 is a current-year tax reduction. The page also describes buying the investment back after the superficial-loss window, giving it a lower cost base. In that scenario the headline 'tax saved' treats a timing benefit as permanent. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/calculating-reporting-your-capital-gains-losses.html)",
-   "proposed_fix": "Specify whether the investor exits or re-establishes the position. Label the amount as current-year relief and identify the deferred portion in the repurchase case.",
-   "entries": [
-    "tax-loss-selling"
    ]
   },
   {
@@ -200,16 +140,6 @@
    "entries": []
   },
   {
-   "id": "K28",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks.md and agents.html (Copy the prompt with all the data inside)",
-   "problem": "breaks.md strips worth.note (130 of 132 entries), worth.max_values (29 of 32), claim form/line numbers, and done_by_kind even though agents.html instructs pasted-data chat assistants not to open links for steps 1 to 5. That hides critical caveats such as single $40k earners getting $0 CWB and $0 OSTC, GST/HST housing rebate overlap, and rrsp-deduct-later gaining ~$766 rather than $3,881.",
-   "proposed_fix": "Add worth.note, claim.where, done_by_kind (when a professional is required), and deadline.exceptions to each breaks.md entry, and flag overlap between first-time-buyers-gst-rebate and gst-hst-new-housing-rebate.",
-   "entries": []
-  },
-  {
    "id": "K29",
    "found_by": "Gemini 4",
    "found_on": "2026-12-09",
@@ -217,26 +147,6 @@
    "where": "breaks.json, breaks-index.json, and proposed.html (in_2027.status and has_proposed_2027_change)",
    "problem": "in_2027.status 'announced' lumps four unlegislated Budget 2026 RRSP/RRIF merge consultations (rrsp-withdrawals-in-low-income-years, rrsp-meltdown, rrif-at-65, rrif-younger-spouse) together with statutory CRA indexed limits and sets has_proposed_2027_change to false; productivity-mega-deduction has in_2027.status 'proposed' with has_proposed_2027_change false; and proposed.html labels 21 budget-only proposals as 'proposed in a bill'.",
    "proposed_fix": "Keep statutory indexed figures distinct from policy proposals, mark all Budget 2026 consultations and proposals as proposed with has_proposed_2027_change true (including productivity-mega-deduction), and update proposed.html headings to distinguish bills from budget-only proposals.",
-   "entries": []
-  },
-  {
-   "id": "K30",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "schema.md (line 52) and breaks/*.html for 5 rebates (worth.nature: 'paid')",
-   "problem": "schema.md defines worth.nature 'paid' as 'set by income' and HTML entry pages print 'worked out from your income', which is false for five non-income-tested rebates tagged paid (first-time-buyers-gst-rebate, gst-hst-new-housing-rebate, ontario-land-transfer-tax-refund, nrst-rebate, employee-gst-hst-rebate).",
-   "proposed_fix": "Add a dedicated 'rebate' nature or remove 'set by income' / 'worked out from your income' from the paid definition and HTML note so agents do not invent income tests on property or GST rebates.",
-   "entries": []
-  },
-  {
-   "id": "K31",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-09",
-   "severity": "major",
-   "where": "breaks.md and breaks-index.json (rrif-younger-spouse illustrative text)",
-   "problem": "rrif-younger-spouse begins its illustrative text with 'Using the example above, the forced withdrawal falls by about $9,143 a year ($27,000 minus $17,857)', referencing a $500,000 RRIF and ages 72 vs 62 that appear only in answer/amounts in the full entry file.",
-   "proposed_fix": "State the $500,000 RRIF balance and ages 72 vs 62 directly inside value.illustrative so breaks.md and breaks-index.json are self-contained.",
    "entries": []
   },
   {
@@ -476,6 +386,112 @@
    ],
    "fixed_on": "2026-12-10",
    "fix": "The example now uses a student past the first 13 weeks, splits the $10,000 into $6,000 of growth and $4,000 of grant, prices the comparison on the $6,000 of growth only and reports the grant apart."
+  },
+  {
+   "id": "K07",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/lowest-rate-cut.html, 'Most a two-income family saves'",
+   "problem": "The page calls $840 a family maximum while its own calculation gives $436.94 for one person at the minimum basic personal amount. Two such earners give $873.88 under the same BPA-only assumptions. (source: https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf) (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html)",
+   "proposed_fix": "Attribute $840 to Finance Canada's illustrative family estimate. Remove the claim that it is a ceiling.",
+   "entries": [
+    "lowest-rate-cut"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The $840 is now attributed to Finance Canada as an example, and the page says two earners on the minimum basic personal amount save $873.88."
+  },
+  {
+   "id": "K08",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/top-up-tax-credit.html, $129 example",
+   "problem": "A reader cannot derive the top-up from 'credits worth $10,000' alone. Section 118(11) specifies eligible credits and limits the donation component. Two people with $10,000 of total federal credits can have different entitlements. (source: https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html?txthl=act)",
+   "proposed_fix": "Identify $10,000 as eligible credit dollars under the statutory formula, give a qualifying mix and sufficient tax payable, then show 7.14% × ($10,000 − $8,193.22) = $129.00.",
+   "entries": [
+    "top-up-tax-credit"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The example now names the eligible credits in section 118(11), the $28 donation limit and enough federal tax, and shows 7.14% x ($10,000 - $8,193.22) = $129.00."
+  },
+  {
+   "id": "K09",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/pool-medical-and-donations.html, 'Use the same amounts on the Ontario form'",
+   "problem": "The same receipts can produce different federal and Ontario claim amounts. With $6,000 of costs and $120,000 of net income, the federal floor of $2,890 leaves $3,110, while Ontario's $2,940 floor leaves $3,060. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html) (source: https://budget.ontario.ca/2026/fallstatement/provisions.html)",
+   "proposed_fix": "Tell readers to reuse the eligible receipts and calculate each jurisdiction's allowable claim separately. Supply both partners' incomes in the $6,300 pooling example.",
+   "entries": [
+    "pool-medical-and-donations"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The step now says to reuse receipts but work out the Ontario claim on its own $2,940 floor, and the example gives both partners' net incomes."
+  },
+  {
+   "id": "K11",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/canada-training-credit.html, 'Credit on the example, paid even if you owe no tax'",
+   "problem": "The displayed $645 is a net gain. The refundable claim is $750, and $105 is the value of displaced federal tuition credit under the example's assumption that the taxpayer can use it this year. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45350-canada-training-credit.html)",
+   "proposed_fix": "Show $750 as the refundable amount, $105 as the tuition-credit offset and $645 as the net change. Give each field its own label in the export.",
+   "entries": [
+    "canada-training-credit"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The first row is now the $750 refundable credit. A second row shows the $645 net change after the $105 tuition credit offset, and both are in the files for AI."
+  },
+  {
+   "id": "K13",
+   "found_by": "GPT-6.2",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks/tax-loss-selling.html, money type",
+   "problem": "The $1,482 at $75,000 is a current-year tax reduction. The page also describes buying the investment back after the superficial-loss window, giving it a lower cost base. In that scenario the headline 'tax saved' treats a timing benefit as permanent. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/calculating-reporting-your-capital-gains-losses.html)",
+   "proposed_fix": "Specify whether the investor exits or re-establishes the position. Label the amount as current-year relief and identify the deferred portion in the repurchase case.",
+   "entries": [
+    "tax-loss-selling"
+   ],
+   "fixed_on": "2026-12-10",
+   "fix": "The example now says the investor does not buy the holding back, and the note says the whole figure is tax put off if they do."
+  },
+  {
+   "id": "K28",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks.md and agents.html (Copy the prompt with all the data inside)",
+   "problem": "breaks.md strips worth.note (130 of 132 entries), worth.max_values (29 of 32), claim form/line numbers, and done_by_kind even though agents.html instructs pasted-data chat assistants not to open links for steps 1 to 5. That hides critical caveats such as single $40k earners getting $0 CWB and $0 OSTC, GST/HST housing rebate overlap, and rrsp-deduct-later gaining ~$766 rather than $3,881.",
+   "proposed_fix": "Add worth.note, claim.where, done_by_kind (when a professional is required), and deadline.exceptions to each breaks.md entry, and flag overlap between first-time-buyers-gst-rebate and gst-hst-new-housing-rebate.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "breaks.md now carries each figure's note, any second row, where to claim it, who must do it when a professional is needed, and an overlap warning between the two housing GST rebates."
+  },
+  {
+   "id": "K30",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "schema.md (line 52) and breaks/*.html for 5 rebates (worth.nature: 'paid')",
+   "problem": "schema.md defines worth.nature 'paid' as 'set by income' and HTML entry pages print 'worked out from your income', which is false for five non-income-tested rebates tagged paid (first-time-buyers-gst-rebate, gst-hst-new-housing-rebate, ontario-land-transfer-tax-refund, nrst-rebate, employee-gst-hst-rebate).",
+   "proposed_fix": "Add a dedicated 'rebate' nature or remove 'set by income' / 'worked out from your income' from the paid definition and HTML note so agents do not invent income tests on property or GST rebates.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "Rebates now have their own figure type, labelled as a rebate that does not depend on income. The 'worked out from your income' wording applies only to income-tested payments."
+  },
+  {
+   "id": "K31",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-09",
+   "severity": "major",
+   "where": "breaks.md and breaks-index.json (rrif-younger-spouse illustrative text)",
+   "problem": "rrif-younger-spouse begins its illustrative text with 'Using the example above, the forced withdrawal falls by about $9,143 a year ($27,000 minus $17,857)', referencing a $500,000 RRIF and ages 72 vs 62 that appear only in answer/amounts in the full entry file.",
+   "proposed_fix": "State the $500,000 RRIF balance and ages 72 vs 62 directly inside value.illustrative so breaks.md and breaks-index.json are self-contained.",
+   "entries": [],
+   "fixed_on": "2026-12-10",
+   "fix": "The example now states the $500,000 balance and the ages 72 and 62 inside its own text."
   }
  ]
 }

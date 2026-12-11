@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Schedule 3, then T1 line 12700
 - Law: [Income Tax Act, ss. 40(2)(g)(i) and 54 (superficial loss)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-54.html)
-- KNOWN PROBLEM, NOT FIXED (K13, major): The $1,482 at $75,000 is a current-year tax reduction. The page also describes buying the investment back after the superficial-loss window, giving it a lower cost base. In that scenario the headline 'tax saved' treats a timing benefit as permanent. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/calculating-reporting-your-capital-gains-losses.html) Suggested fix: Specify whether the investor exits or re-establishes the position. Label the amount as current-year relief and identify the deferred portion in the repurchase case.
 
 If you made capital gains this year, you can sell other investments at a loss and use those losses to cancel the gains. Each dollar of loss cancels a dollar of gain. A trade only counts for 2026 if it settles in 2026, so the last trade date is Wednesday, December 30, 2026. The loss is denied if you or an affiliated person buy the same security in the 30 days before or after the sale and still own it 30 days after the sale.
 
@@ -29,10 +28,10 @@ Anyone who holds investments outside an RRSP or TFSA and has capital gains this 
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You sold shares for a $10,000 gain earlier this year, then sell another holding at a $10,000 loss. The figure is this year's reduction in tax. | $1,202 | $1,482 | $2,170 | $2,366 | $2,676 |
+| You sold shares for a $10,000 gain earlier this year, then sell another holding at a $10,000 loss and do not buy it back. The figure is this year's reduction in tax. | $1,202 | $1,482 | $2,170 | $2,366 | $2,676 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
-This year's reduction applies only if you have gains to cancel, this year or in the past three years. If you buy the same investment back after the 30 days, its lower cost means a bigger gain when you sell it, so the tax is put off, not erased.
+This is current-year relief, and it needs gains to cancel, this year or in the past three years. If you buy the same investment back after the 30 days, its lower cost means a bigger gain when you sell it later, so in that case the whole figure is tax put off, not tax saved.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
 

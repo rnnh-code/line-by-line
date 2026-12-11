@@ -32,7 +32,7 @@ Ontario residents on December 31 who are 18 or older (or have a spouse or child)
 |---|---:|---:|---:|---:|---:|
 | You are a single renter under 64 with no children. You paid $24,000 of rent in 2025 ($2,000 a month). The July 2026 to June 2027 benefit year is set by your 2025 return, so the five incomes are your 2025 adjusted family net income. | $624 | $0 | $0 | $0 | $0 |
 
-What the figure is: cash paid to you. Example person: A single renter under 64 with no children, who paid $24,000 of rent in 2025.
+What the figure is: cash paid to you, set by income. Example person: A single renter under 64 with no children, who paid $24,000 of rent in 2025.
 Cash paid monthly with the Ontario Trillium Benefit. Your 2026 return sets July 2027 to June 2028, and those amounts are not published yet. Homeowners follow the same steps with property tax in place of rent. A senior or a couple has different limits.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $843. It falls by 2 cents for each dollar of income over $29,047. It cannot go below zero.

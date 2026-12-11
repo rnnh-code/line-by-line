@@ -31,7 +31,7 @@ Canadian citizens and permanent residents aged 18 or older who have never owned 
 |---|---:|---:|---:|---:|---:|
 | You buy your first home for $600,000 and claim the refund | $4,000 | $4,000 | $4,000 | $4,000 | $4,000 |
 
-What the figure is: cash paid to you. Example person: a single Ontario employee who claims only the basic personal amount.
+What the figure is: a rebate paid to you or credited at purchase, not income-tested. Example person: a single Ontario employee who claims only the basic personal amount.
 Toronto buyers can add a separate municipal refund.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.

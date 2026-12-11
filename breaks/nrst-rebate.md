@@ -31,7 +31,7 @@ Foreign nationals (not Canadian citizens or permanent residents) who paid NRST o
 |---|---:|---:|---:|---:|---:|
 | A foreign national pays 25% NRST on an $800,000 Ontario home, then becomes a permanent resident within four years and claims the rebate | $200,000 | $200,000 | $200,000 | $200,000 | $200,000 |
 
-What the figure is: cash paid to you. Example person: A foreign national who later becomes a permanent resident.
+What the figure is: a rebate paid to you or credited at purchase, not income-tested. Example person: A foreign national who later becomes a permanent resident.
 Applies only to people who paid NRST. It is a refund of that tax, not income tax relief.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.

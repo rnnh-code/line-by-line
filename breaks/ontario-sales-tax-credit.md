@@ -30,7 +30,7 @@ Ontario residents with low or modest income who file a return. You do not apply.
 |---|---:|---:|---:|---:|---:|
 | A couple with two children, at this family net income. July 2026 to June 2027 payments, set by your 2025 return. | $1,364 | $0 | $0 | $0 | $0 |
 
-What the figure is: cash paid to you. Example person: A couple with two children.
+What the figure is: cash paid to you, set by income. Example person: A couple with two children.
 Your 2026 return sets the payments from July 2027, and those amounts are not published yet. Four people at $378 each is $1,512 (derived). A single person gets nothing at these five incomes.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $1,512. It falls by 4 cents for each dollar of income over $36,309. It cannot go below zero.

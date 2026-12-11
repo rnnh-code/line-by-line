@@ -26,7 +26,7 @@ A RRIF owner with a spouse or common-law partner who is younger than they are. T
 
 ## What it is worth
 
-This is tax put off, not tax saved. Using the example above, the forced withdrawal falls by about $9,143 a year ($27,000 minus $17,857). That much less income is taxed this year, which delays tax of about $2,700 at a 30% combined rate. The saving depends on your own rate and on whether you would have taken the money anyway.
+This is tax put off, not tax saved. Take a $500,000 RRIF owned by someone aged 72 with a spouse aged 62. Using the owner's age, the factor is 0.0540 and the minimum is $27,000. Using the spouse's age, the factor is 1 divided by 28 and the minimum is about $17,857. The forced withdrawal falls by about $9,143 a year. That much less income is taxed this year, which delays tax of about $2,700 at a 30% combined rate. The saving depends on your own rate and on whether you would have taken the money anyway.
 
 ## How to claim it
 

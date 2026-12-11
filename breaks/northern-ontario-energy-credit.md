@@ -31,7 +31,7 @@ Residents of Northern Ontario on December 31 who are 18 or older (or have a spou
 |---|---:|---:|---:|---:|---:|
 | A couple living in Northern Ontario, at this family net income. July 2026 to June 2027 payments, set by your 2025 return. | $290 | $194 | $0 | $0 | $0 |
 
-What the figure is: cash paid to you. Example person: A couple living in Northern Ontario.
+What the figure is: cash paid to you, set by income. Example person: A couple living in Northern Ontario.
 Your 2026 return sets the payments from July 2027, and those amounts are not published yet. A single person with no children gets $189 up to an income of $50,833 and nothing at $75,000 or more.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $290. It falls by 1 cents for each dollar of income over $65,356. It cannot go below zero.
