@@ -383,6 +383,16 @@
     "label": "Where Bill C-43 stands on December 8, 2026",
     "value": "Second reading and referral to committee, December 7, 2026",
     "source": 5
+   },
+   {
+    "label": "Without the 100% rule, first-year claim on new property normally under the half-year rule, 2026 (reaccelerated incentive)",
+    "value": "Up to 3x normal rate",
+    "source": 12
+   },
+   {
+    "label": "Normal CCA rate for Class 50 computers",
+    "value": "55%",
+    "source": 13
    }
   ],
   "deadline": {
@@ -437,16 +447,26 @@
    "source": 2
   },
   "value": {
-   "scenario": "You buy a $10,000 computer for your business and it is ready for use in December 2026. You deduct the full $10,000 on your 2026 return (Class 50).",
+   "scenario": "You buy a $10,000 computer for your business and it is ready for use in December 2026 (Class 50). The 100% rule lets you deduct all $10,000 in 2026. Without it, the enhanced first-year claim is three times the normal 27.5%, or $8,250. The figure is the tax on the extra $1,750 deducted in 2026.",
    "person": "self-employed, with business income at this level before the deduction",
    "lift": false,
+   "nature": "deferred",
    "components": [
     {
      "kind": "deduction",
-     "amount": 10000
+     "amount": 1750
     }
    ],
-   "note": "This is the whole first-year deduction. The same $10,000 can be deducted only once, so the saving is mostly timing: without the 100% rule you would deduct part of the cost in 2026 and the rest in later years. The proposed Productivity Mega Deduction would widen this to most other equipment but is not law."
+   "max": {
+    "scenario": "Total first-year relief from deducting the whole $10,000 in 2026, compared with deducting nothing. Most of it comes from the enhanced claim you would get anyway, and all of it is timing",
+    "components": [
+     {
+      "kind": "deduction",
+      "amount": 10000
+     }
+    ]
+   },
+   "note": "Normal first-year CCA on Class 50 is half of 55%, or 27.5%, because of the half-year rule. The reaccelerated incentive suspends that rule and allows up to three times the normal claim, so $8,250 of the $10,000 could be deducted in 2026 even without the 100% rule. The 100% rule adds only $1,750 in 2026. You deduct the same $10,000 in total either way, so this is tax put off: later years get less CCA. The proposed Productivity Mega Deduction would widen the 100% rule to most other equipment but is not law."
   },
   "finance_measure": "Accelerated Investment Incentive",
   "sources": [
@@ -537,6 +557,22 @@
     "quote": "Allowing businesses to immediately write off the full cost of classes 44, 46 and 50 assets that were acquired and became available for use by the business after April 15, 2024, and before 2027 ... A 100% first-year deduction applies for new additions of property that is acquired after April 15, 2024, and becomes available for use before 2027",
     "figure": "100%",
     "primary": true
+   },
+   {
+    "url": "https://budget.canada.ca/update-miseajour/2024/report-rapport/tm-mf-en.html",
+    "publisher": "Department of Finance Canada",
+    "quote": "2026 | Up to 2x normal rate | Up to 3x normal rate",
+    "figure": "Up to 3x normal rate",
+    "primary": true,
+    "n": 12
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4002/t4002-10.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Class 50 | 55%",
+    "figure": "55%",
+    "primary": true,
+    "n": 13
    }
   ],
   "related": [

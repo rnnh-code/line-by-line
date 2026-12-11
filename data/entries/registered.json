@@ -1918,6 +1918,11 @@
     "label": "Lifetime RRSP offset available on accumulated income payments",
     "value": "$50,000",
     "source": 3
+   },
+   {
+    "label": "Weeks of full-time study after which education payments have no cap",
+    "value": "13",
+    "source": 8
    }
   ],
   "deadline": {
@@ -1967,7 +1972,8 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "$10,000 of RESP growth and grants is paid to a student as an education payment. The student also earns $5,000 from a part-time job and claims no tuition credit. The figure compares the student's tax on it with a parent, who earns the income shown from a job, paying tax on the same $10,000 of ordinary investment income.",
+   "scenario": "The student is in a second year of full-time study, past the first 13 weeks, so the $8,000 cap no longer applies. The RESP pays a $10,000 education payment: $6,000 of growth and $4,000 of Canada Education Savings Grant. The student also earns $5,000 from a part-time job and claims no tuition credit. The figure compares that with the parent, who earns the income shown from a job, paying tax on the same $6,000 of growth earned outside an RESP in one year.",
+   "person": "a parent with job income and a full-time student who earns $5,000 from a part-time job",
    "components": [
     {
      "kind": "household",
@@ -1975,7 +1981,7 @@
       {
        "label": "The parent",
        "employment": "level",
-       "other": 10000
+       "other": 6000
       },
       {
        "label": "The student",
@@ -1996,8 +2002,7 @@
      "couple": false
     }
    ],
-   "note": "The figure is the parent's tax avoided because the student pays none on $15,000. Taking the growth out to the subscriber instead, as an accumulated income payment, is a different case with an extra 20% tax. The model counts only the student's basic personal amount. Tuition credits can shrink the student's tax further.",
-   "person": "a parent with job income and a student who earns $5,000 from a part-time job"
+   "note": "The student pays no tax on $15,000 here, so the figure is the parent's tax on the $6,000 of growth. The $4,000 grant is not in the figure: it exists only inside an RESP, and the student pays no tax on it at this income. Growth outside an RESP is often taxed year by year as capital gains or dividends at lower rates, so this figure is an upper estimate. Taking the growth out to the subscriber instead, as an accumulated income payment, is a different case with an extra 20% tax."
   },
   "finance_measure": "Registered Education Savings Plans",
   "sources": [
@@ -2056,6 +2061,14 @@
     "quote": "registered education savings plan (RESP) payments (box 040 or box 042 of your T4A slip)(see line 41800)",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/payments-resp.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "After the student has completed the 13 consecutive weeks, there is no limit on the amount of EAPs that can be paid if the student continues to qualify to receive them.",
+    "figure": "13",
+    "primary": true,
+    "n": 8
    }
   ],
   "related": [

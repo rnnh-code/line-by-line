@@ -398,6 +398,7 @@ def page(title, body, depth=0, desc="", current="", canon=""):
 
 
 KNOWN = json.load(open(os.path.join(ROOT, "data", "known-issues.json"), encoding="utf-8"))["issues"]
+FIXED = json.load(open(os.path.join(ROOT, "data", "known-issues.json"), encoding="utf-8")).get("fixed", [])
 ISSUES_BY = {}
 for _k in KNOWN:
     for _s in _k["entries"]: ISSUES_BY.setdefault(_s, []).append(_k)
@@ -1039,11 +1040,15 @@ def build_known():
         links = ", ".join(f'<a href="breaks/{s}.html">{e(s.replace("-", " "))}</a>' for s in k["entries"])
         items.append(f'<li id="{k["id"]}"><p><b>{k["id"]}. {SEV_WORD[k["severity"]]}.</b> {("Entry: " + links + ". ") if links else ("Where: " + e(k["where"]) + ". ")}'
                      f'Found by {e(k["found_by"])} on December 9, 2026.</p><p>{e(k["problem"])}</p><p class="note">Suggested fix: {e(k["proposed_fix"])}</p></li>')
+    fixed_html = ""
+    if FIXED:
+        fl = "".join(f'<li id="{k["id"]}"><p><b>{k["id"]}, fixed on {e(datetime.date.fromisoformat(k["fixed_on"]).strftime("%B %-d, %Y"))}.</b> Entry: ' + ", ".join(f'<a href="breaks/{s}.html">{e(s.replace("-", " "))}</a>' for s in k["entries"]) + f'.</p><p>{e(k["problem"])}</p><p class="note">What changed: {e(k["fix"])}</p></li>' for k in FIXED)
+        fixed_html = f'<h2 id="fixed">Fixed since the audit</h2><p>{len(FIXED)} problems from the same audit are fixed. Each fix was checked against the government page it cites. No tax professional has checked them either.</p><ol class="known">{fl}</ol>'
     body = f"""<div class="wrap prose"><h1>Known problems</h1>
 <p>This site is a work in progress. On December 9, 2026, three AI models (GPT, Gemini and Grok) audited it. They scored it 6, 7 and 8 out of 10. The serious problems they found have been fixed. The {len(KNOWN)} below are not fixed yet: {cnt["major"]} major, {cnt["minor"]} minor and {cnt["nit"]} small.</p>
 <p>Each one is a lead, not a confirmed error. The auditors are AI models, and no tax professional has checked their findings or this site. Most of the major ones say an example does not state enough about the person, the year or the comparison behind its figure. A few say a figure may be wrong. Entries with an open problem carry a red box that says so.</p>
 <p>The same list is in <a href="known-issues.json">known-issues.json</a> for programs and AI assistants.</p>
-<ol class="known">{"".join(items)}</ol></div>"""
+<ol class="known">{"".join(items)}</ol>{fixed_html}</div>"""
     return page(f"Known problems | {SITE}", body, desc="Problems found in this site that are not fixed yet.", canon="known-issues.html")
 
 
@@ -1148,7 +1153,7 @@ def main():
     w("breaks-index.json", idx_s)
     w("CNAME", "tax.rainazar.com\n")   # the custom domain GitHub Pages serves
     w(".nojekyll", "")   # GitHub Pages serves the files as they are
-    w("known-issues.json", json.dumps({"about": "Problems found by an outside AI audit on December 9, 2026 that are not fixed yet. Each is a lead, not a confirmed error.", "issues": KNOWN}, ensure_ascii=False, indent=1))
+    w("known-issues.json", json.dumps({"about": "Problems found by an outside AI audit on December 9, 2026 that are not fixed yet. Each is a lead, not a confirmed error.", "issues": KNOWN, "fixed": FIXED}, ensure_ascii=False, indent=1))
     w("known-issues.html", build_known())
     w("schema.md", open(os.path.join(ROOT, "build", "assets", "schema.md"), encoding="utf-8").read())
     c_law = sum(1 for x in entries if x["status"] == "law"); c_prop = sum(1 for x in entries if x["status"] == "proposed"); c_end = sum(1 for x in entries if x["status"] == "ended")

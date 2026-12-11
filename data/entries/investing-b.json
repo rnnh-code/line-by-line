@@ -1405,7 +1405,7 @@
    "source": 7
   },
   "value": {
-   "scenario": "You buy $20,000 of flow-through shares in an Ontario exploration company, which renounces $20,000 of qualifying mineral exploration spending. The Ontario credit is 5%, or $1,000, and the federal credit is 15% of the other $19,000, or $2,850. This is first-year relief only",
+   "scenario": "You buy $20,000 of flow-through shares in an Ontario exploration company, which renounces $20,000 of qualifying mineral exploration spending. The figure is the drop in tax you owe in the first year: the $20,000 deduction plus the federal credit of 15% of $19,000, or $2,850",
    "components": [
     {
      "kind": "deduction",
@@ -1414,13 +1414,26 @@
     {
      "kind": "tax_credit",
      "fed": 2850
-    },
-    {
-     "kind": "refundable",
-     "amount": 1000
     }
    ],
-   "note": "First year only. The figure has three parts: the tax saved by the $20,000 deduction ($4,114 at $40,000 income, $5,851 at $75,000, $7,082 at $120,000, $8,994 at $180,000 and $10,706 at $300,000), the federal credit ($2,850, but only as far as it reduces your federal tax, so $497 at $40,000), and the $1,000 Ontario refundable credit. Next year you add the credits to your income, which gives back part of this relief. Unused federal credit carries back or forward. The shares cost nil for tax, so a sale triggers a gain."
+   "note": "First year only. The first row is tax reduced: the deduction, plus the federal credit only as far as it cuts your federal tax, so at $40,000 the row equals all the tax the person owes. The second row adds the $1,000 Ontario refundable credit, which is a payment, not a cut in tax owed. Next year you add both credits to your income, which gives back part of this relief. Unused federal credit carries back 3 years or forward 20. The shares cost nil for tax, so a sale triggers a gain.",
+   "max": {
+    "scenario": "Total first-year relief, adding Ontario's 5% refundable credit of $1,000, which is paid even if you owe no tax",
+    "components": [
+     {
+      "kind": "deduction",
+      "amount": 20000
+     },
+     {
+      "kind": "tax_credit",
+      "fed": 2850
+     },
+     {
+      "kind": "refundable",
+      "amount": 1000
+     }
+    ]
+   }
   },
   "finance_measure": "Mineral Exploration Tax Credit for Flow-Through Share Investors",
   "sources": [

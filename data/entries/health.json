@@ -1641,6 +1641,11 @@
     "label": "Grant rate falls above family income of",
     "value": "$117,045",
     "source": 2
+   },
+   {
+    "label": "Age from which the beneficiary's own income, plus a spouse's, sets the grant and bond",
+    "value": "19",
+    "source": 8
    }
   ],
   "deadline": {
@@ -1696,8 +1701,8 @@
    "source": 6
   },
   "value": {
-   "scenario": "You contribute $1,500 in 2026. The grant is paid into the plan, not to you. The bond is extra for lower incomes and is not counted.",
-   "person": "a person with a disability, or a family member who contributes",
+   "scenario": "The beneficiary is 30, has no spouse and is approved for the disability tax credit. Their own net income on their 2024 return, which sets the 2026 grant, was at this level. $1,500 goes into the plan in 2026, from them or a family member, and no unused grant from past years is claimed. The grant is paid into the plan, not to anyone. The bond, paid at lower incomes, is not counted",
+   "person": "a 30-year-old beneficiary with no spouse, whose own 2024 net income was at this level",
    "components": [
     {
      "kind": "fixed",
@@ -1712,7 +1717,7 @@
      }
     }
    ],
-   "note": "The grant uses family income from two years earlier. It is deposited into the plan and taxed only when withdrawn."
+   "note": "At family income up to $117,045, $1,500 earns $3 for each of the first $500 and $2 for each of the next $1,000, or $3,500. Above it, $1 for each of the first $1,000, or $1,000. For a beneficiary 18 or under, the parents' combined income sets the grant instead. Catch-up grants from up to 10 past years can add more. The grant is taxed only when withdrawn."
   },
   "finance_measure": "Registered Disability Savings Plans",
   "sources": [
@@ -1771,6 +1776,14 @@
     "quote": "(g) making the Registered Disability Savings Plan qualifying family member provision permanent;",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "Starting the year the beneficiary turns 19, and every year after that, their grant and bond amounts are calculated using their own income plus their spouse's income (if applicable).",
+    "figure": "19",
+    "primary": true,
+    "n": 8
    }
   ],
   "related": [

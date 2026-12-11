@@ -277,18 +277,23 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You give certified ecologically sensitive land worth $50,000 that cost you $20,000",
+   "scenario": "You give certified ecologically sensitive land worth $50,000 that cost you $20,000. The figure is the donation credit, compared with keeping the land.",
    "components": [
     {
      "kind": "donation",
      "amount": 50000
-    },
-    {
-     "kind": "exempt_gain",
-     "amount": 30000
     }
    ],
-   "note": "Unused credit carries forward, so a low-income donor keeps the rest for later years."
+   "max": {
+    "scenario": "Extra saved compared with selling the land and giving the $50,000 cash: no tax on the $30,000 gain. Selling and giving the cash would earn the same donation credit",
+    "components": [
+     {
+      "kind": "exempt_gain",
+      "amount": 30000
+     }
+    ]
+   },
+   "note": "Two different comparisons, so the rows are not added. Against keeping the land, the gift saves the credit in the first row. Against selling the land and giving the cash, the credit is the same and the saving is the tax on the gain in the second row. Unused credit carries forward 10 years, so a lower-income donor keeps the rest for later years."
   },
   "finance_measure": "Non-taxation of capital gains on donations of ecologically sensitive land",
   "sources": [
@@ -921,14 +926,7 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You find a $2,000 deduction you never claimed on a past return, in a year when your income was at this level",
-   "components": [
-    {
-     "kind": "deduction",
-     "amount": 2000
-    }
-   ],
-   "note": "Uses 2026 rates as a stand-in. The refund depends on the rates and income of the year you fix."
+   "illustrative": "The refund is the tax you overpaid in the year you fix, worked out with that year's rates and your income that year, so no single figure fits every reader. Each year had its own brackets and credits. A deduction that lowers net income, such as union dues on line 21200, can also change income-tested credits for that year, which a simple rate times amount sum misses. The CRA works out the refund when it reassesses the return."
   },
   "finance_measure": null,
   "sources": [
