@@ -11,9 +11,10 @@
 <meta property="og:description" content="A refundable Ontario credit worth up to 75% of your child care deduction, falling to 1% at $150,000 of family income and zero above that.">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:image" content="https://tax.rainazar.com/assets/share.png">
-<link rel="canonical" href="https://tax.rainazar.com/">
+<link rel="canonical" href="https://tax.rainazar.com/breaks/ontario-care-credit.html">
+<meta property="og:url" content="https://tax.rainazar.com/breaks/ontario-care-credit.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='6' width='28' height='20' fill='%23e4eee9' stroke='%23152238' stroke-width='3'/%3E%3Cpath d='M8 13h16M8 19h10' stroke='%230a6847' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="../assets/style.css?v=12102327">
+<link rel="stylesheet" href="../assets/style.css?v=12111813">
 <link rel="alternate" type="application/json" href="../breaks.json" title="All entries as JSON">
 </head>
 <body>
@@ -21,8 +22,8 @@
 <header class="mast"><div class="wrap">
 <a class="brand" href="../index.html">Ontario Tax Breaks for AI<small>Ontario and federal, tax year 2026</small></a>
 <nav class="nav" aria-label="Site"><a href="../index.html"><span class="full">All breaks</span><span class="abbr" aria-hidden="true">Breaks</span></a><a href="../deadlines.html">Deadlines</a><a href="../proposed.html"><span class="full">Not law yet</span><span class="abbr" aria-hidden="true">Proposed</span></a><a href="../next-year.html">2027</a><a href="../how.html"><span class="full">How this works</span><span class="abbr" aria-hidden="true">Method</span></a><a href="../agents.html">For AI</a></nav>
-</div><nav class="ruler" aria-label="Deadlines"><div class="wrap"><span class="now">Today</span><a href="../deadlines.html#year-end" data-when="year-end" style="flex-grow:21"><b><span class="full">December 31</span><span class="abbr">Dec 31</span></b> <span class="det"><span class="w">25 close </span><span data-until="2026-12-31"></span></span></a><a href="../deadlines.html#rrsp" data-when="rrsp" style="flex-grow:60"><b><span class="full">March 1</span><span class="abbr">Mar 1</span></b> <span class="det"><span class="w">6 RRSP moves close </span><span data-until="2027-03-01"></span></span></a><a href="../deadlines.html#filing" data-when="filing" style="flex-grow:60"><b><span class="full">April 30</span><span class="abbr">Apr 30</span></b> <span class="det"><span class="w">95 go on your return, due </span><span data-until="2027-04-30"></span></span></a></div></nav></header>
-<div class="wip" role="note"><div class="wrap"><b>Work in progress.</b> Every problem found so far is fixed, but the fixes have not been audited, and no tax professional has checked this site. <a href="../known-issues.html">See what was fixed</a>.</div></div>
+</div><nav class="ruler" aria-label="Deadlines"><div class="wrap"><span class="now">Today</span><a href="../deadlines.html#year-end" data-when="year-end" style="flex-grow:20"><b><span class="full">December 31</span><span class="abbr">Dec 31</span></b> <span class="det"><span class="w">25 close </span><span data-until="2026-12-31"></span></span></a><a href="../deadlines.html#rrsp" data-when="rrsp" style="flex-grow:60"><b><span class="full">March 1</span><span class="abbr">Mar 1</span></b> <span class="det"><span class="w">6 RRSP moves close </span><span data-until="2027-03-01"></span></span></a><a href="../deadlines.html#filing" data-when="filing" style="flex-grow:60"><b><span class="full">April 30</span><span class="abbr">Apr 30</span></b> <span class="det"><span class="w">95 go on your return, due </span><span data-until="2027-04-30"></span></span></a></div></nav></header>
+<div class="wip" role="note"><div class="wrap"><b>Work in progress.</b> 40 known problems are not fixed yet, and no tax professional has checked this site. <a href="../known-issues.html">See the known problems</a>.</div></div>
 <main id="main">
 <div class="wrap entry">
 <p class="crumb"><a href="../index.html">All breaks</a> / <a href="../index.html#topic=Family%20and%20children">Family and children</a></p>
@@ -31,7 +32,7 @@
 <h1>Ontario child care (CARE) tax credit</h1>
 <span class="tags"><span class="tag-law">In law</span><span class="tag-due"><span class="d-full">Claim on your 2026 return, due April 30, 2027 (June 15, 2027 if you or your spouse is self-employed, but any balance is still due April 30)</span><span class="d-short" aria-hidden="true">On your 2026 return</span></span><span class="tag-for">For parents and lower incomes</span><span class="tag-on">Ontario</span></span>
 </div>
-
+<div class="issue" role="note"><p><b>Known problem on this entry.</b> An outside AI audit found the issue below and it is not fixed yet. Treat the figures on this page as unconfirmed.</p><ul><li><b>Major (K70).</b> The prompt says never add figures from different entries. The child-care note says the deduction and the CARE credit add because they come from the same fees. CARE&#x27;s worth ($4,720 at $40,000, $3,280 at $75,000) is also the 2025 form&#x27;s rates, assumed unchanged for 2026, with no machine-readable flag. A parent is either under-told by thousands or quoted an assumed table as law. <span class="fix">Suggested fix: Add the same-fees exception to the prompt, and set a field such as rates_assumed_from: 2025 so the worth array is not recited as enacted 2026 law.</span></li></ul></div>
 <p class="answer">Ontario&#x27;s CARE credit pays you back a share of the child care expenses you deduct federally. The share is 75% at family income up to $20,000 and drops in steps to 0% above $150,000. That means up to $6,000 for a child under 7, $3,750 for a child aged 7 to 16 and $8,250 for a child with a severe disability. It is refundable, so you get it even if you owe no tax. You must be able to claim the child care expenses deduction.</p>
 <div class="cols">
 <div>
@@ -61,9 +62,9 @@
 </div>
 </main>
 <footer><div class="wrap">
-<p>General information, not tax advice. Rules have exceptions this site does not cover, and your situation may differ. Every quoted sentence and key amount was matched, word for word, to the government page it cites on December 9, 2026: by script for all but 4 pages that refuse automatic downloads, and by hand for those. Dollar values are worked examples computed by this site. No tax professional has reviewed this site yet, and the fixes to every <a href="../known-issues.html">problem found so far</a> have not been audited. Before you act on anything here, confirm it with the linked source or a professional.</p>
+<p>General information, not tax advice. Rules have exceptions this site does not cover, and your situation may differ. Every quoted sentence and key amount was matched, word for word, to the government page it cites on December 9, 2026: by script for all but 4 pages that refuse automatic downloads, and by hand for those. Dollar values are worked examples computed by this site. No tax professional has reviewed this site yet, and <a href="../known-issues.html">40 known problems</a> are still open. Before you act on anything here, confirm it with the linked source or a professional.</p>
 <p>Dollar values are worked examples. Unless an entry names another example person, they are for a single Ontario resident with only employment income and the basic personal amount. <a href="../how.html">How the numbers are worked out</a>. Free to use and share with credit. No ads, no tracking, nothing for sale. Data: <a href="../breaks.json">JSON</a>, <a href="../breaks.md">Markdown</a>, <a href="../llms.txt">llms.txt</a>.</p>
 </div></footer>
-<script src="../assets/app.js?v=12102327"></script>
+<script src="../assets/app.js?v=12111813"></script>
 </body>
 </html>

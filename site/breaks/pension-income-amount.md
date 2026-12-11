@@ -11,6 +11,7 @@
 - Where to claim: T1 line 31400, using the Federal Worksheet; Ontario line 58360 on Form ON428 (line number from the 2025 form). Ontario: ON428 line 58360 on the 2025 form
 - Law: [Income Tax Act, s. 118(3); Taxation Act, 2007 (Ontario), s. 9(10)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html)
 - Returns that used line 31400: 6,024,730 for 2024, counting every kind of claim on that line
+- KNOWN PROBLEM, NOT FIXED (K57, major): The stated $91 maximum is the face value before surtax. In the site's $180,000 column, the total is $421, of which $280 is federal. Ontario tax therefore falls by about $141.49, including surtax. (source: https://budget.ontario.ca/2026/fallstatement/provisions.html) (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html) Suggested fix: Label $90.70 as the maximum basic Ontario credit before surtax and show how it produces $141.49 of provincial relief in the higher-income example.
 
 If you receive eligible pension income, you can claim up to $2,000 on your federal return and $1,796 on your Ontario return. Each earns the lowest-rate credit, so the most it saves is about $280 federally and $91 in Ontario. At 65 or older, income from a workplace pension plan, a RRIF or an annuity counts. Under 65, only lifetime payments from a workplace pension plan count. Old Age Security and CPP do not qualify. There is no income test.
 

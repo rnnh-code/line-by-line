@@ -32,10 +32,10 @@ Owners of land that Environment and Climate Change Canada certifies as ecologica
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | You give certified ecologically sensitive land worth $50,000 that cost you $20,000. The figure is the donation credit, compared with keeping the land. | $4,161 | $13,265 | $20,875 | $23,156 | $24,816 |
-| Extra saved compared with selling the land and giving the $50,000 cash: no tax on the $30,000 gain. Selling and giving the cash would earn the same donation credit | $3,553 | $4,447 | $6,511 | $7,192 | $8,029 |
+| Tax saved this year compared with selling the land and giving the $50,000 cash: no tax on the $30,000 gain. Both sides claim the gift up to its limit (all of net income for the land, 75% for cash) | $150 | $0 | $5,574 | $7,192 | $7,698 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
-Two different comparisons, so the rows are not added. Against keeping the land, the gift saves the credit in the first row. Against selling the land and giving the cash, the credit is the same and the saving is the tax on the gain in the second row. Unused credit carries forward 10 years, so a lower-income donor keeps the rest for later years.
+Two different comparisons, so the rows are not added. Against keeping the land, the gift saves the credit in the first row. Against selling the land and giving the cash, the second row runs both full returns for this year. At lower incomes the credit already wipes out the income tax either way, so this year's difference is small; the land gift leaves more unused credit, which carries forward up to 10 years and is not counted here.
 
 Working:
 
@@ -46,6 +46,17 @@ Working:
 | Less federal tax | $3,297 | $9,268 | $14,470 | $14,470 | $16,131 |
 | Less Ontario tax | $864 | $3,997 | $6,405 | $8,686 | $8,686 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $600 | $750 | $13,302 | $39,153 | $98,804 |
+| Tax after the example | $450 | $750 | $7,728 | $31,961 | $91,106 |
+| Less federal tax | $0 | $0 | $3,900 | $4,347 | $4,619 |
+| Less Ontario tax | $0 | $0 | $1,674 | $2,845 | $3,079 |
+| Lower Ontario Health Premium | $150 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it

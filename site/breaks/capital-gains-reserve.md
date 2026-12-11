@@ -12,6 +12,7 @@
 - Law: [Income Tax Act, s. 40(1)(a)(iii)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html)
 - Returns that used line 12700: 3,159,460 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $25 million projected for 2026
+- KNOWN PROBLEM, NOT FIXED (K71, major): Every deferred figure is labeled tax put off until the money comes out, including a computer write-off and a capital-gains reserve, where nothing is withdrawn from a plan. The Employer Health Tax exemption uses the corporate phrase personal tax still applies when the money is paid out. The prompt orders the agent to recite that phrase, so a consultant is told a payroll-tax exemption is not theirs. Suggested fix: Use separate nature_words for plan deferral, timing of capital-cost allowance or reserves, and payroll taxes. Keep the corporate payout warning on income-tax entries only.
 
 When you sell property and get paid over several years, you can claim a reserve for the part of the gain tied to money you have not yet received. That spreads the gain over as many as five years: the year of sale and up to four more. Sales of family farm or fishing property or small business shares to your child, and sales to an employee ownership trust, can spread over 10 years. You complete Form T2017. This defers tax and can keep you in lower brackets.
 

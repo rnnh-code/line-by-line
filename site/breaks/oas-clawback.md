@@ -10,7 +10,7 @@
 - Who does it: you
 - Where to claim: T1 lines 23500 and 42200 (repayment), using the Federal Worksheet. Form T1213(OAS) asks Service Canada to withhold less
 - Law: [Income Tax Act, s. 180.2](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-180.2.html)
-- Needed for the figure: only the extra from repaying less OAS; the RRSP's own saving is separate
+- Needed for the figure: the whole saving from the RRSP deduction, including OAS you no longer repay; at $40,000 and $75,000 no OAS is repaid, so it is just the RRSP saving
 
 Old Age Security is clawed back through a 15% recovery tax once your net income is above a yearly threshold: $95,323 for 2026. For each dollar over the line you repay 15 cents, up to the whole pension. You report the repayment on lines 23500 and 42200, and Service Canada also withholds it from your monthly OAS payments starting the following July. Lowering net income, for example with an RRSP deduction or pension splitting, reduces the repayment by 15 cents per dollar.
 
@@ -36,6 +36,7 @@ Anyone who receives OAS and whose net income before adjustments is above the thr
 
 What the figure is: tax put off until the money comes out, not saved for good. Example person: a single person aged 66 with $9,150 of OAS inside the income shown and no employment income.
 At $120,000 on line 23400 you repay $3,702 of OAS before the deduction and $2,202 after, so $1,500 less OAS is repaid. The repayment is deducted on line 23500, so net and taxable income fall from $116,298 to $107,798: $8,500, not $10,000. Income tax falls by $3,061, so the move is worth $4,561 in all, against $3,881 for the same deduction with no OAS: the OAS adds $680. At $40,000 and $75,000 no OAS is repaid, and at $180,000 and $300,000 all of it is repaid either way, so both rows match. The RRSP part is tax put off until you withdraw, and a later withdrawal can bring the repayment back. The figure ignores the age amount, which also changes.
+Do not add this figure to other entries' figures. It uses the same room or the same credit as rrsp-deduction, so it is the same money.
 
 Working:
 

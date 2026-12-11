@@ -12,6 +12,7 @@
 - Law: [Income Tax Act, s. 146.6](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.6.html)
 - Returns that used line 20805: 834,360 for 2024, counting every kind of claim on that line
 - Needed for the figure: only if you have not owned a home recently
+- KNOWN PROBLEM, NOT FIXED (K54, major): The only action specified in either row is contributing and deducting. That fixes this year's tax reduction, but the permanent-saving label also requires a qualifying withdrawal. A person who transfers the balance to an RRSP and later takes a taxable withdrawal can satisfy the entire printed scenario. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html) Suggested fix: Add the assumed qualifying home withdrawal to both priced scenarios and their short-form condition. Explain the deferral outcome alongside the rollover option.
 
 A first home savings account gives you an RRSP-style deduction going in and a tax-free withdrawal coming out. You can contribute up to $8,000 a year, and you can carry forward up to $8,000 of unused contribution room. Deductions are a separate matter: contributions you make but do not deduct yet carry forward to later years, even after the account closes. Over your lifetime the most you can deduct is $40,000. Withdrawals to buy a qualifying first home are not taxed and need not be repaid.
 

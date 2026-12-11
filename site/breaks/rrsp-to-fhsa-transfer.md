@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: No deduction. Give Form RC720 to your financial institution and report the account on Schedule 15
 - Law: [Income Tax Act, s. 146.6](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.6.html)
+- KNOWN PROBLEM, NOT FIXED (K75, major): Advertises $1,924 to $4,282 as 'tax saved' (including on the homepage Bolder moves card for renters) by comparing the transfer to a taxable RRSP withdrawal at working rates, hiding that the transfer gives $0 deduction, permanently burns RRSP room, and loses out to fresh FHSA cash or the Home Buyers' Plan. Suggested fix: Remove the headline dollar figure (move to worth: null with a worked comparison against fresh FHSA cash and the HBP) or add it to data-plain and add a watch-out comparing all three routes.
 
 You can move RRSP money directly into your FHSA without tax, as long as the amount fits within your unused FHSA participation room, which is $8,000 in your first FHSA year. You already took the deduction when you contributed to the RRSP, and the transfer gives no new one. The money can later come out of the FHSA tax-free for a qualifying first home, without repayment. Taking it out yourself and contributing it instead is taxed.
 

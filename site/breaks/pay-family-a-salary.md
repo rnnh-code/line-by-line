@@ -11,6 +11,7 @@
 - Where to claim: Form T2125, line 9060 (salaries, wages and benefits)
 - Law: [Income Tax Act, s. 67](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.html)
 - Needed for the figure: needs a business and real work done at a fair wage
+- KNOWN PROBLEM, NOT FIXED (K59, major): The note counts the new salary's CPP cost in one direction and overlooks the proprietor's lower self-employed CPP. At $40,000, reducing profit by $20,000 removes $2,380 of self-employed CPP before any further payroll-expense deduction. Both halves on the spouse's $20,000 salary total $1,963.50. Household CPP falls in this column. (source: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html) Suggested fix: Keep the table labelled income-tax-only. Explain both CPP changes and state why their net direction can reverse across income levels. Treat any applicable EI separately.
 
 If your spouse, common-law partner or child does real work your business needs, you can deduct the salary you pay them. They report it as income, often at a lower tax rate than yours. CRA allows the deduction when you pay the salary, the work is necessary to earn business income, and the amount is reasonable for the person's age and equals what you would pay someone else. Report it on a T4 slip like any other employee.
 

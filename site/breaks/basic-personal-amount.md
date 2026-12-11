@@ -11,6 +11,7 @@
 - Where to claim: T1 line 30000 (federal) and ON428 line 58040 on the 2025 form (Ontario). Ontario: ON428 line 58040
 - Law: [Income Tax Act, s. 118(1)(c); Taxation Act, 2007 (Ontario)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html)
 - Returns that used line 30000: 31,525,730 for 2024, counting every kind of claim on that line
+- KNOWN PROBLEM, NOT FIXED (K58, major): The $656 label conflicts with the entry's own $180,000 result. The $12,989 Ontario amount removes $655.94 of basic tax and about $367.33 of surtax, or $1,023.27 of Ontario tax. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html) Suggested fix: Label $655.94 as the basic credit before surtax. Split the local working into federal credit, Ontario basic credit and surtax reduction.
 
 The basic personal amount is a credit every resident of Canada can claim without receipts. For 2026 the federal amount is up to $16,452, which cuts federal tax by up to $2,303 at the 14% credit rate. Ontario adds a credit of 5.05% of $12,989, worth up to $656. High earners get less federal amount: it falls toward $14,829 once net income passes $181,440.
 

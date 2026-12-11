@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form ON479 line 2 (box 63050) with Schedule ON479-A, on the 2025 form. Ontario: ON479 line 63050
 - Law: [Taxation Act, 2007 (Ontario), s. 103.0.2](https://www.ontario.ca/laws/statute/07t11)
+- KNOWN PROBLEM, NOT FIXED (K70, major): The prompt says never add figures from different entries. The child-care note says the deduction and the CARE credit add because they come from the same fees. CARE's worth ($4,720 at $40,000, $3,280 at $75,000) is also the 2025 form's rates, assumed unchanged for 2026, with no machine-readable flag. A parent is either under-told by thousands or quoted an assumed table as law. Suggested fix: Add the same-fees exception to the prompt, and set a field such as rates_assumed_from: 2025 so the worth array is not recited as enacted 2026 law.
 
 Ontario's CARE credit pays you back a share of the child care expenses you deduct federally. The share is 75% at family income up to $20,000 and drops in steps to 0% above $150,000. That means up to $6,000 for a child under 7, $3,750 for a child aged 7 to 16 and $8,250 for a child with a severe disability. It is refundable, so you get it even if you owe no tax. You must be able to claim the child care expenses deduction.
 

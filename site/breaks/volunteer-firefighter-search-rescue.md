@@ -65,7 +65,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes to merge the two credits into one 14% credit on $6,000 from 2027. Hours from both kinds of service already count together toward the 200. (proposed in a budget or plan, not yet in any bill)
+Budget 2026 proposes to merge the two credits into one 14% credit on $6,000 from 2027. Hours from both kinds of service already count together toward the 200. (proposed in a bill that has not passed)
 
 ## Related
 
@@ -78,5 +78,6 @@ Budget 2026 proposes to merge the two credits into one 14% credit on $6,000 from
 [2] Canada Revenue Agency: "You completed at least 200 hours of eligible volunteer firefighting services or eligible search and rescue volunteer services in the year ... However, if you choose to claim this exemption, you cannot claim the VFA or SRVA." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-31220-volunteer-firefighters-amount-line-31240-search-rescue-volunteers-amount.html
 [3] Department of Finance Canada: "The Volunteer Firefighters Tax Credit and the Search and Rescue Volunteers Tax Credit are each 14-per-cent non-refundable tax credits calculated on an amount of $6,000." https://budget.canada.ca/2026/report-rapport/tm-mf-en.html
 [4] Justice Laws Website: "there may be deducted the amount determined by multiplying $6,000 by the appropriate percentage for the taxation year if the individual" https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.06.html
+[5] Parliament of Canada: "combining the Volunteer Firefighters Tax Credit and Search and Rescue Volunteers Tax Credit" https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form ON428 lines 74 to 80, with number of children at box 60969 and impaired dependants at box 60970 (2025 form). Ontario: ON428 line 80
 - Law: [Taxation Act, 2007 (Ontario), s. 20](https://www.ontario.ca/laws/statute/07t11)
+- KNOWN PROBLEM, NOT FIXED (K60, major): The $864 result assumes the parent can claim both children and receives $500 of LIFT. The entry gives neither marital status nor partner income. A $40,000 employee married to a $50,000 employee cannot claim the child amounts and also fails the family LIFT test. Both households fit the scenario. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html) (source: https://www.ontario.ca/page/low-income-workers-tax-credit) Suggested fix: Specify a single parent, the credits already claimed, and the same baseline on both returns. Replace the fixed $864 input with the resulting before-and-after Ontario tax.
 
 The Ontario tax reduction removes or trims provincial tax for low-income filers and families. For 2026 you get $300 plus $554 for each dependent child aged 18 or under and each dependant with an impairment, and $554 more for a child with an impairment. The total is doubled and your Ontario tax is subtracted from it. If the result is positive, that is your reduction. A parent with two children can owe no Ontario tax at about $40,000 of income.
 

@@ -11,6 +11,7 @@
 - Where to claim: T1 line 45300, on Schedule 6
 - Law: [Income Tax Act, s. 122.7](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.7.html)
 - Returns that used line 45300: 2,912,610 for 2024, counting every kind of claim on that line
+- KNOWN PROBLEM, NOT FIXED (K52, major): Net income and DTC eligibility do not determine the supplement. The example starts at the full $860 without saying how much of the $40,000 is working income. Using the published Schedule 6 phase-in, $2,000 of work plus $38,000 of other income gives $229.50 before the $225.75 phase-out, leaving about $4. (source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-s6/5000-s6-25e.pdf) Suggested fix: Specify that all income in this example is employment income. Show the earnings phase-in, the $860 cap and the adjusted-income phase-out in the working.
 
 If you work on a low income and have an approved disability tax credit certificate, the Canada Workers Benefit adds a disability supplement of up to $860 for 2026. You need at least $1,150 of working income. The supplement starts to shrink at adjusted net income of $38,495 for a single person and $50,377 for a family. It is refundable, so you get it even if you owe no tax.
 

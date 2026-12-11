@@ -81,7 +81,7 @@ Working for the second row:
 
 ## What changes in 2027
 
-Budget 2026 proposes that apprentice vehicle mechanics claim all their tool costs under their own deduction, and stop using the tradesperson's deduction for those tools. (proposed in a budget or plan, not yet in any bill)
+Budget 2026 proposes that apprentice vehicle mechanics claim all their tool costs under their own deduction, and stop using the tradesperson's deduction for those tools. (proposed in a bill that has not passed)
 
 ## Related
 
@@ -98,5 +98,6 @@ Budget 2026 proposes that apprentice vehicle mechanics claim all their tool cost
 [4] Department of Finance Canada: "Budget 2026 proposes to allow apprentice vehicle mechanics to deduct all eligible expenses under the apprentice vehicle mechanics' tools deduction. ... Apprentice vehicle mechanics' tools would no longer qualify for the deduction for tradespeople's tool expenses." https://budget.canada.ca/2026/report-rapport/tm-mf-en.html
 [5] Justice Laws Website: "(s) if the taxpayer is employed as a tradesperson at any time in the taxation year, the lesser of $1,000 and the amount determined by the formula" https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html
 [6] Canada Revenue Agency: "If you do not want to claim the maximum deduction, you can carry forward the unused amount for use against income earned in a future year." https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4044/employment-expenses.html
+[7] Parliament of Canada: "simplifying the Apprentice Vehicle Mechanics' Tools Deduction" https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

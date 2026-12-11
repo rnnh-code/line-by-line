@@ -29,7 +29,7 @@ Self-employed people actively engaged in their business, where self-employment i
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | You are self-employed with no job income, and your net business income before this expense is the income shown. Your spouse earns $50,000 from a job. You have no employees and pay $3,000 a year for a plan that covers you and your spouse. The figure is the couple's tax before and after | $662 | $1,040 | $1,300 | $1,349 | $1,606 |
-| A plan covering you, your spouse and two children under 18, at the $4,500 limit. You claim the children for Ontario's tax reduction | $780 | $1,484 | $1,868 | $2,024 | $2,409 |
+| A plan covering you, your spouse and two children under 18, at the $4,500 limit. The children go on the return of whichever of you has the higher net income for Ontario's tax reduction: your spouse at $40,000, you at the other incomes | $1,007 | $1,484 | $1,868 | $2,024 | $2,409 |
 
 What the figure is: tax saved. Example person: a self-employed person with no employment income, whose spouse earns $50,000 from a job.
 The deduction lowers your business income, so only your return changes; your spouse's tax is the same both ways. With two children, Ontario's tax reduction already cuts your tax at lower incomes, so the deduction has less tax to reduce. It also lowers the profit your CPP is based on, a saving this figure leaves out.
@@ -53,14 +53,14 @@ Working for the second row:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You: tax without the example | $3,747 | $14,015 | $28,603 | $55,117 | $115,923 |
-| You: tax with the example | $2,967 | $12,530 | $26,734 | $53,093 | $113,514 |
-| Your spouse: tax without the example | $7,166 | $7,166 | $7,166 | $7,166 | $7,166 |
-| Your spouse: tax with the example | $7,166 | $7,166 | $7,166 | $7,166 | $7,166 |
-| Tax before the example | $10,912 | $21,181 | $35,769 | $62,282 | $123,089 |
-| Tax after the example | $10,132 | $19,696 | $33,900 | $60,259 | $120,680 |
+| You: tax without the example | $5,111 | $14,015 | $28,603 | $55,117 | $115,923 |
+| You: tax with the example | $4,104 | $12,530 | $26,734 | $53,093 | $113,514 |
+| Your spouse: tax without the example | $6,219 | $7,166 | $7,166 | $7,166 | $7,166 |
+| Your spouse: tax with the example | $6,219 | $7,166 | $7,166 | $7,166 | $7,166 |
+| Tax before the example | $11,330 | $21,181 | $35,769 | $62,282 | $123,089 |
+| Tax after the example | $10,322 | $19,696 | $33,900 | $60,259 | $120,680 |
 | Less federal tax | $630 | $922 | $1,085 | $1,170 | $1,485 |
-| Less Ontario tax | $0 | $412 | $783 | $854 | $924 |
+| Less Ontario tax | $227 | $412 | $783 | $854 | $924 |
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 

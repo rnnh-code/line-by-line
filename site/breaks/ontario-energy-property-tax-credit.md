@@ -11,6 +11,7 @@
 - Where to claim: Form ON-BEN, filed with your return. For the 2026 return it applies to July 2027 to June 2028
 - Law: [Taxation Act, 2007 (Ontario)](https://www.ontario.ca/laws/statute/07t11)
 - Needed for the figure: lower and middle incomes; set by last year's return
+- KNOWN PROBLEM, NOT FIXED (K85, minor): The $623.94 example exceeds the automatic lump-sum threshold, but even that renter can elect a single end-of-year payment. Readers with a combined Trillium entitlement of $500 or less normally receive one payment in the first payment month. (source: https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html) Suggested fix: Say the table shows annual entitlement, give the default payment schedule, and identify the lump-sum threshold and election.
 
 The Ontario energy and property tax credit helps low and moderate-income Ontarians with property tax, rent and the sales tax on energy. For July 2026 to June 2027 the maximum is $1,307, or $1,488 if you were 64 or older on December 31, 2025. You apply on Form ON-BEN with your tax return. The CRA pays it monthly as part of the Ontario Trillium Benefit.
 

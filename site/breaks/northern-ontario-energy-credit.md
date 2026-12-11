@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form ON-BEN, filed with your return
 - Law: [Taxation Act, 2007 (Ontario)](https://www.ontario.ca/laws/statute/07t11)
+- KNOWN PROBLEM, NOT FIXED (K64, major): The step promises monthly payments. The $75,000 example gives $193.56 of annual NOEC. If that is the couple's only Trillium entitlement, CRA issues one payment because the combined annual amount is $500 or less. (source: https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/2026-northern-ontario-energy-credit-noec-calculation-sheet-married-common-law-individuals-who-have-have-not-children.html) Suggested fix: Identify the displayed figure as an annual entitlement. State the combined-benefit payment rule and specify that the example couple paid qualifying housing costs and remained eligible throughout the benefit year.
 
 The Northern Ontario energy credit helps with higher home energy costs in the north. For July 2026 to June 2027 the maximum is $189 for a single person with no children and $290 for couples and single parents. It shrinks by 1% of income above $50,833 for a single person, or $65,356 for a family. You apply on Form ON-BEN with your return, and it is paid with the Ontario Trillium Benefit.
 
