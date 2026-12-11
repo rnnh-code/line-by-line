@@ -1,4 +1,4 @@
-# Line by Line: what the data fields mean
+# Ontario Tax Breaks for AI: what the data fields mean
 
 Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General information, not tax advice. No tax professional has reviewed it.
 
@@ -14,7 +14,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 ## Fields on every entry
 
 - `slug`: the entry's id. `breaks/<slug>.md` and `breaks/<slug>.html` are its pages.
-- `kind`: deduction, credit, refundable credit, benefit, exemption, registered plan, deferral, rebate, rate, or strategy. A `strategy` is a legal planning move that no form names.
+- `kind`: deduction, credit, refundable credit, benefit, exemption, registered plan, deferral, rebate, rate, or strategy. A `strategy` is a planning move that no form names.
 - `status`: `law`, `proposed` (in a bill or budget that has not passed; do not treat as available) or `ended` (gone; listed so nobody claims it).
 - `status_note`: required when status is proposed or ended. On a `law` entry it flags a part that is still in a bill or changed during the year. Read it out to the user.
 - `has_pending_note`: true when a `law` entry's `status_note` flags a part that is not law yet. `has_proposed_2027_change`: true when its `in_2027` change is only proposed.
