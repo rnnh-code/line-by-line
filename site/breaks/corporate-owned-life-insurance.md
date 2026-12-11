@@ -48,7 +48,7 @@ No single figure: the result depends on your age and health, the policy price, t
 
 ## What changes in 2027
 
-Budget 2026 proposes to drop the requirement to file a certified copy of the directors' resolution with a capital dividend election. It is not yet law. (proposed)
+Budget 2026 proposes to drop the requirement to file a certified copy of the directors' resolution with a capital dividend election. It is not yet law. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

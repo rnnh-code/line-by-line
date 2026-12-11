@@ -52,7 +52,7 @@ There is no single saving. The frozen preferred shares keep today's value in you
 
 ## What changes in 2027
 
-Bill C-31, not yet law, would widen the 21-year anti-avoidance rule to indirect transfers of trust property to other trusts, for transfers on or after Budget Day, November 4, 2025. (proposed)
+Bill C-31, not yet law, would widen the 21-year anti-avoidance rule to indirect transfers of trust property to other trusts, for transfers on or after Budget Day, November 4, 2025. (proposed in a bill that has not passed)
 
 ## Related
 

@@ -46,6 +46,17 @@ Working:
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $3,961 | $13,365 | $27,953 | $54,467 | $115,273 |
+| Less federal tax | $650 | $650 | $650 | $650 | $650 |
+| Less Ontario tax | $0 | $0 | $0 | $0 | $0 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Give by December 31, 2026** Only contributions made in the year count for that year's return.

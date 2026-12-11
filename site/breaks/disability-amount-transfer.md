@@ -46,6 +46,17 @@ Working:
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $1,443 | $11,155 | $25,431 | $51,944 | $112,978 |
+| Tax after the example | $450 | $7,808 | $22,003 | $48,343 | $109,377 |
+| Less federal tax | $993 | $2,292 | $2,292 | $2,292 | $2,292 |
+| Less Ontario tax | $0 | $1,054 | $1,135 | $1,309 | $1,309 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Confirm the person has DTC approval for 2026** Their disability tax credit certificate (Form T2201) must be approved for the year.

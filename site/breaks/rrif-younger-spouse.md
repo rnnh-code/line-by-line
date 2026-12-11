@@ -50,7 +50,7 @@ This is tax put off, not tax saved. Take a $500,000 RRIF owned by someone aged 7
 
 ## What changes in 2027
 
-Budget 2026 proposes merging the RRSP and RRIF into one 'RRSP for life'. It is a consultation only, with comments due January 8, 2027. (announced)
+Budget 2026 proposes merging the RRSP and RRIF into one 'RRSP for life'. It is a consultation only, with comments due January 8, 2027. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

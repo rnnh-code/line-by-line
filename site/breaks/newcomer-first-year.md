@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Date of entry on page 1 of the T1; benefits on Form RC151 (groceries and essentials) or Form RC66 with RC66SCH (child benefit)
 - Law: [Income Tax Act, s. 128.1(1)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-128.1.html)
-- KNOWN PROBLEM, NOT FIXED (K02, major): The example uses full basic personal amounts without stating the pre-arrival income needed to establish entitlement. At $40,000 the displayed after-tax bill is $5,111. With prorated basic amounts for 184 of 365 days, the same bill is about $6,578. The choice can also change the saving when surtax applies. (source: https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/newcomers-canada-immigrants/completing-return-newcomers.html) Suggested fix: Specify Canadian-source and world income before July 1, apply the corresponding credit entitlement and show the calculation on each side of the sale.
 
 Canada taxes your income from all countries, but only from the day you became a resident. Most credits are prorated by the days you lived here. Property you owned on arrival gets a new cost equal to its value that day, so gains from before you arrived are never taxed in Canada. Apply for the Canada Child Benefit and the groceries and essentials benefit as soon as you arrive, before your first return. TFSA room starts only in the year you arrive. An RRSP deduction generally waits past your first return. Moving costs into Canada are generally not deductible.
 
@@ -29,18 +28,18 @@ People who became residents of Canada for income tax purposes in 2026. For most 
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You become a resident of Canada on July 1, 2026. The job income shown is what you earn in Canada after you arrive. You arrive with shares that cost you $50,000 abroad and are worth $80,000 that day, then sell them in 2026 for $80,000. The $30,000 gain from before you arrived is not taxed in Canada. | $3,053 | $4,447 | $6,511 | $7,192 | $8,029 |
+| You become a resident of Canada on July 1, 2026, so you are resident 184 of 365 days. Before arriving you earned income abroad and none in Canada, so your federal and Ontario basic personal amounts are prorated to 184/365. The job income shown is what you earn in Canada after you arrive. You arrive with shares that cost you $50,000 abroad and are worth $80,000 that day, then sell them in 2026 for $80,000. The $30,000 gain from before you arrived is not taxed in Canada. | $3,053 | $4,448 | $6,511 | $7,172 | $8,029 |
 
-What the figure is: tax saved. Example person: a newcomer who became resident on July 1, 2026, single, earning the job income shown in Canada after arriving.
-This is tax you never owe, not a deferral, and it applies only to property worth more than you paid. A newcomer who arrives part-way through the year gets no Ontario low-income workers credit, so the figure leaves it out. It uses full-year rates as a simplification for a part-year resident, and another country may still tax the gain.
+What the figure is: tax saved. Example person: a newcomer who became resident on July 1, 2026, single, with only foreign income before arriving and the job income shown in Canada after.
+This is tax you never owe, not a deferral, and it applies only to property worth more than you paid. The basic personal amounts are prorated on both sides because your Canadian-source income before July 1 was under 90% of your world income for that part of the year; if it was 90% or more you would get them in full, and the figure could differ. A newcomer who arrives part-way through the year gets no Ontario low-income workers credit, so the figure leaves it out, and another country may still tax the gain.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $8,164 | $18,462 | $35,114 | $62,309 | $123,952 |
-| Tax after the example | $5,111 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Less federal tax | $2,100 | $3,075 | $3,900 | $4,347 | $4,950 |
+| Tax before the example | $9,631 | $19,930 | $36,764 | $63,939 | $125,489 |
+| Tax after the example | $6,578 | $15,482 | $30,252 | $56,766 | $117,460 |
+| Less federal tax | $2,100 | $3,075 | $3,900 | $4,327 | $4,950 |
 | Less Ontario tax | $803 | $1,372 | $2,611 | $2,845 | $3,079 |
 | Lower Ontario Health Premium | $150 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |

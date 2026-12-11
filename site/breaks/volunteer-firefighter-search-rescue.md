@@ -65,7 +65,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes to merge the two credits into one 14% credit on $6,000 from 2027. Hours from both kinds of service already count together toward the 200. (proposed)
+Budget 2026 proposes to merge the two credits into one 14% credit on $6,000 from 2027. Hours from both kinds of service already count together toward the 200. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

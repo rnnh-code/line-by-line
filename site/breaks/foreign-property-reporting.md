@@ -52,7 +52,7 @@ This is a reporting duty with no tax saving. The cost of missing it is the penal
 
 ## What changes in 2027
 
-Budget 2026 proposes to raise the filing threshold to $200,000 and the simplified reporting limit to $500,000 for tax years ending after 2026. (proposed)
+Budget 2026 proposes to raise the filing threshold to $200,000 and the simplified reporting limit to $500,000 for tax years ending after 2026. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

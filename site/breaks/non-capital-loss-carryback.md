@@ -11,7 +11,6 @@
 - Where to claim: Form T1A to carry a loss back; T1 line 25200 to claim an earlier loss
 - Law: [Income Tax Act, s. 111(1)(a)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html)
 - Returns that used line 25200: 44,010 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K15, major): The example expressly allows carryback to 2023 to 2025, yet every refund uses the 2026 schedule. The federal component alone on a $20,000 reduction wholly inside the first bracket differs by $100 between 2025 and 2026, before Ontario interactions. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/all-years.html) Suggested fix: Price the loss against one named prior year and keep that year's net income unchanged when recalculating taxable income.
 
 If a business, rental or employment loss is bigger than your other income for the year, the extra is a non-capital loss. You can carry it back 3 years or forward 20 years and deduct it from taxable income in those years. To carry it back, file Form T1A with your return or by itself. To use an old loss now, claim it on line 25200. A 2026 loss can go back to 2023, 2024 and 2025.
 
@@ -30,21 +29,22 @@ Anyone whose 2026 net income on line 23600 is negative because of a loss from a 
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You carry a $20,000 business loss back to a year when your income was at this level. The loss comes off that year's taxable income on line 25200. | $4,114 | $5,851 | $7,082 | $8,994 | $10,706 |
+| You carry a $20,000 business loss from 2026 back to 2025, when you were a single Ontario employee earning the level shown. The loss comes off your 2025 taxable income on line 25200 | $4,226 | $5,938 | $7,341 | $9,057 | $10,706 |
 
-What the figure is: tax saved. Example person: a person who was a single Ontario employee in the earlier year and now has a business loss.
-Uses 2026 rates as a stand-in. The refund comes from the earlier year's tax at that year's rates. The carryback lowers taxable income, not net income, so benefits and credits that were set by that year's net income do not change.
+What the figure is: tax saved. Example person: a person who was a single Ontario employee in 2025 and has a business loss in 2026.
+The refund is on your 2025 return, worked out at 2025 rates: 14.5% for the first federal bracket that year. You could carry the loss to 2023 or 2024 instead, and the refund would differ at those years' rates and income. The carryback lowers taxable income, not net income, so benefits and credits set by 2025 net income do not change.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $497 | $8,164 | $21,521 | $46,123 | $105,217 |
-| Less federal tax | $2,800 | $3,871 | $4,263 | $5,200 | $6,600 |
-| Less Ontario tax | $864 | $1,830 | $2,820 | $3,794 | $4,106 |
+| Tax before the example | $4,788 | $14,394 | $29,273 | $55,857 | $116,906 |
+| Tax after the example | $561 | $8,457 | $21,932 | $46,799 | $106,200 |
+| Less federal tax | $2,900 | $3,958 | $4,389 | $5,264 | $6,600 |
+| Less Ontario tax | $876 | $1,830 | $2,952 | $3,794 | $4,106 |
 | Lower Ontario Health Premium | $450 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+All figures above are at 2025 rates, on the 2025 return.
 
 ## How to claim it
 
@@ -82,5 +82,6 @@ Working:
 [6] Canada Revenue Agency: "Calculate your tax on taxable income using the chart in Part A." https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html
 [8] Canada Revenue Agency: "| Net capital loss | Carry back: three years Carry forward: indefinitely | Limited to taxable capital gains in the year" https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/capital-losses-deductions.html
 [7] Canada Revenue Agency: "Form to ask for the application of a loss from the current year, to any of the three previous years." https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t1a.html
+[9] Canada Revenue Agency: "The federal tax rate decreased from 15% to 14% on July 1, 2025, making the tax rate 14.5% for 2025." https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/last-year.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

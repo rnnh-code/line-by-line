@@ -46,6 +46,17 @@ Working:
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $2,729 | $9,862 | $21,017 | $40,584 | $97,824 |
+| Less federal tax | $1,008 | $2,768 | $4,591 | $8,424 | $11,157 |
+| Less Ontario tax | $724 | $1,235 | $2,995 | $6,109 | $6,941 |
+| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Join a PRPP** Ask your employer if it offers one, or find a registered PRPP administrator if you are self-employed.

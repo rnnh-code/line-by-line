@@ -59,7 +59,7 @@ These are corporate credits, the same at every personal income level. If you cla
 
 ## What changes in 2027
 
-Budget 2026 proposes to expand SR&ED to cover regulatory-approval testing and the cost of registering intellectual property. It is not yet law. (proposed)
+Budget 2026 proposes to expand SR&ED to cover regulatory-approval testing and the cost of registering intellectual property. It is not yet law. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

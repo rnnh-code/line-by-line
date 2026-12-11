@@ -49,7 +49,7 @@ This does not cut your tax. It gives you until June 15, 2027 to file while the p
 
 ## What changes in 2027
 
-Budget 2026 proposes to move the filing and balance-due dates to May 15 for all individuals, starting with the 2027 tax year, so your 2027 return would be due in 2028. (proposed)
+Budget 2026 proposes to move the filing and balance-due dates to May 15 for all individuals, starting with the 2027 tax year, so your 2027 return would be due in 2028. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

@@ -59,7 +59,7 @@ Working: the figure is worked out apart from the model person's tax bill, in the
 
 ## What changes in 2027
 
-Budget 2026 proposes giving you the year of sale plus three more calendar years to buy replacement shares, for sales from January 1, 2027. (proposed)
+Budget 2026 proposes giving you the year of sale plus three more calendar years to buy replacement shares, for sales from January 1, 2027. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

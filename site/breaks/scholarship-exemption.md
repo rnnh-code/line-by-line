@@ -55,7 +55,7 @@ Working: the figure is worked out apart from the model person's tax bill, in the
 
 ## What changes in 2027
 
-Budget 2026 proposes that employer or other arm's-length help with a program would no longer stop the program from qualifying for the exemption. (proposed)
+Budget 2026 proposes that employer or other arm's-length help with a program would no longer stop the program from qualifying for the exemption. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

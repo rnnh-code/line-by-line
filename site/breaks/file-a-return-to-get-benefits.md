@@ -51,7 +51,7 @@ A single adult with no income who files collects $445 a year of the Canada Groce
 
 ## What changes in 2027
 
-Bill C-31 would let the CRA file returns for some lower-income people after a 90-day review notice. It is in Senate committee and is not law. (proposed)
+Bill C-31 would let the CRA file returns for some lower-income people after a 90-day review notice. It is in Senate committee and is not law. (proposed in a bill that has not passed)
 
 ## Related
 

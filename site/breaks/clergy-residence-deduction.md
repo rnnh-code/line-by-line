@@ -65,7 +65,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes an optional flat $1,000 for each eligible month, up to $12,000 a year, instead of the detailed method. (proposed)
+Budget 2026 proposes an optional flat $1,000 for each eligible month, up to $12,000 a year, instead of the detailed method. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

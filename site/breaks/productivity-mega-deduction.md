@@ -49,7 +49,7 @@ Illustrative only. Under the proposal you would deduct the whole cost of eligibl
 
 ## What changes in 2027
 
-The write-off is proposed as permanent, so it would also cover eligible property you acquire in 2027 and later. (proposed)
+The write-off is proposed as permanent, so it would also cover eligible property you acquire in 2027 and later. (proposed in a bill that has not passed)
 
 ## Related
 

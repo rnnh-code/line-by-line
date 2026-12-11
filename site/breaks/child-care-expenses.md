@@ -46,6 +46,17 @@ Working:
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $1,443 | $11,155 | $25,431 | $51,944 | $112,978 |
+| Tax after the example | $300 | $7,361 | $21,411 | $46,998 | $107,090 |
+| Less federal tax | $993 | $2,255 | $2,418 | $2,860 | $3,630 |
+| Less Ontario tax | $0 | $1,389 | $1,602 | $2,087 | $2,258 |
+| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Collect receipts** The person or organization who looked after the child must give you a receipt showing the services. For an individual, the receipt must show their social insurance number.

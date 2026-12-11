@@ -45,6 +45,17 @@ Working:
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $1,811 | $11,215 | $25,803 | $52,317 | $113,123 |
+| Less federal tax | $2,800 | $2,800 | $2,800 | $2,800 | $2,800 |
+| Less Ontario tax | $0 | $0 | $0 | $0 | $0 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Confirm who qualifies** The renovated home must be for a person age 65 or older at year end, or one eligible for the disability tax credit.
@@ -67,7 +78,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes an optional one-time flat claim of $1,000 instead of actual expenses. The text gives no start year. (proposed)
+Budget 2026 proposes an optional one-time flat claim of $1,000 instead of actual expenses. The text gives no start year. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

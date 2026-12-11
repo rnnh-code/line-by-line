@@ -17,7 +17,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 - `kind`: deduction, credit, refundable credit, benefit, exemption, registered plan, deferral, rebate, rate, or strategy. A `strategy` is a planning move that no form names.
 - `status`: `law`, `proposed` (in a bill or budget that has not passed; do not treat as available) or `ended` (gone; listed so nobody claims it).
 - `status_note`: required when status is proposed or ended. On a `law` entry it flags a part that is still in a bill or changed during the year. Read it out to the user.
-- `has_pending_note`: true when a `law` entry's `status_note` flags a part that is not law yet. `has_proposed_2027_change`: true when its `in_2027` change is only proposed.
+- `has_pending_note`: true when a `law` entry's `status_note` flags a part that is not law yet. `has_proposed_2027_change`: true when its `in_2027` change is proposed and not law, whether the entry itself is law or proposed.
 - `jurisdiction`: federal, ontario, or federal+ontario.
 - `for`: who it fits. Values: everyone, employee, self-employed, business owner, investor, parent, senior, student, homeowner, home buyer, renter, low income, caregiver, disability, farmer, donor, landlord, newcomer. `self-employed` means an unincorporated business on the personal return. `business owner` covers both that and an owner of a corporation; the entry's `who` text says which.
 - `summary`, `answer`, `who`: plain-language text. `who` is the eligibility rule.
@@ -28,7 +28,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 - `law`: `cite` and `url` of the statute or regulation.
 - `steps`: what to do, in order. `steps[0]` is the first step.
 - `watch_outs`: the ways it goes wrong. `watch_outs[0]` is the main one.
-- `in_2027`: what changes next year. `status` is `law` (a passed statute fixes it), `announced` (the tax agency has published the figure under an indexing formula already in law, or a government has announced it with no statute yet; the line says which) or `proposed` (in a bill that has not passed).
+- `in_2027`: what changes next year. `status` is `law` (a passed statute fixes it), `announced` (the tax agency has published the figure under an indexing formula or rate rule already in law, so nothing more needs to pass) or `proposed` (not law). A `proposed` change has `stage`: `bill` (in a bill before Parliament that has not passed) or `budget` (only in a budget, a consultation or a government announcement, not yet in any bill).
 - `sources`: `n` (counting from 1), `url`, `publisher`, `quote`. Each quote was matched to its page by script. A quote containing "..." or " | " joins pieces that were each found on the page but are not side by side there.
 - `related`: slugs of related entries.
 - `care` (planning moves that are law): the site's own label, `routine`, `needs care` or `get advice first`. `catch` is the main risk in one sentence.

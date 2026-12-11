@@ -60,7 +60,7 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 
 ## What changes in 2027
 
-Budget 2026 proposes a one-time supplement in early 2027 of up to $223 per adult, $117 per child and $117 for the single supplement. It is not yet in a bill. (proposed)
+Budget 2026 proposes a one-time supplement in early 2027 of up to $223 per adult, $117 per child and $117 for the single supplement. It is not yet in a bill. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

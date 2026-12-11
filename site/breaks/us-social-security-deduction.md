@@ -45,6 +45,17 @@ Working:
 | Lower Ontario Health Premium | $45 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $3,032 | $11,641 | $25,597 | $51,744 | $111,908 |
+| Less federal tax | $1,050 | $1,538 | $1,700 | $1,950 | $2,475 |
+| Less Ontario tax | $379 | $686 | $1,306 | $1,423 | $1,540 |
+| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Report the full benefit** Include your US Social Security benefits, and any US Medicare premiums paid for you, in income on line 11500 in Canadian dollars.

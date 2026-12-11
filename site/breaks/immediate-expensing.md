@@ -49,6 +49,17 @@ Working:
 | Lower Ontario Health Premium | $15 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $5,111 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $3,056 | $10,900 | $24,722 | $50,620 | $110,570 |
+| Less federal tax | $1,400 | $2,050 | $2,213 | $2,600 | $3,300 |
+| Less Ontario tax | $505 | $915 | $1,668 | $1,897 | $2,053 |
+| Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **List what you bought** Note the date you bought each asset, the date it became available for use, and its CCA class.
@@ -72,7 +83,7 @@ Working:
 
 ## What changes in 2027
 
-Under current law the 100% write-off for Classes 44, 46 and 50 ends for property available for use after 2026, and the proposed permanent Productivity Mega Deduction would cover property you buy in 2027 and later. (proposed)
+Under current law the 100% write-off for Classes 44, 46 and 50 ends for property available for use after 2026, and the proposed permanent Productivity Mega Deduction would cover property you buy in 2027 and later. (proposed in a bill that has not passed)
 
 ## Related
 

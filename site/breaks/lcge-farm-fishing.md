@@ -60,7 +60,7 @@ Working: the figure is worked out apart from the model person's tax bill, in the
 
 ## What changes in 2027
 
-Budget 2026 proposes extending the farm and fishing rollover to nieces, nephews, grandnieces and grandnephews for transfers from January 1, 2027, and Bill C-43 would do it. (proposed)
+Budget 2026 proposes extending the farm and fishing rollover to nieces, nephews, grandnieces and grandnephews for transfers from January 1, 2027, and Bill C-43 would do it. (proposed in a bill that has not passed)
 
 ## Related
 

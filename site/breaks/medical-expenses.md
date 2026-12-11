@@ -67,7 +67,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes optional flat claims of $500 for incontinence products and $2,000 for a service dog, with no receipts needed. (proposed)
+Budget 2026 proposes optional flat claims of $500 for incontinence products and $2,000 for a service dog, with no receipts needed. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

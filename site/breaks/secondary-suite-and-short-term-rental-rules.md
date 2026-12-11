@@ -44,6 +44,17 @@ Working:
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $8,164 | $18,462 | $35,114 | $62,309 | $123,952 |
+| Tax after the example | $7,166 | $16,980 | $32,944 | $59,896 | $121,276 |
+| Less federal tax | $700 | $1,025 | $1,300 | $1,465 | $1,650 |
+| Less Ontario tax | $298 | $458 | $870 | $948 | $1,026 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
 ## How to claim it
 
 1. **Check your local rules** Find out whether your province or municipality permits short-term rentals at your address and whether it requires registration, a licence or a permit.

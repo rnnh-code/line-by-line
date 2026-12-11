@@ -65,7 +65,7 @@ Working:
 
 ## What changes in 2027
 
-Budget 2026 proposes an optional flat $2,000 a year for service dog costs, claimable here or as a medical expense. (proposed)
+Budget 2026 proposes an optional flat $2,000 a year for service dog costs, claimable here or as a medical expense. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 

@@ -50,7 +50,7 @@ No single figure: what an IPP allows depends on your age, salary, years of servi
 
 ## What changes in 2027
 
-Budget 2026 proposes to widen the IPP definition from January 1, 2027, with a 200% surplus limit and anti-avoidance rules from January 1, 2028. (proposed)
+Budget 2026 proposes to widen the IPP definition from January 1, 2027, with a 200% surplus limit and anti-avoidance rules from January 1, 2028. (proposed in a budget or plan, not yet in any bill)
 
 ## Related
 
