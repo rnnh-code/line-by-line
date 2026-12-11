@@ -32,7 +32,7 @@ Parents who get the Canada child benefit and have adjusted family net income abo
 |---|---:|---:|---:|---:|---:|
 | A single parent of one child under 6, with family net income at the level shown, deducts a $10,000 RRSP contribution. The figure is only the extra Canada child benefit that the lower net income earns, for July 2027 to June 2028. | $54 | $700 | $320 | $320 | $0 |
 
-What the figure is: cash paid to you. Example person: a single parent with one child under 6.
+What the figure is: cash paid to you, set by income. Example person: a single parent with one child under 6.
 The figure is only the extra Canada child benefit, a one-child estimate worked from the CRA's July 2027 amounts ($8,369, reduction from $39,231, second step at $85,001). The $10,000 RRSP deduction also defers income tax. That deferral is shown on the RRSP deduction entry and is not counted here, and the tax is due when the money comes out. Ontario Child Benefit gains are not counted. A couple would choose who deducts the RRSP, but child care usually goes to the lower earner.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.

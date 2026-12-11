@@ -34,8 +34,9 @@ Individuals aged 18 or older who are citizens or permanent residents, who did no
 | You buy your first new home from a builder for $800,000, with $40,000 of GST (the 5% federal part of the HST). Only the federal rebate is counted. | $40,000 | $40,000 | $40,000 | $40,000 | $40,000 |
 | You buy a new home valued at $1 million, with $50,000 of GST (the 5% federal part of the HST) | $50,000 | $50,000 | $50,000 | $50,000 | $50,000 |
 
-What the figure is: cash paid to you. Example person: A first-time buyer of a new home.
+What the figure is: a rebate paid to you or credited at purchase, not income-tested. Example person: A first-time buyer of a new home.
 Only the federal rebate is in the figure. It is a refund paid to you or credited by the builder. Ontario's first-time buyers' rebate of the 8% provincial part is in effect and shares the $80,000 cap with the enhanced rebate in the new housing rebate entry.
+Do not add this figure to other entries' figures. It uses the same room or the same credit as gst-hst-new-housing-rebate, so it is the same money.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
 

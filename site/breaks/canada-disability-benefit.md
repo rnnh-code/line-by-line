@@ -31,7 +31,7 @@ You are 18 to 64, approved for the DTC, a resident of Canada for tax purposes, a
 |---|---:|---:|---:|---:|---:|
 | A single adult aged 18 to 64 with the disability tax credit, with no spouse, had the income shown in 2025, all from a job. The figure is the benefit for July 2026 to June 2027, set by the 2025 return and not counting the separate $150 payment. | $1,189 | $0 | $0 | $0 | $0 |
 
-What the figure is: cash paid to you. Example person: a single adult aged 18 to 64 with the disability tax credit and job income.
+What the figure is: cash paid to you, set by income. Example person: a single adult aged 18 to 64 with the disability tax credit and job income.
 Worked from section 6 of the Canada Disability Benefit Regulations for July 2026 to June 2027: $2,450.40 less 20% of income above the $10,210 exemption and $23,483. At $40,000 that is $2,450.40 less $1,261.40, about $1,189. The benefit is tax-free. The yearly maximum is $2,450.40, paid when 2025 income is $33,693 or less ($23,483 after the $10,210 exemption), which is below every income column here.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.

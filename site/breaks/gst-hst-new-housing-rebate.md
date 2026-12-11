@@ -33,7 +33,7 @@ Individuals who buy or build a new or substantially renovated home in Ontario as
 | You are not a first-time buyer. You sign an agreement with a builder on or after April 1, 2026 (and by March 31, 2027) for a new $700,000 Ontario home to live in. Construction starts by December 31, 2028, is substantially complete by December 31, 2031, and the HST becomes payable by December 31, 2032. The HST is $91,000. The Ontario rebates return the 8% provincial part ($56,000). The Ontario payment returns the 5% federal part ($35,000). No federal rebate applies at this price. | $91,000 | $91,000 | $91,000 | $91,000 | $91,000 |
 | A new $1.25 million home: the Ontario rebates cap at $80,000 and the Ontario payment caps at $50,000 | $130,000 | $130,000 | $130,000 | $130,000 | $130,000 |
 
-What the figure is: cash paid to you. Example person: A buyer who is not a first-time buyer, buying a new home from a builder to live in.
+What the figure is: a rebate paid to you or credited at purchase, not income-tested. Example person: A buyer who is not a first-time buyer, buying a new home from a builder to live in.
 These are refunds paid to you, or credited by the builder at closing. The $35,000 and $50,000 payments come from Ontario, which expects to start issuing them in early 2027. A first-time buyer of the $700,000 home gets the $35,000 from the federal first-time buyers' rebate instead, so the total is the same.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.

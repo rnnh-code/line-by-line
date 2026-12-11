@@ -32,7 +32,7 @@ A parent who lives with a child under 18, is primarily responsible for the child
 |---|---:|---:|---:|---:|---:|
 | A single parent of one child under 6, at this family net income. July 2027 to June 2028 payments, set by your 2026 return. | $8,315 | $5,865 | $4,045 | $2,125 | $0 |
 
-What the figure is: cash paid to you. Example person: a single parent with one child under 6.
+What the figure is: cash paid to you, set by income. Example person: a single parent with one child under 6.
 Every figure here is for July 2027 to June 2028 payments, the ones your 2026 return sets. These are the CRA's indexed amounts for July 2027 ($8,369, reduction from $39,231, second step at $85,001). The 7% and 3.2% reduction rates are taken as unchanged, because the table lists dollar amounts only. A couple's family net income adds both partners. More children raise the maximum and the reduction rates.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $8,369. It falls by 7 cents for each dollar of income over $39,231, up to $85,001. It falls by 3.2 cents for each dollar of income over $85,001. It cannot go below zero.

@@ -30,7 +30,7 @@ Ontario residents who get the Canada child benefit for a child under 18, whose a
 | A single parent of one child under 18, at this family net income. July 2026 to June 2027 payments, set by your 2025 return. | $709 | $0 | $0 | $0 | $0 |
 | A single parent of two children under 18. July 2026 to June 2027 payments, set by your 2025 return. | $2,469 | $0 | $0 | $0 | $0 |
 
-What the figure is: cash paid to you. Example person: a single parent.
+What the figure is: cash paid to you, set by income. Example person: a single parent.
 Your 2026 return sets the payments from July 2027, and those amounts are not published yet. The benefit shrinks as income rises. The 8% reduction rate and $26,865 start come from Ontario's published 2026 rates table (data.ontario.ca).
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $1,760. It falls by 8 cents for each dollar of income over $26,865. It cannot go below zero.

@@ -32,7 +32,7 @@ Ontario residents who are at least 64 on December 31 of the return year (Decembe
 |---|---:|---:|---:|---:|---:|
 | You are single, at least 64, own your home and paid at least $500 of property tax. The 2026 grant at this income, set by your 2025 return. | $334 | $0 | $0 | $0 | $0 |
 
-What the figure is: cash paid to you. Example person: a single senior homeowner aged 64 or older who paid at least $500 of property tax.
+What the figure is: cash paid to you, set by income. Example person: a single senior homeowner aged 64 or older who paid at least $500 of property tax.
 Your 2026 return sets the grant paid in 2027, and its figures are not published yet. A couple would use a $45,000 starting point instead of $35,000.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $500. It falls by 3.33 cents for each dollar of income over $35,000. It cannot go below zero.

@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: T1 line 34990, using the Federal Worksheet
 - Law: [Income Tax Act, s. 118(11)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html)
-- KNOWN PROBLEM, NOT FIXED (K08, major): A reader cannot derive the top-up from 'credits worth $10,000' alone. Section 118(11) specifies eligible credits and limits the donation component. Two people with $10,000 of total federal credits can have different entitlements. (source: https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html?txthl=act) Suggested fix: Identify $10,000 as eligible credit dollars under the statutory formula, give a qualifying mix and sufficient tax payable, then show 7.14% × ($10,000 − $8,193.22) = $129.00.
 
 The lower 14% rate also cut the value of federal credits from 15%. For nearly everyone the rate cut saves more than the credits lose. The top-up tax credit covers the rare case where your claimed credit amounts go past the first bracket threshold, $58,523 for 2026. It keeps a 15% rate on the amounts above that line. You do not apply. You complete the chart on your Federal Worksheet, and tax software does the maths.
 
@@ -25,10 +24,11 @@ People whose non-refundable credit amounts and taxable income both exceed $58,52
 - Share of filers who may be affected: 0.3% [3]
 - Years it applies: 2025 to 2030 [5]
 - Multiplier in the formula, 2026 to 2030: 7.14% [2]
+- Most of the donation credit that counts: the credit on the first: $200 [6]
 
 ## What it is worth
 
-The credit is 7.14% of the dollar value of your credits above $8,193 (14% of $58,523). For example, credits worth $10,000 in federal tax would earn a top-up of about $129. Most filers claim far less and get nothing.
+The credit is 7.14% of your eligible federal credits, in dollars, above $8,193.22 (14% of $58,523). Section 118(11) of the Income Tax Act lists the eligible credits: the basic personal and other personal amounts, CPP and EI, the Canada employment amount, medical, disability, tuition and others. Donations count only for the 14% credit on the first $200, or $28. Example: a person whose eligible credits come to $10,000 of federal tax, such as the basic personal amount plus large medical and tuition claims, and who owes enough federal tax to use them all, gets 7.14% x ($10,000 - $8,193.22) = $129.00. Most filers claim far less and get nothing.
 
 ## How to claim it
 
@@ -60,5 +60,6 @@ The credit is 7.14% of the dollar value of your credits above $8,193 (14% of $58
 [3] Department of Finance Canada: "It is estimated that less than 0.3 per cent of tax filers would be in this situation." https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf
 [4] Canada Revenue Agency: "The top-up tax credit (TTC) effectively maintains a 15% rate for certain non-refundable tax credits claimed on amounts over the first income tax bracket threshold of $57,375 for 2025." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34990-top-up-tax-credit.html
 [5] Department of Finance Canada: "the government introduced a Top-Up Tax Credit for the 2025 to 2030 taxation years through Bill C-15, which received Royal Assent on March 26, 2026." https://www.canada.ca/content/dam/fin/publications/nrtc-cinr/nrtc-cinr-eng.pdf
+[6] Justice Laws Website: "(b) $200 multiplied by the appropriate percentage for the year;" https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

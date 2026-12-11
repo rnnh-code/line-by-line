@@ -28,7 +28,7 @@ Employees who deducted employment expenses on their tax return and whose employe
 |---|---:|---:|---:|---:|---:|
 | You deduct $4,000 of employment expenses that carried 13% Ontario HST | $460 | $460 | $460 | $460 | $460 |
 
-What the figure is: cash paid to you. Example person: a single Ontario employee who claims only the basic personal amount.
+What the figure is: a rebate paid to you or credited at purchase, not income-tested. Example person: a single Ontario employee who claims only the basic personal amount.
 The $460 is 13/113 of $4,000, rounded. It is taxable income in the year you receive it, so the net gain is smaller.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
