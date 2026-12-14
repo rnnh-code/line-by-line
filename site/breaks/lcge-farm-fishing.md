@@ -10,6 +10,7 @@
 - Who does it: a CPA
 - Where to claim: T1 line 25400, with Form T657. Report the sale or transfer on Schedule 3. Done by a CPA
 - Law: [Income Tax Act, s. 110.6 (and s. 73(3) for transfers to a child)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html)
+- Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale; the page estimates it
 
 Selling qualified farm or fishing property can be tax free on up to $1,275,000 of gain in 2026. That limit is a lifetime total shared with small business shares. The property includes farmland, buildings, fishing vessels, quotas and shares or partnership interests in a family farm or fishing business. You, or a close family member, must have owned it for 24 months, and farming or fishing must have been the main income source in at least two of those years. Passing the property to a child can also defer the gain.
 
@@ -30,9 +31,11 @@ Owners of qualifying farmland, buildings, fishing vessels, quotas, or interests 
 |---|---:|---:|---:|---:|---:|
 | You sell qualifying farmland at a $600,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain | $131,997 | $141,828 | $151,328 | $156,932 | $160,589 |
 | You sell qualifying property at a gain equal to the 2026 limit of $1,275,000 | $312,659 | $322,490 | $331,991 | $337,595 | $341,251 |
+| Alternative minimum tax added in the sale year, first example (estimate) | $4,166 | $5,667 | $6,069 | $1,501 | $0 |
+| Alternative minimum tax added in the sale year, second example (estimate) | $59,010 | $62,151 | $63,532 | $58,964 | $42,606 |
 
 What the figure is: tax saved. Example person: a single Ontario farmer or fisher who sells qualifying property, with other income at the level shown.
-The limit is shared with small business shares. The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite. The figure counts the effect on credits but ignores the alternative minimum tax.
+The limit is shared with small business shares. The gain stays in your net income, so income-tested benefits can still bite. The figure is tax saved before the alternative minimum tax. The row below it estimates the minimum tax added in the year of the sale, which you can claim back only against regular tax in the next seven years.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
 

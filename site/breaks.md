@@ -2,7 +2,7 @@
 
 189 current federal and Ontario entries for tax year 2026 (187 in law, 2 proposed), plus 7 that have ended. Quotes checked against government pages on December 9, 2026. General information, not tax advice. No tax professional has reviewed it yet. Amounts are in Canadian dollars.
 
-WORK IN PROGRESS: 1 known problem from an outside audit is not fixed yet (known-issues.json). An entry they touch has a line starting KNOWN PROBLEM. Treat its figures as unconfirmed.
+WORK IN PROGRESS: 0 known problems from an outside audit are not fixed yet (known-issues.json). An entry they touch has a line starting KNOWN PROBLEM. Treat its figures as unconfirmed.
 
 Not covered: other provinces, non-residents, estates and trusts, large-company measures, and the US filing duties of US citizens and green-card holders. Ontario line numbers come from the 2025 forms, because the 2026 forms are not out until early 2027.
 
@@ -1458,25 +1458,27 @@ Deadline: Sole proprietor: file with your 2026 return, due June 15, 2027 for the
 kind: exemption | status: law | for: business owner, investor | federal and ontario | rare or one-off
 Sell qualifying small business shares and shelter up to $1,275,000 of capital gains from tax over your lifetime.
 Who: Canadian residents who sell qualified small business corporation shares. The company must be a Canadian-controlled private corporation, and the 24-month holding and active-business tests must be met. At the sale, 90% or more of its asset value must be in the active business or related shares. Check before you sell.
-Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale.
+Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale; the page estimates it.
 2027 (announced): Announced by the CRA under the indexation formula: the limit is $1,308,150 for 2027.
-Worth (tax saved): $105,232 / $115,063 / $124,564 / $130,168 / $133,824. Example: You sell qualifying small business shares at a $500,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain. The figure is before the alternative minimum tax. Example person: a single Ontario resident who sells qualifying small business shares, with job income at the level shown.
+Worth (tax saved): $105,232 / $115,063 / $124,564 / $130,168 / $133,824. Example: You sell qualifying small business shares at a $500,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain. Example person: a single Ontario resident who sells qualifying small business shares, with job income at the level shown.
 Second row: You sell shares at a gain equal to the 2026 limit of $1,275,000. $312,659 / $322,490 / $331,991 / $337,595 / $341,251.
-Note on the figure: The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite. The figure counts the effect on credits but ignores the alternative minimum tax, which can reduce the saving on a large gain.
+Alternative minimum tax added in the year of the sale (estimate, not subtracted above): first example $0 / $0 / $0 / $0 / $0, second example $59,010 / $62,151 / $63,532 / $58,964 / $42,606. It can be claimed back only against regular tax over the next seven years.
+Note on the figure: The gain stays in your net income, so income-tested benefits can still bite. The figure is tax saved before the alternative minimum tax. The row below it estimates the minimum tax added in the year of the sale for this person, worked on Form T691 and Ontario's worksheet. You can claim it back only against regular tax in the next seven years, so a low earner may never recover most of it.
 Where to claim: T1 line 25400, with Form T657 (and Form T936 if you have investment losses). Done by a CPA.
 Who must do it: a CPA.
-KNOWN PROBLEM, NOT FIXED (K82): Headlines $516,535 (up to $2,657,719) on EOT and $115,063 (up to $322,490) on LCGE as 'tax saved' while omitting Alternative Minimum Tax from the table, even though both exemptions carry 30% AMT inclusion (per budget.canada.ca) creating roughly $86k to $900k of year-one AMT on the worked examples.
 Deadline: Claim on your 2026 return, due April 30, 2027. Plan well before the sale. First step: Test the shares before you sell. Watch out: The company's assets must pass the more-than-50% test for the full 24 months, and a stricter test at the sale.
 
 ### [Lifetime capital gains exemption on farm and fishing property](breaks/lcge-farm-fishing.md)
 kind: exemption | status: law | for: farmer, business owner | federal and ontario | rare or one-off
 Sell qualifying farm or fishing property and shelter up to $1,275,000 of gain, or pass it to a child and defer the tax.
 Who: Owners of qualifying farmland, buildings, fishing vessels, quotas, or interests in a family farm or fishing corporation or partnership. The 24-month ownership and farming income tests apply. Check them before the sale or transfer.
+Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale; the page estimates it.
 Status note: The exemption is law. Budget 2026's change for nieces and nephews is proposed and not in a passed bill.
 2027 (proposed in a bill that has not passed): Budget 2026 proposes extending the farm and fishing rollover to nieces, nephews, grandnieces and grandnephews for transfers from January 1, 2027, and Bill C-43 would do it.
 Worth (tax saved): $131,997 / $141,828 / $151,328 / $156,932 / $160,589. Example: You sell qualifying farmland at a $600,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain. Example person: a single Ontario farmer or fisher who sells qualifying property, with other income at the level shown.
 Second row: You sell qualifying property at a gain equal to the 2026 limit of $1,275,000. $312,659 / $322,490 / $331,991 / $337,595 / $341,251.
-Note on the figure: The limit is shared with small business shares. The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite. The figure counts the effect on credits but ignores the alternative minimum tax.
+Alternative minimum tax added in the year of the sale (estimate, not subtracted above): first example $4,166 / $5,667 / $6,069 / $1,501 / $0, second example $59,010 / $62,151 / $63,532 / $58,964 / $42,606. It can be claimed back only against regular tax over the next seven years.
+Note on the figure: The limit is shared with small business shares. The gain stays in your net income, so income-tested benefits can still bite. The figure is tax saved before the alternative minimum tax. The row below it estimates the minimum tax added in the year of the sale, which you can claim back only against regular tax in the next seven years.
 Where to claim: T1 line 25400, with Form T657. Report the sale or transfer on Schedule 3. Done by a CPA.
 Who must do it: a CPA.
 Deadline: Claim on your 2026 return, due April 30, 2027. Plan before the sale or transfer. First step: Confirm the property qualifies. Watch out: Farm revenue must beat your other income in two years, or you must have been active in the business on a regular and continuous basis.
@@ -1485,14 +1487,12 @@ Deadline: Claim on your 2026 return, due April 30, 2027. Plan before the sale or
 kind: exemption | status: law | for: business owner | federal and ontario | rare or one-off
 Sell your private company to an employee ownership trust or a worker co-op and the first $10 million of capital gain is exempt. The end date was removed.
 Who: Individual owners aged 18 or older who sell shares of a private corporation to an employee ownership trust or worker co-operative. You must have owned the shares 24 months and been actively involved in the business. The company cannot be a professional corporation.
-Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale.
 2027 (law): The exemption continues in 2027 and later years because Bill C-30 removed the 2026 end date.
-Worth (tax saved): $506,704 / $516,535 / $526,036 / $531,640 / $535,296. Example: You sell your company shares to an employee ownership trust at a $2,000,000 gain. The gain is reported, then removed by a deduction on line 25395, so your net income still includes the gain. The figure is before the alternative minimum tax. Example person: a single Ontario business owner who sells company shares to an employee ownership trust, with other income at the level shown.
+Worth (tax saved): $506,704 / $516,535 / $526,036 / $531,640 / $535,296. Example: You sell your company shares to an employee ownership trust at a $2,000,000 gain. The gain is reported, then removed by a deduction on line 25395, so your net income still includes the gain. Example person: a single Ontario business owner who sells company shares to an employee ownership trust, with other income at the level shown.
 Second row: You sell at a gain equal to the $10,000,000 exemption cap. $2,647,888 / $2,657,719 / $2,667,220 / $2,672,824 / $2,676,480.
-Note on the figure: Only a sale that meets every test qualifies. The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite, and the figure ignores the alternative minimum tax. Ask a professional before you rely on this.
+Note on the figure: Only a sale that meets every test qualifies. The gain stays in your net income, so income-tested benefits can still bite. The alternative minimum tax does not count a gain this deduction covers: the Act deducts twice the deduction, which is the whole gain. Ask a professional before you rely on this.
 Where to claim: T1 line 25395, with Form T2048. File the joint election on Form T24EOT first. Done by a CPA and a tax lawyer.
 Who must do it: a CPA and a tax lawyer.
-KNOWN PROBLEM, NOT FIXED (K82): Headlines $516,535 (up to $2,657,719) on EOT and $115,063 (up to $322,490) on LCGE as 'tax saved' while omitting Alternative Minimum Tax from the table, even though both exemptions carry 30% AMT inclusion (per budget.canada.ca) creating roughly $86k to $900k of year-one AMT on the worked examples.
 Deadline: The joint election is due on or before the trust's filing due date for the year of the sale. First step: Set up the trust and test the sale. Watch out: You cannot keep control. You must deal at arm's length with the company and the trust after the sale and keep no right or influence that lets you control either one.
 
 ### [Canada Growth Incentive capital gains exemption](breaks/canada-growth-incentive.md)
