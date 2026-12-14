@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form ON428: qualifying donations on line 62150, credit on line 87 (2025 form); the gift also goes on Schedule 9. Ontario: ON428 line 87 (2025 form)
 - Law: [Taxation Act, 2007 (Ontario), s. 103.1.2; O. Reg. 153/14](https://www.ontario.ca/laws/statute/07t11)
+- KNOWN PROBLEM, NOT FIXED (K100, major): The extra $500 needs the same gift claimed as a charitable donation, but neither tax bill in the working includes that donation claim. Suggested fix: Include the donation claim in both bills.
 
 If you farm in Ontario and donate Ontario-grown farm products to an eligible community food program, you get an Ontario credit equal to 25% of the value of the donation. It comes on top of the regular charitable donation credit. The food program must be a registered charity that gives food away free to relieve poverty, as food banks do, or one that runs student nutrition programs. You must claim the same gift as a charitable donation in the same year.
 

@@ -12,6 +12,7 @@
 - Law: [Income Tax Act, s. 56(1)(n) and s. 56(3)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-56.html)
 - Returns that used line 13010: 231,110 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $720 million projected for 2026
+- KNOWN PROBLEM, NOT FIXED (K103, major): Some figures include the low-income workers credit (LIFT), which needs employment income, for people the page describes without a job: a surviving family member ($2,555 at $40,000, $2,055 without LIFT), a full-time student ($1,203, about $953 without), and a senior on pension income (same saving, wrong starting bill). Suggested fix: Say the person has job income, or drop LIFT.
 
 Scholarships, fellowships and bursaries for a post-secondary program are generally fully exempt if you are a full-time qualifying student. Part-time students can exempt their tuition fees and required program materials, plus a basic $500. If you are not a qualifying student, only the part above $500 is taxable. You still get a T4A with the full amount in box 105, and you only report the taxable part on line 13010.
 

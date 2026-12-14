@@ -12,6 +12,7 @@
 - Law: [Income Tax Act, s. 66(12.6)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-66.html)
 - Returns that used line 22400: 26,760 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $45 million projected for 2026
+- KNOWN PROBLEM, NOT FIXED (K110, major): The CARE credit's rates are the 2025 rates assumed unchanged, but the warning is only in the working note and breaks.md, not beside the key amounts or in the per-entry files. The flow-through shares second-row label is also missing from the per-entry files. Suggested fix: Show the warning beside the key amounts and in every file.
 
 A mining exploration company can pass its exploration spending to you when you buy flow-through shares. You deduct the renounced expenses on line 22400. Ontario adds a refundable 5% credit for Ontario spending. The federal Mineral Exploration Tax Credit is 15% of the spending left after that Ontario credit, and the critical mineral version is 30%. You add both credits to next year's income. The shares cost nil for tax, so the full sale price is a capital gain.
 

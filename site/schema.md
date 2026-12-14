@@ -6,7 +6,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 
 | File | Size | Use it for |
 |---|---|---|
-| `breaks.md` | about 56,000 words | Reading every entry in short form. A chat assistant should start here. |
+| `breaks.md` | about 59,000 words | Reading every entry in short form. A chat assistant should start here. |
 | `breaks/<slug>.md` | about 1,000 words each, up to 2,000 | One entry in full: steps, watch-outs, working, quoted sources. |
 | `breaks-index.json` | under 500 KB | The short form as JSON, for programs, plus `who`, `in_2027`, the example's note and upper case, and `illustrative` text where there is no figure. |
 | `breaks.json` | over 1 MB | Everything. Too large for most context windows. |

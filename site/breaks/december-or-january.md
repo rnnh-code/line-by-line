@@ -10,6 +10,7 @@
 - Who does it: a CPA
 - Where to claim: No claim. Salary appears on your T4 and dividends on a T5 for the year paid (T1 lines 10100, 12000 and 12010)
 - Law: [Income Tax Act, s. 5(1) (salary) and s. 82(1) (dividends); Taxation Act, 2007 (Ontario), s. 19.1 (dividend credit)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-5.html)
+- KNOWN PROBLEM, NOT FIXED (K96, major): The page says a $100,000 non-eligible dividend paid in January costs about $1,150 more Ontario tax. That is the effect of the credit cut alone. With 2027 brackets indexed, the auditor works the full change at about $904 for a person with no other income. Suggested fix: Say the $1,150 is the credit cut alone and that bracket indexing changes the total.
 
 You are taxed on salary and dividends in the year you receive them, so the pay date picks the year. Pay by December 31 and it is 2026 income. Pay in January and it is 2027 income, on 2027 brackets. Salary paid in 2026 builds RRSP room for 2027. Ontario's non-eligible dividend credit falls from 2.9863% to 1.9863% on January 1, 2027, so a $100,000 non-eligible dividend costs about $1,150 more Ontario tax if paid in January.
 

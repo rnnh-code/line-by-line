@@ -11,6 +11,8 @@
 - Where to claim: Form ON-BEN, filed with your return. For the 2026 return it applies to July 2027 to June 2028
 - Law: [Taxation Act, 2007 (Ontario)](https://www.ontario.ca/laws/statute/07t11)
 - Needed for the figure: lower and middle incomes; set by last year's return
+- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
+- KNOWN PROBLEM, NOT FIXED (K114, minor): The quotes on the energy and property tax credit and the RDSP stop before the parts of the rule the figures use (the 10% and $73 step, and the rule that gives $1,000 at higher incomes). Suggested fix: Extend the quotes.
 
 The Ontario energy and property tax credit helps low and moderate-income Ontarians with property tax, rent and the sales tax on energy. For July 2026 to June 2027 the maximum is $1,307, or $1,488 if you were 64 or older on December 31, 2025. You apply on Form ON-BEN with your tax return. The CRA pays it monthly as part of the Ontario Trillium Benefit.
 

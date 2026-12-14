@@ -11,6 +11,8 @@
 - Where to claim: T1 line 25400, with Form T657. Report the sale or transfer on Schedule 3. Done by a CPA
 - Law: [Income Tax Act, s. 110.6 (and s. 73(3) for transfers to a child)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html)
 - Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale; the page estimates it
+- KNOWN PROBLEM, NOT FIXED (K101, major): On nine entries the working shows the same tax bill before and after and puts the whole saving in other. For example, the lifetime exemption at $40,000 shows $4,610.78 twice. A reader cannot follow the sum. Suggested fix: Show the real bills before and after for these entries.
+- KNOWN PROBLEM, NOT FIXED (K102, major): The minimum tax estimates are right, but the page never shows how they are worked out, and no quoted source gives Ontario's 24.63% or the surtax step. Suggested fix: Add a working for the minimum tax row and quote Form T691 and Ontario's worksheet.
 
 Selling qualified farm or fishing property can be tax free on up to $1,275,000 of gain in 2026. That limit is a lifetime total shared with small business shares. The property includes farmland, buildings, fishing vessels, quotas and shares or partnership interests in a family farm or fishing business. You, or a close family member, must have owned it for 24 months, and farming or fishing must have been the main income source in at least two of those years. Passing the property to a child can also defer the gain.
 

@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form T2125 as a business expense. CRA's Guide T4002 explains the claim under 'Premiums to a private health services plan' and does not name one T2125 line, so check before you file
 - Law: [Income Tax Act, s. 20.01](https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-20.01.html)
+- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 If you run an unincorporated business, you can deduct premiums for a private health services plan that covers you, your spouse or common-law partner and your household. With no employees the yearly limit is $1,500 for you, $1,500 for your spouse and each adult in your household, and $750 for each child under 18. If you have qualifying employees, the limit is the cost of equivalent cover for them.
 

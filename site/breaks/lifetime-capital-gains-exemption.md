@@ -11,6 +11,8 @@
 - Where to claim: T1 line 25400, with Form T657 (and Form T936 if you have investment losses). Done by a CPA
 - Law: [Income Tax Act, s. 110.6](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html)
 - Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale; the page estimates it
+- KNOWN PROBLEM, NOT FIXED (K101, major): On nine entries the working shows the same tax bill before and after and puts the whole saving in other. For example, the lifetime exemption at $40,000 shows $4,610.78 twice. A reader cannot follow the sum. Suggested fix: Show the real bills before and after for these entries.
+- KNOWN PROBLEM, NOT FIXED (K102, major): The minimum tax estimates are right, but the page never shows how they are worked out, and no quoted source gives Ontario's 24.63% or the surtax step. Suggested fix: Add a working for the minimum tax row and quote Form T691 and Ontario's worksheet.
 
 If you sell shares of a qualifying small business corporation, you can shelter up to $1,275,000 of capital gains from tax in 2026. That limit is a lifetime total, shared with farm and fishing property, and it rises with inflation again from 2026. The shares must belong to a Canadian-controlled private corporation, and you or a related person must have owned them for the 24 months before the sale. Over half of the company's assets must be used in an active business during those 24 months, and the company must still be a small business corporation when you sell.
 

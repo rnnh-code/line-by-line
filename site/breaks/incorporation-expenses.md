@@ -10,6 +10,8 @@
 - Who does it: a CPA
 - Where to claim: T2 return, in computing net income for tax purposes (Schedule 1 reconciles any difference from the financial statements). Costs above $3,000 go on Schedule 8 in class 14.1. Done by a CPA
 - Law: [Income Tax Act, para. 20(1)(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html)
+- KNOWN PROBLEM, NOT FIXED (K104, major): The corporate donations entry tells companies to give by December 31, 2026, but has no act-by date in the data. Both new corporate entries are filed under the April 30, 2027 personal return heading although their file-by date is June 30, 2027. Suggested fix: Add the December 31 act-by date and file both under June 30, 2027.
+- KNOWN PROBLEM, NOT FIXED (K108, major): The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll. Suggested fix: Use a corporate header with the person and money type, and add payroll to rule 2.
 
 A corporation can deduct the first $3,000 of the expenses of incorporating it, such as legal and filing costs, in computing its business income. A CCPC paying tax at the small business rate of about 11.7% in a calendar 2026 year saves about $351 of company tax on the full $3,000. Costs above $3,000 are capital. They go into the capital cost allowance class that replaced eligible capital property, class 14.1, which is written off at 5% a year.
 

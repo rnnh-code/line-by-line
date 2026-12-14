@@ -10,6 +10,8 @@
 - Who does it: a CPA
 - Where to claim: T2 return page 4, lines 400 to 428 (small business deduction); Schedule 7 for passive income; Schedule 23 if associated. Done by a CPA
 - Law: [Income Tax Act, s. 125](https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-125.html)
+- KNOWN PROBLEM, NOT FIXED (K108, major): The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll. Suggested fix: Use a corporate header with the person and money type, and add payroll to rule 2.
+- KNOWN PROBLEM, NOT FIXED (K117, minor): The small business deduction and the manufacturing credit name the same June 30, 2027 filing date but store it differently. Suggested fix: Store the date the same way on both.
 
 A Canadian-controlled private corporation (CCPC) pays federal tax of 9% on its first $500,000 of active business income. Ontario tax is 3.2% for days before July 1, 2026 and 2.2% for days after June 30, 2026, blended by the days in your tax year. A calendar 2026 year pays about 11.7% combined, and a tax year that starts after June 30, 2026 pays 11.2%. The general rate is 26.5%. The limit shrinks for large groups and, federally, for passive investment income.
 

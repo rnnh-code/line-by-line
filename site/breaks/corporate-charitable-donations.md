@@ -10,6 +10,8 @@
 - Who does it: a CPA
 - Where to claim: T2 line 311 with Schedule 2 (Charitable Donations and Gifts). Done by a CPA
 - Law: [Income Tax Act, para. 110.1(1)(a)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.1.html)
+- KNOWN PROBLEM, NOT FIXED (K104, major): The corporate donations entry tells companies to give by December 31, 2026, but has no act-by date in the data. Both new corporate entries are filed under the April 30, 2027 personal return heading although their file-by date is June 30, 2027. Suggested fix: Add the December 31 act-by date and file both under June 30, 2027.
+- KNOWN PROBLEM, NOT FIXED (K108, major): The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll. Suggested fix: Use a corporate header with the person and money type, and add payroll to rule 2.
 
 A corporation deducts gifts to registered charities and other qualified donees on T2 line 311, using Schedule 2. The deduction comes off net income to reach taxable income, so a corporation gets a deduction where an individual gets a credit. It is generally capped at 75% of net income (line 300), and unused gifts carry forward to any of the five following tax years. For a CCPC at about 11.7%, a $10,000 gift saves about $1,170 of company tax in a calendar 2026 year.
 

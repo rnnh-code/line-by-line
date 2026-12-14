@@ -12,6 +12,7 @@
 - Law: [Canada Education Savings Act, s. 5](https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-5.html)
 - What it costs Ottawa: $590 million projected for 2026
 - Needed for the figure: needs a child under 18 and an RESP
+- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 
 A registered education savings plan grows tax-free, and the Canada Education Savings Grant adds 20% of your contributions: up to $500 a year on $2,500, or up to $1,000 a year if you have unused grant room from earlier years. Lower and middle family incomes get an extra $100 or $50 on the first $500 contributed. The grant stops at $7,200 per child and ends after the year the child turns 17. Contributions are not deductible and are limited to $50,000 per child over a lifetime.
 

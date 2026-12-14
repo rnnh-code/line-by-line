@@ -12,6 +12,7 @@
 - Law: [Income Tax Act, s. 248(1), definition of death benefit](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html)
 - Returns that used line 13000: 4,367,870 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $10 million projected for 2026
+- KNOWN PROBLEM, NOT FIXED (K103, major): Some figures include the low-income workers credit (LIFT), which needs employment income, for people the page describes without a job: a surviving family member ($2,555 at $40,000, $2,055 without LIFT), a full-time student ($1,203, about $953 without), and a senior on pension income (same saving, wrong starting bill). Suggested fix: Say the person has job income, or drop LIFT.
 
 A death benefit is money paid after an employee's death to recognize their service. Up to $10,000 of it is tax-free. If you are the only recipient, you report only the amount above $10,000 on line 13000. The $10,000 is a total limit across all recipients, all employers and all years for that employee. Ontario tax follows the lower income. CPP and QPP death benefits do not get this exemption.
 

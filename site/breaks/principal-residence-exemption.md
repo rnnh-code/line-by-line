@@ -12,6 +12,7 @@
 - Law: [Income Tax Act, s. 40(2)(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html)
 - Returns that used line 12700: 3,159,460 for 2024, counting every kind of claim on that line
 - Needed for the figure: only in a year you sell your home
+- KNOWN PROBLEM, NOT FIXED (K107, major): On the 13 exempt-income entries the HTML page shows both taxable incomes and labels the rows as taxed and exempt, but the per-entry Markdown file drops the taxable incomes and labels the rows before and after the example. Suggested fix: Print the same rows in the Markdown files.
 
 If your home was your principal residence for every year you owned it, you owe no tax on the gain when you sell. You still have to report the sale on Schedule 3 and designate the home on Form T2091(IND), or the CRA will not allow the exemption. Only one home per family can be designated for each year. A home you owned for less than 365 days is generally taxed as business income.
 

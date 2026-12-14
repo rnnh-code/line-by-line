@@ -11,6 +11,7 @@
 - Where to claim: Form ON-BEN: tick box 61070 and enter your eligible property tax beside box 61120, then attach it to your return. Ontario: ON-BEN box 61070 and line 61120 on the 2025 form
 - Law: [Taxation Act, 2007 (Ontario), s. 104.1](https://www.ontario.ca/laws/statute/07t11)
 - Needed for the figure: needs to be 64 or older with a lower income
+- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 
 The Ontario Senior Homeowners' Property Tax Grant pays the lesser of $500 and your property tax, to seniors who own and live in their home. You apply each year with your return, using Form ON-BEN. A single person gets the full grant at adjusted net income of $35,000 or less, and nothing at $50,000. A couple gets the full grant at $45,000 and nothing at $60,000. The reduction is 3.33% of income over the starting point. These are 2026 grant figures, applied for on the 2025 return. Figures for the 2027 grant, applied for on your 2026 return, are not published yet.
 
