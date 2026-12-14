@@ -10,8 +10,7 @@
 - Who does it: a CPA
 - Where to claim: T1 line 25400, with Form T657 (and Form T936 if you have investment losses). Done by a CPA
 - Law: [Income Tax Act, s. 110.6](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.6.html)
-- Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale
-- KNOWN PROBLEM, NOT FIXED (K82, major): Headlines $516,535 (up to $2,657,719) on EOT and $115,063 (up to $322,490) on LCGE as 'tax saved' while omitting Alternative Minimum Tax from the table, even though both exemptions carry 30% AMT inclusion (per budget.canada.ca) creating roughly $86k to $900k of year-one AMT on the worked examples. Suggested fix: Add a visible condition label on the table ('before Alternative Minimum Tax') and state an estimated year-one AMT bite right beside the headline figure.
+- Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale; the page estimates it
 
 If you sell shares of a qualifying small business corporation, you can shelter up to $1,275,000 of capital gains from tax in 2026. That limit is a lifetime total, shared with farm and fishing property, and it rises with inflation again from 2026. The shares must belong to a Canadian-controlled private corporation, and you or a related person must have owned them for the 24 months before the sale. Over half of the company's assets must be used in an active business during those 24 months, and the company must still be a small business corporation when you sell.
 
@@ -30,11 +29,13 @@ Canadian residents who sell qualified small business corporation shares. The com
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You sell qualifying small business shares at a $500,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain. The figure is before the alternative minimum tax | $105,232 | $115,063 | $124,564 | $130,168 | $133,824 |
+| You sell qualifying small business shares at a $500,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain | $105,232 | $115,063 | $124,564 | $130,168 | $133,824 |
 | You sell shares at a gain equal to the 2026 limit of $1,275,000 | $312,659 | $322,490 | $331,991 | $337,595 | $341,251 |
+| Alternative minimum tax added in the sale year, first example (estimate) | $0 | $0 | $0 | $0 | $0 |
+| Alternative minimum tax added in the sale year, second example (estimate) | $59,010 | $62,151 | $63,532 | $58,964 | $42,606 |
 
 What the figure is: tax saved. Example person: a single Ontario resident who sells qualifying small business shares, with job income at the level shown.
-The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite. The figure counts the effect on credits but ignores the alternative minimum tax, which can reduce the saving on a large gain.
+The gain stays in your net income, so income-tested benefits can still bite. The figure is tax saved before the alternative minimum tax. The row below it estimates the minimum tax added in the year of the sale for this person, worked on Form T691 and Ontario's worksheet. You can claim it back only against regular tax in the next seven years, so a low earner may never recover most of it.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
 

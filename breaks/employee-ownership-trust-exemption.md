@@ -11,8 +11,6 @@
 - Where to claim: T1 line 25395, with Form T2048. File the joint election on Form T24EOT first. Done by a CPA and a tax lawyer
 - Law: [Income Tax Act, s. 110.61](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.61.html)
 - What it costs Ottawa: $15 million projected for 2026
-- Needed for the figure: before the alternative minimum tax, which can take back part of it in the year of the sale
-- KNOWN PROBLEM, NOT FIXED (K82, major): Headlines $516,535 (up to $2,657,719) on EOT and $115,063 (up to $322,490) on LCGE as 'tax saved' while omitting Alternative Minimum Tax from the table, even though both exemptions carry 30% AMT inclusion (per budget.canada.ca) creating roughly $86k to $900k of year-one AMT on the worked examples. Suggested fix: Add a visible condition label on the table ('before Alternative Minimum Tax') and state an estimated year-one AMT bite right beside the headline figure.
 
 If you sell the shares of your private corporation to an employee ownership trust, or to a worker co-operative, the first $10 million of capital gain is exempt from tax. The trust must be set up for your employees, and you must give up control of the business. The exemption was due to end after 2026. Bill C-30 became law on June 18, 2026 and made it permanent. Sellers can also spread the gain over up to 10 years with a reserve.
 
@@ -26,16 +24,17 @@ Individual owners aged 18 or older who sell shares of a private corporation to a
 - Share ownership before the sale: 24 months [2]
 - Trust beneficiaries who must live in Canada: At least 75% [3]
 - Longest reserve period for the gain: 10 years [6]
+- Share of the exempt gain counted for the alternative minimum tax: None [11]
 
 ## What it is worth
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You sell your company shares to an employee ownership trust at a $2,000,000 gain. The gain is reported, then removed by a deduction on line 25395, so your net income still includes the gain. The figure is before the alternative minimum tax | $506,704 | $516,535 | $526,036 | $531,640 | $535,296 |
+| You sell your company shares to an employee ownership trust at a $2,000,000 gain. The gain is reported, then removed by a deduction on line 25395, so your net income still includes the gain | $506,704 | $516,535 | $526,036 | $531,640 | $535,296 |
 | You sell at a gain equal to the $10,000,000 exemption cap | $2,647,888 | $2,657,719 | $2,667,220 | $2,672,824 | $2,676,480 |
 
 What the figure is: tax saved. Example person: a single Ontario business owner who sells company shares to an employee ownership trust, with other income at the level shown.
-Only a sale that meets every test qualifies. The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite, and the figure ignores the alternative minimum tax. Ask a professional before you rely on this.
+Only a sale that meets every test qualifies. The gain stays in your net income, so income-tested benefits can still bite. The alternative minimum tax does not count a gain this deduction covers: the Act deducts twice the deduction, which is the whole gain. Ask a professional before you rely on this.
 
 Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
 
@@ -86,5 +85,6 @@ The exemption continues in 2027 and later years because Bill C-30 removed the 20
 [8] Justice Laws Website: "(i) the subject corporation and each corporation affiliated with the subject corporation in which the subject corporation owns (directly or indirectly) shares is not a professional corporation," https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.61.html
 [9] Justice Laws Website: "exempting the first $10 million in capital gains on the sale of a business to a worker cooperative and amending the corresponding exemption for sales to an employee ownership trust" https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/page-1.html
 [10] Canada Revenue Agency: "The disposition of the subject shares must occur after 2023 and before 2027 under a QBT." https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t24eot/t24eot-25e.pdf
+[11] Justice Laws Website: "twice the amount deducted under subsection 110.61(2) or 110.62(2)" https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.52.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.
