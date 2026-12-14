@@ -1,20 +1,6 @@
 {
  "about": "Problems found by outside AI audits on December 9 and 10, 2026. \"issues\" are not fixed yet; \"fixed\" says what changed. Each is a lead, not a confirmed error: no tax professional has checked them.",
- "issues": [
-  {
-   "id": "K82",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-10",
-   "severity": "major",
-   "where": "breaks/employee-ownership-trust-exemption.html and breaks/lifetime-capital-gains-exemption.html (worth table)",
-   "problem": "Headlines $516,535 (up to $2,657,719) on EOT and $115,063 (up to $322,490) on LCGE as 'tax saved' while omitting Alternative Minimum Tax from the table, even though both exemptions carry 30% AMT inclusion (per budget.canada.ca) creating roughly $86k to $900k of year-one AMT on the worked examples.",
-   "proposed_fix": "Add a visible condition label on the table ('before Alternative Minimum Tax') and state an estimated year-one AMT bite right beside the headline figure.",
-   "entries": [
-    "employee-ownership-trust-exemption",
-    "lifetime-capital-gains-exemption"
-   ]
-  }
- ],
+ "issues": [],
  "fixed": [
   {
    "id": "K05",
@@ -1224,6 +1210,21 @@
    "entries": [],
    "fixed_on": "2026-12-14",
    "fix": "The owner chose to keep the site unnamed. Every page's footer now links to rainazar.com, the source code on GitHub, and a GitHub page for reporting errors."
+  },
+  {
+   "id": "K82",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-10",
+   "severity": "major",
+   "where": "breaks/employee-ownership-trust-exemption.html and breaks/lifetime-capital-gains-exemption.html (worth table)",
+   "problem": "Headlines $516,535 (up to $2,657,719) on EOT and $115,063 (up to $322,490) on LCGE as 'tax saved' while omitting Alternative Minimum Tax from the table, even though both exemptions carry 30% AMT inclusion (per budget.canada.ca) creating roughly $86k to $900k of year-one AMT on the worked examples.",
+   "proposed_fix": "Add a visible condition label on the table ('before Alternative Minimum Tax') and state an estimated year-one AMT bite right beside the headline figure.",
+   "entries": [
+    "employee-ownership-trust-exemption",
+    "lifetime-capital-gains-exemption"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The two lifetime exemption entries (small business shares and farm or fishing property) now show a row with the estimated alternative minimum tax added in the year of the sale, at each income, worked from Form T691 and Ontario's worksheet and checked by hand: $0 on the $500,000 example and about $43,000 to $64,000 at the $1,275,000 limit. The headline stays tax saved before that tax, and the note says it can be claimed back only against regular tax over seven years. The employee ownership trust part of this problem was wrong: the Act deducts twice the amount claimed on line 25395, so the minimum tax counts none of that gain. The entry now quotes the Act on this."
   }
  ]
 }

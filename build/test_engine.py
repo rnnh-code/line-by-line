@@ -2,7 +2,7 @@
 (sources/ontario-combined-marginal.csv, cross-checked there against TaxTips.ca)."""
 import csv, json, os, re, subprocess, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from engine import tax, marginal, saving, breakdown, household, LEVELS, health_premium
+from engine import tax, marginal, saving, breakdown, household, LEVELS, health_premium, amt_extra
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 fails = 0
@@ -134,6 +134,14 @@ check("newcomer from July 1, prorated personal amounts, tax after at 40,000", ho
 oas = {"other": {"level": 1, "plus": -9150}, "oas": 9150}
 r = household([oas], 120000, 2)[0]
 check("OAS repaid at 120,000 of line 23400 income, $9,150 of OAS", r["oas_repayment"], 0.15 * (120000 - 95323), 0.01)
+
+# Alternative minimum tax on a $1,275,000 gain the lifetime exemption covers, single, $40,000 of job income, worked by hand:
+#   adjusted taxable income 40,000 + 30% x 1,275,000 = 422,500; less 181,440 = 241,060 x 20.5% = 49,417.30
+#   less half of 14% x 14,829 (basic amount at net income 677,500) = 1,038.03 -> minimum 48,379.27
+#   regular federal 14% x 40,000 - 2,076.06 = 3,523.94 -> federal extra 44,855.33
+#   Ontario 24.63% = 11,047.87, plus surtax on Ontario tax raised from 1,364.06 to 12,411.93 = 3,106.51 -> total 59,009.71
+check("alternative minimum tax, $1,275,000 exempt gain at 40,000", amt_extra(40000, 1275000)["total"], 59009.71, 0.05)
+check("alternative minimum tax, $500,000 exempt gain at 40,000 adds nothing", amt_extra(40000, 500000)["total"], 0, 0.01)
 
 # 12. The published scenarios themselves: each figure is worked from the shipped entry record, compared with a figure
 #     worked by hand outside this code, and with the number in site/breaks.json and on the entry's page.

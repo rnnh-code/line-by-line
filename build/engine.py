@@ -347,6 +347,30 @@ def breakdown(components, income, idx=None, lift=True, yr=None):
             "ontario": a["ontario"] - b["ontario"], "health_premium": a["health_premium"] - b["health_premium"], "other": extra}
 
 
+AMT_RATE = 0.205          # Income Tax Act s. 127.51, element A
+AMT_LCGE_ADDBACK = 0.4    # T691 line 87: 40% of the line 25400 deduction is added back (so 30% of the gain counts)
+AMT_CREDIT_SHARE = 0.5    # T691 line 98: half of the net non-refundable credits
+AMT_ON_SHARE = 0.2463     # Worksheet ON428 line 72: Ontario basic additional tax is 24.63% of the federal excess
+
+
+def amt_extra(employment, gain):
+    """Alternative minimum tax in the year of a sale whose whole capital gain `gain` is covered by the lifetime capital
+    gains exemption, for a single Ontario employee with `employment` income. Returns the federal and Ontario tax added
+    on top of regular tax (Form T691 parts 1 and 5, Worksheet ON428 line 72), before any later carryover."""
+    net = employment + gain / 2
+    ti = employment
+    reg = tax(net, ti_deduction=gain / 2, extras=False)
+    ati = ti + gain / 2 - AMT_LCGE_ADDBACK * gain / 2
+    credits = FED_CREDIT_RATE * fed_bpa(net)
+    minimum = max(0.0, AMT_RATE * (ati - FED_BRACKETS[3][0]) - AMT_CREDIT_SHARE * credits)
+    fed_extra = max(0.0, minimum - reg["federal"])
+    on_basic = max(0.0, _bracket_tax(ti, ON_BRACKETS) - ON_CREDIT_RATE * ON_BPA)
+    add = AMT_ON_SHARE * fed_extra
+    sur = lambda b: sum(max(0.0, b - thr) * rate for thr, rate in ON_SURTAX)
+    on_extra = add + sur(on_basic + add) - sur(on_basic)
+    return {"federal": fed_extra, "ontario": on_extra, "total": fed_extra + on_extra}
+
+
 def marginal(income, extras=False, step=1.0):
     return (tax(income + step, extras=extras)["total"] - tax(income, extras=extras)["total"]) / step
 

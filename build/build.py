@@ -159,8 +159,8 @@ NEEDS = {
  "fhsa": "only if you have not owned a home recently, and saved for good only if you withdraw it to buy a first home",
  "canada-workers-benefit": "a family example: a single worker with no children gets $0 at $40,000",
  "ontario-sales-tax-credit": "a family of four: a single person gets $0 at these incomes",
- "lifetime-capital-gains-exemption": "before the alternative minimum tax, which can take back part of it in the year of the sale",
- "employee-ownership-trust-exemption": "before the alternative minimum tax, which can take back part of it in the year of the sale",
+ "lifetime-capital-gains-exemption": "before the alternative minimum tax, which can take back part of it in the year of the sale; the page estimates it",
+ "lcge-farm-fishing": "before the alternative minimum tax, which can take back part of it in the year of the sale; the page estimates it",
  "resp-cesg": "needs a child under 18 and an RESP",
  "resp-withdrawal-planning": "needs a student with an RESP",
  "support-payments": "needs a court order or written agreement",
@@ -366,6 +366,10 @@ def worth(en):
     out["income_year"] = yr or 2026   # the tax year the income columns belong to
     if v.get("max") and v["max"].get("nature_words"): out["max_nature_words"] = v["max"]["nature_words"]
     if en.get("rates_assumed_from"): out["rates_assumed_from"] = en["rates_assumed_from"]
+    if v.get("amt"):   # alternative minimum tax added in the sale year on a gain the lifetime exemption covers (engine.amt_extra)
+        gain = lambda cs: sum(c["amount"] for c in cs if c["kind"] == "gain_deduction")
+        out["amt_values"] = [hround(engine.amt_extra(lv, gain(v["components"]))["total"]) for lv in LEVELS]
+        if v.get("max"): out["max_amt_values"] = [hround(engine.amt_extra(lv, gain(v["max"]["components"]))["total"]) for lv in LEVELS]
     if en["slug"] in CORPORATE: out.pop("working", None); out.pop("max_working", None)   # personal tax lines mean nothing for a corporate credit
     return out
 
@@ -769,6 +773,10 @@ def build_entry(en, w, by_slug, stats, cost):
         rows_ = f'<tr><td>{e(w["scenario"])}</td>' + "".join(f'<td class="v" data-l="{money(lv)}">{money(v)}</td>' for lv, v in zip(LEVELS, w["values"])) + "</tr>"
         if w.get("max_values"):
             rows_ += f'<tr><td>{e(w["max_scenario"])}</td>' + "".join(f'<td class="v" data-l="{money(lv)}">{money(v)}</td>' for lv, v in zip(LEVELS, w["max_values"])) + "</tr>"
+        for key, which in (("amt_values", "first"), ("max_amt_values", "second")):
+            if w.get(key):
+                rows_ += (f'<tr class="amt"><td>Alternative minimum tax added in the year of the sale, {which} example (estimate, Form T691 and Ontario worksheet)</td>'
+                          + "".join(f'<td class="v amt" data-l="{money(lv)}">{money(v)}</td>' for lv, v in zip(LEVELS, w[key])) + "</tr>")
         worth_html = (f'<div class="scroll"><table class="worth"><thead><tr><th>{wh}</th>{head}</tr></thead><tbody>{rows_}</tbody></table></div>'
                       + working_html(en, w) + working_html(en, w, second=True)
                       + (f'<p class="note">{e(w["note"])}</p>' if w.get("note") else "")
@@ -886,6 +894,8 @@ def entry_md(en, w, cost=None):
               f'| {w["scenario"]} | ' + " | ".join(money(x) for x in w["values"]) + " |"]
         if w.get("max_values"):
             L.append(f'| {w["max_scenario"]} | ' + " | ".join(money(x) for x in w["max_values"]) + " |")
+        for key, which in (("amt_values", "first"), ("max_amt_values", "second")):
+            if w.get(key): L.append(f'| Alternative minimum tax added in the sale year, {which} example (estimate) | ' + " | ".join(money(x) for x in w[key]) + " |")
         L += ["", "PROPOSED, NOT LAW: these figures apply only if the measure passes as proposed." if en["status"] == "proposed" else
               "This figure is tax inside a corporation. Personal tax still applies when the money is paid out." if en["slug"] in CORPORATE else
               f'What the figure is: {w["nature_words"]}. Example person: {w["person"]}.']
@@ -1069,7 +1079,7 @@ def build_how(entries, W, fin_rows, cost):
     tally = (f'{sum(1 for x in entries if x["status"] == "law")} in law, {sum(1 for x in entries if x["status"] == "proposed")} proposed'
              f' and {sum(1 for x in entries if x["status"] == "ended")} ended')
     body = f"""<div class="wrap prose"><h1>How this works, and where it can be wrong</h1>
-<p class="y27"><b>The short version.</b> Every quoted sentence was matched to its government page by script. A second round of fact-checking then corrected about three entries in ten. Five rounds of review by AI critics followed. The last was an audit by three other AI models, which found errors in about one worked example in four, including a fault in the calculator itself. Those were fixed in a further round. A repeat audit then reproduced all 825 figures then published from their stated inputs and matched the five model tax bills. It also found a second layer: about 25 examples involving a couple, a child or a dependant were priced as if each person were single. A third round rebuilt the calculator to price each person in a household on their own return, with spouse credits, the family test on Ontario's low-income workers credit and the child amounts in Ontario's tax reduction, and repriced those examples. A third audit scored that version 6, 7 and 8 out of 10. It rebuilt the five model tax bills to the cent and raised 6 blocking faults and 32 major ones, mostly examples that say too little about the person, the year or the comparison behind a figure. All 41 faults it listed were fixed. A fourth audit, on December 10 by the same three models, scored the fixed site 6, 6 and 7 out of 10 and raised 10 blocking faults and 32 major ones, most of them new. All but {len(KNOWN)} are now fixed, and those fixes have not been audited; the open ones are on the known problems page. The site now publishes {nfig} figures. Some errors surely remain. The dollar figures are this site's own worked examples. No tax professional has reviewed any of it yet.{REPORT}</p>
+<p class="y27"><b>The short version.</b> Every quoted sentence was matched to its government page by script. A second round of fact-checking then corrected about three entries in ten. Five rounds of review by AI critics followed. The last was an audit by three other AI models, which found errors in about one worked example in four, including a fault in the calculator itself. Those were fixed in a further round. A repeat audit then reproduced all 825 figures then published from their stated inputs and matched the five model tax bills. It also found a second layer: about 25 examples involving a couple, a child or a dependant were priced as if each person were single. A third round rebuilt the calculator to price each person in a household on their own return, with spouse credits, the family test on Ontario's low-income workers credit and the child amounts in Ontario's tax reduction, and repriced those examples. A third audit scored that version 6, 7 and 8 out of 10. It rebuilt the five model tax bills to the cent and raised 6 blocking faults and 32 major ones, mostly examples that say too little about the person, the year or the comparison behind a figure. All 41 faults it listed were fixed. A fourth audit, on December 10 by the same three models, scored the fixed site 6, 6 and 7 out of 10 and raised 10 blocking faults and 32 major ones, most of them new. {f"All but {len(KNOWN)} are now fixed, and those fixes have not been audited; the open ones are on the known problems page." if KNOWN else "All of them are now fixed, and those fixes have not been audited; the fixes are listed on the known problems page."} The site now publishes {nfig} figures. Some errors surely remain. The dollar figures are this site's own worked examples. No tax professional has reviewed any of it yet.{REPORT}</p>
 <p class="toc">On this page: <a href="#where-the-facts-come-from">the facts</a>, <a href="#law-proposed-ended">law or proposed</a>, <a href="#how-the-dollar-figures-are-worked-out">the maths</a>, <a href="#what-is-covered">what is covered</a>, <a href="#known-limits">known limits</a>.</p>
 <p>This site lists ways an Ontario resident can pay less tax or collect a benefit through the tax system for 2026: {tally.replace(" and ", ", plus ")} that people still look for. It was built in December 2026 by one person working with AI agents. Nobody is selling anything here. No tax professional has reviewed it yet, and you should treat it as a map, with the government's pages as the territory.</p>
 
@@ -1139,7 +1149,7 @@ def build_known():
     fixed_html = ""
     if FIXED:
         fl = "".join(f'<li id="{k["id"]}"><p><b>{k["id"]}, fixed on {e(datetime.date.fromisoformat(k["fixed_on"]).strftime("%B %-d, %Y"))}.</b> ' + (("Entry: " + ", ".join(f'<a href="breaks/{s}.html">{e(s.replace("-", " "))}</a>' for s in k["entries"]) + ".") if k["entries"] else "Scope: sitewide.") + f'</p><p>{e(k["problem"])}</p><p class="note">What changed: {e(k["fix"])}</p></li>' for k in FIXED)
-        fixed_html = f'<h2 id="fixed">Fixed since the audit</h2><p>{len(FIXED)} problems from the same audit are fixed. Each fix was checked against the government page it cites. No tax professional has checked them either.</p><ol class="known">{fl}</ol>'
+        fixed_html = f'<h2 id="fixed">Fixed since the audit</h2><p>{len(FIXED)} problems from the two audits are fixed. Each fix was checked against the government page it cites. No tax professional has checked them either.</p><ol class="known">{fl}</ol>'
     if KNOWN:
         OPEN_WORDS = (f'Their serious problems have been fixed. {"The one below is not fixed yet." if len(KNOWN) == 1 else f"The {len(KNOWN)} below are not fixed yet: " + ", ".join(f"{cnt[s]} {SEV_WORD[s].lower()}" for s in ("blocker", "major", "minor", "nit") if cnt[s]) + "."}</p>'
             '<p>Each one is a lead, not a confirmed error. The auditors are AI models, and no tax professional has checked their findings or this site. '
@@ -1238,7 +1248,7 @@ def main():
             "figure_not_additional": y["figure_not_additional"], "who": y["who"],
             "has_pending_note": y["has_pending_note"], "has_proposed_2027_change": y["has_proposed_2027_change"],
             "in_2027": ({"line": y["in_2027"]["line"], "status": y["in_2027"]["status"], **({"stage": stage_2027(y)} if stage_2027(y) else {})} if y.get("in_2027") else None),
-            "worth": ({k: y["worth"][k] for k in ("incomes", "values", "scenario", "person", "nature", "nature_words", "note", "max_values", "max_scenario", "max_label", "max_nature_words", "year", "income_year", "rates_assumed_from") if k in y["worth"]} if y["worth"] else None),
+            "worth": ({k: y["worth"][k] for k in ("incomes", "values", "scenario", "person", "nature", "nature_words", "note", "max_values", "max_scenario", "max_label", "max_nature_words", "amt_values", "max_amt_values", "year", "income_year", "rates_assumed_from") if k in y["worth"]} if y["worth"] else None),
             "illustrative": (y["value"].get("illustrative") if not y["worth"] else None),
             "known_issues": [k["id"] for k in y["known_issues"]], "first_step": y["steps"][0]["step"], "main_watch_out": first_sentence(y["watch_outs"][0]), "markdown": y["markdown"], "url": y["url"]} for y in out]
     meta = {"name": SITE, "about": TAG, "tax_year": 2026, "province": "Ontario", "checked": CHECKED, "count": len(out),
@@ -1287,6 +1297,7 @@ def main():
                 md.append(f'{"IF IT BECOMES LAW, worth" if x["status"] == "proposed" else "Worth"} ({v["nature_words"]}): ' + " / ".join(money(a) for a in v["values"]) + f'. Example: {dot(v["scenario"])}' + (f' Example person: {dot(v["person"])}' if x["value"].get("person") else "")
                           + (" " + not_add_words(x) if not_add(x) else ""))
                 if v.get("max_values"): md.append(f'Second row{" (" + v["max_nature_words"] + ")" if v.get("max_nature_words") else ""}: {dot(v["max_scenario"])} ' + " / ".join(money(a) for a in v["max_values"]) + ".")
+                if v.get("amt_values"): md.append("Alternative minimum tax added in the year of the sale (estimate, not subtracted above): first example " + " / ".join(money(a) for a in v["amt_values"]) + (", second example " + " / ".join(money(a) for a in v["max_amt_values"]) if v.get("max_amt_values") else "") + ". It can be claimed back only against regular tax over the next seven years.")
                 if v.get("rates_assumed_from"): md.append(f'Rates: the {v["rates_assumed_from"]} rates, assumed unchanged for 2026 because the 2026 rates are not published yet. Do not present these figures as enacted 2026 law.')
                 if v.get("note"): md.append("Note on the figure: " + dot(v["note"]))
             elif x["status"] != "ended":

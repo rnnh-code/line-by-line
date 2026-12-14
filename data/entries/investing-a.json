@@ -570,7 +570,7 @@
    "source": 1
   },
   "value": {
-   "scenario": "You sell qualifying small business shares at a $500,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain. The figure is before the alternative minimum tax",
+   "scenario": "You sell qualifying small business shares at a $500,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain",
    "components": [
     {
      "kind": "gain_deduction",
@@ -586,8 +586,9 @@
      }
     ]
    },
-   "note": "The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite. The figure counts the effect on credits but ignores the alternative minimum tax, which can reduce the saving on a large gain.",
-   "person": "a single Ontario resident who sells qualifying small business shares, with job income at the level shown"
+   "note": "The gain stays in your net income, so income-tested benefits can still bite. The figure is tax saved before the alternative minimum tax. The row below it estimates the minimum tax added in the year of the sale for this person, worked on Form T691 and Ontario's worksheet. You can claim it back only against regular tax in the next seven years, so a low earner may never recover most of it.",
+   "person": "a single Ontario resident who sells qualifying small business shares, with job income at the level shown",
+   "amt": true
   },
   "finance_measure": "Lifetime Capital Gains Exemption",
   "sources": [
@@ -814,8 +815,9 @@
      }
     ]
    },
-   "note": "The limit is shared with small business shares. The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite. The figure counts the effect on credits but ignores the alternative minimum tax.",
-   "person": "a single Ontario farmer or fisher who sells qualifying property, with other income at the level shown"
+   "note": "The limit is shared with small business shares. The gain stays in your net income, so income-tested benefits can still bite. The figure is tax saved before the alternative minimum tax. The row below it estimates the minimum tax added in the year of the sale, which you can claim back only against regular tax in the next seven years.",
+   "person": "a single Ontario farmer or fisher who sells qualifying property, with other income at the level shown",
+   "amt": true
   },
   "finance_measure": "Deferral of capital gains through intergenerational rollovers of family farms or fishing businesses",
   "sources": [
@@ -927,6 +929,11 @@
     "label": "Longest reserve period for the gain",
     "value": "10 years",
     "source": 6
+   },
+   {
+    "label": "Share of the exempt gain counted for the alternative minimum tax",
+    "value": "None",
+    "source": 11
    }
   ],
   "deadline": {
@@ -987,7 +994,7 @@
    "source": 4
   },
   "value": {
-   "scenario": "You sell your company shares to an employee ownership trust at a $2,000,000 gain. The gain is reported, then removed by a deduction on line 25395, so your net income still includes the gain. The figure is before the alternative minimum tax",
+   "scenario": "You sell your company shares to an employee ownership trust at a $2,000,000 gain. The gain is reported, then removed by a deduction on line 25395, so your net income still includes the gain",
    "components": [
     {
      "kind": "gain_deduction",
@@ -1003,7 +1010,7 @@
      }
     ]
    },
-   "note": "Only a sale that meets every test qualifies. The gain stays in your net income, so the alternative minimum tax and income-tested benefits can still bite, and the figure ignores the alternative minimum tax. Ask a professional before you rely on this.",
+   "note": "Only a sale that meets every test qualifies. The gain stays in your net income, so income-tested benefits can still bite. The alternative minimum tax does not count a gain this deduction covers: the Act deducts twice the deduction, which is the whole gain. Ask a professional before you rely on this.",
    "person": "a single Ontario business owner who sells company shares to an employee ownership trust, with other income at the level shown"
   },
   "finance_measure": "Employee Ownership Capital Gains Exemption",
@@ -1087,6 +1094,12 @@
     "quote": "The disposition of the subject shares must occur after 2023 and before 2027 under a QBT.",
     "figure": "2027",
     "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.52.html",
+    "publisher": "Justice Laws Website",
+    "quote": "twice the amount deducted under subsection 110.61(2) or 110.62(2)"
    }
   ],
   "related": [
