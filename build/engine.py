@@ -335,6 +335,13 @@ def breakdown(components, income, idx=None, lift=True, yr=None):
                "health_premium": h["health_premium"], "other": extra, "people": h["people"]}
         if h["oas_repayment"]: out["oas_repayment"] = h["oas_repayment"]
         return out
+    if components and all(c["kind"] in ("exempt_income", "exempt_gain") for c in components):
+        # tax if the amount were taxed on top of the income, against tax with it exempt: two real bills
+        a0 = income + components[0].get("above", 0)
+        add = sum(_amount(c["amount"], income, idx) * (0.5 if c["kind"] == "exempt_gain" else 1) for c in components)
+        a, b = tax(a0 + add, lift_on=lift), tax(a0, lift_on=lift)
+        return {"tax_before": a["total"], "tax_after": b["total"], "federal": a["federal"] - b["federal"], "ontario": a["ontario"] - b["ontario"],
+                "health_premium": a["health_premium"] - b["health_premium"], "other": 0.0, "exempt": True, "taxable_before": a0 + add, "taxable_after": a0}
     a, b = tax(income, lift_on=lift), tax(income, **kw)
     return {"tax_before": a["total"], "tax_after": b["total"], "federal": a["federal"] - b["federal"],
             "ontario": a["ontario"] - b["ontario"], "health_premium": a["health_premium"] - b["health_premium"], "other": extra}

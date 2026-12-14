@@ -570,7 +570,7 @@
    "source": 1
   },
   "value": {
-   "scenario": "You sell qualifying small business shares at a $500,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain",
+   "scenario": "You sell qualifying small business shares at a $500,000 gain and the exemption covers all of it. The gain is reported, then removed by a deduction on line 25400, so your net income still includes the gain. The figure is before the alternative minimum tax",
    "components": [
     {
      "kind": "gain_deduction",
@@ -987,7 +987,7 @@
    "source": 4
   },
   "value": {
-   "scenario": "You sell your company shares to an employee ownership trust at a $2,000,000 gain. The gain is reported, then removed by a deduction on line 25395, so your net income still includes the gain",
+   "scenario": "You sell your company shares to an employee ownership trust at a $2,000,000 gain. The gain is reported, then removed by a deduction on line 25395, so your net income still includes the gain. The figure is before the alternative minimum tax",
    "components": [
     {
      "kind": "gain_deduction",

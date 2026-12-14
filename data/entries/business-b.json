@@ -1538,7 +1538,7 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "Your corporation has $175,000 of Ontario payroll in calendar 2026. With the exemption you pay no EHT; without it, 0.98% would be $1,715.",
+   "scenario": "Your business, incorporated or not, has $175,000 of Ontario payroll in calendar 2026. With the exemption you pay no EHT; without it, 0.98% would be $1,715.",
    "components": [
     {
      "kind": "fixed",
@@ -1554,8 +1554,9 @@
      }
     ]
    },
-   "note": "This is employer tax saved, the same at every personal income level.",
-   "person": "a corporation with a calendar 2026 year and Ontario payroll (EHT return due March 15, 2027 if required)"
+   "note": "This is Employer Health Tax, a payroll tax, saved by the employer. It is the same at every personal income level and is separate from income tax.",
+   "person": "an employer, incorporated or not, with Ontario payroll in calendar 2026 (EHT return due March 15, 2027 if required)",
+   "nature": "payroll"
   },
   "finance_measure": null,
   "sources": [

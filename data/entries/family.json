@@ -2237,7 +2237,8 @@
    "child-care-expenses",
    "canada-child-benefit",
    "ontario-child-benefit"
-  ]
+  ],
+  "rates_assumed_from": 2025
  },
  {
   "slug": "ontario-fertility-credit",
@@ -2473,14 +2474,14 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "A parent who lived in Ontario all year, earns the income shown from a job, and has two dependent children under 19 and no other credits",
-   "person": "a parent with two dependent children",
+   "scenario": "A single parent who lived in Ontario all year, earns the income shown from a job, has two children under 19, claims the eligible dependant amount for one of them, and gets the low-income workers credit (LIFT)",
+   "person": "a single parent with two children under 19, who claims the eligible dependant amount and LIFT",
    "components": [
     {
      "kind": "fixed",
      "amount": {
       "by_income": [
-       864,
+       307,
        0,
        0,
        0,
@@ -2489,7 +2490,7 @@
      }
     }
    ],
-   "note": "Worked from the Ontario tax and LIFT credit in the model. It helps most at the lowest incomes and fades out."
+   "note": "Worked out in the model: at $40,000 the parent's Ontario tax after the eligible dependant amount and LIFT is about $307, and the reduction (twice $300 plus twice $554 for each child, less that tax) cancels all of it. A parent with a spouse earning more cannot claim the child amounts, and family income can end LIFT, so a married parent can get much less."
   },
   "finance_measure": null,
   "sources": [

@@ -222,6 +222,12 @@
     "value": "about $39,000",
     "derived": true,
     "calc": "$53,891 divided by 1.38 = $39,051"
+   },
+   {
+    "label": "Combined federal and Ontario rate on eligible dividends from $53,891 to $58,523 of taxable income",
+    "value": "-2.58%",
+    "derived": true,
+    "calc": "1.38 x (14% + 9.15%) minus 1.38 x (15.0198% + 10%) = -2.58%"
    }
   ],
   "deadline": {
@@ -231,7 +237,7 @@
   },
   "done_by": "you",
   "claim": {
-   "where": "T1 lines 12000, 12010 and 40425; Ontario credit worked out on Worksheet ON428",
+   "where": "T1 lines 12000 and 40425; Ontario credit worked out on Worksheet ON428",
    "t1_line": "40425",
    "on_line": "ON428 line 61520 (line 57 on the 2025 form)",
    "form": "Federal Worksheet; Worksheet ON428"
@@ -270,7 +276,7 @@
   ],
   "in_2027": null,
   "value": {
-   "illustrative": "In the lowest brackets each dollar of eligible dividends produces a combined tax of about minus 8 cents, while interest in the same brackets is taxed at 19.05% (14% federal plus 5.05% Ontario). Your saving depends on how many dividends you hold and your other income."
+   "illustrative": "With taxable income up to $53,891, each dollar of eligible dividends produces a combined federal and Ontario tax of about minus 8 cents. From $53,891 to $58,523, where Ontario's rate rises to 9.15% but the federal rate is still 14%, it is about minus 2.6 cents. Interest in the lowest brackets is taxed at 19.05%. These are statutory rates: your own effect can differ once the credits use up your tax, and through the health premium and LIFT. Your saving depends on how many dividends you hold and your other income."
   },
   "finance_measure": "Dividend gross-up and tax credit",
   "sources": [
@@ -1433,8 +1439,10 @@
       "kind": "refundable",
       "amount": 1000
      }
-    ]
-   }
+    ],
+    "nature_words": "tax saved plus a $1,000 refundable credit, which is a payment, not a cut in tax owed"
+   },
+   "max_label": "plus a $1,000 Ontario refundable credit"
   },
   "finance_measure": "Mineral Exploration Tax Credit for Flow-Through Share Investors",
   "sources": [

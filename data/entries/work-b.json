@@ -1628,7 +1628,7 @@
     "source": 3
    },
    {
-    "label": "Example: refundable credit paid to you (room of $750, eligible fees of $2,000)",
+    "label": "Example: refundable credit claimed (room of $750, eligible fees of $2,000)",
     "value": "$750",
     "derived": true,
     "calc": "The lesser of room ($750) and 50% of $2,000 of fees ($1,000)"
@@ -1693,14 +1693,14 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You have $750 of credit room and pay $2,000 in eligible tuition. The figure is the refundable credit paid to you: $750",
+   "scenario": "You have $750 of credit room and pay $2,000 in eligible tuition. The figure is the refundable credit you claim: $750",
    "components": [
     {
      "kind": "refundable",
      "amount": 750
     }
    ],
-   "note": "The first row is the $750 paid to you in cash. The fees it covers no longer count for the tuition credit, which costs you $105 federally, so the second row is the net change: $645. Ontario has no current-year tuition credit. The $105 assumes you have enough federal tax to use the tuition credit this year.",
+   "note": "The first row is the $750 refundable credit claimed. It first pays down any tax you owe, and the CRA refunds what is left. The fees it covers no longer count for the tuition credit, which costs you $105 federally, so the second row is the net change: $645. Ontario has no current-year tuition credit. The $105 assumes you have enough federal tax to use the tuition credit this year.",
    "max": {
     "scenario": "Net change after the tuition credit you give up on the same fees: $750 paid, less $105 (14% of $750) of federal tuition credit",
     "components": [

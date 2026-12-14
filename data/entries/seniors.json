@@ -214,7 +214,7 @@
     "calc": "2,000 x 14% lowest federal rate"
    },
    {
-    "label": "Most the Ontario credit can save (5.05% of $1,796)",
+    "label": "Ontario credit before surtax (5.05% of $1,796). Where Ontario surtax applies, the Ontario saving is larger: about $141 at $180,000",
     "value": "$91",
     "derived": true,
     "calc": "1,796 x 5.05% = 90.70"

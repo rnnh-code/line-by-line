@@ -36,13 +36,13 @@
     "source": 4
    },
    {
-    "label": "Most federal tax it can cancel",
+    "label": "Most federal tax it can cancel (14% of $16,452)",
     "value": "$2,303",
     "derived": true,
     "calc": "$16,452 x 14% credit rate = $2,303"
    },
    {
-    "label": "Most Ontario tax it can cancel",
+    "label": "Ontario basic credit before surtax (5.05% of $12,989). Where Ontario surtax applies, it also lowers the surtax, so the Ontario saving is larger",
     "value": "$656",
     "derived": true,
     "calc": "$12,989 x 5.05% = $656"
@@ -497,12 +497,11 @@
   "kind": "benefit",
   "topic": "Benefits and low income",
   "for": [
-   "low income",
-   "parent"
+   "low income"
   ],
   "status": "law",
   "status_note": "",
-  "summary": "A tax-free quarterly payment for low and modest incomes: up to $679 for a single adult from July 2026 to June 2027, and $445 at very low income.",
+  "summary": "A tax-free quarterly payment for low and modest incomes that replaced the GST/HST credit: up to $679 for a single adult from July 2026 to June 2027.",
   "answer": "The Canada Groceries and Essentials Benefit replaced the GST/HST credit in July 2026, with a 25% increase that lasts five years. For July 2026 to June 2027 the single adult maximum is $679 ($445 plus a $234 supplement), $890 with a spouse or partner, and $234 for each child under 19. A single adult with income under $11,564 gets $445, and the supplement builds up above that. It shrinks by 5% of family income above $46,432. You get it once you file. A one-time top-up, equal to a 50% increase in the 2025-26 GST credit, was paid on June 5, 2026.",
   "who": "Residents of Canada aged 19 or older, or younger with a spouse or partner or a child. You need a social insurance number and a filed return, even with no income. You are not eligible if confined to prison for 90 days or more.",
   "amounts": [
@@ -512,12 +511,12 @@
     "source": 1
    },
    {
-    "label": "Maximum, with a spouse or partner",
+    "label": "Maximum, with a spouse or partner (July 2026 to June 2027)",
     "value": "$890",
     "source": 1
    },
    {
-    "label": "Maximum per child under 19",
+    "label": "Maximum per child under 19 (July 2026 to June 2027)",
     "value": "$234",
     "source": 1
    },
@@ -532,7 +531,7 @@
     "source": 2
    },
    {
-    "label": "Single adult with income under $11,564 (the supplement builds up above that)",
+    "label": "Single adult with income under $11,564 (the supplement builds up above that) (July 2026 to June 2027)",
     "value": "$445",
     "source": 9
    }
@@ -590,7 +589,7 @@
    "stage": "budget"
   },
   "value": {
-   "scenario": "A single adult with no children, at this income. July 2027 to June 2028 payments, set by your 2026 return.",
+   "scenario": "A single adult with no children, at this income. July 2027 to June 2028 payments, set by your 2026 return, so up to $697 a year, against $679 for July 2026 to June 2027",
    "components": [
     {
      "kind": "refundable",
@@ -969,7 +968,7 @@
    "source": 3
   },
   "value": {
-   "scenario": "You are a single worker with a disability tax credit certificate, and your net income is at this level",
+   "scenario": "You are a single worker with a disability tax credit certificate, and your net income is at this level, all of it from work",
    "components": [
     {
      "kind": "refundable",
@@ -982,8 +981,8 @@
      ]
     }
    ],
-   "note": "The phase-out rate of 15% is derived from the CRA's 2025 figures.",
-   "person": "A single worker with a disability tax credit certificate"
+   "note": "The phase-out rate of 15% is derived from the CRA's 2025 figures. The example assumes all your income is from work. The supplement builds up with working income above $1,150, so with little work income and other income making up the rest, it can be far smaller. Schedule 6 works out your amount.",
+   "person": "A single worker with a disability tax credit certificate whose income is all employment income"
   },
   "finance_measure": null,
   "sources": [
@@ -1207,7 +1206,7 @@
   "topic": "Benefits and low income",
   "for": [
    "low income",
-   "parent"
+   "renter"
   ],
   "status": "law",
   "status_note": "",
@@ -1393,6 +1392,11 @@
     "source": 5,
     "derived": true,
     "calc": "Occupancy cost 20% x $24,000 = $4,800. Energy part: lesser of $4,800 and $290 = $290. Property tax part: 10% x $4,800 = $480, plus $73 = $553, less than $4,800, so $553. Total $290 + $553 = $843."
+   },
+   {
+    "label": "Total yearly Ontario Trillium Benefit paid as one July payment instead of monthly",
+    "value": "$500 or less",
+    "source": 2
    }
   ],
   "deadline": {
@@ -1452,7 +1456,7 @@
      ]
     }
    ],
-   "note": "Cash paid monthly with the Ontario Trillium Benefit. Your 2026 return sets July 2027 to June 2028, and those amounts are not published yet. Homeowners follow the same steps with property tax in place of rent. A senior or a couple has different limits."
+   "note": "The figure is the yearly entitlement. It is paid monthly with the Ontario Trillium Benefit only when your total yearly benefit is over $500; at $500 or less it comes as one payment in July. You can also choose one payment at the end of the benefit year. Your 2026 return sets July 2027 to June 2028, and those amounts are not published yet. Homeowners follow the same steps with property tax in place of rent. A senior or a couple has different limits."
   },
   "finance_measure": null,
   "sources": [
@@ -1545,6 +1549,11 @@
     "label": "Reduction rate",
     "value": "1%",
     "source": 1
+   },
+   {
+    "label": "Total yearly Ontario Trillium Benefit paid as one July payment instead of monthly",
+    "value": "$500 or less",
+    "source": 5
    }
   ],
   "deadline": {
@@ -1574,7 +1583,7 @@
    },
    {
     "step": "Wait for the Ontario Trillium Benefit",
-    "detail": "The credit is added to your other Ontario credits and paid monthly with the Ontario Trillium Benefit, usually on the 10th. Some 2026 dates fall earlier, such as January 9, May 8 and October 9."
+    "detail": "The credit is added to your other Ontario credits and paid with the Ontario Trillium Benefit: monthly, usually on the 10th, if the yearly total is over $500, or in one July payment if it is $500 or less. Some 2026 dates fall earlier, such as January 9, May 8 and October 9."
    }
   ],
   "needs": [
@@ -1602,8 +1611,8 @@
      ]
     }
    ],
-   "note": "Your 2026 return sets the payments from July 2027, and those amounts are not published yet. A single person with no children gets $189 up to an income of $50,833 and nothing at $75,000 or more.",
-   "person": "A couple living in Northern Ontario"
+   "note": "The figure is the yearly entitlement. It is paid monthly with the Ontario Trillium Benefit only when your total yearly benefit is over $500; at $500 or less it comes as one payment in July. You can also choose one payment at the end of the benefit year. Your 2026 return sets the payments from July 2027, and those amounts are not published yet. A single person with no children gets $189 up to an income of $50,833 and nothing at $75,000 or more.",
+   "person": "A couple who live in Northern Ontario all year and pay rent or property tax on their home"
   },
   "finance_measure": null,
   "sources": [
@@ -1638,6 +1647,14 @@
     "quote": "Ontario trillium benefit (OTB) ... January 9, 2026 ... February 10, 2026 ... May 8, 2026 ... October 9, 2026",
     "figure": "",
     "primary": true
+   },
+   {
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If your 2026 OTB annual entitlement is $500 or less, it will be issued in one lump-sum payment in the first payment month (usually July).",
+    "figure": "$500",
+    "primary": true,
+    "n": 5
    }
   ],
   "related": [

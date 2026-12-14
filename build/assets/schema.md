@@ -6,7 +6,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 
 | File | Size | Use it for |
 |---|---|---|
-| `breaks.md` | about 42,000 words | Reading every entry in short form. A chat assistant should start here. |
+| `breaks.md` | about <!--MDWORDS--> words | Reading every entry in short form. A chat assistant should start here. |
 | `breaks/<slug>.md` | about 1,000 words each, up to 2,000 | One entry in full: steps, watch-outs, working, quoted sources. |
 | `breaks-index.json` | under 500 KB | The short form as JSON, for programs, plus `who`, `in_2027`, the example's note and upper case, and `illustrative` text where there is no figure. |
 | `breaks.json` | over 1 MB | Everything. Too large for most context windows. |
@@ -54,8 +54,15 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
   - `refund`: a refundable credit, paid even when no tax is owed.
   - `plan`: a grant or bond paid into a registered plan, not to the person.
   - `corporate`: tax inside a corporation. Personal tax still applies on payout. The income columns mean nothing for these.
+  - `waived`: penalties and interest cancelled. The tax itself is still owed.
+  - `payroll`: Employer Health Tax the employer does not pay. A payroll tax, separate from income tax; any eligible employer qualifies, incorporated or not.
 - `working`: at each income, `tax_before`, `tax_after`, and the difference split into `federal`, `ontario` (with surtax and the low-income workers credit), `health_premium` and `other`. `other` is anything worked outside that subtraction: a benefit or grant computed from its own rule, or the tax on income that is moved to another person, added on top, or exempt. When `tax_before` equals `tax_after`, the whole figure is in `other`.
 - `note`: limits of the example.
+- `income_year`: the tax year of the income columns. 2026 unless `value.year` prices a refund on an earlier return at that year's rates.
+- `max_nature_words`: present when the second row is a different kind of money from the first (for example tax saved plus a refundable credit).
+- `rates_assumed_from`: present when the 2026 rates are not published and the figures use an earlier year's rates. Do not present those figures as enacted 2026 law.
+- In `working`, `oas_repayment` (when present) is the drop in OAS recovery tax (line 42200). `tax_before` and `tax_after` include the OAS recovery tax. For every income, `federal` + `ontario` + `health_premium` + `oas_repayment` + `other` is the figure before it is rounded once into `values`. Example: in the OAS clawback entry at $120,000, $1,742.50 federal + $1,318.66 Ontario + $1,500.00 less OAS repaid = $4,561.16, shown as $4,561.
+- In `working`, `exempt: 1` marks an exempt amount. `tax_before` is then the tax if the amount were taxed on top of the income (`taxable_before`), and `tax_after` the tax with it exempt (`taxable_after`).
 - `nature_words`: the `nature` value as a phrase to show a person.
 - In `working`, an example with two people or two years also has `people`: for each one, `label`, and their tax `before` and `after` the example. `tax_before` and `tax_after` are then everyone's tax together.
 
@@ -78,6 +85,8 @@ Do not add `worth.values` across entries. Several entries price the same dollars
 | `exempt_gain` | `amount` (the full gain), optional `above` | a capital gain that would otherwise be half taxed on top of the level |
 | `shift_income` | `amount`, `to_income`, optional `on_top` | income taxed in the hands of a person whose own income is `to_income` instead of the example person. With `on_top`, it is new income on top of the level |
 | `household` | `before`, `after` (lists of people), optional `couple` | the example names its own people instead of the default single employee. The figure is the sum of everyone's tax in `before` minus the sum in `after`. Person fields: `label`, `employment`, `other`, `gain`, `deduction`, `ti_deduction`, `credit_fed`, `credit_on`, `tax_credit_fed`, `tax_credit_on`, `donation`, `medical`, `claims_spouse`, `eligible_dependant` (the dependant's net income), `dependants` (count, for Ontario's tax reduction), `resident` (false: no low-income workers credit). With `couple: true` the low-income workers credit is tested on family net income (5% over $65,000) and the spouse amount shrinks with the other person's net income. An amount may also be `"level"` or `{"level": k, "plus": c}`, meaning k times the income level plus c. Entry pages show each person's tax both ways |
+
+Other `value` fields: `year` prices the example at that earlier year's rates (a refund on a past return, such as a loss carryback), so read `worth.income_year` before comparing columns. On a `household` person, `days_resident` prorates credits for a part-year resident, and `oas` is the OAS pension received, used to work out the OAS recovery tax.
 
 An amount can be a number, `{"by_income": [a, b, c, d, e]}` with one value per income, or `{"pct_income": p, "cap": c}`. `value.lift: false` leaves Ontario's low-income workers credit out, because the example person has no employment income or the family's income is past it.
 

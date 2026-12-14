@@ -1,0 +1,388 @@
+[
+ {
+  "slug": "incorporation-expenses",
+  "name": "Deduct the first $3,000 of incorporation expenses",
+  "short": "Incorporation expenses",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A new corporation can deduct the first $3,000 of its incorporation costs as a current expense instead of writing them off slowly.",
+  "answer": "A corporation can deduct the first $3,000 of the expenses of incorporating it, such as legal and filing costs, in computing its business income. A CCPC paying tax at the small business rate of about 11.7% in a calendar 2026 year saves about $351 of company tax on the full $3,000. Costs above $3,000 are capital. They go into the capital cost allowance class that replaced eligible capital property, class 14.1, which is written off at 5% a year.",
+  "who": "A corporation, including a CCPC, that incurred expenses to incorporate in the year. The $3,000 limit is reduced by any amount another taxpayer deducted for the incorporation of the same corporation.",
+  "amounts": [
+   {
+    "label": "Incorporation expenses deductible as a current expense",
+    "value": "$3,000",
+    "source": 1
+   },
+   {
+    "label": "Limit is cut by amounts another taxpayer deducted for the same corporation",
+    "value": "$3,000",
+    "source": 2
+   },
+   {
+    "label": "CCA rate on costs above $3,000 (class 14.1)",
+    "value": "5%",
+    "source": 3
+   },
+   {
+    "label": "Combined small business rate, calendar 2026 year (federal 9% plus Ontario 3.2% for 181 days and 2.2% for 184 days)",
+    "value": "11.7%",
+    "derived": true,
+    "calc": "9% + (181 days x 3.2% + 184 days x 2.2%) / 365 = 9% + 2.6959% = 11.6959%. Federal 9% is from source 4, Ontario 3.2% and 2.2% from source 5"
+   },
+   {
+    "label": "Company tax saved on $2,500 of incorporation costs",
+    "value": "$292",
+    "derived": true,
+    "calc": "$2,500 x 11.6959% = $292.40"
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Claimed on the T2 return for the tax year the expense was incurred. For a calendar 2026 year, the T2 is due June 30, 2027 (six months after year end)",
+   "type": "filing"
+  },
+  "done_by": "a professional",
+  "done_by_kind": "a CPA",
+  "claim": {
+   "where": "T2 return, in computing net income for tax purposes (Schedule 1 reconciles any difference from the financial statements). Costs above $3,000 go on Schedule 8 in class 14.1. Done by a CPA.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2 Schedule 1 and Schedule 8"
+  },
+  "law": {
+   "cite": "Income Tax Act, para. 20(1)(b)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html"
+  },
+  "steps": [
+   {
+    "step": "Add up the incorporation costs",
+    "detail": "Total what the corporation paid to incorporate, using the invoices, such as legal and filing costs."
+   },
+   {
+    "step": "Deduct up to $3,000 in the year incurred",
+    "detail": "The deduction is the lesser of the incorporation expenses and $3,000, less any amount another taxpayer deducted for the same corporation."
+   },
+   {
+    "step": "Put costs above $3,000 in class 14.1",
+    "detail": "Add the excess to class 14.1 on Schedule 8 and claim capital cost allowance at 5% a year."
+   },
+   {
+    "step": "Report it on the T2",
+    "detail": "Use Schedule 1 to reconcile any difference between the books and the tax figure. Your CPA files the return."
+   }
+  ],
+  "needs": [
+   "Invoices for legal, filing and other incorporation costs",
+   "Proof of who paid each invoice",
+   "Date of incorporation and the corporation's year end"
+  ],
+  "watch_outs": [
+   "The $3,000 limit is reduced by anything another taxpayer deducted for the incorporation of the same corporation. Keep a record of who paid and who claimed each cost.",
+   "Costs above $3,000 are capital. Finance says they are added to the capital cost allowance class that replaced eligible capital property, and the CRA lists that as class 14.1 at 5%. You write them off slowly, not at once.",
+   "The saving is company tax at about 11.7% in a calendar 2026 year, and only on income taxed at the small business rate. It is small, and personal tax still applies when you take money out of the company.",
+   "The deduction belongs to the taxpayer that incurred the expense. If you paid incorporation costs personally, ask your CPA how the corporation should bear them before it claims the deduction."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your CCPC has a calendar 2026 tax year (T2 return due June 30, 2027) and its income is under the $500,000 small business limit. It paid $2,500 of legal and filing costs to incorporate and deducts all $2,500 as a current expense. Combined small business rate: federal 9% plus Ontario about 2.7% (3.2% for 181 days, 2.2% for 184 days), about 11.7%. Company tax saved: $2,500 x 11.6959% = about $292.",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 292
+    }
+   ],
+   "note": "This is company tax saved, the same at every personal income level. The deduction is a timing gain over writing the cost off at 5% a year, so the lasting benefit is smaller. When you take money out as salary or dividends, personal tax still applies.",
+   "max": {
+    "scenario": "Your corporation's tax year starts after June 30, 2026, so Ontario's 2.2% applies all year and the combined small business rate is 11.2% (9% federal plus 2.2% Ontario). It paid $3,000 or more of incorporation costs and deducts the full $3,000: $3,000 x 11.2% = $336.",
+    "components": [
+     {
+      "kind": "fixed",
+      "amount": 336
+     }
+    ]
+   },
+   "person": "a CCPC with a calendar 2026 tax year, T2 return due June 30, 2027"
+  },
+  "finance_measure": "Expensing of incorporation expenses",
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/content/dam/fin/publications/taxexp-depfisc/2026/taxexp-depfisc-26-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "The first $3,000 of incorporation expenses is fully deductible in the first year after incorporation.",
+    "figure": "$3,000",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html",
+    "publisher": "Justice Laws Website",
+    "quote": "(i) the portion of the amount (that is not otherwise deductible in computing the income of the taxpayer) that is an expense incurred in the year for the incorporation of a corporation, and (ii) $3,000 less the total of all amounts each of which is an amount deducted by another taxpayer in respect of the incorporation of the corporation;",
+    "figure": "$3,000",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "As of January 1, 2017, intangible capital property, previously known as eligible capital property ... | 5%",
+    "figure": "5%",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "After the general tax reduction, the net tax rate is 15% (7.5% for manufacturers of qualifying zero-emission technology). ... the net tax rate is 9% (4.5% for manufacturers of qualifying zero-emission technology).",
+    "figure": "9%",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Government of Ontario",
+    "quote": "Effective July 1, 2026, the lower rate of Ontario corporate income tax is reduced from 3.2 per cent to 2.2 per cent.",
+    "figure": "2.2 per cent",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/content/dam/fin/publications/taxexp-depfisc/2026/taxexp-depfisc-26-eng.pdf",
+    "publisher": "Department of Finance Canada",
+    "quote": "effective January 1, 2017, the first $3,000 of incorporation expenses would be fully deductible rather than being added to the new capital cost allowance class.",
+    "figure": "$3,000",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-before-you-start.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "File your return within six months of the end of each tax year.",
+    "figure": "six months",
+    "primary": true
+   }
+  ],
+  "related": [
+   "small-business-deduction",
+   "keep-profits-in-the-company",
+   "immediate-expensing"
+  ]
+ },
+ {
+  "slug": "corporate-charitable-donations",
+  "name": "Corporate charitable donations deduction",
+  "short": "Company donations deduction",
+  "jurisdiction": "federal+ontario",
+  "kind": "deduction",
+  "topic": "Business owners",
+  "for": [
+   "business owner"
+  ],
+  "status": "law",
+  "status_note": "",
+  "summary": "A corporation deducts gifts to registered charities from net income on T2 line 311, up to 75% of net income, with a five-year carryforward.",
+  "answer": "A corporation deducts gifts to registered charities and other qualified donees on T2 line 311, using Schedule 2. The deduction comes off net income to reach taxable income, so a corporation gets a deduction where an individual gets a credit. It is generally capped at 75% of net income (line 300), and unused gifts carry forward to any of the five following tax years. For a CCPC at about 11.7%, a $10,000 gift saves about $1,170 of company tax in a calendar 2026 year.",
+  "who": "A corporation, including a CCPC, that gave to a registered charity or another qualified donee in the year, or holds unused gifts from the five previous years. A corporation with nil net income or a loss cannot claim donations to create or increase a loss.",
+  "amounts": [
+   {
+    "label": "Most a corporation can deduct in a year",
+    "value": "75% of net income (line 300)",
+    "source": 1
+   },
+   {
+    "label": "Carryforward for unused gifts",
+    "value": "Five following tax years",
+    "source": 2
+   },
+   {
+    "label": "Where to claim",
+    "value": "Line 311, Schedule 2",
+    "source": 3
+   },
+   {
+    "label": "Combined small business rate, calendar 2026 year (federal 9% plus Ontario 3.2% for 181 days and 2.2% for 184 days)",
+    "value": "11.7%",
+    "derived": true,
+    "calc": "9% + (181 days x 3.2% + 184 days x 2.2%) / 365 = 9% + 2.6959% = 11.6959%. Federal 9% is from source 6, Ontario 3.2% and 2.2% from source 7"
+   },
+   {
+    "label": "Company tax saved on a $10,000 gift",
+    "value": "$1,170",
+    "derived": true,
+    "calc": "$10,000 x 11.6959% = $1,169.59"
+   }
+  ],
+  "deadline": {
+   "date": null,
+   "words": "Claimed on the T2 return for the tax year the gift was made. For a calendar 2026 year, give by December 31, 2026; the T2 is due June 30, 2027 (six months after year end)",
+   "type": "filing"
+  },
+  "done_by": "a professional",
+  "done_by_kind": "a CPA",
+  "claim": {
+   "where": "T2 line 311 with Schedule 2 (Charitable Donations and Gifts). Done by a CPA.",
+   "t1_line": null,
+   "on_line": null,
+   "form": "T2 Schedule 2"
+  },
+  "law": {
+   "cite": "Income Tax Act, para. 110.1(1)(a)",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.1.html"
+  },
+  "steps": [
+   {
+    "step": "Give to a qualified donee within the tax year",
+    "detail": "The company makes the gift from company funds to a registered charity or another qualified donee and gets an official receipt."
+   },
+   {
+    "step": "Complete Part 1 of Schedule 2",
+    "detail": "It shows the total donations available, including unused gifts carried forward, and the closing balance."
+   },
+   {
+    "step": "Complete Part 2 of Schedule 2",
+    "detail": "It works out the maximum deduction allowed, which is generally 75% of net income on line 300."
+   },
+   {
+    "step": "Enter the deduction on line 311",
+    "detail": "The amount cannot be more than the lesser of the total donations available and the maximum deduction allowable."
+   },
+   {
+    "step": "Keep the receipts",
+    "detail": "Keep the receipts on file in case the CRA asks for them later. They do not go in with the return."
+   }
+  ],
+  "needs": [
+   "Official donation receipts in the corporation's name",
+   "Schedule 2 balance from last year's return",
+   "Net income on line 300"
+  ],
+  "watch_outs": [
+   "A company gift and a personal gift can come out differently for an owner-manager. The company's deduction saves company tax, about 11.7% in this example. A personal gift earns the donation credit on your own return (see charitable donations), but the money first has to come out of the company as salary or dividends and bear personal tax. Compare both routes with your CPA.",
+   "You cannot claim donations to create or increase a loss. With nil net income or a loss, carry the gift forward and claim it in any of the five following tax years.",
+   "Gifts are deducted in the order they were made (first-in, first-out), and the deduction is generally the eligible amount of the gift, which is reduced by any advantage the company received.",
+   "The saving depends on the rate on the income the gift offsets. This example uses income under the $500,000 small business limit. Income above it is taxed at the general rates."
+  ],
+  "in_2027": null,
+  "value": {
+   "scenario": "Your CCPC has a calendar 2026 tax year (T2 return due June 30, 2027) and earns $200,000 of active business income, under the $500,000 small business limit. It gives $10,000 to a registered charity, deducted on line 311 and well inside the 75% cap of $150,000. Combined small business rate: federal 9% plus Ontario about 2.7% (3.2% for 181 days, 2.2% for 184 days), about 11.7%. Company tax saved: $10,000 x 11.6959% = about $1,170.",
+   "components": [
+    {
+     "kind": "fixed",
+     "amount": 1170
+    }
+   ],
+   "note": "This is company tax saved, the same at every personal income level. The company is out $10,000 of cash, so the net cost of the gift is about $8,830. When you take money out as salary or dividends, personal tax still applies.",
+   "person": "a CCPC with a calendar 2026 tax year, T2 return due June 30, 2027"
+  },
+  "sources": [
+   {
+    "n": 1,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The maximum amount of charitable donations that a corporation can deduct is equal to 75% of its net income (line 300).",
+    "figure": "75%",
+    "primary": true
+   },
+   {
+    "n": 2,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "However, you can carry forward unused charitable donations and claim them in any of the five following tax years.",
+    "figure": "five",
+    "primary": true
+   },
+   {
+    "n": 3,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Line 311 - Charitable donations Complete Schedule 2, Charitable Donations and Gifts, if, during the tax year, you made charitable donations",
+    "figure": "311",
+    "primary": true
+   },
+   {
+    "n": 4,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You can claim a deduction from net income for charitable donations made to any of the following qualified donees: registered charities (including registered national arts service organizations)",
+    "figure": "registered charities",
+    "primary": true
+   },
+   {
+    "n": 5,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Charitable donations are deducted (afterward) from net income for tax purposes to arrive at taxable income.",
+    "figure": "taxable income",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "After the general tax reduction, the net tax rate is 15% (7.5% for manufacturers of qualifying zero-emission technology). ... the net tax rate is 9% (4.5% for manufacturers of qualifying zero-emission technology).",
+    "figure": "9%",
+    "primary": true
+   },
+   {
+    "n": 7,
+    "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+    "publisher": "Government of Ontario",
+    "quote": "Effective July 1, 2026, the lower rate of Ontario corporate income tax is reduced from 3.2 per cent to 2.2 per cent.",
+    "figure": "2.2 per cent",
+    "primary": true
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-before-you-start.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "File your return within six months of the end of each tax year.",
+    "figure": "six months",
+    "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "If you are reporting nil net income or a loss for the year, you cannot claim donations to create or increase a loss.",
+    "figure": "nil net income",
+    "primary": true
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Charitable donations are deducted in the order they were made (first-in, first-out rule).",
+    "figure": "first-in",
+    "primary": true
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "The amount deductible by the corporation will generally be the eligible amount of the gift.",
+    "figure": "eligible amount",
+    "primary": true
+   },
+   {
+    "n": 12,
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-3-page-3-t2-return.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "You do not have to file receipts with your return. However, you have to keep them in case the CRA asks for them later.",
+    "figure": "keep them",
+    "primary": true
+   }
+  ],
+  "related": [
+   "charitable-donations",
+   "small-business-deduction",
+   "keep-profits-in-the-company"
+  ]
+ }
+]

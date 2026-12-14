@@ -1147,7 +1147,7 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You contribute and deduct $8,000 to your FHSA",
+   "scenario": "You contribute and deduct $8,000 to your FHSA, and later take it out as a qualifying withdrawal to buy your first home",
    "components": [
     {
      "kind": "deduction",
@@ -1155,7 +1155,7 @@
     }
    ],
    "max": {
-    "scenario": "You contribute and deduct $16,000 in one year ($8,000 this year plus $8,000 carried forward)",
+    "scenario": "You contribute and deduct $16,000 in one year ($8,000 this year plus $8,000 carried forward), and later take it out as a qualifying withdrawal for your first home",
     "components": [
      {
       "kind": "deduction",
@@ -1163,7 +1163,7 @@
      }
     ]
    },
-   "note": "Lifetime deductions stop at $40,000. Qualifying withdrawals for a first home are tax-free."
+   "note": "Lifetime deductions stop at $40,000. The figure is tax saved for good only if the money comes out as a qualifying withdrawal for a first home. If you never buy and transfer the FHSA to your RRSP instead, the deduction becomes tax put off: the money is taxed when it later leaves the RRSP. A withdrawal that is not a qualifying withdrawal is taxed as income."
   },
   "finance_measure": "Tax-Free First Home Savings Account",
   "sources": [
@@ -1315,9 +1315,9 @@
    "Your FHSA and RRSP account details"
   ],
   "watch_outs": [
+   "Compare three routes before you move RRSP money. New cash put into the FHSA is deductible, so if you have the cash, that beats this transfer, which gives no deduction. The Home Buyers' Plan also takes RRSP money out tax-free for a first home, but you repay it over 15 years. This transfer needs no repayment, but it uses FHSA room and the RRSP room is gone for good. The transfer also does not fix RRSP over-contributions.",
    "It must be a direct transfer. If you withdraw RRSP money yourself and deposit it, the RRSP withdrawal is taxable income, though the deposit may be deductible as an FHSA contribution.",
    "The transfer uses up participation room and lowers the amount you can deduct over your lifetime.",
-   "The transfer does not restore your unused RRSP deduction room, and it does not fix RRSP over-contributions.",
    "From a spousal RRSP, the transfer is blocked if your spouse or partner contributed to any spousal RRSP in the year of the transfer or in either of the two calendar years before it.",
    "You can use an RRSP Home Buyers' Plan withdrawal and an FHSA withdrawal for the same home, but only the HBP money must be repaid."
   ],
@@ -1330,7 +1330,7 @@
      "amount": 8000
     }
    ],
-   "note": "No tax is saved on the day of the transfer. The saving is the tax you avoid on an RRSP withdrawal."
+   "note": "No tax is saved on the day of the transfer, and the transfer itself is not deductible. The figure is the tax you avoid compared with taking the same money out of the RRSP as taxable income. Against new FHSA cash or the Home Buyers' Plan, this route is not better."
   },
   "finance_measure": "Tax-Free First Home Savings Account",
   "sources": [
@@ -1591,7 +1591,7 @@
     "source": 3
    },
    {
-    "label": "Extra $100 grant income limit (family net income under)",
+    "label": "Extra $100 grant: adjusted family net income for 2026 less than",
     "value": "$58,523",
     "source": 2
    }
@@ -1644,7 +1644,7 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You contribute $2,500 for a child, and your family net income is the figure shown",
+   "scenario": "You contribute $2,500 for a child, and your adjusted family net income on file for 2026 is the figure shown",
    "components": [
     {
      "kind": "fixed",
@@ -1676,8 +1676,8 @@
      }
     ]
    },
-   "note": "The grant is paid into the RESP, not to you. It is taxed to the student when paid out as an education payment.",
-   "person": "a parent saving for one child, with family net income at the level shown"
+   "note": "The grant is paid into the RESP, not to you. It is taxed to the student when paid out as an education payment. The $500 at the higher incomes is the basic grant for one year's contributions. The extra grant uses 20% on the first $500 below $58,523 and 10% from $58,523 to $117,045, as the CRA table puts it; at exactly those incomes, check with your RESP provider.",
+   "person": "a parent who gets the Canada child benefit for one eligible child with unused grant room. The income shown is the adjusted family net income the program uses for 2026, which is the one on file for the Canada child benefit (generally your 2024 income), not your 2026 income"
   },
   "finance_measure": "Registered Education Savings Plans",
   "sources": [
@@ -1781,6 +1781,16 @@
     "label": "Income limit for 1 to 3 children, July 2026 to June 2027",
     "value": "$58,523",
     "source": 2
+   },
+   {
+    "label": "Government opens an RESP automatically from",
+    "value": "April 2028",
+    "source": 7
+   },
+   {
+    "label": "Paid into the RESP that gets the first $500, toward the cost of opening it",
+    "value": "$25",
+    "source": 8
    }
   ],
   "deadline": {
@@ -1826,7 +1836,7 @@
    "The test uses adjusted family income, so a raise can stop the payments. The limit is below $66,036 for four children and below $73,577 for five.",
    "If the child does not pursue post-secondary education, the bond is returned to the government.",
    "Years you missed can be claimed later, but only until the day before the child turns 21.",
-   "For children born after 2023, the Act has the government notify the primary caregiver and open an RESP, unless the caregiver refuses.",
+   "Automatic opening starts only in April 2028, for an eligible child born in 2024 or later who has no RESP by age 4. To get the bond now, open an RESP and ask the provider to apply for it.",
    "The bond does not count toward the $50,000 lifetime RESP contribution limit."
   ],
   "in_2027": null,
@@ -1915,6 +1925,22 @@
     "publisher": "Canada Revenue Agency",
     "quote": "Payments made to a RESP under the Canada Education Savings Act or under a designated provincial program are not included when determining if the lifetime limit has been exceeded.",
     "figure": "",
+    "primary": true
+   },
+   {
+    "url": "https://www.canada.ca/en/services/benefits/education/education-savings/canada-learning-bond.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "As of April 2028, the Government of Canada will automatically open a Registered Education Savings Plan (RESP) to deposit the Canada Learning Bond (CLB) for children who meet the following requirements: | born in 2024 or later | not already named as a beneficiary of an RESP by age 4",
+    "figure": "April 2028",
+    "primary": true,
+    "n": 7
+   },
+   {
+    "n": 8,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-learning-bond.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "To help cover the cost of opening a RESP, ESDC will pay $25 into the RESP to which the initial CLB of $500 is deposited in recognition of a one-time incidental expense that may be associated with opening the RESP account.",
+    "figure": "$25",
     "primary": true
    }
   ],

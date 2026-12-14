@@ -27,6 +27,10 @@ KIND_WORD = {"registered plan": "plan", "strategy": "move", "benefit": "cash", "
              "exemption": "rule", "deferral": "rule", "deduction": "rule", "credit": "rule", "refundable credit": "cash"}
 
 # Shown as "You are" buttons on the first screen. (filter value, label, phrase used in headings)
+# benefits with no single figure that still belong near the top for the people they serve
+FLAGSHIP_NO_FIGURE = {"ontario-gains", "canada-dental-care-plan", "gis-and-tfsa"}
+# moves that need $100,000 or more of spare capital: kept off the bolder list at a $40,000 income
+HIGH_ASSET = {"prescribed-rate-spousal-loan", "prescribed-rate-loan-to-family", "gift-to-adult-children", "estate-freeze", "holding-company", "donor-advised-fund"}
 # a move whose figure only adds anything when OAS is being repaid: the picked lists skip it at other incomes
 PICK_ONLY_WHEN_OAS = {"oas-clawback"}
 # on a phone only these show until "More situations" is pressed
@@ -45,15 +49,15 @@ START = {
  "home-buyer": ["home-buyers-amount", "ontario-land-transfer-tax-refund", "rrsp-to-fhsa-transfer", "first-time-buyers-gst-rebate"],
  "homeowner": ["ontario-energy-property-tax-credit", "ontario-senior-homeowners-grant", "moving-expenses", "multigenerational-home-renovation", "principal-residence-exemption"],
  "student": ["tuition-tax-credit", "scholarship-exemption", "student-loan-interest", "moving-expenses", "canada-training-credit", "tuition-transfer-carryforward"],
- "senior": ["pension-income-splitting", "age-amount", "pension-income-amount", "oas-clawback", "cpp-pension-sharing", "rrsp-withdrawals-in-low-income-years", "ontario-seniors-public-transit"],
+ "senior": ["pension-income-splitting", "age-amount", "ontario-gains", "pension-income-amount", "oas-clawback", "cpp-pension-sharing", "rrsp-withdrawals-in-low-income-years", "ontario-seniors-public-transit"],
  "investor": ["tfsa", "capital-gains-inclusion", "carrying-charges-interest", "capital-loss-carryback", "foreign-tax-credit", "prescribed-rate-spousal-loan"],
  "self-employed": ["rrsp-deduction", "cpp-self-employed-deduction", "business-use-of-home", "vehicle-expenses", "private-health-services-plan", "meals-and-entertainment"],
  "business-owner": ["small-business-deduction", "ontario-employer-health-tax-exemption", "vehicle-expenses", "rrsp-deduction", "business-use-of-home", "meals-and-entertainment"],
  "landlord": ["rental-property-expenses", "secondary-suite-and-short-term-rental-rules", "non-capital-loss-carryback", "change-in-use-election"],
  "caregiver": ["canada-caregiver-amount", "disability-amount-transfer", "medical-expenses-other-dependants", "multigenerational-home-renovation", "eligible-dependant"],
  "disability": ["disability-tax-credit", "disability-supports-deduction", "child-disability-benefit", "cwb-disability-supplement", "medical-expenses"],
- "low-income": ["groceries-and-essentials-benefit", "canada-workers-benefit", "ontario-sales-tax-credit", "ontario-energy-property-tax-credit", "ontario-lift-credit", "canada-child-benefit", "refundable-medical-expense-supplement", "ontario-tax-reduction", "northern-ontario-energy-credit"],
- "renter": ["ontario-energy-property-tax-credit", "ontario-sales-tax-credit", "groceries-and-essentials-benefit", "canada-workers-benefit", "tfsa", "moving-expenses", "rrsp-deduction"],
+ "low-income": ["groceries-and-essentials-benefit", "canada-dental-care-plan", "canada-workers-benefit", "ontario-sales-tax-credit", "ontario-energy-property-tax-credit", "ontario-lift-credit", "canada-child-benefit", "refundable-medical-expense-supplement", "ontario-tax-reduction", "northern-ontario-energy-credit"],
+ "renter": ["ontario-energy-property-tax-credit", "ontario-sales-tax-credit", "groceries-and-essentials-benefit", "canada-workers-benefit", "home-office-employee", "tfsa", "moving-expenses", "rrsp-deduction"],
  "newcomer": ["newcomer-first-year", "canada-child-benefit", "groceries-and-essentials-benefit", "tfsa", "ontario-sales-tax-credit", "ontario-energy-property-tax-credit"],
 }
 # Due by December 31, per situation. Only things most people in that situation can use: a plain
@@ -102,7 +106,7 @@ BOLD = {
 RISK_WORDS = {1: "routine", 2: "needs care", 3: "get advice first"}
 # Moves whose worked figure is a deferral, repeats another card, or is tax back on money you pay out.
 # The first-screen band shows them without a dollar figure so the ranking is not inflated.
-LANE_PLAIN = ["rrsp-deduct-later", "spousal-rrsp", "make-mortgage-interest-deductible", "resp-withdrawal-planning"]
+LANE_PLAIN = ["rrsp-deduct-later", "spousal-rrsp", "make-mortgage-interest-deductible", "resp-withdrawal-planning", "rrsp-to-fhsa-transfer"]
 RISK = {
  "file-a-return-to-get-benefits": 1, "adjust-past-returns": 1, "taxpayer-relief": 1, "dtc-back-claims": 1, "attendant-care-or-disability-amount": 1,
  "tax-free-eligible-dividends": 1, "asset-location": 1, "pool-medical-and-donations": 1, "fund-a-spouse-tfsa": 1, "severance-to-rrsp": 1,
@@ -152,7 +156,11 @@ NEEDS = {
  "medical-expenses": "only the part above $2,890 counts (Ontario: $2,940), or above 3% of your net income if that is less",
  "group-rrsp-employer-match": "only if your employer offers a match",
  "union-professional-dues": "only if you pay dues",
- "fhsa": "only if you have not owned a home recently",
+ "fhsa": "only if you have not owned a home recently, and saved for good only if you withdraw it to buy a first home",
+ "canada-workers-benefit": "a family example: a single worker with no children gets $0 at $40,000",
+ "ontario-sales-tax-credit": "a family of four: a single person gets $0 at these incomes",
+ "lifetime-capital-gains-exemption": "before the alternative minimum tax, which can take back part of it in the year of the sale",
+ "employee-ownership-trust-exemption": "before the alternative minimum tax, which can take back part of it in the year of the sale",
  "resp-cesg": "needs a child under 18 and an RESP",
  "resp-withdrawal-planning": "needs a student with an RESP",
  "support-payments": "needs a court order or written agreement",
@@ -189,7 +197,7 @@ NARROW = {"nrst-rebate", "indian-act-exemption", "armed-forces-police-deduction"
           "capital-gains-reserve", "change-in-use-election", "severance-to-rrsp", "employer-death-benefit", "business-investment-loss",
           "ontario-fertility-credit", "adoption-expenses", "intergenerational-business-transfer", "labour-sponsored-funds-credit"}
 # Entries whose dollar figure is tax inside a corporation, where the "single employee" caption would be wrong.
-CORPORATE = {"small-business-deduction", "sred-credits", "ontario-made-manufacturing-credit", "ontario-regional-opportunities-credit",
+CORPORATE = {"incorporation-expenses", "corporate-charitable-donations", "small-business-deduction", "sred-credits", "ontario-made-manufacturing-credit", "ontario-regional-opportunities-credit",
              "ontario-employer-health-tax-exemption"}
 # What kind of money each worked figure is. The entry page, the list row and the files for AI all say it.
 PLAN_GRANT = {"resp-cesg", "canada-learning-bond", "rdsp"}
@@ -203,12 +211,18 @@ NATURE_HEAD = {"saved": "Tax saved on the example, at an income of",
                "refund": "Credit on the example, paid even if you owe no tax, at an income of",
                "plan": "Paid into the plan on the example, at an income of",
                "corporate": "Company tax saved or credited on the example (the same at any personal income)",
-               "waived": "Penalties and interest waived on the example, at an income of"}
-NATURE_WORDS = {"saved": "tax saved", "deferred": "tax put off until the money comes out, not saved for good", "paid": "cash paid to you, set by income", "rebate": "a rebate paid to you or credited at purchase, not income-tested",
+               "waived": "Penalties and interest waived on the example, at an income of",
+               "payroll": "Employer Health Tax not paid on the example (the same at any personal income)"}
+NATURE_WORDS = {"saved": "tax saved", "deferred": "tax put off until the money comes out of the plan, not saved for good", "paid": "cash paid to you, set by income", "rebate": "a rebate paid to you or credited at purchase, not income-tested",
                 "refund": "a refundable credit, paid even if you owe no tax", "plan": "a grant or bond paid into the plan, not to you",
                 "corporate": "tax inside a corporation; personal tax still applies when the money is paid out",
-                "waived": "penalties and interest waived; the tax itself is still owed"}
-NATURE_TAG = {"deferred": "tax put off", "paid": "cash paid", "rebate": "rebate", "refund": "refundable credit", "plan": "paid into the plan", "corporate": "company tax", "waived": "penalties waived"}
+                "waived": "penalties and interest waived; the tax itself is still owed",
+                "payroll": "payroll tax the employer does not pay; any eligible employer qualifies, incorporated or not"}
+# deferrals that are about timing, with no plan to take money out of
+NATURE_WORDS_SLUG = {"immediate-expensing": "tax put off: a bigger write-off now leaves smaller write-offs in later years, so it is not saved for good",
+                     "capital-gains-reserve": "tax put off: the rest of the gain is taxed over the next few years, so it is not saved for good",
+                     "small-business-share-rollover": "tax put off: the gain is taken off the cost of the new shares and taxed when you sell them"}
+NATURE_TAG = {"deferred": "tax put off", "paid": "cash paid", "rebate": "rebate", "refund": "refundable credit", "plan": "paid into the plan", "corporate": "company tax", "waived": "penalties waived", "payroll": "payroll tax"}
 # Figures that are the same money as another entry's figure. An entry can also set "figure_not_additional": true itself.
 SAME_MONEY = {"rrif-at-65": "pension-income-amount", "prpp": "rrsp-deduction", "rrsp-to-fhsa-transfer": "fhsa",
               "rrsp-deduct-later": "rrsp-deduction", "spousal-rrsp": "rrsp-deduction",
@@ -252,7 +266,9 @@ DEADLINE_EXCEPTIONS = {
  "spousal-rrsp": [{"applies_to": "a contributor whose spouse or partner turns 71 in 2026", "act_by": "2026-12-31",
                    "why": "the spouse's RRSP must be closed by December 31 of the year they turn 71"}],
 }
-for _s in ("prpp", "rrsp-deduct-later", "severance-to-rrsp"):
+DEADLINE_EXCEPTIONS["prpp"] = [{"applies_to": "anyone who turns 71 in 2026", "act_by": "2026-12-31",
+                     "why": "the CRA says voluntary PRPP contributions can be made only up until the end of the year you turn 71"}]
+for _s in ("rrsp-deduct-later", "severance-to-rrsp"):
     DEADLINE_EXCEPTIONS[_s] = DEADLINE_EXCEPTIONS["rrsp-deduction"]
 # the return or form an entry is claimed on, where it is not the personal return due April 30
 FILE_BY = {"personal-services-business": "2027-06-30", "ontario-employer-health-tax-exemption": "2027-03-15",
@@ -314,16 +330,26 @@ def load():
     for i, ln in enumerate(open(mp).read().splitlines()[1:]):
         order[ln.split("\t")[1]] = i
     entries.sort(key=lambda x: (TOPICS.index(x["topic"]) if x["topic"] in TOPICS else 99, order.get(x["slug"], 999)))
+    by = {x["slug"]: x for x in entries}
+    for lists in (START, YEAR_END, BOLD):
+        for who, slugs in lists.items():
+            tag = who.replace("-", " ")
+            for s in slugs:
+                if s in by and tag not in by[s]["for"] and "everyone" not in by[s]["for"]: by[s]["for"].append(tag)
     return entries
 
 
+def hround(x):
+    """Dollars, rounded half up after taking the total to the cent: $1,632.50 is $1,633 wherever it appears."""
+    import decimal
+    return int(decimal.Decimal(f"{x:.2f}").quantize(decimal.Decimal("1"), rounding=decimal.ROUND_HALF_UP))
 def worth(en):
     v = en["value"]
     if "illustrative" in v:
         return None
     lift = v.get("lift", True)   # false when the example person has no employment income, or family income is past the credit
     yr = v.get("year")   # a refund on an earlier return is priced at that year's rates
-    out = {"scenario": v["scenario"], "values": [round(engine.saving(v["components"], lv, i, lift, yr)) for i, lv in enumerate(LEVELS)]}
+    out = {"scenario": v["scenario"], "values": [hround(engine.saving(v["components"], lv, i, lift, yr)) for i, lv in enumerate(LEVELS)]}
     if yr: out["year"] = yr
     # working keeps cents, so a program can redo the sum; pages round each line for display, and the headline
     # figure is rounded once from the unrounded saving
@@ -331,12 +357,15 @@ def worth(en):
     out["working"] = [{k: rnd(x) for k, x in engine.breakdown(v["components"], lv, i, lift, yr).items()} for i, lv in enumerate(LEVELS)]
     if v.get("max"):
         out["max_scenario"] = v["max"]["scenario"]
-        out["max_values"] = [round(engine.saving(v["max"]["components"], lv, i, lift, yr)) for i, lv in enumerate(LEVELS)]
+        out["max_values"] = [hround(engine.saving(v["max"]["components"], lv, i, lift, yr)) for i, lv in enumerate(LEVELS)]
         out["max_working"] = [{k: rnd(x) for k, x in engine.breakdown(v["max"]["components"], lv, i, lift, yr).items()} for i, lv in enumerate(LEVELS)]
     if v.get("note"):
         out["note"] = v["note"]
     if v.get("max_label"): out["max_label"] = v["max_label"]
-    out["nature"] = nature_of(en); out["nature_words"] = NATURE_WORDS[out["nature"]]; out["person"] = person_of(en)
+    out["nature"] = nature_of(en); out["nature_words"] = NATURE_WORDS_SLUG.get(en["slug"]) or NATURE_WORDS[out["nature"]]; out["person"] = person_of(en)
+    out["income_year"] = yr or 2026   # the tax year the income columns belong to
+    if v.get("max") and v["max"].get("nature_words"): out["max_nature_words"] = v["max"]["nature_words"]
+    if en.get("rates_assumed_from"): out["rates_assumed_from"] = en["rates_assumed_from"]
     if en["slug"] in CORPORATE: out.pop("working", None); out.pop("max_working", None)   # personal tax lines mean nothing for a corporate credit
     return out
 
@@ -409,13 +438,13 @@ def page(title, body, depth=0, desc="", current="", canon=""):
 <a class="brand" href="{r}index.html">{SITE}<small>Ontario and federal, tax year 2026</small></a>
 <nav class="nav" aria-label="Site">{links}</nav>
 </div>{ruler(r)}</header>
-<div class="wip" role="note"><div class="wrap"><b>Work in progress.</b> {f"{len(KNOWN)} known problems are not fixed yet" if KNOWN else "Every problem found so far is fixed, but the fixes have not been audited"}, and no tax professional has checked this site. <a href="{r}known-issues.html">{"See the known problems" if KNOWN else "See what was fixed"}</a>.</div></div>
+<div class="wip" role="note"><div class="wrap"><b>Work in progress.</b> {f"{len(KNOWN)} known problems are not fixed yet" if KNOWN else "Every problem found so far is fixed, but the fixes have not been audited"}, two outside tax totals used as a check do not match yet, and no tax professional has checked this site. <a href="{r}known-issues.html">{"See the known problems" if KNOWN else "See what was fixed"}</a>.</div></div>
 <main id="main">
 {body}
 </main>
 <footer><div class="wrap">
 <p>General information, not tax advice. Rules have exceptions this site does not cover, and your situation may differ. Every quoted sentence and key amount was matched, word for word, to the government page it cites on {CHECKED}{FOOT_STALE}. Dollar values are worked examples computed by this site. No tax professional has reviewed this site yet, and {f'<a href="{r}known-issues.html">{len(KNOWN)} known problems</a> are still open.' if KNOWN else f'the fixes to every <a href="{r}known-issues.html">problem found so far</a> have not been audited.'} Before you act on anything here, confirm it with the linked source or a professional.</p>
-<p>Dollar values are worked examples. Unless an entry names another example person, they are for a single Ontario resident with only employment income and the basic personal amount. <a href="{r}how.html">How the numbers are worked out</a>. Free to use and share with credit. No ads, no tracking, nothing for sale. Data: <a href="{r}breaks.json">JSON</a>, <a href="{r}breaks.md">Markdown</a>, <a href="{r}llms.txt">llms.txt</a>.</p>
+<p>Dollar values are worked examples. Unless an entry names another example person, they are for a single Ontario resident with only employment income and the basic personal amount. <a href="{r}how.html">How the numbers are worked out</a>. Free to use and share with credit. No ads, no tracking, nothing for sale. Built by the owner of <a href="https://rainazar.com">rainazar.com</a>, with AI tools. <a href="https://github.com/rnnh-code/line-by-line">Source on GitHub</a>, where you can <a href="https://github.com/rnnh-code/line-by-line/issues">report an error</a>. Data: <a href="{r}breaks.json">JSON</a>, <a href="{r}breaks.md">Markdown</a>, <a href="{r}llms.txt">llms.txt</a>.</p>
 </div></footer>
 <script src="{r}assets/app.js?v={VER}"></script>
 </body>
@@ -531,7 +560,7 @@ def row(en, w, depth=0):
         v = w["values"]; lead = v[1]
         amt_m = "" if en["status"] == "proposed" else f'<b class="amt-m" aria-hidden="true">{money(lead)}</b>'
         val = (('<span class="hyp">if it becomes law</span>' if en["status"] == "proposed" else "") + f'<b class="amt">{money(lead)}</b>'
-               + f'<span class="meter" data-n="{meter_n(lead)}" aria-hidden="true" title="Size of the saving at this income"><i></i><i></i><i></i><i></i><i></i></span><span class="scen">{e(w["scenario"])}</span>'
+               + f'<span class="meter" data-n="{meter_n(lead)}" aria-hidden="true" title="Size of the amount in this example, at this income"><i></i><i></i><i></i><i></i><i></i></span><span class="scen">{e(w["scenario"])}</span>'
                + (f'<span class="nat">{NATURE_TAG[w["nature"]]}</span>' if w["nature"] in NATURE_TAG else "")
                + (f'<span class="need">{e(NEEDS[en["slug"]])}</span>' if en["slug"] in NEEDS else "")
                + (f'<span class="upto"{" data-fixed=\"1\"" if w.get("max_label") else ""}{" hidden" if w["max_values"][1] <= w["values"][1] + 1 and not w.get("max_label") else ""}>{e(w["max_label"]) if w.get("max_label") else "up to " + money(w["max_values"][1])}</span>' if w.get("max_values") else ""))
@@ -540,7 +569,7 @@ def row(en, w, depth=0):
     else:
         val = '<b class="amt none">' + ("no longer available" if en["status"] == "ended" else "depends on your case") + '</b>'; dv = ""; amt_m = ""
     return (f'<li class="row" data-slug="{en["slug"]}" data-topic="{e(en["topic"])}" data-who="{e(" ".join(x.replace(" ", "-") for x in en["for"]))}" '
-            f'data-when="{t}" data-date="{date}" data-status="{en["status"]}" data-kind="{e(en["kind"])}"{f' data-catch="{e(catch_of(en))}" data-risk="{RISK.get(en["slug"], 2)}"' if en["kind"] == "strategy" and en["watch_outs"] else ""} data-jur="{en["jurisdiction"]}" data-name="{e(en["name"].lower())}" data-text="{e(text)}"{dv}{' data-narrow="1"' if en["slug"] in NARROW or en["slug"] in CORPORATE else ""}{f' data-need="{e(NEEDS[en["slug"]])}"' if en["slug"] in NEEDS else ""}{f' data-adds="{ADDS_WITH[en["slug"]]}"' if en["slug"] in ADDS_WITH else ""}>'
+            f'data-when="{t}" data-date="{date}" data-status="{en["status"]}" data-kind="{e(en["kind"])}"{f' data-catch="{e(catch_of(en))}" data-risk="{RISK.get(en["slug"], 2)}"' if en["kind"] == "strategy" and en["watch_outs"] else ""} data-jur="{en["jurisdiction"]}" data-name="{e(en["name"].lower())}" data-text="{e(text)}"{dv}{' data-narrow="1"' if en["slug"] in NARROW or en["slug"] in CORPORATE else ""}{f' data-need="{e(NEEDS[en["slug"]])}"' if en["slug"] in NEEDS else ""}{f' data-adds="{ADDS_WITH[en["slug"]]}"' if en["slug"] in ADDS_WITH else ""}{' data-flag="1"' if en["slug"] in FLAGSHIP_NO_FIGURE else ""}{' data-asset="1"' if en["slug"] in HIGH_ASSET else ""}>'
             f'<span class="lineno{" word" if word else ""}" title="{"No line on the return" if word else "Line " + e(box) + " on your tax return"}">{e(box)}</span>'
             f'<a class="row-main" href="{r}breaks/{en["slug"]}.html"><span class="row-top"><span class="row-name">{e(en["name"])}</span>{amt_m}</span>'
             f'<span class="row-sum">{e(en["summary"])}</span><span class="row-sum-s">{e(one_line(en))}</span>{tags(en)}</a>'
@@ -697,6 +726,12 @@ def working_html(en, w, second=False):
         return (f'<details class="working"><summary>Show the working</summary><div class="scroll"><table class="worth work"><thead><tr><th>At an income of</th>{head}</tr></thead><tbody>'
                 + tr("Worked out straight from the rule in the example: the amount, its rate and its income test. The person's own tax bill is not part of the sum", "other")
                 + tot + '</tbody></table></div>' + foot)
+    if k[0].get("exempt"):
+        return (hp_note + f'<details class="working"><summary>Show the working</summary><div class="scroll"><table class="worth work"><thead><tr><th>At an income of</th>{head}</tr></thead><tbody>'
+            + tr("Taxable income if the amount were taxed", "taxable_before") + tr("Taxable income with it exempt", "taxable_after")
+            + tr("Tax if the amount were taxed (federal, Ontario, health premium)", "tax_before") + tr("Tax with it exempt", "tax_after")
+            + tr("Less federal tax", "federal") + tr("Less Ontario tax, with surtax and the low-income credit", "ontario")
+            + tr("Lower Ontario Health Premium", "health_premium", False) + tot + '</tbody></table></div>' + foot)
     return (hp_note + f'<details class="working"><summary>Show the working</summary><div class="scroll"><table class="worth work"><thead><tr><th>At an income of</th>{head}</tr></thead><tbody>'
             + ppl + tr("Tax before the example (federal, Ontario, health premium)" + (", everyone together" if ppl else ""), "tax_before") + tr("Tax after the example" + (", everyone together" if ppl else ""), "tax_after")
             + tr("Less federal tax", "federal") + tr("Less Ontario tax, with surtax and the low-income credit", "ontario")
@@ -722,7 +757,8 @@ def build_entry(en, w, by_slug, stats, cost):
         head = "".join(f"<th>{money(lv)}</th>" for lv in LEVELS)
         wh = ("Not law. If it passes as proposed, the example saves" if en["status"] == "proposed" else
               f'Refund on your {w["year"]} return, at {w["year"]} rates, if your {w["year"]} income was' if w.get("year") else NATURE_HEAD[w["nature"]])
-        nat_note = {"deferred": "This is tax put off, not tax saved for good. Tax is due when the money comes out, at your rate then.",
+        nat_note = {"deferred": ("This is tax put off, not tax saved for good. " + (NATURE_WORDS_SLUG[en["slug"]].split(": ", 1)[1][0].upper() + NATURE_WORDS_SLUG[en["slug"]].split(": ", 1)[1][1:] + "." if en["slug"] in NATURE_WORDS_SLUG else "Tax is due when the money comes out, at your rate then.")),
+                    "payroll": "This is Employer Health Tax the employer does not pay. It is a payroll tax, separate from income tax, and the exemption applies whether or not the business is incorporated.",
                     "plan": "This money goes into the plan. It is not paid to you and it does not change your tax bill.",
                     "paid": "This is a payment to you, worked out from your income. It is not a cut in your tax bill.",
                     "rebate": "This is a rebate paid to you or credited by the seller. It does not depend on your income and it is not a cut in your income tax.",
@@ -891,11 +927,12 @@ def build_deadlines(entries, W):
         f'<button type="button" class="chip" data-who="{v}" aria-pressed="false">{e(l)}</button>' for v, l, ph in WHO_CHIPS) + "</div>"
     body = ('<div class="wrap prose"><h1>Deadlines, soonest first</h1><p>What has to happen by when to count for the 2026 tax year. Pick your income and what fits you, and the lists shrink to match. Each list leads with what most people can still do, then runs by dollars. One date comes early: to claim a loss on shares for 2026, trade by December 30 so the sale settles in time.</p>'
             + chips() + '<div style="height:10px"></div>' + whochips + "</div><div class='wrap' id='dated'>")
-    first = ["charitable-donations", "fhsa", "resp-cesg", "tax-loss-selling", "donate-securities-in-kind", "home-accessibility-tax-credit", "rdsp", "rrif-at-65"]
+    first = ["tax-loss-selling", "charitable-donations", "fhsa", "resp-cesg", "donate-securities-in-kind", "home-accessibility-tax-credit", "rdsp", "rrif-at-65"]
     rank = lambda x: ((0, first.index(x["slug"])) if x["slug"] in first else
                       (3 if x["slug"] in NARROW else 1 if "everyone" in x["for"] else 2, -((W[x["slug"]] or {}).get("values", [0, 0])[1])))
     for k, title, sub in groups:
-        grp = lambda x: "rolling" if x["deadline"]["type"] == "none" and x["kind"] == "strategy" else x["deadline"]["type"]
+        grp = lambda x: ("rolling" if x["deadline"]["type"] == "none" and x["kind"] == "strategy" else
+                         "year-end" if x["deadline"]["type"] == "fixed-date" and (x["deadline"].get("date") or "9") <= "2026-12-31" else x["deadline"]["type"])
         es = [x for x in entries if grp(x) == k and x["status"] != "ended" and not (k == "none" and x["status"] == "proposed")]
         if not es: continue
         es.sort(key=(lambda x: x["deadline"].get("date") or "9") if k == "fixed-date" else rank)
@@ -933,7 +970,7 @@ def build_2027(entries):
     return page(f"2027 changes | {SITE}", body, desc="Tax changes for 2027 that affect Ontario residents.", current="next-year.html")
 
 
-REPORT_URL = ""   # set to the project's issues page once it is public
+REPORT_URL = "https://github.com/rnnh-code/line-by-line/issues"
 REPORT = f' Found a wrong number? <a href="{REPORT_URL}">Report it here</a>.' if REPORT_URL else ""
 
 
@@ -1031,12 +1068,12 @@ def build_how(entries, W, fin_rows, cost):
     tally = (f'{sum(1 for x in entries if x["status"] == "law")} in law, {sum(1 for x in entries if x["status"] == "proposed")} proposed'
              f' and {sum(1 for x in entries if x["status"] == "ended")} ended')
     body = f"""<div class="wrap prose"><h1>How this works, and where it can be wrong</h1>
-<p class="y27"><b>The short version.</b> Every quoted sentence was matched to its government page by script. A second round of fact-checking then corrected about three entries in ten. Five rounds of review by AI critics followed. The last was an audit by three other AI models, which found errors in about one worked example in four, including a fault in the calculator itself. Those were fixed in a further round. A repeat audit then reproduced all 825 figures then published from their stated inputs and matched the five model tax bills. It also found a second layer: about 25 examples involving a couple, a child or a dependant were priced as if each person were single. A third round rebuilt the calculator to price each person in a household on their own return, with spouse credits, the family test on Ontario's low-income workers credit and the child amounts in Ontario's tax reduction, and repriced those examples. A third audit scored that version 6, 7 and 8 out of 10. It rebuilt the five model tax bills to the cent and raised 6 blocking faults and 32 major ones, mostly examples that say too little about the person, the year or the comparison behind a figure. All 41 faults it listed were fixed. A fourth audit, on December 10 by the same three models, scored the fixed site 6, 6 and 7 out of 10 and raised 10 blocking faults and 32 major ones, most of them new. The blocking ones and a few major ones are fixed; the rest are open on the known problems page. The site now publishes {nfig} figures. Some errors surely remain. The dollar figures are this site's own worked examples. No tax professional has reviewed any of it yet.{REPORT}</p>
+<p class="y27"><b>The short version.</b> Every quoted sentence was matched to its government page by script. A second round of fact-checking then corrected about three entries in ten. Five rounds of review by AI critics followed. The last was an audit by three other AI models, which found errors in about one worked example in four, including a fault in the calculator itself. Those were fixed in a further round. A repeat audit then reproduced all 825 figures then published from their stated inputs and matched the five model tax bills. It also found a second layer: about 25 examples involving a couple, a child or a dependant were priced as if each person were single. A third round rebuilt the calculator to price each person in a household on their own return, with spouse credits, the family test on Ontario's low-income workers credit and the child amounts in Ontario's tax reduction, and repriced those examples. A third audit scored that version 6, 7 and 8 out of 10. It rebuilt the five model tax bills to the cent and raised 6 blocking faults and 32 major ones, mostly examples that say too little about the person, the year or the comparison behind a figure. All 41 faults it listed were fixed. A fourth audit, on December 10 by the same three models, scored the fixed site 6, 6 and 7 out of 10 and raised 10 blocking faults and 32 major ones, most of them new. All but {len(KNOWN)} are now fixed, and those fixes have not been audited; the open ones are on the known problems page. The site now publishes {nfig} figures. Some errors surely remain. The dollar figures are this site's own worked examples. No tax professional has reviewed any of it yet.{REPORT}</p>
 <p class="toc">On this page: <a href="#where-the-facts-come-from">the facts</a>, <a href="#law-proposed-ended">law or proposed</a>, <a href="#how-the-dollar-figures-are-worked-out">the maths</a>, <a href="#what-is-covered">what is covered</a>, <a href="#known-limits">known limits</a>.</p>
 <p>This site lists ways an Ontario resident can pay less tax or collect a benefit through the tax system for 2026: {tally.replace(" and ", ", plus ")} that people still look for. It was built in December 2026 by one person working with AI agents. Nobody is selling anything here. No tax professional has reviewed it yet, and you should treat it as a map, with the government's pages as the territory.</p>
 
 <h2 id="where-the-facts-come-from">Where the facts come from</h2>
-<p>Nothing was written from memory. For every entry, a research agent fetched the government page, copied the sentence that states the figure, and stored the quote beside the number. A script then downloaded each page again and confirmed that the words of all {nsrc:,} quotes appear on their pages exactly, and that each key amount appears inside its quote. {nq} of those quotes join two or more pieces of a page with "..." or a table bar. For those the script finds each piece on the page, but it does not prove the pieces sit side by side, so read the source page before relying on one. That is all the script proves. It does not check the dollar values, which this site computes, or sentences that carry no number. Where the CRA had not yet published a 2026 page, an entry uses the 2025 page and says so. Entries that failed were fixed or removed. A second group of agents then tried to prove each entry wrong, checking the year, the rule, the legal status and the deadline against pages they fetched themselves. They corrected about three entries in ten, mostly by cutting claims no government page supported.</p>
+<p>Nothing was written from memory. For every entry, a research agent fetched the government page, copied the sentence that states the figure, and stored the quote beside the number. A script then downloaded each page again and confirmed that the words of each of the {nsrc:,} quotes appear on their pages exactly, and that each key amount appears inside its quote. {len(stale)} pages refused the download, so their quotes were checked by hand against a saved copy, as listed below. {nq} of those quotes join two or more pieces of a page with "..." or a table bar. For those the script finds each piece on the page, but it does not prove the pieces sit side by side, so read the source page before relying on one. That is all the script proves. It does not check the dollar values, which this site computes, or sentences that carry no number. Where the CRA had not yet published a 2026 page, an entry uses the 2025 page and says so. Entries that failed were fixed or removed. A second group of agents then tried to prove each entry wrong, checking the year, the rule, the legal status and the deadline against pages they fetched themselves. They corrected about three entries in ten, mostly by cutting claims no government page supported.</p>
 <p>The sources are the Canada Revenue Agency, the Department of Finance, the Justice Laws website, Parliament's LEGISinfo, Service Canada and the Government of Ontario. Other sources are labelled where they appear and never carry a number alone.</p>
 
 <h2 id="law-proposed-ended">Law, proposed, ended</h2>
@@ -1100,12 +1137,12 @@ def build_known():
                      f'Found by {e(k["found_by"])} on {e(datetime.date.fromisoformat(k["found_on"]).strftime("%B %-d, %Y"))}.</p><p>{e(k["problem"])}</p><p class="note">Suggested fix: {e(k["proposed_fix"])}</p></li>')
     fixed_html = ""
     if FIXED:
-        fl = "".join(f'<li id="{k["id"]}"><p><b>{k["id"]}, fixed on {e(datetime.date.fromisoformat(k["fixed_on"]).strftime("%B %-d, %Y"))}.</b> Entry: ' + ", ".join(f'<a href="breaks/{s}.html">{e(s.replace("-", " "))}</a>' for s in k["entries"]) + f'.</p><p>{e(k["problem"])}</p><p class="note">What changed: {e(k["fix"])}</p></li>' for k in FIXED)
+        fl = "".join(f'<li id="{k["id"]}"><p><b>{k["id"]}, fixed on {e(datetime.date.fromisoformat(k["fixed_on"]).strftime("%B %-d, %Y"))}.</b> ' + (("Entry: " + ", ".join(f'<a href="breaks/{s}.html">{e(s.replace("-", " "))}</a>' for s in k["entries"]) + ".") if k["entries"] else "Scope: sitewide.") + f'</p><p>{e(k["problem"])}</p><p class="note">What changed: {e(k["fix"])}</p></li>' for k in FIXED)
         fixed_html = f'<h2 id="fixed">Fixed since the audit</h2><p>{len(FIXED)} problems from the same audit are fixed. Each fix was checked against the government page it cites. No tax professional has checked them either.</p><ol class="known">{fl}</ol>'
     if KNOWN:
         OPEN_WORDS = (f'Their serious problems have been fixed. The {len(KNOWN)} below are not fixed yet: {cnt["major"]} major, {cnt["minor"]} minor and {cnt["nit"]} small.</p>'
             '<p>Each one is a lead, not a confirmed error. The auditors are AI models, and no tax professional has checked their findings or this site. '
-            'Most of the major ones say an example does not state enough about the person, the year or the comparison behind its figure. A few say a figure may be wrong. Entries with an open problem carry a red box that says so.')
+            'Entries with an open problem carry a red box that says so. The fixes listed further down have not been audited.')
     else:
         OPEN_WORDS = ('Every problem they listed has since been fixed, and the list below says what changed for each one. '
             'The fixes have not been audited, the auditors were AI models, and no tax professional has checked this site. If you find an error, treat the figure as unconfirmed.')
@@ -1136,7 +1173,7 @@ def build_agents(entries, W):
 <h2>Copy this prompt</h2>
 <pre class="copy" id="prompt">{e(prompt)}</pre>
 <p><button type="button" class="btn" id="copy-full">Copy the prompt with all the data inside</button> <button type="button" class="btn" id="copy-prompt">Copy the prompt with links only</button></p>
-<p class="note" id="copy-note">The first button pastes the whole list into the prompt (about <!--MDWORDS--> words), so it works in any chat app, including ones that cannot open web pages. Every entry in it carries its kind, status, care label, worth, example, deadline, first step and main watch-out. The quoted sources stay in each entry's own file. Use the second button if your assistant can browse.</p>
+<p class="note" id="copy-note">The first button pastes the whole list, breaks.md (about <!--MDWORDS--> words), into the prompt, so it works in any chat app, including ones that cannot open web pages. Every entry in it carries its kind, status, care label, worth, example, deadline, first step and main watch-out. The quoted sources stay in each entry's own file. Use the second button if your assistant can browse.</p>
 <h2>The files</h2>
 <table><thead><tr><th>File</th><th>What it is</th></tr></thead><tbody>
 <tr><td><a href="breaks.json">breaks.json</a></td><td>The full dataset (about <!--JSONMB--> MB, too large for most chat windows). All {len(entries)} entries ({sum(1 for x in entries if x["status"] == "law")} in law, {sum(1 for x in entries if x["status"] == "proposed")} proposed, {sum(1 for x in entries if x["status"] == "ended")} ended) with values at five incomes, deadlines, steps, law and quoted sources</td></tr>
@@ -1200,11 +1237,11 @@ def main():
             "figure_not_additional": y["figure_not_additional"], "who": y["who"],
             "has_pending_note": y["has_pending_note"], "has_proposed_2027_change": y["has_proposed_2027_change"],
             "in_2027": ({"line": y["in_2027"]["line"], "status": y["in_2027"]["status"], **({"stage": stage_2027(y)} if stage_2027(y) else {})} if y.get("in_2027") else None),
-            "worth": ({k: y["worth"][k] for k in ("incomes", "values", "scenario", "person", "nature", "nature_words", "note", "max_values", "max_scenario", "max_label", "year") if k in y["worth"]} if y["worth"] else None),
+            "worth": ({k: y["worth"][k] for k in ("incomes", "values", "scenario", "person", "nature", "nature_words", "note", "max_values", "max_scenario", "max_label", "max_nature_words", "year", "income_year", "rates_assumed_from") if k in y["worth"]} if y["worth"] else None),
             "illustrative": (y["value"].get("illustrative") if not y["worth"] else None),
             "known_issues": [k["id"] for k in y["known_issues"]], "first_step": y["steps"][0]["step"], "main_watch_out": first_sentence(y["watch_outs"][0]), "markdown": y["markdown"], "url": y["url"]} for y in out]
     meta = {"name": SITE, "about": TAG, "tax_year": 2026, "province": "Ontario", "checked": CHECKED, "count": len(out),
-            "assumptions": "Each worth block names its own example person in worth.person and says what kind of money the figure is in worth.nature (saved, deferred, paid, refund, plan, corporate). The default person is a single Ontario employee with only the basic personal amount. Figures count federal tax, Ontario tax and surtax, the Ontario Health Premium and, where the person has employment income, the LIFT credit. They leave out CPP, EI and benefit clawbacks unless an entry says otherwise. A figure applies to you only if the scenario does.",
+            "assumptions": "Each worth block names its own example person in worth.person and says what kind of money the figure is in worth.nature (saved, deferred, paid, rebate, refund, plan, corporate, waived, payroll). worth.income_year is the tax year of the income columns. The default person is a single Ontario employee with only the basic personal amount. Figures count federal tax, Ontario tax and surtax, the Ontario Health Premium and, where the person has employment income, the LIFT credit. They leave out CPP, EI and benefit clawbacks unless an entry says otherwise. A figure applies to you only if the scenario does.",
             "schema": "schema.md", "index": "breaks-index.json",
             "currency": "CAD", "disclaimer": "General information, not tax advice. Not reviewed by a tax professional.",
             "status": (f"Work in progress: {len(KNOWN)} known problems are open, listed in known-issues.json. Entries they touch carry known_issues." if KNOWN else "Work in progress: no known problems are open. The fixes, listed in known-issues.json, have not been audited, and no tax professional has reviewed the site."),
@@ -1226,6 +1263,8 @@ def main():
           "", f"WORK IN PROGRESS: {len(KNOWN)} known problems from an outside audit are not fixed yet (known-issues.json). An entry they touch has a line starting KNOWN PROBLEM. Treat its figures as unconfirmed.",
           "", "Not covered: other provinces, non-residents, estates and trusts, large-company measures, and the US filing duties of US citizens and green-card holders. Ontario line numbers come from the 2025 forms, because the 2026 forms are not out until early 2027.",
           "", "Dollar figures are worked examples at incomes of " + ", ".join(money(x) for x in LEVELS) + ", in that order. Each entry says what kind of money the figure is. Unless an entry names an example person, the person is a single Ontario employee who claims only the basic personal amount. A figure applies to someone only if its example and its person fit them.",
+          "", "What the figures leave out, unless an entry says otherwise: CPP and EI premiums, the Canada employment amount, and the gain or loss of income-tested benefits. The income columns are 2026 income. A cash benefit is paid for the benefit year its entry names (usually July 2027 to June 2028, set by 2026 income), so check the year beside each benefit figure.",
+          "", "Who is the eligibility rule. The for field is only a hint about who usually uses an entry, matched with OR. When they disagree, Who wins: never drop an entry because a for tag is missing, and never require one.",
           "", "Fields on each entry: kind (a planning move is kind strategy), status (law, proposed or ended), care (planning moves only: routine, needs care, or get advice first), for (who it fits), Worth, Deadline, First step, Watch out. The full entry, with every step, watch-out and quoted government source, is the linked file.", ""]
     dot = lambda t: t.strip().rstrip(".") + "."
     for t in TOPICS:
@@ -1246,7 +1285,8 @@ def main():
             if v:
                 md.append(f'{"IF IT BECOMES LAW, worth" if x["status"] == "proposed" else "Worth"} ({v["nature_words"]}): ' + " / ".join(money(a) for a in v["values"]) + f'. Example: {dot(v["scenario"])}' + (f' Example person: {dot(v["person"])}' if x["value"].get("person") else "")
                           + (" " + not_add_words(x) if not_add(x) else ""))
-                if v.get("max_values"): md.append(f'Second row: {dot(v["max_scenario"])} ' + " / ".join(money(a) for a in v["max_values"]) + ".")
+                if v.get("max_values"): md.append(f'Second row{" (" + v["max_nature_words"] + ")" if v.get("max_nature_words") else ""}: {dot(v["max_scenario"])} ' + " / ".join(money(a) for a in v["max_values"]) + ".")
+                if v.get("rates_assumed_from"): md.append(f'Rates: the {v["rates_assumed_from"]} rates, assumed unchanged for 2026 because the 2026 rates are not published yet. Do not present these figures as enacted 2026 law.')
                 if v.get("note"): md.append("Note on the figure: " + dot(v["note"]))
             elif x["status"] != "ended":
                 md.append("Worth: no single figure. " + dot(x["value"]["illustrative"]))
@@ -1258,8 +1298,9 @@ def main():
             md.append("")
     md_s = "\n".join(md)
     w("breaks.md", md_s)
+    w("schema.md", open(os.path.join(ROOT, "build", "assets", "schema.md"), encoding="utf-8").read().replace("<!--MDWORDS-->", f"{round(len(md_s.split()) / 1000) * 1000:,}"))
     fix = lambda p, a, b: w(p, open(os.path.join(OUT, p), encoding="utf-8").read().replace(a, b))
-    fix("agents.html", "<!--MDWORDS-->", f"{round((len(md_s.split()) + len(AGENT_PROMPT.split())) / 1000) * 1000:,}")
+    fix("agents.html", "<!--MDWORDS-->", f"{round(len(md_s.split()) / 1000) * 1000:,}")
     fix("agents.html", "<!--IDXKB-->", f"{round(len(idx_s.encode()) / 1024 / 10) * 10:,}")
     fix("agents.html", "<!--JSONMB-->", f"{len(full.encode()) / 1048576:.1f}")
     w("llms.txt", f"""# {SITE}
@@ -1277,7 +1318,7 @@ Status: work in progress. {f"{len(KNOWN)} known problems are not fixed yet" if K
 - [breaks.json](breaks.json): everything, about {len(full.encode()) / 1048576:.1f} MB. Too large for most context windows: fetch the index, then single entries.
 - [schema.md](schema.md): what every field means
 
-How to read a figure: "worth.values" are dollars at incomes of $40,000, $75,000, $120,000, $180,000 and $300,000 for the example in "worth.scenario" and the person in "worth.person". "worth.nature" says whether it is tax saved, tax put off, cash paid, a rebate, a refundable credit, money paid into a plan, penalties and interest waived, or tax inside a corporation. Do not add figures across entries. An entry with a "status_note" may have a part that is still in a bill.
+How to read a figure: "worth.values" are dollars at incomes of $40,000, $75,000, $120,000, $180,000 and $300,000 for the example in "worth.scenario" and the person in "worth.person". "worth.nature" says whether it is tax saved, tax put off, cash paid, a rebate, a refundable credit, money paid into a plan, penalties and interest waived, payroll tax not paid, or tax inside a corporation. Do not add figures across entries. An entry with a "status_note" may have a part that is still in a bill.
 
 ## Pages
 - [All breaks](index.html)
