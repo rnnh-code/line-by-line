@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form ON428 lines 74 to 80, with number of children at box 60969 and impaired dependants at box 60970 (2025 form). Ontario: ON428 line 80
 - Law: [Taxation Act, 2007 (Ontario), s. 20](https://www.ontario.ca/laws/statute/07t11)
+- KNOWN PROBLEM, NOT FIXED (K99, major): The working takes off the low-income workers credit first and says the tax bill does not matter. On Form ON428 the reduction comes first: it wipes out $807 of tax, which leaves $500 less room for that credit, so $307 is the extra saving. The figure is right and the explanation is not. Suggested fix: Explain the $307 in ON428 order.
 
 The Ontario tax reduction removes or trims provincial tax for low-income filers and families. For 2026 you get $300 plus $554 for each dependent child aged 18 or under and each dependant with an impairment, and $554 more for a child with an impairment. The total is doubled and your Ontario tax is subtracted from it. If the result is positive, that is your reduction. A parent with two children can owe no Ontario tax at about $40,000 of income.
 

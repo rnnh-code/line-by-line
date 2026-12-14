@@ -11,6 +11,7 @@
 - Where to claim: Form T1A, Part 5, to carry back; T1 line 25300 to use an older loss
 - Law: [Income Tax Act, s. 111(1)(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html)
 - Returns that used line 25300: 746,040 for 2024, counting every kind of claim on that line
+- KNOWN PROBLEM, NOT FIXED (K112, minor): At $75,000 the one component reads $1,482 and the total reads $1,483 ($1,482.50 rounded two ways). Suggested fix: Round the component and total the same way.
 
 If your capital losses for the year are bigger than your capital gains, half of the extra is a net capital loss. You can use it against taxable capital gains in any of the three previous years, which lowers the tax you paid then and can bring a refund. You can also carry it forward to any future year. It only reduces taxable capital gains, never salary or other income. You choose which years to apply it to.
 

@@ -11,6 +11,7 @@
 - Where to claim: T1 line 20800, with Schedule 7
 - Law: [Income Tax Act, s. 146(5)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html)
 - Returns that used line 20800: 6,470,880 for 2024, counting every kind of claim on that line
+- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 Every dollar you contribute to a registered retirement savings plan, up to your limit, is deducted from your income for the year. You pay no tax on it until you take it out, ideally in retirement at a lower rate. Your limit is 18% of last year's earned income up to $33,810 for 2026, plus any room you have not used in past years.
 

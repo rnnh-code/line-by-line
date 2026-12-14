@@ -10,6 +10,7 @@
 - Who does it: a CPA
 - Where to claim: T2 Schedule 572 (Ontario Made Manufacturing Investment Tax Credit) and Schedule 5. Done by a CPA
 - Law: [Taxation Act, 2007 (Ontario), ss. 53.3 and 97.2](https://www.ontario.ca/laws/statute/07t11)
+- KNOWN PROBLEM, NOT FIXED (K117, minor): The small business deduction and the manufacturing credit name the same June 30, 2027 filing date but store it differently. Suggested fix: Store the date the same way on both.
 
 The Ontario made manufacturing investment tax credit (OMMITC) is a refundable corporate credit for CCPCs that invest in buildings, and machinery and equipment, used for manufacturing or processing in Ontario. Since May 15, 2025 the rate is 15%, on up to $20 million of eligible spending a year, for a maximum credit of $3 million. Before that date it was 10% with a $2 million maximum.
 

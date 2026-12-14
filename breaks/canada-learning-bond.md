@@ -11,6 +11,7 @@
 - Where to claim: No line on your tax return. You must file returns and be eligible for the Canada child benefit. Request it through an RESP
 - Law: [Canada Education Savings Act, s. 6](https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-6.html)
 - What it costs Ottawa: $590 million projected for 2026
+- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 
 The Canada Learning Bond adds up to $2,000 to a child's RESP when family income is low enough. The first eligible year pays $500, then $100 for each later eligible year up to and including age 15. You do not have to put in any money, and past years you missed can be claimed later. For July 2026 to June 2027, the income limit for one to three children is adjusted family income of $58,523 or less.
 

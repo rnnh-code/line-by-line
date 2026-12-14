@@ -11,6 +11,7 @@
 - Where to claim: T1 line 22200, with Schedule 8 (the credit for the other half of base CPP goes on line 31000)
 - Law: [Income Tax Act, s. 60(e)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.html)
 - Returns that used line 22200: 2,058,600 for 2024, counting every kind of claim on that line
+- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 When you are self-employed you pay the employee and employer shares of CPP. You deduct the employer half of the base contribution and all of the enhanced contributions from your income, and claim a credit for the other half of the base. For 2026 the most you can owe is $8,460.90 on the first tier plus $832 on the second tier. That works out to a deduction of up to $5,773.45.
 

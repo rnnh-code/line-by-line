@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Not claimed on the return. Get your child approved for the disability tax credit on Form T2201 and the CRA adds the benefit to your CCB
 - Law: [Income Tax Act, s. 122.61](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.61.html)
+- KNOWN PROBLEM, NOT FIXED (K94, major): The working for a second example row prints the first row's rule and person. The figures are right, but the text beside them is not: the two-child disability benefit shows the one-child $3,570 and 3.2% rule, the two-child Ontario child benefit shows the one-child $1,760, the $3,863 political gift shows the $1,000 gift's $627, and the no-OAS comparison row on the OAS page is labelled with $9,150 of OAS. Suggested fix: Build the rule sentence and person from the second example's own components.
 
 The child disability benefit is a tax-free monthly top-up paid with your Canada child benefit. Your 2026 return sets the payments from July 2027 to June 2028, up to $3,570 a year for each child who qualifies for the disability tax credit (CRA indexation table, announced). From July 2026 to June 2027 it pays up to $3,480 a year ($290.00 a month). It stays at the full amount until adjusted family net income passes $85,001 from July 2027 ($82,847 now). If you already get the CCB for a child with an approved certificate, it arrives automatically.
 

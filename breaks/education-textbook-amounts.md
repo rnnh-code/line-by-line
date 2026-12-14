@@ -11,6 +11,7 @@
 - Where to claim: Schedule 11, line 9 (unused amounts from your notice of assessment), then T1 line 32300. Ontario: Schedule ON(S11), line 58560 on the 2025 form. Ontario: ON428 line 58560 (2025 form)
 - Law: [Income Tax Act, s. 118.61](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.61.html)
 - Returns that used line 32300: 2,024,020 for 2024, counting every kind of claim on that line
+- KNOWN PROBLEM, NOT FIXED (K105, major): The prompt tells AI tools to say an ended break is gone. Unused education and textbook amounts from before 2017 can still be carried forward and claimed on a 2026 return, so following the rule gives a wrong no. Suggested fix: Add a carryforward exception to rule 5 and the schema.
 
 The federal education and textbook tax credits were eliminated from 2017. You cannot earn new ones. Unused amounts you earned for 2016 and earlier stay available and are included in the unused tuition amount on your notice of assessment. You use them against federal tax in later years. If you forgot to claim one, ask the CRA to change your return so it can update its records.
 

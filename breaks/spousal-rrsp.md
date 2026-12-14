@@ -11,6 +11,7 @@
 - Where to claim: T1 line 20800, with Schedule 7
 - Law: [Income Tax Act, s. 146(5.1) and s. 146(8.3)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html)
 - Needed for the figure: needs a spouse who will be in a lower bracket in retirement
+- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 A spousal RRSP lets you contribute to an RRSP owned by your spouse or common-law partner and deduct the contribution on your own return. It uses your deduction limit, not theirs. The aim is to build retirement income in the lower earner's name so it is taxed at a lower rate later. If your partner withdraws in the year you contribute or in either of the two calendar years after, the withdrawal, up to what you contributed in that year and the two before it, is taxed to you.
 

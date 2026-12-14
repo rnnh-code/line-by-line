@@ -12,6 +12,7 @@
 - Law: [Income Tax Act, s. 110.7](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.7.html)
 - Returns that used line 25500: 277,350 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $255 million projected for 2026
+- KNOWN PROBLEM, NOT FIXED (K106, major): The prompt tells AI tools to flag status proposed but not the proposed 2027 changes stored on 20 entries that are law today, such as six Bill C-43 changes (workers benefit, RDSP, rental expenses, tradesperson tools, northern residents, volunteer firefighters). Suggested fix: Tell AI tools to mention the in_2027 proposed changes too.
 
 If you lived for at least six consecutive months in a prescribed northern zone (Zone A) or intermediate zone (Zone B), you can deduct a residency amount and a travel amount. The residency amount is $11 for each day you lived there, plus another $11 a day if you kept up a self-contained home and no one else in your household claims it. Zone B gets half. The residency deduction cannot exceed 20% of your income.
 

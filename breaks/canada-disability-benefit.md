@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Apply to Service Canada. Nothing is reported on your tax return, but you must file by April 30 each year to stay eligible
 - Law: [Canada Disability Benefit Act, s. 4 (with the Canada Disability Benefit Regulations)](https://laws-lois.justice.gc.ca/eng/acts/C-3.45/section-4.html)
+- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 
 The Canada Disability Benefit pays up to $204.20 a month from July 2026 to June 2027. It is income-tested, based on your 2025 return, and it is not taxable. You must be 18 to 64, approved for the disability tax credit, and have filed your return. The first $10,210 of working income is exempt for a single person ($14,294 for a couple). A $150 lump sum for the cost of getting the DTC is paid from fall 2026.
 

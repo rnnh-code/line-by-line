@@ -11,6 +11,7 @@
 - Where to claim: No line to claim. File your return and the CRA works it out. Payments from July 2027 use your 2026 return
 - Law: [Taxation Act, 2007 (Ontario)](https://www.ontario.ca/laws/statute/07t11)
 - Needed for the figure: a family of four: a single person gets $0 at these incomes
+- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 
 The Ontario sales tax credit pays up to $378 a year for each adult and each child in a family, based on your 2025 return. A single person's credit shrinks by 4% of income above $29,047. A single parent or couple's credit shrinks by 4% of family income above $36,309. You do not apply for it. The CRA pays it as part of the Ontario Trillium Benefit once you file.
 

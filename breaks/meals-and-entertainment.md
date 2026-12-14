@@ -11,6 +11,7 @@
 - Where to claim: Form T2125, line 8523 (allowable part only)
 - Law: [Income Tax Act, s. 67.1](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.1.html)
 - What it costs Ottawa: $220 million projected for 2026
+- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 Food, drinks and entertainment you pay for in the business are deductible at 50% of the lesser of what you paid and a reasonable amount. On $4,000 of client meals you deduct $2,000. Long-haul truck drivers deduct 80% of meals on eligible trips. Some costs escape the limit, such as a meal you bill to a client with the cost shown on the bill, or up to six staff events a year open to all employees at a location.
 

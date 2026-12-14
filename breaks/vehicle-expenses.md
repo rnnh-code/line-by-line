@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form T2125, line 9281 for running costs (Charts A, B and C) and line 9936 for capital cost allowance
 - Law: [Income Tax Act, s. 13(7)(g) and 67.2; Income Tax Regulations, s. 7307](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-13.html)
+- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 You deduct the business share of fuel, insurance, licence fees, repairs, loan interest and lease payments, plus capital cost allowance on a vehicle you own. The business share is business kilometres divided by total kilometres, so you need a logbook. Passenger cars have caps. For 2026 the Department of Finance announced a $39,000 cost ceiling for capital cost allowance, $1,100 a month for leasing and $350 a month for loan interest.
 

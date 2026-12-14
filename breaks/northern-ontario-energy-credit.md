@@ -10,6 +10,7 @@
 - Who does it: you
 - Where to claim: Form ON-BEN, filed with your return
 - Law: [Taxation Act, 2007 (Ontario)](https://www.ontario.ca/laws/statute/07t11)
+- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 
 The Northern Ontario energy credit helps with higher home energy costs in the north. For July 2026 to June 2027 the maximum is $189 for a single person with no children and $290 for couples and single parents. It shrinks by 1% of income above $50,833 for a single person, or $65,356 for a family. You apply on Form ON-BEN with your return, and it is paid with the Ontario Trillium Benefit.
 
