@@ -1,6 +1,381 @@
 {
  "about": "Problems found by outside AI audits on December 9 and 10, 2026. \"issues\" are not fixed yet; \"fixed\" says what changed. Each is a lead, not a confirmed error: no tax professional has checked them.",
- "issues": [],
+ "issues": [
+  {
+   "id": "K93",
+   "found_by": "GPT-6.3 and Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "blocker",
+   "where": "breaks.json, breaks-index.json, breaks.md (worth.income_year)",
+   "problem": "Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income.",
+   "proposed_fix": "Set income_year from the entry (2024 or 2025) and say which return sets the payment.",
+   "entries": [
+    "rdsp",
+    "resp-cesg",
+    "ontario-energy-property-tax-credit",
+    "ontario-child-benefit",
+    "canada-disability-benefit",
+    "ontario-senior-homeowners-grant",
+    "ontario-sales-tax-credit",
+    "northern-ontario-energy-credit",
+    "canada-learning-bond"
+   ]
+  },
+  {
+   "id": "K94",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "Second-row working on entry pages",
+   "problem": "The working for a second example row prints the first row's rule and person. The figures are right, but the text beside them is not: the two-child disability benefit shows the one-child $3,570 and 3.2% rule, the two-child Ontario child benefit shows the one-child $1,760, the $3,863 political gift shows the $1,000 gift's $627, and the no-OAS comparison row on the OAS page is labelled with $9,150 of OAS.",
+   "proposed_fix": "Build the rule sentence and person from the second example's own components.",
+   "entries": [
+    "child-disability-benefit",
+    "ontario-child-benefit",
+    "ontario-political-contributions",
+    "oas-clawback"
+   ]
+  },
+  {
+   "id": "K95",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/lower-income-for-ccb.html, step 2",
+   "problem": "Step 2 says each dollar above $39,231 cuts the benefit by 7% to 23%. Above $85,001 the CRA's rates are lower (3.2% to 9.5%). The $70 per $1,000 amount also applies only when the whole $1,000 sits inside the band: at $40,000 only $769 is above $39,231, which is why the figure there is $54.",
+   "proposed_fix": "Give both bands in step 2 and say the $70 applies inside the band.",
+   "entries": [
+    "lower-income-for-ccb"
+   ]
+  },
+  {
+   "id": "K96",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/december-or-january.html",
+   "problem": "The page says a $100,000 non-eligible dividend paid in January costs about $1,150 more Ontario tax. That is the effect of the credit cut alone. With 2027 brackets indexed, the auditor works the full change at about $904 for a person with no other income.",
+   "proposed_fix": "Say the $1,150 is the credit cut alone and that bracket indexing changes the total.",
+   "entries": [
+    "december-or-january"
+   ]
+  },
+  {
+   "id": "K97",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/tax-free-eligible-dividends.html, opening answer",
+   "problem": "The opening answer still says the negative rate holds only in the first brackets. The page's own figures show minus 2.58% from $53,891 to $58,523, which is past the first Ontario bracket. K61 was fixed in the details but not in the lead.",
+   "proposed_fix": "Rewrite the answer to give both negative bands.",
+   "entries": [
+    "tax-free-eligible-dividends"
+   ]
+  },
+  {
+   "id": "K98",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/canada-training-credit.html, second-row working",
+   "problem": "The $645 net figure is right, but the tax bills in the working leave out the tuition credit on the stated fees, so both bills are too high by about $280 at $75,000.",
+   "proposed_fix": "Include the tuition credit in both bills or label them as before tuition.",
+   "entries": [
+    "canada-training-credit"
+   ]
+  },
+  {
+   "id": "K99",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/ontario-tax-reduction.html, working",
+   "problem": "The working takes off the low-income workers credit first and says the tax bill does not matter. On Form ON428 the reduction comes first: it wipes out $807 of tax, which leaves $500 less room for that credit, so $307 is the extra saving. The figure is right and the explanation is not.",
+   "proposed_fix": "Explain the $307 in ON428 order.",
+   "entries": [
+    "ontario-tax-reduction"
+   ]
+  },
+  {
+   "id": "K100",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/ontario-farmers-food-donation.html, working",
+   "problem": "The extra $500 needs the same gift claimed as a charitable donation, but neither tax bill in the working includes that donation claim.",
+   "proposed_fix": "Include the donation claim in both bills.",
+   "entries": [
+    "ontario-farmers-food-donation"
+   ]
+  },
+  {
+   "id": "K101",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks.json, worth.working",
+   "problem": "On nine entries the working shows the same tax bill before and after and puts the whole saving in other. For example, the lifetime exemption at $40,000 shows $4,610.78 twice. A reader cannot follow the sum.",
+   "proposed_fix": "Show the real bills before and after for these entries.",
+   "entries": [
+    "lifetime-capital-gains-exemption",
+    "lcge-farm-fishing",
+    "employee-ownership-trust-exemption"
+   ]
+  },
+  {
+   "id": "K102",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/lifetime-capital-gains-exemption.html, minimum tax rows",
+   "problem": "The minimum tax estimates are right, but the page never shows how they are worked out, and no quoted source gives Ontario's 24.63% or the surtax step.",
+   "proposed_fix": "Add a working for the minimum tax row and quote Form T691 and Ontario's worksheet.",
+   "entries": [
+    "lifetime-capital-gains-exemption",
+    "lcge-farm-fishing"
+   ]
+  },
+  {
+   "id": "K103",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "Examples whose person has no job income",
+   "problem": "Some figures include the low-income workers credit (LIFT), which needs employment income, for people the page describes without a job: a surviving family member ($2,555 at $40,000, $2,055 without LIFT), a full-time student ($1,203, about $953 without), and a senior on pension income (same saving, wrong starting bill).",
+   "proposed_fix": "Say the person has job income, or drop LIFT.",
+   "entries": [
+    "employer-death-benefit",
+    "scholarship-exemption",
+    "age-amount"
+   ]
+  },
+  {
+   "id": "K104",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "Corporate entries on the deadlines page and index",
+   "problem": "The corporate donations entry tells companies to give by December 31, 2026, but has no act-by date in the data. Both new corporate entries are filed under the April 30, 2027 personal return heading although their file-by date is June 30, 2027.",
+   "proposed_fix": "Add the December 31 act-by date and file both under June 30, 2027.",
+   "entries": [
+    "corporate-charitable-donations",
+    "incorporation-expenses"
+   ]
+  },
+  {
+   "id": "K105",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "agents.html prompt rule 5, schema.md, breaks.md",
+   "problem": "The prompt tells AI tools to say an ended break is gone. Unused education and textbook amounts from before 2017 can still be carried forward and claimed on a 2026 return, so following the rule gives a wrong no.",
+   "proposed_fix": "Add a carryforward exception to rule 5 and the schema.",
+   "entries": [
+    "education-textbook-amounts"
+   ]
+  },
+  {
+   "id": "K106",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "agents.html prompt rule 5 and llms.txt",
+   "problem": "The prompt tells AI tools to flag status proposed but not the proposed 2027 changes stored on 20 entries that are law today, such as six Bill C-43 changes (workers benefit, RDSP, rental expenses, tradesperson tools, northern residents, volunteer firefighters).",
+   "proposed_fix": "Tell AI tools to mention the in_2027 proposed changes too.",
+   "entries": [
+    "canada-workers-benefit",
+    "rdsp",
+    "rental-property-expenses",
+    "tradesperson-tools",
+    "northern-residents-deduction",
+    "volunteer-firefighter-search-rescue"
+   ]
+  },
+  {
+   "id": "K107",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/<slug>.md for exempt entries",
+   "problem": "On the 13 exempt-income entries the HTML page shows both taxable incomes and labels the rows as taxed and exempt, but the per-entry Markdown file drops the taxable incomes and labels the rows before and after the example.",
+   "proposed_fix": "Print the same rows in the Markdown files.",
+   "entries": [
+    "principal-residence-exemption"
+   ]
+  },
+  {
+   "id": "K108",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/<slug>.md for corporate and payroll entries, prompt rule 2",
+   "problem": "The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll.",
+   "proposed_fix": "Use a corporate header with the person and money type, and add payroll to rule 2.",
+   "entries": [
+    "small-business-deduction",
+    "incorporation-expenses",
+    "corporate-charitable-donations",
+    "ontario-employer-health-tax-exemption"
+   ]
+  },
+  {
+   "id": "K109",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks-index.json and breaks.json",
+   "problem": "The JSON files lack fields the index page uses: where it is claimed (T2 or T2125), the kind of professional needed, which entries add together, and which income columns are masked.",
+   "proposed_fix": "Add these fields to both JSON files and the schema.",
+   "entries": []
+  },
+  {
+   "id": "K110",
+   "found_by": "Grok 4.7 and Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/ontario-care-credit and flow-through-shares pages and files",
+   "problem": "The CARE credit's rates are the 2025 rates assumed unchanged, but the warning is only in the working note and breaks.md, not beside the key amounts or in the per-entry files. The flow-through shares second-row label is also missing from the per-entry files.",
+   "proposed_fix": "Show the warning beside the key amounts and in every file.",
+   "entries": [
+    "ontario-care-credit",
+    "flow-through-shares"
+   ]
+  },
+  {
+   "id": "K111",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "how.html coverage table",
+   "problem": "The row for faster write-offs on zero-emission vehicles links to the vehicle expenses entry, which does not cover that write-off or its 2027 end.",
+   "proposed_fix": "Mark the row not covered or add the measure.",
+   "entries": []
+  },
+  {
+   "id": "K112",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "breaks/capital-loss-carryback.html, working",
+   "problem": "At $75,000 the one component reads $1,482 and the total reads $1,483 ($1,482.50 rounded two ways).",
+   "proposed_fix": "Round the component and total the same way.",
+   "entries": [
+    "capital-loss-carryback"
+   ]
+  },
+  {
+   "id": "K113",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "schema.md, rounding",
+   "problem": "The schema says figures are rounded once from the total, but one figure at $180,000 follows rounding to cents first ($1,522.4979 shows as $1,523).",
+   "proposed_fix": "Make the schema match the rounding used.",
+   "entries": []
+  },
+  {
+   "id": "K114",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "Source quotes on two entries",
+   "problem": "The quotes on the energy and property tax credit and the RDSP stop before the parts of the rule the figures use (the 10% and $73 step, and the rule that gives $1,000 at higher incomes).",
+   "proposed_fix": "Extend the quotes.",
+   "entries": [
+    "ontario-energy-property-tax-credit",
+    "rdsp"
+   ]
+  },
+  {
+   "id": "K115",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "for field on nine entries",
+   "problem": "Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.",
+   "proposed_fix": "Remove the duplicate tag.",
+   "entries": [
+    "rrsp-deduction",
+    "spousal-rrsp",
+    "business-use-of-home",
+    "vehicle-expenses",
+    "meals-and-entertainment",
+    "cpp-self-employed-deduction",
+    "private-health-services-plan",
+    "pay-family-a-salary",
+    "personal-services-business"
+   ]
+  },
+  {
+   "id": "K116",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "breaks/oas-clawback, step 3 and condition",
+   "problem": "Step 3 gives the March 1, 2027 RRSP date without the December 31 limit for someone turning 71 in 2026, and the condition text does not say that at $180,000 and $300,000 nothing is saved on OAS because all of it is repaid either way.",
+   "proposed_fix": "Add the age-71 limit and the top-income note.",
+   "entries": [
+    "oas-clawback"
+   ]
+  },
+  {
+   "id": "K117",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "Deadline data for two company entries",
+   "problem": "The small business deduction and the manufacturing credit name the same June 30, 2027 filing date but store it differently.",
+   "proposed_fix": "Store the date the same way on both.",
+   "entries": [
+    "small-business-deduction",
+    "ontario-made-manufacturing-credit"
+   ]
+  },
+  {
+   "id": "K118",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "llms.txt and breaks.md status lines",
+   "problem": "With no open problems, llms.txt says entries they touch carry a known-problem line, which reads as if the fixed entries do, and breaks.md says 0 known problems are not fixed yet.",
+   "proposed_fix": "Reword the zero-open status lines.",
+   "entries": []
+  },
+  {
+   "id": "K119",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "Deadline ruler in the page header",
+   "problem": "The ruler counts 25 breaks that close December 31, but the deadlines page lists 26 including the December 30 share sale, and counts 97 for April 30 although 10 of them are due June 15 or June 30.",
+   "proposed_fix": "Count the ruler from the same groups as the deadlines page.",
+   "entries": []
+  },
+  {
+   "id": "K120",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "breaks/capital-gains-reserve, key amounts",
+   "problem": "The key amount says 1/5 of the gain each year for every reserve, but a qualifying transfer such as a sale to an employee ownership trust uses 1/10.",
+   "proposed_fix": "Show both.",
+   "entries": [
+    "capital-gains-reserve"
+   ]
+  },
+  {
+   "id": "K121",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "how.html coverage table",
+   "problem": "The ten-year reserve row links to an entry titled for five years; the entry covers ten years but the link title does not.",
+   "proposed_fix": "Name the ten-year case in the link.",
+   "entries": [
+    "capital-gains-reserve"
+   ]
+  }
+ ],
  "fixed": [
   {
    "id": "K05",
@@ -1225,6 +1600,18 @@
    ],
    "fixed_on": "2026-12-14",
    "fix": "The two lifetime exemption entries (small business shares and farm or fishing property) now show a row with the estimated alternative minimum tax added in the year of the sale, at each income, worked from Form T691 and Ontario's worksheet and checked by hand: $0 on the $500,000 example and about $43,000 to $64,000 at the $1,275,000 limit. The headline stays tax saved before that tax, and the note says it can be claimed back only against regular tax over seven years. The employee ownership trust part of this problem was wrong: the Act deducts twice the amount claimed on line 25395, so the minimum tax counts none of that gain. The entry now quotes the Act on this."
+  },
+  {
+   "id": "K122",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "known-issues.json about",
+   "problem": "The about text still says the listed problems are not fixed yet, while the open list is empty.",
+   "proposed_fix": "Make the about text match the lists.",
+   "entries": [],
+   "fixed_on": "2026-12-14",
+   "fix": "The about text now names all three audits and says what each list holds."
   }
  ]
 }
