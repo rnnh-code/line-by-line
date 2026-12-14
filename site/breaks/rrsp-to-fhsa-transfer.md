@@ -5,12 +5,11 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: strategy (care label: routine)
-- For: home buyer
+- For: home buyer, renter
 - Deadline: Any time you have unused FHSA room. Transfers made by December 31, 2026 count against your 2026 room.
 - Who does it: you
 - Where to claim: No deduction. Give Form RC720 to your financial institution and report the account on Schedule 15
 - Law: [Income Tax Act, s. 146.6](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.6.html)
-- KNOWN PROBLEM, NOT FIXED (K75, major): Advertises $1,924 to $4,282 as 'tax saved' (including on the homepage Bolder moves card for renters) by comparing the transfer to a taxable RRSP withdrawal at working rates, hiding that the transfer gives $0 deduction, permanently burns RRSP room, and loses out to fresh FHSA cash or the Home Buyers' Plan. Suggested fix: Remove the headline dollar figure (move to worth: null with a worked comparison against fresh FHSA cash and the HBP) or add it to data-plain and add a watch-out comparing all three routes.
 
 You can move RRSP money directly into your FHSA without tax, as long as the amount fits within your unused FHSA participation room, which is $8,000 in your first FHSA year. You already took the deduction when you contributed to the RRSP, and the transfer gives no new one. The money can later come out of the FHSA tax-free for a qualifying first home, without repayment. Taking it out yourself and contributing it instead is taxed.
 
@@ -30,10 +29,19 @@ First-time home buyers who hold an FHSA and have RRSP savings. You must meet the
 | You move $8,000 from your RRSP into your FHSA and later withdraw it tax-free for a first home, instead of taking it out of the RRSP as taxable income | $1,924 | $2,372 | $3,473 | $3,814 | $4,282 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
-No tax is saved on the day of the transfer. The saving is the tax you avoid on an RRSP withdrawal.
+No tax is saved on the day of the transfer, and the transfer itself is not deductible. The figure is the tax you avoid compared with taking the same money out of the RRSP as taxable income. Against new FHSA cash or the Home Buyers' Plan, this route is not better.
 Do not add this figure to other entries' figures. It uses the same room or the same credit as fhsa, so it is the same money.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $6,535 | $16,387 | $32,076 | $58,930 | $120,205 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $1,120 | $1,640 | $2,080 | $2,296 | $2,640 |
+| Less Ontario tax | $804 | $732 | $1,393 | $1,518 | $1,642 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 
@@ -50,9 +58,9 @@ Working: the figure is worked out apart from the model person's tax bill, in the
 
 ## Watch out
 
+- Compare three routes before you move RRSP money. New cash put into the FHSA is deductible, so if you have the cash, that beats this transfer, which gives no deduction. The Home Buyers' Plan also takes RRSP money out tax-free for a first home, but you repay it over 15 years. This transfer needs no repayment, but it uses FHSA room and the RRSP room is gone for good. The transfer also does not fix RRSP over-contributions.
 - It must be a direct transfer. If you withdraw RRSP money yourself and deposit it, the RRSP withdrawal is taxable income, though the deposit may be deductible as an FHSA contribution.
 - The transfer uses up participation room and lowers the amount you can deduct over your lifetime.
-- The transfer does not restore your unused RRSP deduction room, and it does not fix RRSP over-contributions.
 - From a spousal RRSP, the transfer is blocked if your spouse or partner contributed to any spousal RRSP in the year of the transfer or in either of the two calendar years before it.
 - You can use an RRSP Home Buyers' Plan withdrawal and an FHSA withdrawal for the same home, but only the HBP money must be repaid.
 

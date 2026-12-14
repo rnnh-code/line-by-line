@@ -5,7 +5,7 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: deduction
-- For: employee, self-employed, business owner, senior
+- For: employee, self-employed, business owner, senior, self employed, renter
 - Deadline: March 1, 2027 for the 2026 tax year. If you turn 71 in 2026, your last day to contribute is December 31, 2026. Exception: for anyone who turns 71 in 2026 the date is 2026-12-31, because an RRSP must be closed by December 31 of the year you turn 71, so the first 60 days of 2027 are not available. (act by 2027-03-01)
 - Who does it: you
 - Where to claim: T1 line 20800, with Schedule 7
@@ -28,10 +28,10 @@ Anyone with RRSP deduction room who has not passed December 31 of the year they 
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You contribute and deduct $5,000 | $1,352 | $1,632 | $2,058 | $2,248 | $2,676 |
+| You contribute and deduct $5,000 | $1,353 | $1,633 | $2,058 | $2,248 | $2,676 |
 | You contribute 18% of your income, up to the $33,810 limit. This assumes your 2025 earned income equals the income shown, you have no pension adjustment and no unused room from earlier years, and the $33,810 limit for 2026 applies | $1,882 | $4,153 | $7,586 | $14,533 | $18,098 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: a single Ontario employee with no pension plan.
+What the figure is: tax put off until the money comes out of the plan, not saved for good. Example person: a single Ontario employee with no pension plan.
 This is tax put off until you withdraw, not tax saved for good, because withdrawals are taxed later. Your notice of assessment shows your actual room.
 
 Working:

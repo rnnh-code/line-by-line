@@ -29,12 +29,21 @@ Anyone who holds investments outside an RRSP or TFSA and has capital gains this 
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You sold shares for a $10,000 gain earlier this year, then sell another holding at a $10,000 loss and do not buy it back. The figure is this year's reduction in tax. | $1,202 | $1,482 | $2,170 | $2,366 | $2,676 |
+| You sold shares for a $10,000 gain earlier this year, then sell another holding at a $10,000 loss and do not buy it back. The figure is this year's reduction in tax. | $1,203 | $1,483 | $2,170 | $2,366 | $2,676 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 This is current-year relief, and it needs gains to cancel, this year or in the past three years. If you buy the same investment back after the 30 days, its lower cost means a bigger gain when you sell it later, so in that case the whole figure is tax put off, not tax saved.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $5,813 | $15,497 | $30,773 | $57,482 | $118,599 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $700 | $1,025 | $1,300 | $1,417 | $1,650 |
+| Less Ontario tax | $502 | $458 | $870 | $948 | $1,026 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

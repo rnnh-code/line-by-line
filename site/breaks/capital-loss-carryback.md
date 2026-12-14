@@ -28,7 +28,7 @@ Anyone with a net capital loss for the year. To carry back, you needed taxable c
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You have a $10,000 capital loss in 2026, which is a $5,000 net capital loss, and carry it back to 2025, when you had a $10,000 capital gain, so $5,000 of taxable gain. Your 2025 income before that gain is the level shown, and all $5,000 is used | $978 | $1,482 | $2,170 | $2,398 | $2,676 |
+| You have a $10,000 capital loss in 2026, which is a $5,000 net capital loss, and carry it back to 2025, when you had a $10,000 capital gain, so $5,000 of taxable gain. Your 2025 income before that gain is the level shown, and all $5,000 is used | $978 | $1,483 | $2,170 | $2,398 | $2,676 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 The refund is on your 2025 return, worked out at 2025 rates: 14.5% for the first federal bracket that year. Your 2025 net income stays the same, because the loss comes off taxable income on line 25300, so credits and benefits based on 2025 net income do not change.

@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 40(2)(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html)
 - Returns that used line 12700: 3,159,460 for 2024, counting every kind of claim on that line
 - Needed for the figure: only in a year you sell your home
-- KNOWN PROBLEM, NOT FIXED (K62, major): The working repeats $55,285 and says the person's own tax bill is outside the sum. That figure is precisely the change in the person's tax when $150,000 of taxable gain is added to $40,000 of employment income. The full JSON records identical before and after bills and puts the entire difference in other. The same rendering affects several exempt-income and exempt-gain examples. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-26000-taxable-income.html) Suggested fix: For every tax-on-added-income or exempt-gain row, publish the two taxable incomes, actual tax bills, and federal, Ontario and premium differences. Reserve the payment-only explanation for payments calculated independently of tax.
 
 If your home was your principal residence for every year you owned it, you owe no tax on the gain when you sell. You still have to report the sale on Schedule 3 and designate the home on Form T2091(IND), or the CRA will not allow the exemption. Only one home per family can be designated for each year. A home you owned for less than 365 days is generally taxed as business income.
 
@@ -36,7 +35,16 @@ Anyone who sells, or is treated as selling, a house, condo, cottage, apartment o
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 The saving is the tax you would otherwise pay on the taxable part of the gain.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $59,896 | $77,016 | $99,864 | $131,982 | $196,217 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $33,841 | $38,123 | $42,345 | $46,545 | $49,500 |
+| Less Ontario tax | $21,144 | $24,729 | $28,766 | $30,170 | $30,794 |
+| Lower Ontario Health Premium | $300 | $150 | $150 | $150 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

@@ -30,8 +30,8 @@ Employees working as tradespeople who bought new tools that their employer certi
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You buy $3,000 of new tools that your employer certifies you must provide | $240 | $296 | $434 | $450 | $535 |
-| You buy $2,501 or more of eligible tools and claim the $1,000 maximum | $240 | $296 | $434 | $450 | $535 |
+| You buy $3,000 of new tools that your employer certifies you must provide | $241 | $297 | $434 | $450 | $535 |
+| You buy $2,501 or more of eligible tools and claim the $1,000 maximum | $241 | $297 | $434 | $450 | $535 |
 
 What the figure is: tax saved. Example person: a tradesperson whose employer requires them to buy tools.
 Apprentice mechanics may claim a second deduction not counted here.

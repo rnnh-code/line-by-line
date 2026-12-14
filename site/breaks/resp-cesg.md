@@ -12,7 +12,6 @@
 - Law: [Canada Education Savings Act, s. 5](https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-5.html)
 - What it costs Ottawa: $590 million projected for 2026
 - Needed for the figure: needs a child under 18 and an RESP
-- KNOWN PROBLEM, NOT FIXED (K55, major): The $600 and $550 cells require the primary caregiver's applicable income record, but the example just says family income. The 2026 grant normally uses the income on file for CCB eligibility at the start of 2026, generally 2024 income. The key amount also excludes exactly $58,523, where the 20% additional rate still applies. (source: https://www.canada.ca/content/dam/canada/employment-social-development/migration/documents/assets/portfolio/docs/en/reports/resp_promoters/user_guide/index/RESP_UG_EN-Updated%28April12%29.pdf#page=138) (source: https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/bulletin/notice-2025-1114.html) Suggested fix: Specify an existing CCB recipient, the caregiver's 2024 adjusted family income, sufficient grant room, and an eligible child. State the inclusive $58,523 and $117,045 boundaries. Qualify the index's $500 ceiling as the current-year basic grant.
 
 A registered education savings plan grows tax-free, and the Canada Education Savings Grant adds 20% of your contributions: up to $500 a year on $2,500, or up to $1,000 a year if you have unused grant room from earlier years. Lower and middle family incomes get an extra $100 or $50 on the first $500 contributed. The grant stops at $7,200 per child and ends after the year the child turns 17. Contributions are not deductible and are limited to $50,000 per child over a lifetime.
 
@@ -25,17 +24,17 @@ Anyone can open an RESP for a child who is a Canadian resident with a social ins
 - Basic grant on yearly contributions: 20% [1]
 - Lifetime grant maximum per child: $7,200 [1]
 - Lifetime RESP contribution limit per child: $50,000 [3]
-- Extra $100 grant income limit (family net income under): $58,523 [2]
+- Extra $100 grant: adjusted family net income for 2026 less than: $58,523 [2]
 
 ## What it is worth
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You contribute $2,500 for a child, and your family net income is the figure shown | $600 | $550 | $500 | $500 | $500 |
+| You contribute $2,500 for a child, and your adjusted family net income on file for 2026 is the figure shown | $600 | $550 | $500 | $500 | $500 |
 | You contribute $5,000 with unused grant room, and your family net income is the figure shown | $1,100 | $1,050 | $1,000 | $1,000 | $1,000 |
 
-What the figure is: a grant or bond paid into the plan, not to you. Example person: a parent saving for one child, with family net income at the level shown.
-The grant is paid into the RESP, not to you. It is taxed to the student when paid out as an education payment.
+What the figure is: a grant or bond paid into the plan, not to you. Example person: a parent who gets the Canada child benefit for one eligible child with unused grant room. The income shown is the adjusted family net income the program uses for 2026, which is the one on file for the Canada child benefit (generally your 2024 income), not your 2026 income.
+The grant is paid into the RESP, not to you. It is taxed to the student when paid out as an education payment. The $500 at the higher incomes is the basic grant for one year's contributions. The extra grant uses 20% on the first $500 below $58,523 and 10% from $58,523 to $117,045, as the CRA table puts it; at exactly those incomes, check with your RESP provider.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
 

@@ -5,7 +5,7 @@
 - Status: law (For 2026 the vehicle limits in force are the ones in the regulations, and the higher $39,000 ceiling is only Finance's announcement. Bill C-43, the Budget 2026 bill, would let the Minister of Finance set the limits and rates. C-43 is not yet law: it is in House committee after second reading on December 7, 2026.)
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: deduction
-- For: self-employed, business owner
+- For: self-employed, business owner, self employed
 - Deadline: June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027) (claimed on the return due 2027-06-15)
 - Who does it: you
 - Where to claim: Form T2125, line 9281 for running costs (Charts A, B and C) and line 9936 for capital cost allowance

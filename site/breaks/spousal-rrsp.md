@@ -5,13 +5,12 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: strategy (care label: routine)
-- For: employee, self-employed, senior, business owner
+- For: employee, self-employed, senior, business owner, home buyer, self employed
 - Deadline: March 1, 2027 for the 2026 tax year. Exception: for a contributor whose spouse or partner turns 71 in 2026 the date is 2026-12-31, because the spouse's RRSP must be closed by December 31 of the year they turn 71. (act by 2027-03-01)
 - Who does it: you
 - Where to claim: T1 line 20800, with Schedule 7
 - Law: [Income Tax Act, s. 146(5.1) and s. 146(8.3)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html)
 - Needed for the figure: needs a spouse who will be in a lower bracket in retirement
-- KNOWN PROBLEM, NOT FIXED (K87, minor): The contributor's tax falls from $14,014.75 to $12,382.25 and the annual tax on the $30,000 spouse is unchanged. The exact reduction is $1,632.50 in both the personal and spousal RRSP examples, yet one displays $1,632 and the other $1,633. A reader comparing plans sees a fictitious $1 difference. Suggested fix: Use one decimal rounding convention for the final difference, after summing the unrounded household amounts. Test the two examples for equality wherever the spouse's tax and the contributor's credits are unchanged.
 
 A spousal RRSP lets you contribute to an RRSP owned by your spouse or common-law partner and deduct the contribution on your own return. It uses your deduction limit, not theirs. The aim is to build retirement income in the lower earner's name so it is taxed at a lower rate later. If your partner withdraws in the year you contribute or in either of the two calendar years after, the withdrawal, up to what you contributed in that year and the two before it, is taxed to you.
 
@@ -32,7 +31,7 @@ Anyone with RRSP deduction room who has a spouse or common-law partner. You can 
 | You contribute and deduct $5,000 in your spouse's RRSP. You earn the income shown from a job and your spouse earns $30,000 from a job. Each of you claims only the basic personal amount. The figure is the couple's tax before and after, with the Ontario low-income credit tested on family income | $1,587 | $1,633 | $2,058 | $2,248 | $2,676 |
 | You contribute 18% of your income, up to the $33,810 limit. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions | $2,116 | $4,153 | $7,586 | $14,533 | $18,098 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: an Ontario couple, both employees: the contributor at the income shown and a spouse at $30,000.
+What the figure is: tax put off until the money comes out of the plan, not saved for good. Example person: an Ontario couple, both employees: the contributor at the income shown and a spouse at $30,000.
 This is tax put off until your spouse withdraws, not tax saved. At $40,000 the figure is higher than on your return alone: family net income falls from $70,000 to $65,000, which restores part of the Ontario low-income credit for both of you. The extra gain from a spousal plan comes later, when your spouse withdraws at a lower tax rate.
 Do not add this figure to other entries' figures. It uses the same room or the same credit as rrsp-deduction, so it is the same money.
 

@@ -31,7 +31,16 @@ Owners who move out and rent the home or use it in a business, and who do not de
 What the figure is: tax saved. Example person: An Ontario employee who owned and lived in the home, moved out and rented it.
 The growth before you moved out is exempt with or without the election, so it is left out. Without the election, the figure assumes none of the rental-year gain is sheltered. Rental income stays taxable, and you give up capital cost allowance while the election applies.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $9,417 | $19,947 | $37,285 | $64,722 | $126,629 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $2,896 | $4,100 | $5,200 | $5,812 | $6,600 |
+| Less Ontario tax | $1,760 | $1,832 | $3,482 | $3,794 | $4,106 |
+| Lower Ontario Health Premium | $150 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

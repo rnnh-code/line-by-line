@@ -28,7 +28,7 @@ Employees who compose dramatic, musical or literary works, perform as actors, da
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You are an employed artist with at least $5,000 of artistic employment income and $1,000 or more of artistic expenses | $240 | $296 | $434 | $450 | $535 |
+| You are an employed artist with at least $5,000 of artistic employment income and $1,000 or more of artistic expenses | $241 | $297 | $434 | $450 | $535 |
 
 What the figure is: tax saved. Example person: an employed artist with at least $5,000 of artistic employment income, and job income at the level shown.
 Instrument costs and other employee expenses are extra, and the cap is lower if your artistic income is under $5,000.

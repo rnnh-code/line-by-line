@@ -6,12 +6,11 @@
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: registered plan
 - For: employee, self-employed
-- Deadline: March 1, 2027 for the 2026 tax year. Exception: for anyone who turns 71 in 2026 the date is 2026-12-31, because an RRSP must be closed by December 31 of the year you turn 71, so the first 60 days of 2027 are not available. (act by 2027-03-01)
+- Deadline: March 1, 2027 for the 2026 tax year. Exception: for anyone who turns 71 in 2026 the date is 2026-12-31, because the CRA says voluntary PRPP contributions can be made only up until the end of the year you turn 71. (act by 2027-03-01)
 - Who does it: you
 - Where to claim: T1 line 20800 for your own contributions, and line 20810 for employer contributions (information only)
 - Law: [Income Tax Act, s. 147.5 (pooled registered pension plans)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-147.5.html)
 - Returns that used line 20800: 6,470,880 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K68, major): The age-71 exception says the last day moves to 31 December 2026 because an RRSP must be closed. The same entry says a PRPP is not an RRSP and that contributions run 60 days into the next year. A 71-year-old is told the wrong plan has to close. Suggested fix: Write the exception from the PRPP rule and the cited section, or delete it if the 60-day window still applies at 71.
 
 A pooled registered pension plan is a registered retirement plan open to employees whose employer offers one and to self-employed people. Your own contributions are deducted on line 20800. You and your employer share one limit, your RRSP deduction limit, so employer contributions leave less room for you. You report employer contributions on line 20810. They are not taxed to you and you cannot deduct them. You can contribute from January 1 until 60 days into the next year.
 
@@ -29,10 +28,10 @@ Employees whose employer offers a PRPP, and self-employed people. You can contri
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You contribute and deduct $5,000 to a PRPP | $1,352 | $1,632 | $2,058 | $2,248 | $2,676 |
+| You contribute and deduct $5,000 to a PRPP | $1,353 | $1,633 | $2,058 | $2,248 | $2,676 |
 | You contribute 18% of your income, up to the $33,810 limit, with no employer contributions. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions | $1,882 | $4,153 | $7,586 | $14,533 | $18,098 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
+What the figure is: tax put off until the money comes out of the plan, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
 This is tax put off until you withdraw, not tax saved. Employer PRPP contributions use part of the same limit.
 Do not add this figure to other entries' figures. It uses the same room or the same credit as rrsp-deduction, so it is the same money.
 

@@ -32,10 +32,30 @@ Employees whose employer offers a group RRSP match or a profit sharing DPSP. A D
 | Your employer puts $2,000 into your group RRSP or DPSP on top of your salary, and your salary is the level shown. The figure is the income tax you put off, compared with being paid the same $2,000 as extra cash. | $481 | $593 | $868 | $918 | $1,071 |
 | Your employer puts the DPSP maximum, 18% of pay up to $17,695, into a DPSP on top of your salary. The figure is the income tax you put off, compared with being paid the same amount as extra cash. | $1,732 | $4,003 | $7,681 | $8,493 | $9,472 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
+What the figure is: tax put off until the money comes out of the plan, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
 This is tax put off, not tax saved: the money and its growth are taxed when you take them out. For a group RRSP, the match is added to your income and you deduct it, so you owe no tax on it now. For a DPSP, the match is not taxed when it is paid in. The gain over cash pay is the deferral, and a DPSP match can be lost if you leave before it vests.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $5,092 | $14,608 | $29,471 | $56,034 | $116,993 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $280 | $410 | $520 | $538 | $660 |
+| Less Ontario tax | $201 | $183 | $348 | $379 | $411 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $6,342 | $18,018 | $36,284 | $63,609 | $125,395 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $1,008 | $2,768 | $4,601 | $5,136 | $5,839 |
+| Less Ontario tax | $724 | $1,235 | $3,081 | $3,357 | $3,633 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

@@ -28,7 +28,7 @@ Anyone who rents or offers a house, apartment, condo, cottage, secondary suite o
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | Your job pays the income shown. You also collect $20,000 of short-term rent over 200 rental days and have $10,000 of expenses. The figure compares staying compliant all 200 days with being non-compliant all 200 days, when none of the $10,000 is deductible | $2,251 | $2,967 | $4,341 | $4,826 | $5,353 |
-| Compared instead with being non-compliant for 100 of the 200 days, when $10,000 x 100 / 200 = $5,000 is denied | $998 | $1,482 | $2,170 | $2,413 | $2,676 |
+| Compared instead with being non-compliant for 100 of the 200 days, when $10,000 x 100 / 200 = $5,000 is denied | $998 | $1,483 | $2,170 | $2,413 | $2,676 |
 
 What the figure is: tax saved. Example person: an Ontario employee who also rents out a condo short-term, 200 days in 2026.
 The income columns are job income only; the rent sits on top in both returns. The denied share is the expenses times the non-compliant days divided by all the short-term rental days, so a partly compliant year loses part of the deduction.

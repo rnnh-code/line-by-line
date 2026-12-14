@@ -31,7 +31,7 @@ Employees who receive a retiring allowance and worked for the paying employer, o
 |---|---:|---:|---:|---:|---:|
 | Your income for the year is the level shown, and $24,000 of it is severance (a retiring allowance); the rest is wages. You transfer an eligible $24,000 (12 years of pre-1996 service) straight to your RRSP. | $4,678 | $6,658 | $8,341 | $10,793 | $12,847 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: an employee whose income includes $24,000 of severance; the rest is wages.
+What the figure is: tax put off until the money comes out of the plan, not saved for good. Example person: an employee whose income includes $24,000 of severance; the rest is wages.
 The severance is taxed as other income, so only the wages count for Ontario's low-income workers credit. The deduction does not reduce your RRSP room. This is tax put off: the $24,000 is taxed in full in the year you take it out of the RRSP or RRIF.
 
 Working:

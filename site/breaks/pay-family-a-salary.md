@@ -5,13 +5,12 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: strategy (care label: needs care)
-- For: self-employed, business owner
+- For: self-employed, business owner, self employed
 - Deadline: Pay the wages by December 31, 2026 to deduct them for 2026. T4 slips are due the last day of February 2027, which is a Sunday, so Monday, March 1, 2027 is on time (act by 2026-12-31)
 - Who does it: you
 - Where to claim: Form T2125, line 9060 (salaries, wages and benefits)
 - Law: [Income Tax Act, s. 67](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.html)
 - Needed for the figure: needs a business and real work done at a fair wage
-- KNOWN PROBLEM, NOT FIXED (K59, major): The note counts the new salary's CPP cost in one direction and overlooks the proprietor's lower self-employed CPP. At $40,000, reducing profit by $20,000 removes $2,380 of self-employed CPP before any further payroll-expense deduction. Both halves on the spouse's $20,000 salary total $1,963.50. Household CPP falls in this column. (source: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/canada-pension-plan-cpp/cpp-contribution-rates-maximums-exemptions.html) Suggested fix: Keep the table labelled income-tax-only. Explain both CPP changes and state why their net direction can reverse across income levels. Treat any applicable EI separately.
 
 If your spouse, common-law partner or child does real work your business needs, you can deduct the salary you pay them. They report it as income, often at a lower tax rate than yours. CRA allows the deduction when you pay the salary, the work is necessary to earn business income, and the amount is reasonable for the person's age and equals what you would pay someone else. Report it on a T4 slip like any other employee.
 
@@ -32,7 +31,7 @@ Sole proprietors and partners who employ a spouse, common-law partner or child i
 | You are self-employed with no job income, and your net business income before this salary is the income shown. You pay your spouse, who has no other income, a $20,000 salary for real bookkeeping work. Your spouse then earns too much for you to claim the spouse amount, so you lose it | $1,149 | $2,494 | $3,305 | $5,217 | $7,156 |
 
 What the figure is: tax saved. Example person: a self-employed person with no job income, and a spouse with no other income.
-The figure is the household's tax before the salary minus its tax after. You lose the federal and Ontario spouse amounts. Your spouse gets Ontario's low-income workers credit (LIFT), about $108, only where family income allows it: at $40,000 and $75,000, and nil at $120,000 and above. The figure does not count CPP contributions on the salary or, where it applies, EI premiums, which reduce the gain.
+The figure is the household's tax before the salary minus its tax after. You lose the federal and Ontario spouse amounts. Your spouse gets Ontario's low-income workers credit (LIFT), about $108, only where family income allows it: at $40,000 and $75,000, and nil at $120,000 and above. The figure is income tax only. CPP moves two ways: the salary costs CPP for the employee and the employer (11.9% of the salary above $3,500, about $1,964 on $20,000), but your own self-employed CPP falls because your profit drops by $20,000 (up to 11.9% of it, about $2,380, when your profit is below the CPP ceiling). Which is bigger depends on your income, so the net CPP change can go either way. EI, where it applies, is separate.
 
 Working:
 
@@ -69,7 +68,7 @@ Working:
 - The pay must be reasonable. If it is more than you would pay someone else, CRA can limit the deduction to a reasonable amount.
 - The work must be necessary to earn business income. Pay for no real work, or a family allowance, is not deductible.
 - You cannot deduct the value of board and lodging you provide to your dependent children, spouse or common-law partner.
-- The salary is your spouse's taxable income, and payroll deductions apply. It also ends the spouse amount you could claim for them: about $2,860 of credits at $75,000 (federal $2,303 plus Ontario $557). The example figure already subtracts that loss, so the household saving is smaller than the tax on the amount. It also leaves out CPP contributions on the salary and, where it applies, EI.
+- The salary is your spouse's taxable income, and payroll deductions apply. It also ends the spouse amount you could claim for them: about $2,860 of credits at $75,000 (federal $2,303 plus Ontario $557). The example figure already subtracts that loss, so the household saving is smaller than the tax on the amount. CPP is left out of the figure: the salary adds CPP on your spouse's pay but cuts your own self-employed CPP, so the net can go either way.
 - You can pay a child with a product from the business. You then add the value of that product to your sales and the child reports it as income.
 
 ## Related

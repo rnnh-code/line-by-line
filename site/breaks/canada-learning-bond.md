@@ -11,8 +11,6 @@
 - Where to claim: No line on your tax return. You must file returns and be eligible for the Canada child benefit. Request it through an RESP
 - Law: [Canada Education Savings Act, s. 6](https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-6.html)
 - What it costs Ottawa: $590 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K56, major): The watch-out tells families with children born after 2023 that government opens the account unless they refuse, without giving the start date. A family reading this in December 2026 could wait for a 2026 deposit. Automatic opening starts in April 2028 for qualifying children without an RESP by age four. (source: https://www.canada.ca/en/services/benefits/education/education-savings/canada-learning-bond.html) Suggested fix: Give April 2028 and the age-four test in the watch-out. Keep opening an RESP and requesting the bond as the action for a family seeking payment now.
-- KNOWN PROBLEM, NOT FIXED (K84, minor): The $500 first-year bond is correct, but the entry omits the separate $25 that ESDC pays into the RESP receiving the initial deposit to help cover opening costs. Its own first source states both amounts. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-learning-bond.html) Suggested fix: Show $500 of bond and $25 of opening-cost support separately. Keep the $2,000 lifetime bond maximum.
 
 The Canada Learning Bond adds up to $2,000 to a child's RESP when family income is low enough. The first eligible year pays $500, then $100 for each later eligible year up to and including age 15. You do not have to put in any money, and past years you missed can be claimed later. For July 2026 to June 2027, the income limit for one to three children is adjusted family income of $58,523 or less.
 
@@ -26,6 +24,8 @@ A child born in 2004 or later who is a Canadian resident with a social insurance
 - Each later eligible year to age 15: $100 [1]
 - Lifetime maximum: $2,000 [1]
 - Income limit for 1 to 3 children, July 2026 to June 2027: $58,523 [2]
+- Government opens an RESP automatically from: April 2028 [7]
+- Paid into the RESP that gets the first $500, toward the cost of opening it: $25 [8]
 
 ## What it is worth
 
@@ -57,7 +57,7 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 - The test uses adjusted family income, so a raise can stop the payments. The limit is below $66,036 for four children and below $73,577 for five.
 - If the child does not pursue post-secondary education, the bond is returned to the government.
 - Years you missed can be claimed later, but only until the day before the child turns 21.
-- For children born after 2023, the Act has the government notify the primary caregiver and open an RESP, unless the caregiver refuses.
+- Automatic opening starts only in April 2028, for an eligible child born in 2024 or later who has no RESP by age 4. To get the bond now, open an RESP and ask the provider to apply for it.
 - The bond does not count toward the $50,000 lifetime RESP contribution limit.
 
 ## Related
@@ -75,5 +75,7 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 [4] Canada Revenue Agency: "If the beneficiary does not pursue post-secondary education, the CLB is returned to the government." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-learning-bond.html
 [5] Justice Laws Website: "(b) $100 in respect of any subsequent benefit year in which the beneficiary is a person less than 15 years of age at the beginning of the month immediately before the benefit year" https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-6.html
 [6] Canada Revenue Agency: "Payments made to a RESP under the Canada Education Savings Act or under a designated provincial program are not included when determining if the lifetime limit has been exceeded." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/resp-contributions.html
+[7] Employment and Social Development Canada: "As of April 2028, the Government of Canada will automatically open a Registered Education Savings Plan (RESP) to deposit the Canada Learning Bond (CLB) for children who meet the following requirements: | born in 2024 or later | not already named as a beneficiary of an RESP by age 4" https://www.canada.ca/en/services/benefits/education/education-savings/canada-learning-bond.html
+[8] Canada Revenue Agency: "To help cover the cost of opening a RESP, ESDC will pay $25 into the RESP to which the initial CLB of $500 is deposited in recognition of a one-time incidental expense that may be associated with opening the RESP account." https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-learning-bond.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

@@ -5,7 +5,7 @@
 - Status: law
 - Applies to: federal tax, tax year 2026
 - Kind: benefit
-- For: parent, low income
+- For: parent, low income, newcomer
 - Deadline: File your 2026 return by April 30, 2027 to keep payments coming from July 2027 (claimed on the return due 2027-04-30)
 - Who does it: you
 - Where to claim: Not claimed on the return. Apply once in CRA My Account or with Form RC66. The CRA recalculates each July from your filed return

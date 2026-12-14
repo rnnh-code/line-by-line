@@ -1,17 +1,15 @@
 # Canada Groceries and Essentials Benefit (CGEB)
 
-> A tax-free quarterly payment for low and modest incomes: up to $679 for a single adult from July 2026 to June 2027, and $445 at very low income.
+> A tax-free quarterly payment for low and modest incomes that replaced the GST/HST credit: up to $679 for a single adult from July 2026 to June 2027.
 
 - Status: law
 - Applies to: federal tax, tax year 2026
 - Kind: benefit
-- For: low income, parent
+- For: low income, renter, newcomer
 - Deadline: File your 2026 return by April 30, 2027 to keep payments coming from July 2027 (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30) (claimed on the return due 2027-04-30)
 - Who does it: automatic
 - Where to claim: No line to claim. File your return and the CRA works it out. The 2026 return sets payments from July 2027
 - Law: [Income Tax Act, s. 122.5; Canada Groceries and Essentials Benefit Act (Bill C-19)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.5.html)
-- KNOWN PROBLEM, NOT FIXED (K69, major): One entry says a single adult at $25,000 to $45,000 gets $679 of the groceries benefit and, in the next breath, that July 2027 payments depend on the 2026 return. The groceries entry's $40,000 figure is $697 for July 2027 to June 2028, while its summary maximum is $679 for the prior benefit year. breaks.md never says this replaced the GST/HST credit, so the pasted prompt cannot answer a GST-credit question without inventing one. Suggested fix: Put the benefit year on every dollar in both entries, and add one alias line in the short form: formerly the GST/HST credit.
-- KNOWN PROBLEM, NOT FIXED (K73, major): for includes parent. The groceries who-text and the worked example are a single adult with no children. The sales-tax credit is for any Ontario filer, and the note says a single person gets nothing at these five incomes. The prompt never says whether for is a hint or a rule, or that the Who sentence wins. A tag filter drops the renter's benefits or demands a child. Suggested fix: State in the breaks.md header that Who is eligibility and for is a hint matched with OR. Remove parent from both entries.
 
 The Canada Groceries and Essentials Benefit replaced the GST/HST credit in July 2026, with a 25% increase that lasts five years. For July 2026 to June 2027 the single adult maximum is $679 ($445 plus a $234 supplement), $890 with a spouse or partner, and $234 for each child under 19. A single adult with income under $11,564 gets $445, and the supplement builds up above that. It shrinks by 5% of family income above $46,432. You get it once you file. A one-time top-up, equal to a 50% increase in the 2025-26 GST credit, was paid on June 5, 2026.
 
@@ -22,17 +20,17 @@ Residents of Canada aged 19 or older, or younger with a spouse or partner or a c
 ## Key amounts
 
 - Maximum, single adult (July 2026 to June 2027): $679 [1]
-- Maximum, with a spouse or partner: $890 [1]
-- Maximum per child under 19: $234 [1]
+- Maximum, with a spouse or partner (July 2026 to June 2027): $890 [1]
+- Maximum per child under 19 (July 2026 to June 2027): $234 [1]
 - Family income where it starts to shrink (2025 base year): $46,432 [2]
 - Reduction rate above that income: 5% [2]
-- Single adult with income under $11,564 (the supplement builds up above that): $445 [9]
+- Single adult with income under $11,564 (the supplement builds up above that) (July 2026 to June 2027): $445 [9]
 
 ## What it is worth
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| A single adult with no children, at this income. July 2027 to June 2028 payments, set by your 2026 return. | $697 | $0 | $0 | $0 | $0 |
+| A single adult with no children, at this income. July 2027 to June 2028 payments, set by your 2026 return, so up to $697 a year, against $679 for July 2026 to June 2027 | $697 | $0 | $0 | $0 | $0 |
 
 What the figure is: cash paid to you, set by income. Example person: A single adult with no children.
 Amounts are the CRA's indexed figures for July 2027: $457 adult plus $240 single supplement (derived: $697). A couple with two children could get up to $1,394 (derived: $914 plus two times $240), shrinking by the same 5% above $47,639. The 5% rate is taken as unchanged.

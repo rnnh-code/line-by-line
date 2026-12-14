@@ -5,7 +5,7 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: strategy (care label: get advice first)
-- For: investor, homeowner
+- For: investor, homeowner, landlord
 - Deadline: No deadline. Interest counts in the year you pay it, so the structure needs to be in place before that year ends.
 - Who does it: you
 - Where to claim: T1 line 22100, using the Federal Worksheet

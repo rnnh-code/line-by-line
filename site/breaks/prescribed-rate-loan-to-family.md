@@ -5,7 +5,7 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: strategy (care label: needs care)
-- For: investor
+- For: investor, parent
 - Deadline: The legal date to pay 2026 interest is January 30, 2027, a Saturday. As a caution, pay by Friday, January 29, 2027. A new loan made by March 31, 2027 locks in 3%. (act by 2027-01-30)
 - Who does it: a lawyer for the loan agreement and a CPA
 - Where to claim: Lender reports the interest on T1 line 12100. Borrower deducts it on line 22100 only if the investments can earn more than capital gains

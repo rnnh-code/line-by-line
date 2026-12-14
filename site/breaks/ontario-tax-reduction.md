@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form ON428 lines 74 to 80, with number of children at box 60969 and impaired dependants at box 60970 (2025 form). Ontario: ON428 line 80
 - Law: [Taxation Act, 2007 (Ontario), s. 20](https://www.ontario.ca/laws/statute/07t11)
-- KNOWN PROBLEM, NOT FIXED (K60, major): The $864 result assumes the parent can claim both children and receives $500 of LIFT. The entry gives neither marital status nor partner income. A $40,000 employee married to a $50,000 employee cannot claim the child amounts and also fails the family LIFT test. Both households fit the scenario. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/tax-packages-years/general-income-tax-benefit-package/ontario/5006-pc.html) (source: https://www.ontario.ca/page/low-income-workers-tax-credit) Suggested fix: Specify a single parent, the credits already claimed, and the same baseline on both returns. Replace the fixed $864 input with the resulting before-and-after Ontario tax.
 
 The Ontario tax reduction removes or trims provincial tax for low-income filers and families. For 2026 you get $300 plus $554 for each dependent child aged 18 or under and each dependant with an impairment, and $554 more for a child with an impairment. The total is doubled and your Ontario tax is subtracted from it. If the result is positive, that is your reduction. A parent with two children can owe no Ontario tax at about $40,000 of income.
 
@@ -29,10 +28,10 @@ People resident in Canada on January 1 and in Ontario on December 31 who owe lit
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| A parent who lived in Ontario all year, earns the income shown from a job, and has two dependent children under 19 and no other credits | $864 | $0 | $0 | $0 | $0 |
+| A single parent who lived in Ontario all year, earns the income shown from a job, has two children under 19, claims the eligible dependant amount for one of them, and gets the low-income workers credit (LIFT) | $307 | $0 | $0 | $0 | $0 |
 
-What the figure is: tax saved. Example person: a parent with two dependent children.
-Worked from the Ontario tax and LIFT credit in the model. It helps most at the lowest incomes and fades out.
+What the figure is: tax saved. Example person: a single parent with two children under 19, who claims the eligible dependant amount and LIFT.
+Worked out in the model: at $40,000 the parent's Ontario tax after the eligible dependant amount and LIFT is about $307, and the reduction (twice $300 plus twice $554 for each child, less that tax) cancels all of it. A parent with a spouse earning more cannot claim the child amounts, and family income can end LIFT, so a married parent can get much less.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
 

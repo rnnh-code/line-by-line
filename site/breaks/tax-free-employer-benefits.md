@@ -33,7 +33,16 @@ Employees whose employer provides these benefits. Your employer decides how to r
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 The saving only applies if the plan replaces taxable pay. Employer-paid benefits you would not otherwise receive are a gain on their own. Gifts are not in the example: a non-cash gift is tax-free only for a special occasion such as a birthday or a religious holiday, so gifts given in place of pay are taxable.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $5,092 | $14,608 | $29,471 | $56,034 | $116,993 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $280 | $410 | $520 | $538 | $660 |
+| Less Ontario tax | $201 | $183 | $348 | $379 | $411 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 
