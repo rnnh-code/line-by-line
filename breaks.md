@@ -2,7 +2,7 @@
 
 189 current federal and Ontario entries for tax year 2026 (187 in law, 2 proposed), plus 7 that have ended. Quotes checked against government pages on December 9, 2026. General information, not tax advice. No tax professional has reviewed it yet. Amounts are in Canadian dollars.
 
-WORK IN PROGRESS: 2 known problems from an outside audit are not fixed yet (known-issues.json). An entry they touch has a line starting KNOWN PROBLEM. Treat its figures as unconfirmed.
+WORK IN PROGRESS: 1 known problem from an outside audit is not fixed yet (known-issues.json). An entry they touch has a line starting KNOWN PROBLEM. Treat its figures as unconfirmed.
 
 Not covered: other provinces, non-residents, estates and trusts, large-company measures, and the US filing duties of US citizens and green-card holders. Ontario line numbers come from the 2025 forms, because the 2026 forms are not out until early 2027.
 
