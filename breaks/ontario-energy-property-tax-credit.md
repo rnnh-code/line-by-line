@@ -5,13 +5,12 @@
 - Status: law
 - Applies to: ontario tax, tax year 2026
 - Kind: benefit
-- For: renter, homeowner, low income, senior
+- For: renter, homeowner, low income, senior, newcomer
 - Deadline: File your 2026 return by April 30, 2027 to keep payments coming from July 2027 (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30) (claimed on the return due 2027-04-30)
 - Who does it: you
 - Where to claim: Form ON-BEN, filed with your return. For the 2026 return it applies to July 2027 to June 2028
 - Law: [Taxation Act, 2007 (Ontario)](https://www.ontario.ca/laws/statute/07t11)
 - Needed for the figure: lower and middle incomes; set by last year's return
-- KNOWN PROBLEM, NOT FIXED (K85, minor): The $623.94 example exceeds the automatic lump-sum threshold, but even that renter can elect a single end-of-year payment. Readers with a combined Trillium entitlement of $500 or less normally receive one payment in the first payment month. (source: https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html) Suggested fix: Say the table shows annual entitlement, give the default payment schedule, and identify the lump-sum threshold and election.
 
 The Ontario energy and property tax credit helps low and moderate-income Ontarians with property tax, rent and the sales tax on energy. For July 2026 to June 2027 the maximum is $1,307, or $1,488 if you were 64 or older on December 31, 2025. You apply on Form ON-BEN with your tax return. The CRA pays it monthly as part of the Ontario Trillium Benefit.
 
@@ -27,6 +26,7 @@ Ontario residents on December 31 who are 18 or older (or have a spouse or child)
 - Credit starts to shrink at 2025 adjusted family net income of (single, under 64, no children): $29,047 [5]
 - Reduction rate above that income: 2% [5]
 - Credit before the income reduction, renter paying $24,000 rent in 2025: $843 [5] (worked out by this site: Occupancy cost 20% x $24,000 = $4,800. Energy part: lesser of $4,800 and $290 = $290. Property tax part: 10% x $4,800 = $480, plus $73 = $553, less than $4,800, so $553. Total $290 + $553 = $843.)
+- Total yearly Ontario Trillium Benefit paid as one July payment instead of monthly: $500 or less [2]
 
 ## What it is worth
 
@@ -35,7 +35,7 @@ Ontario residents on December 31 who are 18 or older (or have a spouse or child)
 | You are a single renter under 64 with no children. You paid $24,000 of rent in 2025 ($2,000 a month). The July 2026 to June 2027 benefit year is set by your 2025 return, so the five incomes are your 2025 adjusted family net income. | $624 | $0 | $0 | $0 | $0 |
 
 What the figure is: cash paid to you, set by income. Example person: A single renter under 64 with no children, who paid $24,000 of rent in 2025.
-Cash paid monthly with the Ontario Trillium Benefit. Your 2026 return sets July 2027 to June 2028, and those amounts are not published yet. Homeowners follow the same steps with property tax in place of rent. A senior or a couple has different limits.
+The figure is the yearly entitlement. It is paid monthly with the Ontario Trillium Benefit only when your total yearly benefit is over $500; at $500 or less it comes as one payment in July. You can also choose one payment at the end of the benefit year. Your 2026 return sets July 2027 to June 2028, and those amounts are not published yet. Homeowners follow the same steps with property tax in place of rent. A senior or a couple has different limits.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $843. It falls by 2 cents for each dollar of income over $29,047. It cannot go below zero.
 

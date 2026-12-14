@@ -5,14 +5,13 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: registered plan
-- For: home buyer
+- For: home buyer, renter, newcomer
 - Deadline: December 31, 2026 to deduct on your 2026 return. FHSA contributions have no 60 day grace period. (act by 2026-12-31)
 - Who does it: you
 - Where to claim: T1 line 20805, with Schedule 15
 - Law: [Income Tax Act, s. 146.6](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.6.html)
 - Returns that used line 20805: 834,360 for 2024, counting every kind of claim on that line
-- Needed for the figure: only if you have not owned a home recently
-- KNOWN PROBLEM, NOT FIXED (K54, major): The only action specified in either row is contributing and deducting. That fixes this year's tax reduction, but the permanent-saving label also requires a qualifying withdrawal. A person who transfers the balance to an RRSP and later takes a taxable withdrawal can satisfy the entire printed scenario. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/withdrawals-transfers-out-your-fhsas.html) Suggested fix: Add the assumed qualifying home withdrawal to both priced scenarios and their short-form condition. Explain the deferral outcome alongside the rollover option.
+- Needed for the figure: only if you have not owned a home recently, and saved for good only if you withdraw it to buy a first home
 
 A first home savings account gives you an RRSP-style deduction going in and a tax-free withdrawal coming out. You can contribute up to $8,000 a year, and you can carry forward up to $8,000 of unused contribution room. Deductions are a separate matter: contributions you make but do not deduct yet carry forward to later years, even after the account closes. Over your lifetime the most you can deduct is $40,000. Withdrawals to buy a qualifying first home are not taxed and need not be repaid.
 
@@ -32,11 +31,11 @@ Residents of Canada who are 18 or older and no older than 71 on December 31 of t
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You contribute and deduct $8,000 to your FHSA | $2,049 | $2,522 | $3,195 | $3,598 | $4,282 |
-| You contribute and deduct $16,000 in one year ($8,000 this year plus $8,000 carried forward) | $3,314 | $4,894 | $5,823 | $7,195 | $8,565 |
+| You contribute and deduct $8,000 to your FHSA, and later take it out as a qualifying withdrawal to buy your first home | $2,049 | $2,522 | $3,195 | $3,598 | $4,282 |
+| You contribute and deduct $16,000 in one year ($8,000 this year plus $8,000 carried forward), and later take it out as a qualifying withdrawal for your first home | $3,314 | $4,894 | $5,823 | $7,195 | $8,565 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
-Lifetime deductions stop at $40,000. Qualifying withdrawals for a first home are tax-free.
+Lifetime deductions stop at $40,000. The figure is tax saved for good only if the money comes out as a qualifying withdrawal for a first home. If you never buy and transfer the FHSA to your RRSP instead, the deduction becomes tax put off: the money is taxed when it later leaves the RRSP. A withdrawal that is not a qualifying withdrawal is taxed as income.
 
 Working:
 

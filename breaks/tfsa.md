@@ -34,7 +34,27 @@ Residents of Canada who are 18 or older with a valid social insurance number. Ro
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 The 5% return is an example. The saving grows with your balance and your tax rate.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,695 | $14,119 | $28,755 | $55,274 | $116,110 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $49 | $72 | $91 | $91 | $116 |
+| Less Ontario tax | $35 | $32 | $61 | $66 | $72 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
+
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $5,922 | $15,631 | $30,969 | $57,699 | $118,840 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $763 | $1,117 | $1,417 | $1,549 | $1,798 |
+| Less Ontario tax | $548 | $499 | $949 | $1,034 | $1,119 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

@@ -185,7 +185,7 @@ ul.watch { list-style: none; padding: 0; } ul.watch li { border-left: 4px solid 
 .prose th { background: var(--field); border-bottom: 1.5px solid var(--ink); font-size: 13.5px; }
 .prose td.num, .prose th.num { text-align: right; white-space: nowrap; }
 .scroll { overflow-x: auto; }
-pre.copy { background: var(--field); border: 1.5px solid var(--ink); padding: 14px; white-space: pre-wrap; font: 14px/1.5 ui-monospace, Menlo, Consolas, monospace; max-width: 86ch; }
+pre.copy { background: var(--field); border: 1.5px solid var(--ink); padding: 14px; white-space: pre-wrap; overflow-wrap: anywhere; font: 14px/1.5 ui-monospace, Menlo, Consolas, monospace; max-width: 86ch; }
 .daygroup h2 { font: 700 26px/1.1 var(--serif); margin: 40px 0 0; padding: 0 0 8px; border-bottom: 2px solid var(--ink); background: none; color: var(--ink); }
 .daygroup h2 small { font: 400 14px var(--sans); color: var(--muted); margin-left: 10px; }
 
@@ -287,7 +287,7 @@ footer p { max-width: 86ch; margin: 0 0 10px; }
 /* entry page: two heavy headings, the rest ruled */
 .entry h2 { font: 700 21px/1.2 var(--serif); margin: 36px 0 10px; padding: 0 0 6px; background: none; color: var(--ink); border-bottom: 1px solid var(--ink); }
 .entry h2.bar { font: 700 15px/1.2 var(--sans); padding: 7px 12px; background: var(--bar); color: var(--bar-ink); border-bottom: 0; }
-.cols > aside { position: sticky; top: 14px; max-height: calc(100vh - 28px); overflow: auto; }
+.cols > aside { position: static; }
 .cols > aside h2:first-child { margin-top: 36px; }
 .stamp { transform: rotate(-1.5deg); max-width: min(60ch, calc(100% - 10px)); }
 .backs { display: block; font-size: 13.5px; font-weight: 600; margin-bottom: 3px; }

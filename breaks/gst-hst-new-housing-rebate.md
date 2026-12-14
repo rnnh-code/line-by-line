@@ -11,7 +11,6 @@
 - Where to claim: Form GST190 and Form RC7190-ON (home bought from a builder), or Form GST191 and Form RC7191-ON (owner-built). The builder can credit it at closing
 - Law: [Excise Tax Act, s. 254(2)](https://laws-lois.justice.gc.ca/eng/acts/E-15/section-254.html)
 - What it costs Ottawa: $70 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K78, major): States as enacted fact that 'Ontario's new housing rebate is being eliminated for agreements signed on or after April 1, 2027. Sign by March 31, 2027 to keep it,' contradicting its own in_2027 label ('Proposed, not yet in a bill') and the site's royal-assent rule. Suggested fix: Rewrite watch_outs[2] to distinguish the enacted March 31, 2027 end of the enhanced rebate from Ontario's proposed (unlegislated) elimination of the legacy rebate on April 1, 2027.
 
 On a new or substantially renovated home that is your or a relation's main residence, the federal rebate returns 36% of the GST or federal part of the HST, up to $6,300, and fades out between $350,000 and $450,000. Ontario's rebates return up to $80,000 of the 8% provincial part. The Ontario new home affordability payment then returns the federal part, up to $50,000, less any federal rebate you can claim. The Ontario relief needs an agreement signed April 1, 2026 to March 31, 2027, with construction started by December 31, 2028 and substantially complete by December 31, 2031.
 
@@ -58,7 +57,7 @@ Working: the figure is worked out apart from the model person's tax bill, in the
 
 - The federal rebate is gone once the price reaches $450,000, so on most new Ontario homes the savings come from the Ontario rebates and the Ontario payment.
 - If you were not eligible and the builder credited a rebate to you, you owe it back to the CRA.
-- Ontario's new housing rebate is being eliminated for agreements signed on or after April 1, 2027. Sign by March 31, 2027 to keep it.
+- Ontario plans to end its new housing rebate for purchases that begin on or after April 1, 2027, when its temporary enhanced rebate also ends. Ending the rebate is a plan, not law yet, so check its status before you sign.
 - The Ontario payment is law, but Ontario expects to start issuing payments in early 2027. It is cut by any federal rebate you can claim. A first-time buyer of a $700,000 home gets the $35,000 from the federal first-time buyers' rebate instead, so the payment is $0.
 - This entry covers all buyers of new homes. The first-time buyers' rebate entry covers first-time buyers only. If you qualify for both Ontario rebates, you can claim either or both, and the total of all rebates of the provincial part cannot exceed the lesser of $80,000 and the provincial HST payable.
 

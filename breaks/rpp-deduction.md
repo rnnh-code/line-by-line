@@ -30,7 +30,7 @@ Employees who belong to a registered pension plan and pay contributions through 
 |---|---:|---:|---:|---:|---:|
 | You contribute $4,000 to your workplace pension plan in the year | $1,112 | $1,336 | $1,679 | $1,799 | $2,141 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
+What the figure is: tax put off until the money comes out of the plan, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
 This is tax put off: pension income is taxed when you receive it, so the deduction only delays the tax.
 
 Working:

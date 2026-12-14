@@ -27,7 +27,7 @@ Employees chasing unpaid wages or severance, people fighting for a pension or re
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You pay $5,000 in legal fees to object to a CRA reassessment and deduct them | $1,352 | $1,632 | $2,058 | $2,248 | $2,676 |
+| You pay $5,000 in legal fees to object to a CRA reassessment and deduct them | $1,353 | $1,633 | $2,058 | $2,248 | $2,676 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 Pension and retiring allowance fees are capped by the income you received that year.

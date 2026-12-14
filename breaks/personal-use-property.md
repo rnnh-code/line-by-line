@@ -32,7 +32,16 @@ Anyone who sells or gives up property they use personally, such as a car, boat, 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 Without the $1,000 rule, the $600 would be a taxable gain.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $4,683 | $14,104 | $28,733 | $55,251 | $116,083 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $42 | $62 | $78 | $78 | $99 |
+| Less Ontario tax | $30 | $27 | $52 | $57 | $62 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

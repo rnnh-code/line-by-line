@@ -31,10 +31,19 @@ Individuals other than trusts who sell shares of a Canadian-controlled private c
 |---|---:|---:|---:|---:|---:|
 | You sell eligible small business shares for $100,000 at a $60,000 gain and reinvest the whole $100,000 | $7,771 | $9,080 | $13,023 | $14,582 | $16,059 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
+What the figure is: tax put off: the gain is taken off the cost of the new shares and taxed when you sell them. Example person: a single Ontario employee who claims only the basic personal amount.
 Deferral only. The $60,000 gain is taken off the cost of the new shares, so it comes due in the year you sell them. The figure is the tax put off this year.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $12,382 | $23,095 | $41,626 | $69,698 | $131,982 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $4,946 | $6,150 | $7,800 | $8,741 | $9,900 |
+| Less Ontario tax | $2,675 | $2,930 | $5,223 | $5,691 | $6,159 |
+| Lower Ontario Health Premium | $150 | $0 | $0 | $150 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

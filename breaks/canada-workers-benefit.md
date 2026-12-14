@@ -5,12 +5,13 @@
 - Status: law
 - Applies to: federal tax, tax year 2026
 - Kind: refundable credit
-- For: employee, self-employed, low income
+- For: employee, self-employed, low income, renter
 - Deadline: April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30) (claimed on the return due 2027-04-30)
 - Who does it: you
 - Where to claim: T1 line 45300, with Schedule 6 (advance payments are reported on line 41500)
 - Law: [Income Tax Act, s. 122.7](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.7.html)
 - Returns that used line 45300: 2,912,610 for 2024, counting every kind of claim on that line
+- Needed for the figure: a family example: a single worker with no children gets $0 at $40,000
 
 The Canada Workers Benefit pays cash to people who work and earn a low income, even if they owe no tax. For 2026 the most is $1,665 for a single person with no children and $2,869 for a family. It starts to shrink at adjusted net income of $27,392 for a single person and $31,251 for a family, by 15 cents per dollar. You claim it on Schedule 6, and up to 50% can come early as advance payments.
 

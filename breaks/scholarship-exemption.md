@@ -28,11 +28,20 @@ Students enrolled in a qualifying program, which lasts at least three consecutiv
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You are a full-time qualifying student and receive a $5,000 scholarship | $1,202 | $1,482 | $2,170 | $2,366 | $2,676 |
+| You are a full-time qualifying student and receive a $5,000 scholarship | $1,203 | $1,483 | $2,170 | $2,366 | $2,676 |
 
 What the figure is: tax saved. Example person: a full-time student.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $5,813 | $15,497 | $30,773 | $57,482 | $118,599 |
+| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Less federal tax | $700 | $1,025 | $1,300 | $1,417 | $1,650 |
+| Less Ontario tax | $502 | $458 | $870 | $948 | $1,026 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

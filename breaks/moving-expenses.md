@@ -5,7 +5,7 @@
 - Status: law (The moving expense deduction is law. An optional flat claim from 2027 is proposed and not in a passed bill.)
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: deduction
-- For: employee, self-employed, student
+- For: employee, self-employed, student, homeowner, renter
 - Deadline: April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30) (claimed on the return due 2027-04-30)
 - Who does it: you
 - Where to claim: T1 line 21900, with Form T1-M

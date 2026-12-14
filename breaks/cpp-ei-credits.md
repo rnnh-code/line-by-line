@@ -30,7 +30,7 @@ Employees who had CPP contributions or EI premiums deducted in 2026, shown on th
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You are an employee with one job, and CPP and EI are deducted at the maximums that apply to your pay | $556 | $1,100 | $1,505 | $1,522 | $1,619 |
+| You are an employee with one job, and CPP and EI are deducted at the maximums that apply to your pay | $556 | $1,100 | $1,505 | $1,523 | $1,619 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 Credit amounts are base CPP plus EI premiums for a full year at each income; the deduction is the enhanced CPP.

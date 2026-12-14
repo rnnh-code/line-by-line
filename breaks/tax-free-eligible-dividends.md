@@ -8,10 +8,9 @@
 - For: investor, low income, senior
 - Deadline: No deadline. The credits apply every year to the dividends you receive that year.
 - Who does it: you
-- Where to claim: T1 lines 12000, 12010 and 40425; Ontario credit worked out on Worksheet ON428. Ontario: ON428 line 61520 (line 57 on the 2025 form)
+- Where to claim: T1 lines 12000 and 40425; Ontario credit worked out on Worksheet ON428. Ontario: ON428 line 61520 (line 57 on the 2025 form)
 - Law: [Income Tax Act, s. 121](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html)
 - What it costs Ottawa: $350 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K61, major): The page says the negative rate holds only while income stays in the first federal and Ontario brackets. Its own formula gives 1.38 × (14% + 9.15% − 15.0198% − 10%) = −2.58% between $53,891 and $58,523, before individual credit limits or benefit effects. TaxTips publishes that same second negative band. (source: https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables/t4032on-jan/t4032on-january-general-information.html) (source: https://www.taxtips.ca/taxrates/on.htm) Suggested fix: Show both negative statutory rate bands and distinguish them from the reader's effective rate after LIFT, health premium and exhaustion of non-refundable credits. Remove line 12010 from the eligible-dividend claim instructions because it is for other-than-eligible dividends.
 
 Eligible dividends are reported at 138% of the cash you receive, then the federal credit (15.0198% of that amount) and the Ontario credit (10%) are subtracted. In the lowest federal and Ontario brackets the credits are bigger than the tax, so the combined rate is below zero. The dividends pay no tax and can absorb tax on other income. This holds only while your taxable income stays in the first brackets. The credits never create a refund.
 
@@ -27,10 +26,11 @@ Ontario residents with low taxable income who hold shares of Canadian public com
 - Top of the 5.05% Ontario bracket (taxable income): $53,891 [4]
 - Combined federal and Ontario rate on eligible dividends in the lowest brackets: -8.24% (worked out by this site: 1.38 x (14% + 5.05%) minus 1.38 x (15.0198% + 10%) = -8.24%)
 - Cash eligible dividends that fill the 5.05% Ontario bracket: about $39,000 (worked out by this site: $53,891 divided by 1.38 = $39,051)
+- Combined federal and Ontario rate on eligible dividends from $53,891 to $58,523 of taxable income: -2.58% (worked out by this site: 1.38 x (14% + 9.15%) minus 1.38 x (15.0198% + 10%) = -2.58%)
 
 ## What it is worth
 
-In the lowest brackets each dollar of eligible dividends produces a combined tax of about minus 8 cents, while interest in the same brackets is taxed at 19.05% (14% federal plus 5.05% Ontario). Your saving depends on how many dividends you hold and your other income.
+With taxable income up to $53,891, each dollar of eligible dividends produces a combined federal and Ontario tax of about minus 8 cents. From $53,891 to $58,523, where Ontario's rate rises to 9.15% but the federal rate is still 14%, it is about minus 2.6 cents. Interest in the lowest brackets is taxed at 19.05%. These are statutory rates: your own effect can differ once the credits use up your tax, and through the health premium and LIFT. Your saving depends on how many dividends you hold and your other income.
 
 ## How to claim it
 

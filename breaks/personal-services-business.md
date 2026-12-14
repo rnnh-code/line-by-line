@@ -5,7 +5,7 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: strategy (care label: get advice first)
-- For: business owner, self-employed
+- For: business owner, self-employed, self employed
 - Deadline: Salary must be paid within the corporation's tax year to be deducted, which is December 31, 2026 for a calendar-year corporation (act by 2026-12-31)
 - Who does it: a tax professional, such as a CPA or tax lawyer
 - Where to claim: T2 return: Schedule 7 line 520, T2 line 432 and line 555; salary and other expenses on Schedule 125

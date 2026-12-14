@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 40(1)(a)(iii)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html)
 - Returns that used line 12700: 3,159,460 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $25 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K71, major): Every deferred figure is labeled tax put off until the money comes out, including a computer write-off and a capital-gains reserve, where nothing is withdrawn from a plan. The Employer Health Tax exemption uses the corporate phrase personal tax still applies when the money is paid out. The prompt orders the agent to recite that phrase, so a consultant is told a payroll-tax exemption is not theirs. Suggested fix: Use separate nature_words for plan deferral, timing of capital-cost allowance or reserves, and payroll taxes. Keep the corporate payout warning on income-tax entries only.
 
 When you sell property and get paid over several years, you can claim a reserve for the part of the gain tied to money you have not yet received. That spreads the gain over as many as five years: the year of sale and up to four more. Sales of family farm or fishing property or small business shares to your child, and sales to an employee ownership trust, can spread over 10 years. You complete Form T2017. This defers tax and can keep you in lower brackets.
 
@@ -32,10 +31,19 @@ Most people who sell capital property and are paid after the year of sale. You c
 |---|---:|---:|---:|---:|---:|
 | You sell property for $100,000 that cost $50,000, a $50,000 gain. The buyer pays five equal instalments of $20,000, the first in 2026 and one each year from 2027 to 2030. Four fifths of the proceeds are still unpaid at the end of 2026, so you reserve $40,000 of the gain, the same as the five-year limit of one fifth of the gain for each of the four later years. You report $10,000 of gain this year ($5,000 taxable) and $40,000 later. The figure is this year's tax put off on the $20,000 of taxable gain you postpone. | $5,086 | $6,023 | $8,682 | $9,803 | $10,706 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
+What the figure is: tax put off: the rest of the gain is taxed over the next few years, so it is not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
 Tax put off, not saved. The $40,000 is reported over the next four years, at least $10,000 a year, and taxed then. The figure covers this year's tax only.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $10,900 | $21,521 | $39,455 | $67,285 | $129,305 |
+| Tax after the example | $5,813 | $15,497 | $30,773 | $57,482 | $118,599 |
+| Less federal tax | $3,221 | $4,100 | $5,200 | $5,859 | $6,600 |
+| Less Ontario tax | $1,715 | $1,923 | $3,482 | $3,794 | $4,106 |
+| Lower Ontario Health Premium | $150 | $0 | $0 | $150 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

@@ -107,7 +107,7 @@
         if (s.q && d.text.indexOf(s.q) < 0) ok = false;
         if (whos.length && !fits(d.who, whos)) ok = false;
         if (s.topic && d.topic !== s.topic) ok = false;
-        if (s.when && d.when !== s.when) ok = false;
+        if (s.when && d.when !== s.when && !(s.when === "year-end" && d.date && d.date <= "2026-12-31")) ok = false;
         if (s.status === "ontario" ? d.jur === "federal" : s.status && d.status !== s.status) ok = false;
         if (onlyMine && kept.indexOf(d.slug) < 0) ok = false;
         if (onlyMoves && d.kind !== "strategy") ok = false;
@@ -151,7 +151,8 @@
       function take(slug) {
         var r = slug && bySlug[slug]; if (!r || seen[slug] || fit.length >= n || r.dataset.status !== "law") return;
         // a planning move with no single honest figure still belongs in the second panel
-        if (!r.dataset.v) { if (loose) { seen[slug] = 1; fit.push({ r: r, v: null }); } return; }
+        if (!r.dataset.v) { if (loose || r.dataset.flag) { seen[slug] = 1; fit.push({ r: r, v: null }); } return; }
+        if (loose && r.dataset.asset && level === 0) return;   // a $100,000 move is not a $40,000 household's first idea
         var v = +(r.dataset.v.split(",")[level]) || 0; if (v < 1) return;
         if (r.dataset.mask && r.dataset.mask.split(",")[level] === "0") return;
         seen[slug] = 1; fit.push({ r: r, v: v });
@@ -204,11 +205,11 @@
         $(".what", li).appendChild(s);
       });
       if (!fit.length) { var li = document.createElement("li"); li.className = "none"; li.textContent = "At this income the usual claims here are phased out or have no worked figure. The full list below still shows what fits you."; ol.appendChild(li); }
-      var bold = choose(b3, 6, {}, true, true);
+      // pad with the employee list only for an employee or an investor: others get their own moves, not a stranger's
+      var bold = choose(b3, 6, {}, pick.some(function (w) { return w === "employee" || w === "investor"; }), true);
       var plain = JSON.parse(b3.dataset.plain || "[]");
       bold.forEach(function (x) { if (plain.indexOf(x.r.dataset.slug) >= 0) x.v = null; });
-      // boldest first: the care level, then the dollars
-      bold.sort(function (a, b) { return (+b.r.dataset.risk || 2) - (+a.r.dataset.risk || 2) || (b.v === null ? -1 : b.v) - (a.v === null ? -1 : a.v); });
+      // best fit first: the order of each situation's list, which puts the moves most of them can use on top
       b3.textContent = ""; bold.forEach(function (x) { b3.appendChild(line(x, true)); });
       $("#bolder").hidden = !bold.length;
       var names = pick.map(function (w) { var c = $('.chip[data-who="' + w + '"]'); return c && c.dataset.phrase ? c.dataset.phrase : w; });

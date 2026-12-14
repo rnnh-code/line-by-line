@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 122.91](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.91.html)
 - Returns that used line 45350: 643,900 for 2024, counting every kind of claim on that line
 - Needed for the figure: needs training credit room and tuition paid
-- KNOWN PROBLEM, NOT FIXED (K63, major): The $750 refundable claim and $645 net improvement are arithmetically sound. The promise of a $750 cash payment is unsupported without the taxpayer's balance and withholding. CRA applies the credit against tax owing and refunds any excess. (source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-45350-canada-training-credit.html) Suggested fix: Label $750 as the refundable credit claimed and $645 as the net improvement after the displaced tuition credit. Describe a cash refund only if the settlement assumptions establish one.
 
 Each year you file a return and meet the income tests, you add $250 of Canada training credit room, up to $5,000 in a lifetime. When you pay eligible tuition or exam fees, you can claim a refundable credit equal to the lesser of your room and 50% of those fees. You must be 26 to 65 at the end of the year. Your room is on your notice of assessment. The fees it pays for no longer count for the tuition credit. In an example, a $750 refund is paid to you, your federal tuition credit falls by $105, and your net gain is $645.
 
@@ -25,7 +24,7 @@ Canadian residents aged 26 to 65 at year end with credit room above zero, who pa
 - Room added each year, up to a lifetime limit: $250 a year, up to $5,000 [1]
 - Share of fees the credit can cover: 50% [2]
 - Minimum working income to add room (2026 column of CRA table): $12,058 [3]
-- Example: refundable credit paid to you (room of $750, eligible fees of $2,000): $750 (worked out by this site: The lesser of room ($750) and 50% of $2,000 of fees ($1,000))
+- Example: refundable credit claimed (room of $750, eligible fees of $2,000): $750 (worked out by this site: The lesser of room ($750) and 50% of $2,000 of fees ($1,000))
 - Example: federal tuition credit you give up on the same fees: $105 (worked out by this site: 14% x $750)
 - Example: net gain: $645 (worked out by this site: $750 refund less $105 of tuition credit)
 
@@ -33,11 +32,11 @@ Canadian residents aged 26 to 65 at year end with credit room above zero, who pa
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You have $750 of credit room and pay $2,000 in eligible tuition. The figure is the refundable credit paid to you: $750 | $750 | $750 | $750 | $750 | $750 |
+| You have $750 of credit room and pay $2,000 in eligible tuition. The figure is the refundable credit you claim: $750 | $750 | $750 | $750 | $750 | $750 |
 | Net change after the tuition credit you give up on the same fees: $750 paid, less $105 (14% of $750) of federal tuition credit | $645 | $645 | $645 | $645 | $645 |
 
 What the figure is: a refundable credit, paid even if you owe no tax. Example person: a single Ontario employee who claims only the basic personal amount.
-The first row is the $750 paid to you in cash. The fees it covers no longer count for the tuition credit, which costs you $105 federally, so the second row is the net change: $645. Ontario has no current-year tuition credit. The $105 assumes you have enough federal tax to use the tuition credit this year.
+The first row is the $750 refundable credit claimed. It first pays down any tax you owe, and the CRA refunds what is left. The fees it covers no longer count for the tuition credit, which costs you $105 federally, so the second row is the net change: $645. Ontario has no current-year tuition credit. The $105 assumes you have enough federal tax to use the tuition credit this year.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $750. It does not shrink with income in this example. It cannot go below zero.
 

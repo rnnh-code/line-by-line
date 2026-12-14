@@ -5,7 +5,7 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: strategy (care label: routine)
-- For: parent, employee
+- For: parent, employee, low income
 - Deadline: RRSP contributions for the 2026 tax year are due March 1, 2027. File your 2026 return by April 30, 2027 to keep payments coming from July 2027 (act by 2027-03-01)
 - Who does it: you
 - Where to claim: T1 line 20800 for an RRSP deduction, line 21400 for child care. The benefit change follows automatically from line 23600

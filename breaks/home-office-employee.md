@@ -5,7 +5,7 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: deduction
-- For: employee
+- For: employee, renter
 - Deadline: April 30, 2027 for the 2026 tax year (June 15, 2027 if you or your spouse are self-employed; any balance owing is still due April 30) (claimed on the return due 2027-04-30)
 - Who does it: you
 - Where to claim: T1 line 22900, with Form T777 and a signed Form T2200 kept on file

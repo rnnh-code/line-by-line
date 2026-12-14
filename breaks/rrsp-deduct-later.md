@@ -29,7 +29,7 @@ Anyone with RRSP room who expects higher taxable income in a future year, such a
 |---|---:|---:|---:|---:|---:|
 | You deduct $10,000 of saved-up contributions in a year when your income is the level shown | $2,414 | $3,115 | $3,881 | $4,497 | $5,353 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
+What the figure is: tax put off until the money comes out of the plan, not saved for good. Example person: a single Ontario employee who claims only the basic personal amount.
 This is tax put off until you withdraw, and the figure is the tax cut from the deduction in the year you claim it. Compare the columns: the same $10,000 deduction saves more tax the higher your income is in the year you claim it. Waiting from a $75,000 year to a $120,000 year gains about $766 more, not the whole $3,881.
 Do not add this figure to other entries' figures. It uses the same room or the same credit as rrsp-deduction, so it is the same money.
 

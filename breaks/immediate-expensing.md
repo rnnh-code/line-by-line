@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form T2125, capital cost allowance chart (Area A), with the total on line 9936
 - Law: [Income Tax Regulations, s. 1104(4.01) and s. 1100(2), as amended by the Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3)](https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/section-106.html?wbdisable=true)
-- KNOWN PROBLEM, NOT FIXED (K71, major): Every deferred figure is labeled tax put off until the money comes out, including a computer write-off and a capital-gains reserve, where nothing is withdrawn from a plan. The Employer Health Tax exemption uses the corporate phrase personal tax still applies when the money is paid out. The prompt orders the agent to recite that phrase, so a consultant is told a payroll-tax exemption is not theirs. Suggested fix: Use separate nature_words for plan deferral, timing of capital-cost allowance or reserves, and payroll taxes. Keep the corporate payout warning on income-tax entries only.
 
 Law passed in March 2026 lets you deduct the full cost of patents (Class 44), data network equipment (Class 46) and computers and systems software (Class 50) in the first year. You must acquire them after April 15, 2024 and have them available for use before 2027. Other new equipment gets an enhanced first-year allowance, called the reaccelerated investment incentive, which is larger than normal and short of the full cost. A permanent 100% write-off for most property, the Productivity Mega Deduction, is only proposed in Bill C-43, which has not passed.
 
@@ -36,7 +35,7 @@ Self-employed people and partners who buy new depreciable property for the busin
 | You buy a $10,000 computer for your business and it is ready for use in December 2026 (Class 50). The 100% rule lets you deduct all $10,000 in 2026. Without it, the enhanced first-year claim is three times the normal 27.5%, or $8,250. The figure is the tax on the extra $1,750 deducted in 2026, after the $8,250 you could claim anyway. | $333 | $519 | $593 | $787 | $937 |
 | Total first-year relief from deducting the whole $10,000 in 2026, compared with deducting nothing. Most of it comes from the enhanced claim you would get anyway, and all of it is timing | $2,055 | $3,115 | $3,881 | $4,497 | $5,353 |
 
-What the figure is: tax put off until the money comes out, not saved for good. Example person: self-employed, with business income at this level before the deduction.
+What the figure is: tax put off: a bigger write-off now leaves smaller write-offs in later years, so it is not saved for good. Example person: self-employed, with business income at this level before the deduction.
 Normal first-year CCA on Class 50 is half of 55%, or 27.5%, because of the half-year rule. The reaccelerated incentive suspends that rule and allows up to three times the normal claim, so $8,250 of the $10,000 could be deducted in 2026 even without the 100% rule. The 100% rule adds only $1,750 in 2026. You deduct the same $10,000 in total either way, so this is tax put off: later years get less CCA. The proposed Productivity Mega Deduction would widen the 100% rule to most other equipment but is not law.
 
 Working:
