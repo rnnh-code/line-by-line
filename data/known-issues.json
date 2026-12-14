@@ -2,16 +2,6 @@
  "about": "Problems found by outside AI audits on December 9 and 10, 2026. \"issues\" are not fixed yet; \"fixed\" says what changed. Each is a lead, not a confirmed error: no tax professional has checked them.",
  "issues": [
   {
-   "id": "K79",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-10",
-   "severity": "major",
-   "where": "index.html, how.html, site footer",
-   "problem": "No author name, bio, public GitHub link, or error-reporting address appears anywhere on the site, even though how.html says 'If you find an error, the fix is easy' and the brief states it is published under the owner's name with public GitHub source.",
-   "proposed_fix": "Add the owner's name, a link to the public GitHub repository and issue tracker (or correction email), and a short 'Who built this' line in how.html and the footer.",
-   "entries": []
-  },
-  {
    "id": "K82",
    "found_by": "Gemini 4",
    "found_on": "2026-12-10",
@@ -1222,6 +1212,18 @@
    "entries": [],
    "fixed_on": "2026-12-14",
    "fix": "All three size lines are now worked out from breaks.md at build time, and the index lists every money type, rebate included."
+  },
+  {
+   "id": "K79",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-10",
+   "severity": "major",
+   "where": "index.html, how.html, site footer",
+   "problem": "No author name, bio, public GitHub link, or error-reporting address appears anywhere on the site, even though how.html says 'If you find an error, the fix is easy' and the brief states it is published under the owner's name with public GitHub source.",
+   "proposed_fix": "Add the owner's name, a link to the public GitHub repository and issue tracker (or correction email), and a short 'Who built this' line in how.html and the footer.",
+   "entries": [],
+   "fixed_on": "2026-12-14",
+   "fix": "The owner chose to keep the site unnamed. Every page's footer now links to rainazar.com, the source code on GitHub, and a GitHub page for reporting errors."
   }
  ]
 }
