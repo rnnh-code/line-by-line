@@ -11,7 +11,6 @@
 - Where to claim: No line on your tax return. You must file returns and be eligible for the Canada child benefit. Request it through an RESP
 - Law: [Canada Education Savings Act, s. 6](https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-6.html)
 - What it costs Ottawa: $590 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 
 The Canada Learning Bond adds up to $2,000 to a child's RESP when family income is low enough. The first eligible year pays $500, then $100 for each later eligible year up to and including age 15. You do not have to put in any money, and past years you missed can be claimed later. For July 2026 to June 2027, the income limit for one to three children is adjusted family income of $58,523 or less.
 
@@ -32,11 +31,12 @@ A child born in 2004 or later who is a Canadian resident with a social insurance
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Your family income is the level shown, you have one to three children, and the child's first eligible year is this year ($500 paid into the child's RESP) | $500 | $0 | $0 | $0 | $0 |
+| Your adjusted family net income on your 2025 returns, which sets eligibility for July 2026 to June 2027, is the level shown. You have one to three children, and this is the child's first eligible year ($500 paid into the child's RESP) | $500 | $0 | $0 | $0 | $0 |
 | A family that qualified in every year from the child's birth to age 15 collects the $2,000 lifetime maximum, paid into the child's RESP over those years. It does not depend on your income today. | $2,000 | $2,000 | $2,000 | $2,000 | $2,000 |
 
 What the figure is: a grant or bond paid into the plan, not to you. Example person: a parent of one to three children, with family net income at the level shown.
 The bond is paid into the child's RESP, not to you. In the first row, only the $40,000 column is under the 2026 to 2027 income limit of $58,523 for one to three children. The second row is a lifetime total, so it is the same at every income. Each year's amount is earned in a year the family qualified, and a missed year can be claimed later.
+The five incomes are 2025 income, from the 2025 return that sets this amount, not 2026 income.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
 

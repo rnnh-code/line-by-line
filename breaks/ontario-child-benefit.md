@@ -10,7 +10,6 @@
 - Who does it: automatic
 - Where to claim: Not claimed on the return. Apply for the Canada child benefit and the CRA assesses you for the OCB automatically
 - Law: [Taxation Act, 2007 (Ontario), s. 104](https://www.ontario.ca/laws/statute/07t11)
-- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 - KNOWN PROBLEM, NOT FIXED (K94, major): The working for a second example row prints the first row's rule and person. The figures are right, but the text beside them is not: the two-child disability benefit shows the one-child $3,570 and 3.2% rule, the two-child Ontario child benefit shows the one-child $1,760, the $3,863 political gift shows the $1,000 gift's $627, and the no-OAS comparison row on the OAS page is labelled with $9,150 of OAS. Suggested fix: Build the rule sentence and person from the second example's own components.
 
 The Ontario Child Benefit pays up to $1,760 a year for each child under 18, which is $146.66 a month from July 2026 to June 2027. It is paid by the CRA in the same deposit as your Canada child benefit, and there is no separate application. You get the full amount at an adjusted family net income of $26,865 or less. Above that, the amount shrinks as your family income rises. Your 2026 return sets payments from July 2027, and Ontario has not published those amounts.
@@ -34,6 +33,7 @@ Ontario residents who get the Canada child benefit for a child under 18, whose a
 
 What the figure is: cash paid to you, set by income. Example person: a single parent.
 Your 2026 return sets the payments from July 2027, and those amounts are not published yet. The benefit shrinks as income rises. The 8% reduction rate and $26,865 start come from Ontario's published 2026 rates table (data.ontario.ca).
+The five incomes are 2025 income, from the 2025 return that sets this amount, not 2026 income.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $1,760. It falls by 8 cents for each dollar of income over $26,865. It cannot go below zero.
 

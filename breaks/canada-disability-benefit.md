@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Apply to Service Canada. Nothing is reported on your tax return, but you must file by April 30 each year to stay eligible
 - Law: [Canada Disability Benefit Act, s. 4 (with the Canada Disability Benefit Regulations)](https://laws-lois.justice.gc.ca/eng/acts/C-3.45/section-4.html)
-- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 
 The Canada Disability Benefit pays up to $204.20 a month from July 2026 to June 2027. It is income-tested, based on your 2025 return, and it is not taxable. You must be 18 to 64, approved for the disability tax credit, and have filed your return. The first $10,210 of working income is exempt for a single person ($14,294 for a couple). A $150 lump sum for the cost of getting the DTC is paid from fall 2026.
 
@@ -34,6 +33,7 @@ You are 18 to 64, approved for the DTC, a resident of Canada for tax purposes, a
 
 What the figure is: cash paid to you, set by income. Example person: a single adult aged 18 to 64 with the disability tax credit and job income.
 Worked from section 6 of the Canada Disability Benefit Regulations for July 2026 to June 2027: $2,450.40 less 20% of income above the $10,210 exemption and $23,483. At $40,000 that is $2,450.40 less $1,261.40, about $1,189. The benefit is tax-free. The yearly maximum is $2,450.40, paid when 2025 income is $33,693 or less ($23,483 after the $10,210 exemption), which is below every income column here.
+The five incomes are 2025 income, from the 2025 return that sets this amount, not 2026 income.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
 
