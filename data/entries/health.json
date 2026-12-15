@@ -1647,6 +1647,11 @@
     "source": 2
    },
    {
+    "label": "Grant above that income: $1 for each $1 put in, on up to",
+    "value": "$1,000",
+    "source": 9
+   },
+   {
     "label": "Age from which the beneficiary's own income, plus a spouse's, sets the grant and bond",
     "value": "19",
     "source": 8
@@ -1790,6 +1795,14 @@
     "figure": "19",
     "primary": true,
     "n": 8
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html",
+    "publisher": "Employment and Social Development Canada",
+    "quote": "If you contribute up to $1,000 more to your plan, the government will deposit $2 for every $1 you contribute. ... If you contribute up to $1,000 to the RDSP, the government will deposit $1 for every $1 you contribute. ... The government will give Michel a grant of $1,000 (the maximum annual grant amount for their family income).",
+    "figure": "$1,000",
+    "primary": true
    }
   ],
   "related": [

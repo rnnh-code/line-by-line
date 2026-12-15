@@ -5,13 +5,12 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: strategy (care label: needs care)
-- For: self-employed, business owner, self employed
+- For: self-employed, business owner
 - Deadline: Pay the wages by December 31, 2026 to deduct them for 2026. T4 slips are due the last day of February 2027, which is a Sunday, so Monday, March 1, 2027 is on time (act by 2026-12-31)
 - Who does it: you
 - Where to claim: Form T2125, line 9060 (salaries, wages and benefits)
 - Law: [Income Tax Act, s. 67](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.html)
 - Needed for the figure: needs a business and real work done at a fair wage
-- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 If your spouse, common-law partner or child does real work your business needs, you can deduct the salary you pay them. They report it as income, often at a lower tax rate than yours. CRA allows the deduction when you pay the salary, the work is necessary to earn business income, and the amount is reasonable for the person's age and equals what you would pay someone else. Report it on a T4 slip like any other employee.
 

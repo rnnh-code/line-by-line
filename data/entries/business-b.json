@@ -1651,7 +1651,7 @@
    }
   ],
   "deadline": {
-   "date": null,
+   "date": "2027-06-30",
    "words": "Claim on the T2 return for the year the property becomes available for use (due June 30, 2027 for a calendar 2026 year)",
    "type": "fixed-date"
   },

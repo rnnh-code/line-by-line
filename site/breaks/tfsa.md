@@ -54,7 +54,7 @@ Working for the second row:
 | Taxable income with it exempt | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 | Tax if the amount were taxed | $5,922 | $15,631 | $30,969 | $57,699 | $118,840 |
 | Tax with it exempt | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Less federal tax | $763 | $1,117 | $1,417 | $1,549 | $1,798 |
+| Less federal tax | $763 | $1,117 | $1,417 | $1,549 | $1,799 |
 | Less Ontario tax | $548 | $499 | $949 | $1,034 | $1,119 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 

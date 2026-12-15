@@ -1388,9 +1388,14 @@
     "source": 5
    },
    {
+    "label": "Property tax part for a renter: share of occupancy cost, plus a flat amount",
+    "value": "10% plus $73",
+    "source": 6
+   },
+   {
     "label": "Credit before the income reduction, renter paying $24,000 rent in 2025",
     "value": "$843",
-    "source": 5,
+    "source": 6,
     "derived": true,
     "calc": "Occupancy cost 20% x $24,000 = $4,800. Energy part: lesser of $4,800 and $290 = $290. Property tax part: 10% x $4,800 = $480, plus $73 = $553, less than $4,800, so $553. Total $290 + $553 = $843."
    },
@@ -1500,6 +1505,14 @@
     "publisher": "Canada Revenue Agency",
     "quote": "Multiply your rent paid in Ontario for 2025 by 20%. ... Subtract $29,047.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply B by 2%.",
     "figure": "$29,047",
+    "primary": true
+   },
+   {
+    "n": 6,
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheet-single-individuals-no-children.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "Your energy component is D or $290.00, whichever is less. ... Multiply the result of Step 1 by 10%. ... Add $73.00 to B. Your property tax component is C or the result of Step 1, whichever is less.",
+    "figure": "$73.00",
     "primary": true
    }
   ],

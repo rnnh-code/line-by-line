@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 146.4 (with the Canada Disability Savings Act)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.4.html)
 - What it costs Ottawa: $150 million projected for 2026
 - Needed for the figure: needs the disability tax credit
-- KNOWN PROBLEM, NOT FIXED (K114, minor): The quotes on the energy and property tax credit and the RDSP stop before the parts of the rule the figures use (the 10% and $73 step, and the rule that gives $1,000 at higher incomes). Suggested fix: Extend the quotes.
 
 The Registered Disability Savings Plan is a long-term savings account for a person approved for the disability tax credit. The government matches contributions with a grant of up to $3,500 a year ($70,000 lifetime) and pays a bond of up to $1,000 a year ($20,000 lifetime) to lower-income families. Contributions are not deductible. Growth is tax-deferred. You can catch up on missed grants and bonds from the past 10 years.
 
@@ -28,6 +27,7 @@ A person approved for the DTC. Grants and bonds are paid up to December 31 of th
 - Lifetime contribution limit: $200,000 [1]
 - Bond starts to shrink at income of: $38,237 [2]
 - Grant rate falls above family income of: $117,045 [2]
+- Grant above that income: $1 for each $1 put in, on up to: $1,000 [9]
 - Age from which the beneficiary's own income, plus a spouse's, sets the grant and bond: 19 [8]
 
 ## What it is worth
@@ -84,5 +84,6 @@ The temporary rule that lets a qualifying family member open a plan ends after 2
 [6] Department of Finance Canada: "a temporary measure is in place up to the end of 2026 to allow a qualifying family member of the individual to open an RDSP and" https://budget.canada.ca/2026/report-rapport/tm-mf-en.html
 [7] Parliament of Canada: "(g) making the Registered Disability Savings Plan qualifying family member provision permanent;" https://www.parl.ca/DocumentViewer/en/45-1/bill/C-43/first-reading
 [8] Employment and Social Development Canada: "Starting the year the beneficiary turns 19, and every year after that, their grant and bond amounts are calculated using their own income plus their spouse's income (if applicable)." https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html
+[9] Employment and Social Development Canada: "If you contribute up to $1,000 more to your plan, the government will deposit $2 for every $1 you contribute. ... If you contribute up to $1,000 to the RDSP, the government will deposit $1 for every $1 you contribute. ... The government will give Michel a grant of $1,000 (the maximum annual grant amount for their family income)." https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

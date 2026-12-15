@@ -5,12 +5,11 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: strategy (care label: get advice first)
-- For: business owner, self-employed, self employed
+- For: business owner, self-employed
 - Deadline: Salary must be paid within the corporation's tax year to be deducted, which is December 31, 2026 for a calendar-year corporation (act by 2026-12-31)
 - Who does it: a tax professional, such as a CPA or tax lawyer
 - Where to claim: T2 return: Schedule 7 line 520, T2 line 432 and line 555; salary and other expenses on Schedule 125
 - Law: [Income Tax Act, s. 125(7) (definition) and s. 123.5 (extra 5% tax)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html)
-- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 A corporation is a personal services business (PSB) when you would reasonably be the client's employee without it, you or a relative own 10% or more of it, it has five or fewer full-time employees, and the client is not an associated corporation. A PSB gets no small business deduction and no general rate reduction, pays an extra 5% federal tax, and can deduct little beyond your salary and benefits. For 2026 that is 44.5% combined federal and Ontario tax. You stay outside it by working independently, having more than five full-time employees, or paying the income out as salary.
 

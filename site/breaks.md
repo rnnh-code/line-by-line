@@ -2,7 +2,7 @@
 
 189 current federal and Ontario entries for tax year 2026 (187 in law, 2 proposed), plus 7 that have ended. Quotes checked against government pages on December 9, 2026. General information, not tax advice. No tax professional has reviewed it yet. Amounts are in Canadian dollars.
 
-WORK IN PROGRESS: 10 known problems from an outside audit are not fixed yet (known-issues.json). An entry they touch has a line starting KNOWN PROBLEM. Treat its figures as unconfirmed.
+WORK IN PROGRESS: every problem found by the outside audits is fixed (known-issues.json lists what changed), but the fixes have not been audited and no tax professional has reviewed the site.
 
 Not covered: other provinces, non-residents, estates and trusts, large-company measures, and the US filing duties of US citizens and green-card holders. Ontario line numbers come from the 2025 forms, because the 2026 forms are not out until early 2027.
 
@@ -17,7 +17,7 @@ Fields on each entry: kind (a planning move is kind strategy), status (law, prop
 ## Retirement and savings plans
 
 ### [RRSP contribution deduction](breaks/rrsp-deduction.md)
-kind: deduction | status: law | for: employee, self-employed, business owner, senior, self employed, renter | federal and ontario
+kind: deduction | status: law | for: employee, self-employed, business owner, senior, renter | federal and ontario
 Money you put into an RRSP comes off your taxable income, up to your deduction limit.
 Who: Anyone with RRSP deduction room who has not passed December 31 of the year they turn 71, the last day to contribute to your own RRSP. Room comes from earned income (salary, self-employment, rental profit) reported on a filed return. Members of a workplace pension get less room.
 2027 (announced): The RRSP dollar limit rises to $35,390 for 2027.
@@ -25,11 +25,10 @@ Worth (tax put off until the money comes out of the plan, not saved for good): $
 Second row: You contribute 18% of your income, up to the $33,810 limit. This assumes your 2025 earned income equals the income shown, you have no pension adjustment and no unused room from earlier years, and the $33,810 limit for 2026 applies. $1,882 / $4,153 / $7,586 / $14,533 / $18,098.
 Note on the figure: This is tax put off until you withdraw, not tax saved for good, because withdrawals are taxed later. Your notice of assessment shows your actual room.
 Where to claim: T1 line 20800, with Schedule 7.
-KNOWN PROBLEM, NOT FIXED (K115): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.
 Deadline: March 1, 2027 for the 2026 tax year. If you turn 71 in 2026, your last day to contribute is December 31, 2026. Act by 2027-03-01. Exception: for anyone who turns 71 in 2026 the date is 2026-12-31, because an RRSP must be closed by December 31 of the year you turn 71, so the first 60 days of 2027 are not available. First step: Find your limit. Watch out: If you turn 71 in 2026, your last day to contribute to your own RRSP is December 31, 2026, not March 1, 2027.
 
 ### [Spousal RRSP contributions](breaks/spousal-rrsp.md)
-kind: strategy | status: law | care: routine | for: employee, self-employed, senior, business owner, home buyer, self employed | federal and ontario
+kind: strategy | status: law | care: routine | for: employee, self-employed, senior, business owner, home buyer | federal and ontario
 You deduct money you put into your spouse's or partner's RRSP, and your partner pays the tax later, often at a lower rate.
 Who: Anyone with RRSP deduction room who has a spouse or common-law partner. You can contribute until December of the year your partner turns 71, even if you are older. It works best when your partner expects lower income in retirement.
 Needed for the figure: needs a spouse who will be in a lower bracket in retirement.
@@ -38,7 +37,6 @@ Worth (tax put off until the money comes out of the plan, not saved for good): $
 Second row: You contribute 18% of your income, up to the $33,810 limit. This assumes last year's earned income equals the level shown, with no pension adjustment and no other RRSP contributions. $2,116 / $4,153 / $7,586 / $14,533 / $18,098.
 Note on the figure: This is tax put off until your spouse withdraws, not tax saved. At $40,000 the figure is higher than on your return alone: family net income falls from $70,000 to $65,000, which restores part of the Ontario low-income credit for both of you. The extra gain from a spousal plan comes later, when your spouse withdraws at a lower tax rate.
 Where to claim: T1 line 20800, with Schedule 7.
-KNOWN PROBLEM, NOT FIXED (K115): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.
 Deadline: March 1, 2027 for the 2026 tax year. Act by 2027-03-01. Exception: for a contributor whose spouse or partner turns 71 in 2026 the date is 2026-12-31, because the spouse's RRSP must be closed by December 31 of the year they turn 71. First step: Ask your partner to open a spousal RRSP. Watch out: The same deduction as your own RRSP, not an extra one. Early withdrawals by your partner are taxed to you.
 
 ### [Contribute to an RRSP now, deduct in a higher-income year](breaks/rrsp-deduct-later.md)
@@ -171,7 +169,6 @@ Needed for the figure: lower and middle incomes; set by last year's return.
 Worth (cash paid to you, set by income): $624 / $0 / $0 / $0 / $0. Example: You are a single renter under 64 with no children. You paid $24,000 of rent in 2025 ($2,000 a month). The July 2026 to June 2027 benefit year is set by your 2025 return, so the five incomes are your 2025 adjusted family net income. Example person: A single renter under 64 with no children, who paid $24,000 of rent in 2025.
 Note on the figure: The figure is the yearly entitlement. It is paid monthly with the Ontario Trillium Benefit only when your total yearly benefit is over $500; at $500 or less it comes as one payment in July. You can also choose one payment at the end of the benefit year. Your 2026 return sets July 2027 to June 2028, and those amounts are not published yet. Homeowners follow the same steps with property tax in place of rent. A senior or a couple has different limits.
 Where to claim: Form ON-BEN, filed with your return. For the 2026 return it applies to July 2027 to June 2028.
-KNOWN PROBLEM, NOT FIXED (K114): The quotes on the energy and property tax credit and the RDSP stop before the parts of the rule the figures use (the 10% and $73 step, and the rule that gives $1,000 at higher incomes).
 Deadline: File your 2026 return by April 30, 2027 to keep payments coming from July 2027 (June 15, 2027 if you or your spouse is self-employed, but any tax owing is still due April 30). First step: File your 2026 return by April 30, 2027. Watch out: You must file and complete Form ON-BEN. It does not come automatically.
 
 ### [Home accessibility tax credit](breaks/home-accessibility-tax-credit.md)
@@ -887,7 +884,6 @@ Needed for the figure: needs the disability tax credit.
 Worth (a grant or bond paid into the plan, not to you): $3,500 / $3,500 / $1,000 / $1,000 / $1,000. Example: The beneficiary is 30, has no spouse and is approved for the disability tax credit. Their own net income on their 2024 return, which sets the 2026 grant, was at this level. $1,500 goes into the plan in 2026, from them or a family member, and no unused grant from past years is claimed. The grant is paid into the plan, not to anyone. The bond, paid at lower incomes, is not counted. Example person: a 30-year-old beneficiary with no spouse, whose own 2024 net income was at this level.
 Note on the figure: At family income up to $117,045, $1,500 earns $3 for each of the first $500 and $2 for each of the next $1,000, or $3,500. Above it, $1 for each of the first $1,000, or $1,000. For a beneficiary 18 or under, the parents' combined income sets the grant instead. Catch-up grants from up to 10 past years can add more. The grant is taxed only when withdrawn.
 Where to claim: Open an RDSP with a bank or other issuer. Withdrawals are reported on your return (T4A box 131, line 12500). Contributions are not deducted.
-KNOWN PROBLEM, NOT FIXED (K114): The quotes on the energy and property tax credit and the RDSP stop before the parts of the rule the figures use (the 10% and $73 step, and the rule that gives $1,000 at higher incomes).
 Deadline: December 31, 2026 to open, contribute and apply for the 2026 grant and bond. Act by 2026-12-31. First step: Confirm DTC approval. Watch out: If you take money out and have received grants or bonds in the past 10 years, you may have to repay them.
 
 ### [Attendant care or the disability amount: which to claim](breaks/attendant-care-or-disability-amount.md)
@@ -970,13 +966,12 @@ Deadline: Any time. Sharing starts when Service Canada approves your application
 kind: strategy | status: law | care: routine | for: senior | federal
 If your 2026 net income is above $95,323, you repay 15 cents of OAS for each dollar over. Lowering net income below that line keeps more of your pension.
 Who: Anyone who receives OAS and whose net income before adjustments is above the threshold: $95,323 for 2026 income. OAS is fully repaid at higher incomes. For 2025 income that point is $152,062 at ages 65 to 74.
-Needed for the figure: the whole saving from the RRSP deduction, including OAS you no longer repay; at $40,000 and $75,000 no OAS is repaid, so it is just the RRSP saving.
+Needed for the figure: the whole saving from the RRSP deduction, including OAS you no longer repay; at $40,000 and $75,000 no OAS is repaid, and at $180,000 and $300,000 all of it is repaid with or without the deduction, so at those incomes it is just the RRSP saving.
 2027 (announced): Announced by the CRA under the indexation formula: the recovery tax threshold rises to $97,801 for 2027 income.
 Worth (tax put off until the money comes out of the plan, not saved for good): $2,055 / $3,115 / $4,561 / $4,497 / $5,353. Example: You are 66, get $9,150 of OAS a year (the October to December 2026 rate for 12 months) and have no employment income. Your net income before the OAS repayment (line 23400) is the level shown, and you cut it by $10,000 with an RRSP deduction. The figure is all of it: lower income tax plus less OAS repaid. Example person: a single person aged 66 with $9,150 of OAS inside the income shown and no employment income. Do not add this figure to other entries' figures. It uses the same room or the same credit as rrsp-deduction, so it is the same money.
 Second row: The same $10,000 RRSP deduction for someone with the same income and no OAS to repay, for comparison. The gap between the rows is what the OAS repayment adds. $2,055 / $3,115 / $3,881 / $4,497 / $5,353.
 Note on the figure: At $120,000 on line 23400 you repay $3,702 of OAS before the deduction and $2,202 after, so $1,500 less OAS is repaid. The repayment is deducted on line 23500, so net and taxable income fall from $116,298 to $107,798: $8,500, not $10,000. Income tax falls by $3,061, so the move is worth $4,561 in all, against $3,881 for the same deduction with no OAS: the OAS adds $680. At $40,000 and $75,000 no OAS is repaid, and at $180,000 and $300,000 all of it is repaid either way, so both rows match. The RRSP part is tax put off until you withdraw, and a later withdrawal can bring the repayment back. The figure ignores the age amount, which also changes.
 Where to claim: T1 lines 23500 and 42200 (repayment), using the Federal Worksheet. Form T1213(OAS) asks Service Canada to withhold less.
-KNOWN PROBLEM, NOT FIXED (K116): Step 3 gives the March 1, 2027 RRSP date without the December 31 limit for someone turning 71 in 2026, and the condition text does not say that at $180,000 and $300,000 nothing is saved on OAS because all of it is repaid either way.
 Deadline: Repayment is due with your 2026 return by April 30, 2027. You can ask in writing to reduce the monthly withholding at any time. First step: Estimate your 2026 net income. Watch out: One-time income, such as a large RRIF withdrawal or a capital gain, can push you over the line.
 
 ### [Delay OAS to 70 for a bigger pension and less clawback](breaks/oas-deferral.md)
@@ -1080,18 +1075,15 @@ Who: Anyone with a net capital loss for the year. To carry back, you needed taxa
 Worth (tax saved): $978 / $1,483 / $2,170 / $2,398 / $2,676. Example: You have a $10,000 capital loss in 2026, which is a $5,000 net capital loss, and carry it back to 2025, when you had a $10,000 capital gain, so $5,000 of taxable gain. Your 2025 income before that gain is the level shown, and all $5,000 is used.
 Note on the figure: The refund is on your 2025 return, worked out at 2025 rates: 14.5% for the first federal bracket that year. Your 2025 net income stays the same, because the loss comes off taxable income on line 25300, so credits and benefits based on 2025 net income do not change.
 Where to claim: Form T1A, Part 5, to carry back; T1 line 25300 to use an older loss.
-KNOWN PROBLEM, NOT FIXED (K112): At $75,000 the one component reads $1,482 and the total reads $1,483 ($1,482.50 rounded two ways).
 Deadline: File Form T1A with your 2026 return, due April 30, 2027. First step: Find your net capital loss. Watch out: A carryback lowers taxable income in the earlier year, not net income, so credits and benefits there do not change.
 
-### [Spread a capital gain over up to five years](breaks/capital-gains-reserve.md)
+### [Spread a capital gain over five or 10 years](breaks/capital-gains-reserve.md)
 kind: deferral | status: law | for: investor, business owner, farmer | federal and ontario | rare or one-off
 If you are paid for a sale over several years, you can report the gain over up to five years, or 10 years for some family and employee sales.
 Who: Most people who sell capital property and are paid after the year of sale. You cannot claim it if you are non-resident or tax-exempt at year-end or in the next year, or if you sell to a corporation you control.
 Worth (tax put off: the rest of the gain is taxed over the next few years, so it is not saved for good): $5,086 / $6,023 / $8,682 / $9,803 / $10,706. Example: You sell property for $100,000 that cost $50,000, a $50,000 gain. The buyer pays five equal instalments of $20,000, the first in 2026 and one each year from 2027 to 2030. Four fifths of the proceeds are still unpaid at the end of 2026, so you reserve $40,000 of the gain, the same as the five-year limit of one fifth of the gain for each of the four later years. You report $10,000 of gain this year ($5,000 taxable) and $40,000 later. The figure is this year's tax put off on the $20,000 of taxable gain you postpone.
 Note on the figure: Tax put off, not saved. The $40,000 is reported over the next four years, at least $10,000 a year, and taxed then. The figure covers this year's tax only.
 Where to claim: Form T2017, then Schedule 3 line 19200 (2025 form), carried to T1 line 12700.
-KNOWN PROBLEM, NOT FIXED (K120): The key amount says 1/5 of the gain each year for every reserve, but a qualifying transfer such as a sale to an employee ownership trust uses 1/10.
-KNOWN PROBLEM, NOT FIXED (K121): The ten-year reserve row links to an entry titled for five years; the entry covers ten years but the link title does not.
 Deadline: Claim with your 2026 return, due April 30, 2027. First step: Check the payment schedule. Watch out: This defers tax. Last year's reserve comes back into income the next year.
 
 ### [Allowable business investment loss](breaks/business-investment-loss.md)
@@ -1354,17 +1346,16 @@ Deadline: The foundation must receive the gift by December 31, 2026 to count for
 ## Self-employed
 
 ### [Business-use-of-home expenses](breaks/business-use-of-home.md)
-kind: deduction | status: law | for: self-employed, business owner, self employed | federal and ontario
+kind: deduction | status: law | for: self-employed, business owner | federal and ontario
 Deduct the business share of your home costs when you work from home, up to your net business income. The claim cannot create or increase a loss.
 Who: Self-employed people and partners who work from a space in the home where they live. These steps are for an unincorporated business on the personal return. A corporation claims the same kind of cost on its T2 return instead. The space must be your principal place of business, or used only for the business and used regularly to meet clients. Employees follow different rules.
 Worth (tax saved): $511 / $712 / $1,042 / $1,079 / $1,285. Example: You are self-employed with no job income, and your net business income before this expense is the income shown. Your home costs $24,000 a year and 10% of it is a qualifying workspace, so you deduct $2,400. Example person: self-employed, no employment income.
 Note on the figure: The claim cannot exceed your net business income before this expense. It also lowers the profit your CPP is based on, a saving this figure leaves out.
 Where to claim: Form T2125, Part 7, line 9945.
-KNOWN PROBLEM, NOT FIXED (K115): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.
 Deadline: June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027). First step: Check that the space qualifies. Watch out: You cannot use these costs to create or increase a business loss.
 
 ### [Motor vehicle expenses and the luxury car limits](breaks/vehicle-expenses.md)
-kind: deduction | status: law | for: self-employed, business owner, self employed | federal and ontario
+kind: deduction | status: law | for: self-employed, business owner | federal and ontario
 Deduct the business share of what it costs to run a vehicle, within caps on car cost, lease payments and loan interest. Finance announced higher 2026 caps.
 Who: Self-employed people and partners who use a car, van or truck to earn business income. These steps are for an unincorporated business on the personal return. A corporation claims the same kind of cost on its T2 return instead. Employees claim vehicle costs differently, and only in limited cases.
 Status note: For 2026 the vehicle limits in force are the ones in the regulations, and the higher $39,000 ceiling is only Finance's announcement. Bill C-43, the Budget 2026 bill, would let the Minister of Finance set the limits and rates. C-43 is not yet law: it is in House committee after second reading on December 7, 2026.
@@ -1372,7 +1363,6 @@ Status note: For 2026 the vehicle limits in force are the ones in the regulation
 Worth (tax saved): $1,293 / $1,929 / $2,437 / $2,698 / $3,212. Example: You are self-employed with no job income, and your net business income before this expense is the income shown. Your car costs $10,000 a year to run and 60% of the kilometres are for business, so you deduct $6,000. Example person: self-employed, no employment income.
 Note on the figure: Capital cost allowance on a car you own comes on top and is limited by the cost ceiling. It also lowers the profit your CPP is based on, a saving this figure leaves out.
 Where to claim: Form T2125, line 9281 for running costs (Charts A, B and C) and line 9936 for capital cost allowance.
-KNOWN PROBLEM, NOT FIXED (K115): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.
 Deadline: June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027). First step: Keep a logbook. Watch out: The $39,000 ceiling is Finance's January 14, 2026 announcement.
 
 ### [Faster write-off of equipment](breaks/immediate-expensing.md)
@@ -1388,46 +1378,42 @@ Where to claim: Form T2125, capital cost allowance chart (Area A), with the tota
 Deadline: To claim it on your 2026 return (calendar fiscal year), the property must be acquired and available for use by December 31, 2026. The property must also be ready to use. Act by 2026-12-31. First step: List what you bought. Watch out: The 100% write-off for Classes 44, 46 and 50 is law, and the test is the date the property is available for use.
 
 ### [Meals and entertainment at 50%](breaks/meals-and-entertainment.md)
-kind: deduction | status: law | for: self-employed, business owner, self employed | federal and ontario
+kind: deduction | status: law | for: self-employed, business owner | federal and ontario
 Business meals and entertainment are deductible at 50% of a reasonable cost. Long-haul truckers get 80%, and some costs are fully deductible.
 Who: Self-employed people and partners who pay for meals, drinks or entertainment to earn business income, including meals while travelling. These steps are for an unincorporated business on the personal return. A corporation claims the same kind of cost on its T2 return instead, with the same 50% limit. The 80% rate is for long-haul truck drivers.
 Worth (tax saved): $411 / $593 / $868 / $899 / $1,071. Example: You are self-employed with no job income, and your net business income before this expense is the income shown. You spend $4,000 on business meals, so the deductible part is $2,000. Example person: self-employed, no employment income.
 Note on the figure: You can deduct only half of what you spend, so the real saving is smaller than the full cost of the meals. It also lowers the profit your CPP is based on, a saving this figure leaves out.
 Where to claim: Form T2125, line 8523 (allowable part only).
-KNOWN PROBLEM, NOT FIXED (K115): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.
 Deadline: June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027). First step: Record each meal. Watch out: The 50% limit covers meals while you travel and at conventions and conferences, not only client lunches.
 
 ### [Deduction for CPP on self-employment income](breaks/cpp-self-employed-deduction.md)
-kind: deduction | status: law | for: self-employed, self employed | federal and ontario
+kind: deduction | status: law | for: self-employed | federal and ontario
 You pay both halves of CPP on your business profit. You deduct the employer half of base CPP and all enhanced CPP, and get a credit for the other half.
 Who: Self-employed people under 70 who earn net self-employment income above the $3,500 basic exemption and are not already at the CPP maximum from employment. Partners in a business or in some partnerships also qualify.
 2027 (law): The base CPP rate drops in 2027, so the first-tier maximum for the self-employed falls to $8,418.00 while the CPP2 maximum rises to $856.
 Worth (tax saved): $545 / $1,625 / $2,351 / $2,596 / $3,091. Example: You are self-employed with no job income. Your net self-employment income is the income shown, and you pay CPP on it, deducting the employer half of base CPP and all enhanced CPP. Example person: self-employed, no employment income.
 Note on the figure: You have no employment income, so no CPP is withheld from a job. The other half of base CPP earns a separate credit that is not counted here.
 Where to claim: T1 line 22200, with Schedule 8 (the credit for the other half of base CPP goes on line 31000).
-KNOWN PROBLEM, NOT FIXED (K115): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.
 Deadline: June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027). First step: Finish your business income first. Watch out: The deduction is not the whole contribution. The other half of the base contribution earns a non-refundable credit instead, on line 31000.
 
 ### [Private health services plan premiums for the self-employed](breaks/private-health-services-plan.md)
-kind: deduction | status: law | for: self-employed, self employed | federal and ontario
+kind: deduction | status: law | for: self-employed | federal and ontario
 Premiums for a private health or dental plan can come off your business income, up to $1,500 per adult and $750 per child if you have no staff.
 Who: Self-employed people actively engaged in their business, where self-employment income is over 50% of total income or other income is $10,000 or less, in the year or the year before. Plans must be held through an insurer, trust company, administrator or tax-exempt organization.
 Worth (tax saved): $662 / $1,040 / $1,300 / $1,349 / $1,606. Example: You are self-employed with no job income, and your net business income before this expense is the income shown. Your spouse earns $50,000 from a job. You have no employees and pay $3,000 a year for a plan that covers you and your spouse. The figure is the couple's tax before and after. Example person: a self-employed person with no employment income, whose spouse earns $50,000 from a job.
 Second row: A plan covering you, your spouse and two children under 18, at the $4,500 limit. The children go on the return of whichever of you has the higher net income for Ontario's tax reduction: your spouse at $40,000, you at the other incomes. $1,007 / $1,484 / $1,868 / $2,024 / $2,409.
 Note on the figure: The deduction lowers your business income, so only your return changes; your spouse's tax is the same both ways. With two children, Ontario's tax reduction already cuts your tax at lower incomes, so the deduction has less tax to reduce. It also lowers the profit your CPP is based on, a saving this figure leaves out.
 Where to claim: Form T2125 as a business expense. CRA's Guide T4002 explains the claim under 'Premiums to a private health services plan' and does not name one T2125 line, so check before you file.
-KNOWN PROBLEM, NOT FIXED (K115): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.
 Deadline: June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027). First step: Check the income test. Watch out: You cannot deduct premiums that another person deducted, or that you or anyone else claimed as a medical expense.
 
 ### [Pay a salary to a spouse or child who works in the business](breaks/pay-family-a-salary.md)
-kind: strategy | status: law | care: needs care | for: self-employed, business owner, self employed | federal and ontario
+kind: strategy | status: law | care: needs care | for: self-employed, business owner | federal and ontario
 A reasonable salary for real work done by your spouse or child is a business expense, and it is taxed in their hands at lower rates.
 Who: Sole proprietors and partners who employ a spouse, common-law partner or child in the business. These steps are for an unincorporated business on the personal return. A corporation pays and deducts family wages on its T2 return instead. Partners in your own partnership are not employees, and their pay is not deductible as wages.
 Needed for the figure: needs a business and real work done at a fair wage.
 Worth (tax saved): $1,149 / $2,494 / $3,305 / $5,217 / $7,156. Example: You are self-employed with no job income, and your net business income before this salary is the income shown. You pay your spouse, who has no other income, a $20,000 salary for real bookkeeping work. Your spouse then earns too much for you to claim the spouse amount, so you lose it. Example person: a self-employed person with no job income, and a spouse with no other income.
 Note on the figure: The figure is the household's tax before the salary minus its tax after. You lose the federal and Ontario spouse amounts. Your spouse gets Ontario's low-income workers credit (LIFT), about $108, only where family income allows it: at $40,000 and $75,000, and nil at $120,000 and above. The figure is income tax only. CPP moves two ways: the salary costs CPP for the employee and the employer (11.9% of the salary above $3,500, about $1,964 on $20,000), but your own self-employed CPP falls because your profit drops by $20,000 (up to 11.9% of it, about $2,380, when your profit is below the CPP ceiling). Which is bigger depends on your income, so the net CPP change can go either way. EI, where it applies, is separate.
 Where to claim: Form T2125, line 9060 (salaries, wages and benefits).
-KNOWN PROBLEM, NOT FIXED (K115): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.
 Deadline: Pay the wages by December 31, 2026 to deduct them for 2026. T4 slips are due the last day of February 2027, which is a Sunday, so Monday, March 1, 2027 is on time. Act by 2026-12-31. First step: Define the job. Watch out: The pay must be reasonable. Pay more than you would pay a stranger and the CRA can cut the deduction.
 
 ### [GST/HST small supplier threshold and the quick method](breaks/gst-hst-small-supplier.md)
@@ -1530,7 +1516,6 @@ Second row: Your corporation's tax year starts after June 30, 2026, so the full 
 Note on the figure: This is corporate tax saved (about 14.8% of $500,000), the same at every personal income level. It is a corporate saving only. When you take the money out as salary or dividends, you still pay personal tax on it.
 Where to claim: T2 return page 4, lines 400 to 428 (small business deduction); Schedule 7 for passive income; Schedule 23 if associated. Done by a CPA.
 Who must do it: a CPA.
-KNOWN PROBLEM, NOT FIXED (K117): The small business deduction and the manufacturing credit name the same June 30, 2027 filing date but store it differently.
 Deadline: For a calendar 2026 tax year, file the T2 return by June 30, 2027 (six months after year end). Pay the balance two months after year end, or three months for a CCPC that meets the CRA conditions. Act by 2027-06-30. First step: Confirm CCPC status. Watch out: Federal passive income grind: when your corporation and associated corporations earn between $50,000 and $150,000 of passive investment income, the federal limit shrinks, and it is nil above $150,000.
 
 ### [Salary or dividends for owner-managers](breaks/salary-or-dividends.md)
@@ -1618,8 +1603,7 @@ Worth (tax inside a corporation; personal tax still applies when the money is pa
 Note on the figure: This is a corporate refund, the same at every personal income level. The legal maximum is $3 million a year, shown in the amounts above.
 Where to claim: T2 Schedule 572 (Ontario Made Manufacturing Investment Tax Credit) and Schedule 5. Done by a CPA.
 Who must do it: a CPA.
-KNOWN PROBLEM, NOT FIXED (K117): The small business deduction and the manufacturing credit name the same June 30, 2027 filing date but store it differently.
-Deadline: Claim on the T2 return for the year the property becomes available for use (due June 30, 2027 for a calendar 2026 year). First step: Confirm eligible property. Watch out: You may have to repay the credit if you sell the property, change its use or move it out of Ontario within five years.
+Deadline: Claim on the T2 return for the year the property becomes available for use (due June 30, 2027 for a calendar 2026 year). Act by 2027-06-30. First step: Confirm eligible property. Watch out: You may have to repay the credit if you sell the property, change its use or move it out of Ontario within five years.
 
 ### [Ontario regional opportunities investment tax credit](breaks/ontario-regional-opportunities-credit.md)
 kind: refundable credit | status: law | for: business owner | ontario | rare or one-off
@@ -1741,13 +1725,12 @@ Who must do it: a CPA and a lawyer.
 Deadline: Any time while the shares still qualify. To use it on your 2026 return, the transfer has to close by December 31, 2026. First step: See a tax professional first. Watch out: Done wrong, the exemption can be denied or the gain can come back as a taxable dividend.
 
 ### [Personal services business rule for incorporated contractors](breaks/personal-services-business.md)
-kind: strategy | status: law | care: get advice first | for: business owner, self-employed, self employed | federal and ontario
+kind: strategy | status: law | care: get advice first | for: business owner, self-employed | federal and ontario
 If you work through your own corporation for one client like an employee, the CRA can tax that income at 44.5% in 2026 and allow almost no deductions.
 Who: Owners of a corporation that sells their personal work to one main client, such as IT consultants and tradespeople. It matters when you or a relative hold 10% or more of the shares and the work looks like employment. A corporation with several independent clients is often outside it, but the answer depends on the facts.
 Worth: no single figure. On $100,000 of profit left in a corporation with a calendar 2026 tax year, a personal services business pays about $44,500 of combined federal and Ontario tax. A corporation outside the rule pays about $11,696 at the small business rates on the same profit, so the gap is about $32,800. If you pay the profit out as salary within the year, the corporation owes none of it and you pay personal tax on the salary instead.
 Where to claim: T2 return: Schedule 7 line 520, T2 line 432 and line 555; salary and other expenses on Schedule 125.
 Who must do it: a tax professional, such as a CPA or tax lawyer.
-KNOWN PROBLEM, NOT FIXED (K115): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.
 Deadline: Salary must be paid within the corporation's tax year to be deducted, which is December 31, 2026 for a calendar-year corporation. Act by 2026-12-31. First step: Test the five conditions. Watch out: If the CRA sees you as your client's employee in all but name, the company pays 44.5% and loses most deductions. Also: A contract that calls you a contractor does not settle it.
 
 ### [Deduct the first $3,000 of incorporation expenses](breaks/incorporation-expenses.md)

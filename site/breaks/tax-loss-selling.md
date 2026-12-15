@@ -43,7 +43,7 @@ Working:
 | Tax if the amount were taxed | $5,813 | $15,497 | $30,773 | $57,482 | $118,599 |
 | Tax with it exempt | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
 | Less federal tax | $700 | $1,025 | $1,300 | $1,417 | $1,650 |
-| Less Ontario tax | $502 | $458 | $870 | $948 | $1,026 |
+| Less Ontario tax | $503 | $458 | $870 | $948 | $1,026 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it

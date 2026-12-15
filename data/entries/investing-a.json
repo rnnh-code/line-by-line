@@ -1406,7 +1406,7 @@
  },
  {
   "slug": "capital-gains-reserve",
-  "name": "Spread a capital gain over up to five years",
+  "name": "Spread a capital gain over five or 10 years",
   "short": "Capital gains reserve",
   "jurisdiction": "federal+ontario",
   "kind": "deferral",
@@ -1433,9 +1433,14 @@
     "source": 2
    },
    {
-    "label": "Smallest share of the gain reported each year",
+    "label": "Smallest share of the gain reported each year, usual five-year reserve",
     "value": "1/5",
     "source": 5
+   },
+   {
+    "label": "Smallest share each year, ten-year reserve (for example a sale to an employee ownership trust)",
+    "value": "1/10",
+    "source": 8
    }
   ],
   "deadline": {
