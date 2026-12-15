@@ -40,7 +40,7 @@ Working:
 | Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
 | Tax after the example | $4,370 | $13,718 | $28,169 | $54,667 | $115,387 |
 | Less federal tax | $140 | $205 | $260 | $260 | $330 |
-| Less Ontario tax | $100 | $92 | $174 | $190 | $205 |
+| Less Ontario tax | $101 | $92 | $174 | $190 | $205 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 

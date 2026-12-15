@@ -6,7 +6,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 
 | File | Size | Use it for |
 |---|---|---|
-| `breaks.md` | about 57,000 words | Reading every entry in short form. A chat assistant should start here. |
+| `breaks.md` | about 56,000 words | Reading every entry in short form. A chat assistant should start here. |
 | `breaks/<slug>.md` | about 1,000 words each, up to 2,000 | One entry in full: steps, watch-outs, working, quoted sources. |
 | `breaks-index.json` | under 500 KB | The short form as JSON, for programs, plus `who`, `in_2027`, the example's note and upper case, and `illustrative` text where there is no figure. |
 | `breaks.json` | over 1 MB | Everything. Too large for most context windows. |
@@ -65,7 +65,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 - `amt_values`, `max_amt_values`: on the lifetime capital gains exemption entries only, the alternative minimum tax added in the year of the sale for the first and second example, one figure per income column. It is an estimate from Form T691 (30% of the exempt gain counted, the exemption at the start of the fourth federal bracket, 20.5%, half the basic credits) and Ontario's worksheet (24.63% of the federal amount plus surtax). It is not subtracted from `values`, and it can be claimed back only against regular tax over the next seven years.
 - `max_nature_words`: present when the second row is a different kind of money from the first (for example tax saved plus a refundable credit).
 - `rates_assumed_from`: present when the 2026 rates are not published and the figures use an earlier year's rates. Do not present those figures as enacted 2026 law.
-- In `working`, `oas_repayment` (when present) is the drop in OAS recovery tax (line 42200). `tax_before` and `tax_after` include the OAS recovery tax. For every income, `federal` + `ontario` + `health_premium` + `oas_repayment` + `other` is the figure before it is rounded once into `values`. Example: in the OAS clawback entry at $120,000, $1,742.50 federal + $1,318.66 Ontario + $1,500.00 less OAS repaid = $4,561.16, shown as $4,561.
+- In `working`, `oas_repayment` (when present) is the drop in OAS recovery tax (line 42200). `tax_before` and `tax_after` include the OAS recovery tax. For every income, `federal` + `ontario` + `health_premium` + `oas_repayment` + `other` is the figure before it is rounded into `values`. Rounding is done once, from that sum: the sum is first taken to the cent, then rounded half up to the dollar, so $1,522.4979 becomes $1,522.50 and then $1,523. The pages round each line of the working the same way. Example: in the OAS clawback entry at $120,000, $1,742.50 federal + $1,318.66 Ontario + $1,500.00 less OAS repaid = $4,561.16, shown as $4,561.
 - In `working`, `exempt: 1` marks an exempt amount. `tax_before` is then the tax if the amount were taxed on top of the income (`taxable_before`), and `tax_after` the tax with it exempt (`taxable_after`).
 - `nature_words`: the `nature` value as a phrase to show a person.
 - In `working`, an example with two people or two years also has `people`: for each one, `label`, and their tax `before` and `after` the example. `tax_before` and `tax_after` are then everyone's tax together.

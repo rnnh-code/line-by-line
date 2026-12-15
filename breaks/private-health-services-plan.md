@@ -5,12 +5,11 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: deduction
-- For: self-employed, self employed
+- For: self-employed
 - Deadline: June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027) (claimed on the return due 2027-06-15)
 - Who does it: you
 - Where to claim: Form T2125 as a business expense. CRA's Guide T4002 explains the claim under 'Premiums to a private health services plan' and does not name one T2125 line, so check before you file
 - Law: [Income Tax Act, s. 20.01](https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-20.01.html)
-- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 If you run an unincorporated business, you can deduct premiums for a private health services plan that covers you, your spouse or common-law partner and your household. With no employees the yearly limit is $1,500 for you, $1,500 for your spouse and each adult in your household, and $750 for each child under 18. If you have qualifying employees, the limit is the cost of equivalent cover for them.
 
@@ -46,7 +45,7 @@ Working:
 | Tax before the example | $12,277 | $21,181 | $35,769 | $62,282 | $123,089 |
 | Tax after the example | $11,615 | $20,141 | $34,469 | $60,933 | $121,483 |
 | Less federal tax | $420 | $615 | $778 | $780 | $990 |
-| Less Ontario tax | $152 | $274 | $522 | $569 | $616 |
+| Less Ontario tax | $152 | $275 | $522 | $569 | $616 |
 | Lower Ontario Health Premium | $90 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
@@ -55,12 +54,12 @@ Working for the second row:
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | You: tax without the example | $5,111 | $14,015 | $28,603 | $55,117 | $115,923 |
-| You: tax with the example | $4,104 | $12,530 | $26,734 | $53,093 | $113,514 |
+| You: tax with the example | $4,104 | $12,531 | $26,734 | $53,093 | $113,514 |
 | Your spouse: tax without the example | $6,219 | $7,166 | $7,166 | $7,166 | $7,166 |
 | Your spouse: tax with the example | $6,219 | $7,166 | $7,166 | $7,166 | $7,166 |
 | Tax before the example | $11,330 | $21,181 | $35,769 | $62,282 | $123,089 |
 | Tax after the example | $10,322 | $19,696 | $33,900 | $60,259 | $120,680 |
-| Less federal tax | $630 | $922 | $1,085 | $1,170 | $1,485 |
+| Less federal tax | $630 | $923 | $1,085 | $1,170 | $1,485 |
 | Less Ontario tax | $227 | $412 | $783 | $854 | $924 |
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |

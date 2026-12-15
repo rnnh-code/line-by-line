@@ -5,12 +5,11 @@
 - Status: law
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: deduction
-- For: self-employed, business owner, self employed
+- For: self-employed, business owner
 - Deadline: June 15, 2027 for the self-employed (any balance owing is still due April 30, 2027) (claimed on the return due 2027-06-15)
 - Who does it: you
 - Where to claim: Form T2125, Part 7, line 9945
 - Law: [Income Tax Act, s. 18(12)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-18.html)
-- KNOWN PROBLEM, NOT FIXED (K115, minor): Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice. Suggested fix: Remove the duplicate tag.
 
 If you run your business from a workspace in your home, you can deduct a reasonable share of costs such as heat, electricity, home insurance, property taxes, mortgage interest and maintenance, or rent if you rent. The space must be your main place of business, or used only for the business and used regularly to meet clients. The claim cannot be bigger than your net business income before this expense. Whatever you cannot use carries forward to next year.
 

@@ -10,8 +10,7 @@
 - Who does it: you
 - Where to claim: T1 lines 23500 and 42200 (repayment), using the Federal Worksheet. Form T1213(OAS) asks Service Canada to withhold less
 - Law: [Income Tax Act, s. 180.2](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-180.2.html)
-- Needed for the figure: the whole saving from the RRSP deduction, including OAS you no longer repay; at $40,000 and $75,000 no OAS is repaid, so it is just the RRSP saving
-- KNOWN PROBLEM, NOT FIXED (K116, minor): Step 3 gives the March 1, 2027 RRSP date without the December 31 limit for someone turning 71 in 2026, and the condition text does not say that at $180,000 and $300,000 nothing is saved on OAS because all of it is repaid either way. Suggested fix: Add the age-71 limit and the top-income note.
+- Needed for the figure: the whole saving from the RRSP deduction, including OAS you no longer repay; at $40,000 and $75,000 no OAS is repaid, and at $180,000 and $300,000 all of it is repaid with or without the deduction, so at those incomes it is just the RRSP saving
 
 Old Age Security is clawed back through a 15% recovery tax once your net income is above a yearly threshold: $95,323 for 2026. For each dollar over the line you repay 15 cents, up to the whole pension. You report the repayment on lines 23500 and 42200, and Service Canada also withholds it from your monthly OAS payments starting the following July. Lowering net income, for example with an RRSP deduction or pension splitting, reduces the repayment by 15 cents per dollar.
 
@@ -46,7 +45,7 @@ Working:
 |---|---:|---:|---:|---:|---:|
 | Tax before the example | $5,111 | $14,015 | $30,739 | $60,152 | $120,175 |
 | Tax after the example | $3,056 | $10,900 | $26,177 | $55,655 | $114,822 |
-| Less federal tax | $1,400 | $2,050 | $1,742 | $2,600 | $3,300 |
+| Less federal tax | $1,400 | $2,050 | $1,743 | $2,600 | $3,300 |
 | Less Ontario tax | $505 | $915 | $1,319 | $1,897 | $2,053 |
 | Lower Ontario Health Premium | $150 | $150 | $0 | $0 | $0 |
 | Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
@@ -67,7 +66,7 @@ Working for the second row:
 
 1. **Estimate your 2026 net income** Use line 23400 (net income before adjustments). Include RRIF withdrawals, CPP, pensions, interest and taxable gains.
 2. **Work out the repayment** Repayment = 15% x (net income before adjustments minus $95,323), up to the OAS you received.
-3. **Look for ways to lower net income** RRSP deductions (contribute by March 1, 2027), pension income splitting and moving savings to a TFSA all help.
+3. **Look for ways to lower net income** RRSP deductions (contribute by March 1, 2027, or by December 31, 2026 if you turn 71 in 2026, when your RRSP must close), pension income splitting and moving savings to a TFSA all help.
 4. **Ask for lower withholding if income will drop** If your next year's income will be much lower, send Form T1213(OAS) so less is held back from July.
 
 ## What to have ready

@@ -11,7 +11,6 @@
 - Where to claim: Form T1A, Part 5, to carry back; T1 line 25300 to use an older loss
 - Law: [Income Tax Act, s. 111(1)(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html)
 - Returns that used line 25300: 746,040 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K112, minor): At $75,000 the one component reads $1,482 and the total reads $1,483 ($1,482.50 rounded two ways). Suggested fix: Round the component and total the same way.
 
 If your capital losses for the year are bigger than your capital gains, half of the extra is a net capital loss. You can use it against taxable capital gains in any of the three previous years, which lowers the tax you paid then and can bring a refund. You can also carry it forward to any future year. It only reduces taxable capital gains, never salary or other income. You choose which years to apply it to.
 
@@ -40,10 +39,10 @@ Working:
 |---|---:|---:|---:|---:|---:|
 | Taxable income with the amount reported and nothing deducted | $45,000 | $80,000 | $125,000 | $185,000 | $305,000 |
 | Taxable income with the deduction claimed | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
-| Tax without the deduction | $6,015 | $15,877 | $31,444 | $58,271 | $119,582 |
+| Tax without the deduction | $6,015 | $15,877 | $31,444 | $58,271 | $119,583 |
 | Tax with the deduction | $5,038 | $14,394 | $29,273 | $55,872 | $116,906 |
 | Less federal tax | $725 | $1,025 | $1,300 | $1,450 | $1,650 |
-| Less Ontario tax | $252 | $458 | $870 | $948 | $1,026 |
+| Less Ontario tax | $253 | $458 | $870 | $948 | $1,026 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it

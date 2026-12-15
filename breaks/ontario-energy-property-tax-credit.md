@@ -11,7 +11,6 @@
 - Where to claim: Form ON-BEN, filed with your return. For the 2026 return it applies to July 2027 to June 2028
 - Law: [Taxation Act, 2007 (Ontario)](https://www.ontario.ca/laws/statute/07t11)
 - Needed for the figure: lower and middle incomes; set by last year's return
-- KNOWN PROBLEM, NOT FIXED (K114, minor): The quotes on the energy and property tax credit and the RDSP stop before the parts of the rule the figures use (the 10% and $73 step, and the rule that gives $1,000 at higher incomes). Suggested fix: Extend the quotes.
 
 The Ontario energy and property tax credit helps low and moderate-income Ontarians with property tax, rent and the sales tax on energy. For July 2026 to June 2027 the maximum is $1,307, or $1,488 if you were 64 or older on December 31, 2025. You apply on Form ON-BEN with your tax return. The CRA pays it monthly as part of the Ontario Trillium Benefit.
 
@@ -26,7 +25,8 @@ Ontario residents on December 31 who are 18 or older (or have a spouse or child)
 - Occupancy cost for a renter: share of 2025 rent counted: 20% of rent [5]
 - Credit starts to shrink at 2025 adjusted family net income of (single, under 64, no children): $29,047 [5]
 - Reduction rate above that income: 2% [5]
-- Credit before the income reduction, renter paying $24,000 rent in 2025: $843 [5] (worked out by this site: Occupancy cost 20% x $24,000 = $4,800. Energy part: lesser of $4,800 and $290 = $290. Property tax part: 10% x $4,800 = $480, plus $73 = $553, less than $4,800, so $553. Total $290 + $553 = $843.)
+- Property tax part for a renter: share of occupancy cost, plus a flat amount: 10% plus $73 [6]
+- Credit before the income reduction, renter paying $24,000 rent in 2025: $843 [6] (worked out by this site: Occupancy cost 20% x $24,000 = $4,800. Energy part: lesser of $4,800 and $290 = $290. Property tax part: 10% x $4,800 = $480, plus $73 = $553, less than $4,800, so $553. Total $290 + $553 = $843.)
 - Total yearly Ontario Trillium Benefit paid as one July payment instead of monthly: $500 or less [2]
 
 ## What it is worth
@@ -73,5 +73,6 @@ Working: the figure comes straight from the rule in the example (its amount, rat
 [3] Government of Ontario: "$1,307 if you are between 18 and 64 years old" https://www.ontario.ca/page/ontario-trillium-benefit
 [4] Canada Revenue Agency: "Calculation sheets for taxpayers who are 64 years of age or older on December 31, 2025:" https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheets.html
 [5] Canada Revenue Agency: "Multiply your rent paid in Ontario for 2025 by 20%. ... Subtract $29,047.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply B by 2%." https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheet-single-individuals-no-children.html
+[6] Canada Revenue Agency: "Your energy component is D or $290.00, whichever is less. ... Multiply the result of Step 1 by 10%. ... Add $73.00 to B. Your property tax component is C or the result of Step 1, whichever is less." https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheet-single-individuals-no-children.html
 
 General information, not tax advice. No tax professional has reviewed this yet. Amounts are in Canadian dollars. Checked against the cited pages on December 9, 2026. A quote with "..." or "|" joins pieces that are not side by side on the page.

@@ -1,131 +1,6 @@
 {
  "about": "Problems found by outside AI audits on December 9, 10 and 14, 2026. issues lists the ones not fixed yet; fixed lists the ones fixed, with what changed. Each is a lead, not a confirmed error.",
- "issues": [
-  {
-   "id": "K112",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "breaks/capital-loss-carryback.html, working",
-   "problem": "At $75,000 the one component reads $1,482 and the total reads $1,483 ($1,482.50 rounded two ways).",
-   "proposed_fix": "Round the component and total the same way.",
-   "entries": [
-    "capital-loss-carryback"
-   ]
-  },
-  {
-   "id": "K113",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "schema.md, rounding",
-   "problem": "The schema says figures are rounded once from the total, but one figure at $180,000 follows rounding to cents first ($1,522.4979 shows as $1,523).",
-   "proposed_fix": "Make the schema match the rounding used.",
-   "entries": []
-  },
-  {
-   "id": "K114",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "Source quotes on two entries",
-   "problem": "The quotes on the energy and property tax credit and the RDSP stop before the parts of the rule the figures use (the 10% and $73 step, and the rule that gives $1,000 at higher incomes).",
-   "proposed_fix": "Extend the quotes.",
-   "entries": [
-    "ontario-energy-property-tax-credit",
-    "rdsp"
-   ]
-  },
-  {
-   "id": "K115",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "for field on nine entries",
-   "problem": "Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.",
-   "proposed_fix": "Remove the duplicate tag.",
-   "entries": [
-    "rrsp-deduction",
-    "spousal-rrsp",
-    "business-use-of-home",
-    "vehicle-expenses",
-    "meals-and-entertainment",
-    "cpp-self-employed-deduction",
-    "private-health-services-plan",
-    "pay-family-a-salary",
-    "personal-services-business"
-   ]
-  },
-  {
-   "id": "K116",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "breaks/oas-clawback, step 3 and condition",
-   "problem": "Step 3 gives the March 1, 2027 RRSP date without the December 31 limit for someone turning 71 in 2026, and the condition text does not say that at $180,000 and $300,000 nothing is saved on OAS because all of it is repaid either way.",
-   "proposed_fix": "Add the age-71 limit and the top-income note.",
-   "entries": [
-    "oas-clawback"
-   ]
-  },
-  {
-   "id": "K117",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "Deadline data for two company entries",
-   "problem": "The small business deduction and the manufacturing credit name the same June 30, 2027 filing date but store it differently.",
-   "proposed_fix": "Store the date the same way on both.",
-   "entries": [
-    "small-business-deduction",
-    "ontario-made-manufacturing-credit"
-   ]
-  },
-  {
-   "id": "K118",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "llms.txt and breaks.md status lines",
-   "problem": "With no open problems, llms.txt says entries they touch carry a known-problem line, which reads as if the fixed entries do, and breaks.md says 0 known problems are not fixed yet.",
-   "proposed_fix": "Reword the zero-open status lines.",
-   "entries": []
-  },
-  {
-   "id": "K119",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "Deadline ruler in the page header",
-   "problem": "The ruler counts 25 breaks that close December 31, but the deadlines page lists 26 including the December 30 share sale, and counts 97 for April 30 although 10 of them are due June 15 or June 30.",
-   "proposed_fix": "Count the ruler from the same groups as the deadlines page.",
-   "entries": []
-  },
-  {
-   "id": "K120",
-   "found_by": "Grok 4.7",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "breaks/capital-gains-reserve, key amounts",
-   "problem": "The key amount says 1/5 of the gain each year for every reserve, but a qualifying transfer such as a sale to an employee ownership trust uses 1/10.",
-   "proposed_fix": "Show both.",
-   "entries": [
-    "capital-gains-reserve"
-   ]
-  },
-  {
-   "id": "K121",
-   "found_by": "Grok 4.7",
-   "found_on": "2026-12-14",
-   "severity": "minor",
-   "where": "how.html coverage table",
-   "problem": "The ten-year reserve row links to an entry titled for five years; the entry covers ten years but the link title does not.",
-   "proposed_fix": "Name the ten-year case in the link.",
-   "entries": [
-    "capital-gains-reserve"
-   ]
-  }
- ],
+ "issues": [],
  "fixed": [
   {
    "id": "K05",
@@ -1650,6 +1525,150 @@
    "entries": [],
    "fixed_on": "2026-12-14",
    "fix": "The zero-emission vehicle write-off row on the coverage table is now marked not covered, with a note that the vehicle expenses entry covers ordinary vehicle costs only."
+  },
+  {
+   "id": "K112",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "breaks/capital-loss-carryback.html, working",
+   "problem": "At $75,000 the one component reads $1,482 and the total reads $1,483 ($1,482.50 rounded two ways).",
+   "proposed_fix": "Round the component and total the same way.",
+   "entries": [
+    "capital-loss-carryback"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Each line of the working is now rounded the same way as the total: taken to the cent, then rounded half up. At $75,000 the line and the total both read $1,483."
+  },
+  {
+   "id": "K113",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "schema.md, rounding",
+   "problem": "The schema says figures are rounded once from the total, but one figure at $180,000 follows rounding to cents first ($1,522.4979 shows as $1,523).",
+   "proposed_fix": "Make the schema match the rounding used.",
+   "entries": [],
+   "fixed_on": "2026-12-14",
+   "fix": "The schema now says the figure is taken to the cent and then rounded half up to the dollar, so $1,522.4979 becomes $1,522.50 and then $1,523, and that each working line is rounded the same way."
+  },
+  {
+   "id": "K114",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "Source quotes on two entries",
+   "problem": "The quotes on the energy and property tax credit and the RDSP stop before the parts of the rule the figures use (the 10% and $73 step, and the rule that gives $1,000 at higher incomes).",
+   "proposed_fix": "Extend the quotes.",
+   "entries": [
+    "ontario-energy-property-tax-credit",
+    "rdsp"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The energy and property tax credit now quotes the calculation sheet's 10% and $73.00 steps and the $290 energy cap, and the RDSP quotes the $1 per $1 grant on up to $1,000 above $117,045. Both have a key amount for the added rule."
+  },
+  {
+   "id": "K115",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "for field on nine entries",
+   "problem": "Nine entries carry both self-employed and a duplicate self employed tag, so pages print it twice.",
+   "proposed_fix": "Remove the duplicate tag.",
+   "entries": [
+    "rrsp-deduction",
+    "spousal-rrsp",
+    "business-use-of-home",
+    "vehicle-expenses",
+    "meals-and-entertainment",
+    "cpp-self-employed-deduction",
+    "private-health-services-plan",
+    "pay-family-a-salary",
+    "personal-services-business"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The code that adds situation tags kept turning self-employed into self employed. It now keeps the hyphen, so no page prints the tag twice."
+  },
+  {
+   "id": "K116",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "breaks/oas-clawback, step 3 and condition",
+   "problem": "Step 3 gives the March 1, 2027 RRSP date without the December 31 limit for someone turning 71 in 2026, and the condition text does not say that at $180,000 and $300,000 nothing is saved on OAS because all of it is repaid either way.",
+   "proposed_fix": "Add the age-71 limit and the top-income note.",
+   "entries": [
+    "oas-clawback"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Step 3 now gives December 31, 2026 as the RRSP deadline for someone turning 71 in 2026. The figure note now says that at $180,000 and $300,000 all of the OAS is repaid either way, so only the RRSP saving counts there."
+  },
+  {
+   "id": "K117",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "Deadline data for two company entries",
+   "problem": "The small business deduction and the manufacturing credit name the same June 30, 2027 filing date but store it differently.",
+   "proposed_fix": "Store the date the same way on both.",
+   "entries": [
+    "small-business-deduction",
+    "ontario-made-manufacturing-credit"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The manufacturing credit now stores June 30, 2027 as its date, as the small business deduction does."
+  },
+  {
+   "id": "K118",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "llms.txt and breaks.md status lines",
+   "problem": "With no open problems, llms.txt says entries they touch carry a known-problem line, which reads as if the fixed entries do, and breaks.md says 0 known problems are not fixed yet.",
+   "proposed_fix": "Reword the zero-open status lines.",
+   "entries": [],
+   "fixed_on": "2026-12-14",
+   "fix": "With nothing open, llms.txt and breaks.md now say every problem found is fixed and the fixes are not audited, and no longer say that entries carry a known-problem line."
+  },
+  {
+   "id": "K119",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "Deadline ruler in the page header",
+   "problem": "The ruler counts 25 breaks that close December 31, but the deadlines page lists 26 including the December 30 share sale, and counts 97 for April 30 although 10 of them are due June 15 or June 30.",
+   "proposed_fix": "Count the ruler from the same groups as the deadlines page.",
+   "entries": [],
+   "fixed_on": "2026-12-14",
+   "fix": "The ruler and the headline now count from the same groups as the deadlines page, so the December 30 share sale counts with December 31. The April 30 cell now says most are due then; the June 15 date for the self-employed is in the headline and on the deadlines page."
+  },
+  {
+   "id": "K120",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "breaks/capital-gains-reserve, key amounts",
+   "problem": "The key amount says 1/5 of the gain each year for every reserve, but a qualifying transfer such as a sale to an employee ownership trust uses 1/10.",
+   "proposed_fix": "Show both.",
+   "entries": [
+    "capital-gains-reserve"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The key amounts now show 1/5 a year for the usual reserve and 1/10 a year for a ten-year reserve such as a sale to an employee ownership trust, quoting the Act for each."
+  },
+  {
+   "id": "K121",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-14",
+   "severity": "minor",
+   "where": "how.html coverage table",
+   "problem": "The ten-year reserve row links to an entry titled for five years; the entry covers ten years but the link title does not.",
+   "proposed_fix": "Name the ten-year case in the link.",
+   "entries": [
+    "capital-gains-reserve"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The entry is now titled Spread a capital gain over five or 10 years, so the ten-year row on the coverage table links to a title that names it."
   }
  ]
 }

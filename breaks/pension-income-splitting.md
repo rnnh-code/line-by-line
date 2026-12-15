@@ -57,7 +57,7 @@ Working for the second row:
 | Your spouse: tax without the example | $0 | $0 | $0 | $0 | $0 |
 | Your spouse: tax with the example | $605 | $4,575 | $9,417 | $18,462 | $41,626 |
 | Tax before the example | $2,251 | $11,155 | $25,431 | $51,944 | $112,978 |
-| Tax after the example | $1,210 | $9,149 | $18,834 | $36,924 | $83,251 |
+| Tax after the example | $1,210 | $9,149 | $18,835 | $36,925 | $83,251 |
 | Less federal tax | $0 | $1,071 | $3,967 | $7,267 | $15,913 |
 | Less Ontario tax | $591 | $964 | $3,080 | $8,503 | $14,413 |
 | Lower Ontario Health Premium | $450 | -$30 | -$450 | -$750 | -$600 |
