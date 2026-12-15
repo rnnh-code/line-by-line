@@ -89,7 +89,7 @@
     "n": 1,
     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
     "publisher": "Justice Laws Website",
-    "quote": "(a) subject to paragraphs (a.1) to (a.3), a taxpayer's taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer's capital gain for the year from the disposition of the property;",
+    "quote": "(a) subject to paragraphs (a.1) to (a.3), a taxpayer's taxable capital gain for a taxation year from the disposition of any property is \u00bd of the taxpayer's capital gain for the year from the disposition of the property;",
     "figure": "",
     "primary": true
    },
@@ -511,6 +511,31 @@
     "label": "Asset test during the 24 months",
     "value": "More than 50%",
     "source": 4
+   },
+   {
+    "label": "Minimum tax rate (Form T691, line 96)",
+    "value": "20.5%",
+    "source": 14
+   },
+   {
+    "label": "Share of federal non-refundable credits allowed against the minimum tax (line 98)",
+    "value": "50%",
+    "source": 15
+   },
+   {
+    "label": "Share of the line 25400 deduction added back for the minimum tax (line 87)",
+    "value": "40%",
+    "source": 16
+   },
+   {
+    "label": "Ontario additional tax, share of the federal minimum tax added (Ontario worksheet, ON428 line 72), plus Ontario surtax on it",
+    "value": "24.63%",
+    "source": 17
+   },
+   {
+    "label": "Minimum tax basic exemption, 2026: the start of the 29% bracket, as the 2025 form's $177,882 is for 2025",
+    "value": "$181,440",
+    "source": 18
    }
   ],
   "deadline": {
@@ -604,7 +629,7 @@
     "n": 2,
     "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
     "publisher": "Canada Revenue Agency",
-    "quote": "| Deduction limit (since ½ of the capital gain is taxable) | $654,075 | $637,500 | $625,000 | Footnote 6",
+    "quote": "| Deduction limit (since \u00bd of the capital gain is taxable) | $654,075 | $637,500 | $625,000 | Footnote 6",
     "figure": "$637,500",
     "primary": true
    },
@@ -695,6 +720,42 @@
     "quote": "The following chart provides the indexed amounts for four tax years based on the announced personal income tax and benefit commitments to date.",
     "figure": "",
     "primary": true
+   },
+   {
+    "n": 14,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form T691 (2025)",
+    "quote": "Federal tax rate \u00d7 20.5%"
+   },
+   {
+    "n": 15,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form T691 (2025)",
+    "quote": "(line 33800 of your return) \u00d7 50%"
+   },
+   {
+    "n": 16,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form T691 (2025)",
+    "quote": "Enter the amount from line 25400 of your return \u00d7 40%"
+   },
+   {
+    "n": 17,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d/5006-d-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form 5006-D, Worksheet ON428 (2025)",
+    "quote": "Amount from line 11 of Part 5 of your Form T691 \u00d7 24.63%"
+   },
+   {
+    "n": 18,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Taxable income above which the 29% bracket begins | $186,157 | $181,440 | $177,882"
+   },
+   {
+    "n": 19,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form T691 (2025)",
+    "quote": "Basic exemption - 177,882.00"
    }
   ],
   "related": [
@@ -743,6 +804,31 @@
     "label": "Years farm revenue must beat other income",
     "value": "Two years",
     "source": 3
+   },
+   {
+    "label": "Minimum tax rate (Form T691, line 96)",
+    "value": "20.5%",
+    "source": 9
+   },
+   {
+    "label": "Share of federal non-refundable credits allowed against the minimum tax (line 98)",
+    "value": "50%",
+    "source": 10
+   },
+   {
+    "label": "Share of the line 25400 deduction added back for the minimum tax (line 87)",
+    "value": "40%",
+    "source": 11
+   },
+   {
+    "label": "Ontario additional tax, share of the federal minimum tax added (Ontario worksheet, ON428 line 72), plus Ontario surtax on it",
+    "value": "24.63%",
+    "source": 12
+   },
+   {
+    "label": "Minimum tax basic exemption, 2026: the start of the 29% bracket, as the 2025 form's $177,882 is for 2025",
+    "value": "$181,440",
+    "source": 13
    }
   ],
   "deadline": {
@@ -825,7 +911,7 @@
     "n": 1,
     "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
     "publisher": "Canada Revenue Agency",
-    "quote": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares ... | Exemption limit | $1,308,150 | $1,275,000 | $1,250,000 | Footnote 6 ... | Deduction limit (since ½ of the capital gain is taxable) | $654,075 | $637,500 | $625,000 | Footnote 6",
+    "quote": "Lifetime capital gains exemption for qualified farm or fishing property and qualified small business corporation shares ... | Exemption limit | $1,308,150 | $1,275,000 | $1,250,000 | Footnote 6 ... | Deduction limit (since \u00bd of the capital gain is taxable) | $654,075 | $637,500 | $625,000 | Footnote 6",
     "figure": "$1,275,000",
     "primary": true
    },
@@ -884,6 +970,42 @@
     "quote": "(ii) 7/5 of the amounts deducted under any of paragraph 110(1)(d.01) and subsections 110.6(2) and (2.1),",
     "figure": "7/5",
     "primary": true
+   },
+   {
+    "n": 9,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form T691 (2025)",
+    "quote": "Federal tax rate \u00d7 20.5%"
+   },
+   {
+    "n": 10,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form T691 (2025)",
+    "quote": "(line 33800 of your return) \u00d7 50%"
+   },
+   {
+    "n": 11,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form T691 (2025)",
+    "quote": "Enter the amount from line 25400 of your return \u00d7 40%"
+   },
+   {
+    "n": 12,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d/5006-d-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form 5006-D, Worksheet ON428 (2025)",
+    "quote": "Amount from line 11 of Part 5 of your Form T691 \u00d7 24.63%"
+   },
+   {
+    "n": 13,
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+    "publisher": "Canada Revenue Agency",
+    "quote": "| Taxable income above which the 29% bracket begins | $186,157 | $181,440 | $177,882"
+   },
+   {
+    "n": 14,
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+    "publisher": "Canada Revenue Agency, Form T691 (2025)",
+    "quote": "Basic exemption - 177,882.00"
    }
   ],
   "related": [

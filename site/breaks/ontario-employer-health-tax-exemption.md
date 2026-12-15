@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: EHT annual return, only if you must file one. You claim the exemption by reducing instalments or on the return. Associated employers file the Associated Employers Exemption Allocation form
 - Law: [Employer Health Tax Act, R.S.O. 1990, c. E.11](https://www.ontario.ca/laws/statute/90e11)
-- KNOWN PROBLEM, NOT FIXED (K108, major): The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll. Suggested fix: Use a corporate header with the person and money type, and add payroll to rule 2.
 
 Ontario's Employer Health Tax (EHT) is charged on Ontario payroll. Eligible employers with payroll under $5 million get an exemption of $1,000,000. If your payroll is under the exemption amount, you pay no EHT and do not need to file an annual return. If it is higher, you pay only on the amount above $1,000,000, at the rate that applies to your full payroll. Associated employers share one exemption.
 
@@ -27,12 +26,12 @@ Eligible employers with Ontario payroll under $5 million, including associated e
 
 ## What it is worth
 
-| Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Owner's personal income (the figure is the same at each, because it belongs to the business) | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | Your business, incorporated or not, has $175,000 of Ontario payroll in calendar 2026. With the exemption you pay no EHT; without it, 0.98% would be $1,715. | $1,715 | $1,715 | $1,715 | $1,715 | $1,715 |
 | Your Ontario payroll is $1,000,000 or more, under $5 million. The exemption removes $1,000,000 of payroll at 1.95%. | $19,500 | $19,500 | $19,500 | $19,500 | $19,500 |
 
-This figure is tax inside a corporation. Personal tax still applies when the money is paid out.
+What the figure is: payroll tax the employer does not pay; any eligible employer qualifies, incorporated or not. Example: an employer, incorporated or not, with Ontario payroll in calendar 2026 (EHT return due March 15, 2027 if required).
 This is Employer Health Tax, a payroll tax, saved by the employer. It is the same at every personal income level and is separate from income tax.
 
 ## How to claim it

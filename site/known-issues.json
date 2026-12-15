@@ -2,236 +2,6 @@
  "about": "Problems found by outside AI audits on December 9, 10 and 14, 2026. issues lists the ones not fixed yet; fixed lists the ones fixed, with what changed. Each is a lead, not a confirmed error.",
  "issues": [
   {
-   "id": "K94",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "Second-row working on entry pages",
-   "problem": "The working for a second example row prints the first row's rule and person. The figures are right, but the text beside them is not: the two-child disability benefit shows the one-child $3,570 and 3.2% rule, the two-child Ontario child benefit shows the one-child $1,760, the $3,863 political gift shows the $1,000 gift's $627, and the no-OAS comparison row on the OAS page is labelled with $9,150 of OAS.",
-   "proposed_fix": "Build the rule sentence and person from the second example's own components.",
-   "entries": [
-    "child-disability-benefit",
-    "ontario-child-benefit",
-    "ontario-political-contributions",
-    "oas-clawback"
-   ]
-  },
-  {
-   "id": "K95",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/lower-income-for-ccb.html, step 2",
-   "problem": "Step 2 says each dollar above $39,231 cuts the benefit by 7% to 23%. Above $85,001 the CRA's rates are lower (3.2% to 9.5%). The $70 per $1,000 amount also applies only when the whole $1,000 sits inside the band: at $40,000 only $769 is above $39,231, which is why the figure there is $54.",
-   "proposed_fix": "Give both bands in step 2 and say the $70 applies inside the band.",
-   "entries": [
-    "lower-income-for-ccb"
-   ]
-  },
-  {
-   "id": "K96",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/december-or-january.html",
-   "problem": "The page says a $100,000 non-eligible dividend paid in January costs about $1,150 more Ontario tax. That is the effect of the credit cut alone. With 2027 brackets indexed, the auditor works the full change at about $904 for a person with no other income.",
-   "proposed_fix": "Say the $1,150 is the credit cut alone and that bracket indexing changes the total.",
-   "entries": [
-    "december-or-january"
-   ]
-  },
-  {
-   "id": "K97",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/tax-free-eligible-dividends.html, opening answer",
-   "problem": "The opening answer still says the negative rate holds only in the first brackets. The page's own figures show minus 2.58% from $53,891 to $58,523, which is past the first Ontario bracket. K61 was fixed in the details but not in the lead.",
-   "proposed_fix": "Rewrite the answer to give both negative bands.",
-   "entries": [
-    "tax-free-eligible-dividends"
-   ]
-  },
-  {
-   "id": "K98",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/canada-training-credit.html, second-row working",
-   "problem": "The $645 net figure is right, but the tax bills in the working leave out the tuition credit on the stated fees, so both bills are too high by about $280 at $75,000.",
-   "proposed_fix": "Include the tuition credit in both bills or label them as before tuition.",
-   "entries": [
-    "canada-training-credit"
-   ]
-  },
-  {
-   "id": "K99",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/ontario-tax-reduction.html, working",
-   "problem": "The working takes off the low-income workers credit first and says the tax bill does not matter. On Form ON428 the reduction comes first: it wipes out $807 of tax, which leaves $500 less room for that credit, so $307 is the extra saving. The figure is right and the explanation is not.",
-   "proposed_fix": "Explain the $307 in ON428 order.",
-   "entries": [
-    "ontario-tax-reduction"
-   ]
-  },
-  {
-   "id": "K100",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/ontario-farmers-food-donation.html, working",
-   "problem": "The extra $500 needs the same gift claimed as a charitable donation, but neither tax bill in the working includes that donation claim.",
-   "proposed_fix": "Include the donation claim in both bills.",
-   "entries": [
-    "ontario-farmers-food-donation"
-   ]
-  },
-  {
-   "id": "K101",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks.json, worth.working",
-   "problem": "On nine entries the working shows the same tax bill before and after and puts the whole saving in other. For example, the lifetime exemption at $40,000 shows $4,610.78 twice. A reader cannot follow the sum.",
-   "proposed_fix": "Show the real bills before and after for these entries.",
-   "entries": [
-    "lifetime-capital-gains-exemption",
-    "lcge-farm-fishing",
-    "employee-ownership-trust-exemption"
-   ]
-  },
-  {
-   "id": "K102",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/lifetime-capital-gains-exemption.html, minimum tax rows",
-   "problem": "The minimum tax estimates are right, but the page never shows how they are worked out, and no quoted source gives Ontario's 24.63% or the surtax step.",
-   "proposed_fix": "Add a working for the minimum tax row and quote Form T691 and Ontario's worksheet.",
-   "entries": [
-    "lifetime-capital-gains-exemption",
-    "lcge-farm-fishing"
-   ]
-  },
-  {
-   "id": "K103",
-   "found_by": "GPT-6.3",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "Examples whose person has no job income",
-   "problem": "Some figures include the low-income workers credit (LIFT), which needs employment income, for people the page describes without a job: a surviving family member ($2,555 at $40,000, $2,055 without LIFT), a full-time student ($1,203, about $953 without), and a senior on pension income (same saving, wrong starting bill).",
-   "proposed_fix": "Say the person has job income, or drop LIFT.",
-   "entries": [
-    "employer-death-benefit",
-    "scholarship-exemption",
-    "age-amount"
-   ]
-  },
-  {
-   "id": "K104",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "Corporate entries on the deadlines page and index",
-   "problem": "The corporate donations entry tells companies to give by December 31, 2026, but has no act-by date in the data. Both new corporate entries are filed under the April 30, 2027 personal return heading although their file-by date is June 30, 2027.",
-   "proposed_fix": "Add the December 31 act-by date and file both under June 30, 2027.",
-   "entries": [
-    "corporate-charitable-donations",
-    "incorporation-expenses"
-   ]
-  },
-  {
-   "id": "K105",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "agents.html prompt rule 5, schema.md, breaks.md",
-   "problem": "The prompt tells AI tools to say an ended break is gone. Unused education and textbook amounts from before 2017 can still be carried forward and claimed on a 2026 return, so following the rule gives a wrong no.",
-   "proposed_fix": "Add a carryforward exception to rule 5 and the schema.",
-   "entries": [
-    "education-textbook-amounts"
-   ]
-  },
-  {
-   "id": "K106",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "agents.html prompt rule 5 and llms.txt",
-   "problem": "The prompt tells AI tools to flag status proposed but not the proposed 2027 changes stored on 20 entries that are law today, such as six Bill C-43 changes (workers benefit, RDSP, rental expenses, tradesperson tools, northern residents, volunteer firefighters).",
-   "proposed_fix": "Tell AI tools to mention the in_2027 proposed changes too.",
-   "entries": [
-    "canada-workers-benefit",
-    "rdsp",
-    "rental-property-expenses",
-    "tradesperson-tools",
-    "northern-residents-deduction",
-    "volunteer-firefighter-search-rescue"
-   ]
-  },
-  {
-   "id": "K107",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/<slug>.md for exempt entries",
-   "problem": "On the 13 exempt-income entries the HTML page shows both taxable incomes and labels the rows as taxed and exempt, but the per-entry Markdown file drops the taxable incomes and labels the rows before and after the example.",
-   "proposed_fix": "Print the same rows in the Markdown files.",
-   "entries": [
-    "principal-residence-exemption"
-   ]
-  },
-  {
-   "id": "K108",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/<slug>.md for corporate and payroll entries, prompt rule 2",
-   "problem": "The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll.",
-   "proposed_fix": "Use a corporate header with the person and money type, and add payroll to rule 2.",
-   "entries": [
-    "small-business-deduction",
-    "incorporation-expenses",
-    "corporate-charitable-donations",
-    "ontario-employer-health-tax-exemption"
-   ]
-  },
-  {
-   "id": "K109",
-   "found_by": "Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks-index.json and breaks.json",
-   "problem": "The JSON files lack fields the index page uses: where it is claimed (T2 or T2125), the kind of professional needed, which entries add together, and which income columns are masked.",
-   "proposed_fix": "Add these fields to both JSON files and the schema.",
-   "entries": []
-  },
-  {
-   "id": "K110",
-   "found_by": "Grok 4.7 and Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "breaks/ontario-care-credit and flow-through-shares pages and files",
-   "problem": "The CARE credit's rates are the 2025 rates assumed unchanged, but the warning is only in the working note and breaks.md, not beside the key amounts or in the per-entry files. The flow-through shares second-row label is also missing from the per-entry files.",
-   "proposed_fix": "Show the warning beside the key amounts and in every file.",
-   "entries": [
-    "ontario-care-credit",
-    "flow-through-shares"
-   ]
-  },
-  {
-   "id": "K111",
-   "found_by": "Grok 4.7",
-   "found_on": "2026-12-14",
-   "severity": "major",
-   "where": "how.html coverage table",
-   "problem": "The row for faster write-offs on zero-emission vehicles links to the vehicle expenses entry, which does not cover that write-off or its 2027 end.",
-   "proposed_fix": "Mark the row not covered or add the measure.",
-   "entries": []
-  },
-  {
    "id": "K112",
    "found_by": "GPT-6.3",
    "found_on": "2026-12-14",
@@ -1614,6 +1384,272 @@
    ],
    "fixed_on": "2026-12-14",
    "fix": "Each of the nine entries now sets worth.income_year to the year of the return that sets the amount: 2024 for the RDSP grant and the RESP extra grant, 2025 for the other seven. The value table heading names that year, the markdown says the five incomes are that year's income, and the RESP grant and learning bond examples now say which return sets them. breaks.md, llms.txt and the schema explain the field."
+  },
+  {
+   "id": "K94",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "Second-row working on entry pages",
+   "problem": "The working for a second example row prints the first row's rule and person. The figures are right, but the text beside them is not: the two-child disability benefit shows the one-child $3,570 and 3.2% rule, the two-child Ontario child benefit shows the one-child $1,760, the $3,863 political gift shows the $1,000 gift's $627, and the no-OAS comparison row on the OAS page is labelled with $9,150 of OAS.",
+   "proposed_fix": "Build the rule sentence and person from the second example's own components.",
+   "entries": [
+    "child-disability-benefit",
+    "ontario-child-benefit",
+    "ontario-political-contributions",
+    "oas-clawback"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The second row's working now uses that example's own rule and person: the two-child benefits show their own starting amounts and rates, the $3,863 gift shows $1,698, and the OAS comparison row names a person with no OAS. The per-entry files print the second row's rule and person too."
+  },
+  {
+   "id": "K95",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/lower-income-for-ccb.html, step 2",
+   "problem": "Step 2 says each dollar above $39,231 cuts the benefit by 7% to 23%. Above $85,001 the CRA's rates are lower (3.2% to 9.5%). The $70 per $1,000 amount also applies only when the whole $1,000 sits inside the band: at $40,000 only $769 is above $39,231, which is why the figure there is $54.",
+   "proposed_fix": "Give both bands in step 2 and say the $70 applies inside the band.",
+   "entries": [
+    "lower-income-for-ccb"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Step 2 now gives both bands (7% to 23% up to $85,001, then 3.2% to 9.5%) and says the full $70 per $1,000 applies only when the whole $1,000 is inside the band, which is why $40,000 shows $54. The four second-band rates are quoted from the CRA page."
+  },
+  {
+   "id": "K96",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/december-or-january.html",
+   "problem": "The page says a $100,000 non-eligible dividend paid in January costs about $1,150 more Ontario tax. That is the effect of the credit cut alone. With 2027 brackets indexed, the auditor works the full change at about $904 for a person with no other income.",
+   "proposed_fix": "Say the $1,150 is the credit cut alone and that bracket indexing changes the total.",
+   "entries": [
+    "december-or-january"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The page now says the $1,150 is the Ontario credit lost on its own, and that with 2027 brackets and amounts indexed the net extra tax is closer to $900 for someone with no other income (this site's estimate)."
+  },
+  {
+   "id": "K97",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/tax-free-eligible-dividends.html, opening answer",
+   "problem": "The opening answer still says the negative rate holds only in the first brackets. The page's own figures show minus 2.58% from $53,891 to $58,523, which is past the first Ontario bracket. K61 was fixed in the details but not in the lead.",
+   "proposed_fix": "Rewrite the answer to give both negative bands.",
+   "entries": [
+    "tax-free-eligible-dividends"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The opening answer now gives both negative bands: minus 8.24% up to $53,891 and minus 2.58% from $53,891 to $58,523, positive above that."
+  },
+  {
+   "id": "K98",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/canada-training-credit.html, second-row working",
+   "problem": "The $645 net figure is right, but the tax bills in the working leave out the tuition credit on the stated fees, so both bills are too high by about $280 at $75,000.",
+   "proposed_fix": "Include the tuition credit in both bills or label them as before tuition.",
+   "entries": [
+    "canada-training-credit"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The second row is now worked as two real tax bills that both include the federal tuition credit: on $2,000 of fees without the training credit and on $1,250 with it. The $645 is unchanged."
+  },
+  {
+   "id": "K99",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/ontario-tax-reduction.html, working",
+   "problem": "The working takes off the low-income workers credit first and says the tax bill does not matter. On Form ON428 the reduction comes first: it wipes out $807 of tax, which leaves $500 less room for that credit, so $307 is the extra saving. The figure is right and the explanation is not.",
+   "proposed_fix": "Explain the $307 in ON428 order.",
+   "entries": [
+    "ontario-tax-reduction"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The working now follows Form ON428 order with real tax bills: Ontario tax of $807 at $40,000, which LIFT alone would cut to $307, is wiped out by the reduction first, so the reduction's saving is $307. The note explains the order."
+  },
+  {
+   "id": "K100",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/ontario-farmers-food-donation.html, working",
+   "problem": "The extra $500 needs the same gift claimed as a charitable donation, but neither tax bill in the working includes that donation claim.",
+   "proposed_fix": "Include the donation claim in both bills.",
+   "entries": [
+    "ontario-farmers-food-donation"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Both tax bills now include the $2,000 charitable donation claim, so the working shows the $500 as the only difference. The example person is a farmer with farm income and no job income."
+  },
+  {
+   "id": "K101",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks.json, worth.working",
+   "problem": "On nine entries the working shows the same tax bill before and after and puts the whole saving in other. For example, the lifetime exemption at $40,000 shows $4,610.78 twice. A reader cannot follow the sum.",
+   "proposed_fix": "Show the real bills before and after for these entries.",
+   "entries": [
+    "lifetime-capital-gains-exemption",
+    "lcge-farm-fishing",
+    "employee-ownership-trust-exemption"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Entries priced as an amount reported and then deducted (the lifetime exemption entries, the employee ownership trust exemption, the capital loss carryback and two other deductions) now show the two real tax bills and both taxable incomes, in the pages and the JSON."
+  },
+  {
+   "id": "K102",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/lifetime-capital-gains-exemption.html, minimum tax rows",
+   "problem": "The minimum tax estimates are right, but the page never shows how they are worked out, and no quoted source gives Ontario's 24.63% or the surtax step.",
+   "proposed_fix": "Add a working for the minimum tax row and quote Form T691 and Ontario's worksheet.",
+   "entries": [
+    "lifetime-capital-gains-exemption",
+    "lcge-farm-fishing"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Each minimum tax row now has its own working table, line by line from Form T691 and the Ontario worksheet. The 20.5% rate, the 50% credit share, the 40% add-back, Ontario's 24.63% and the 2026 exemption are quoted from Form T691 (2025), Form 5006-D (2025) and the CRA indexation chart."
+  },
+  {
+   "id": "K103",
+   "found_by": "GPT-6.3",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "Examples whose person has no job income",
+   "problem": "Some figures include the low-income workers credit (LIFT), which needs employment income, for people the page describes without a job: a surviving family member ($2,555 at $40,000, $2,055 without LIFT), a full-time student ($1,203, about $953 without), and a senior on pension income (same saving, wrong starting bill).",
+   "proposed_fix": "Say the person has job income, or drop LIFT.",
+   "entries": [
+    "employer-death-benefit",
+    "scholarship-exemption",
+    "age-amount"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The death benefit and scholarship examples now say the income shown is job income. The age amount example is a senior with pension income, with LIFT removed. The figures are unchanged."
+  },
+  {
+   "id": "K104",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "Corporate entries on the deadlines page and index",
+   "problem": "The corporate donations entry tells companies to give by December 31, 2026, but has no act-by date in the data. Both new corporate entries are filed under the April 30, 2027 personal return heading although their file-by date is June 30, 2027.",
+   "proposed_fix": "Add the December 31 act-by date and file both under June 30, 2027.",
+   "entries": [
+    "corporate-charitable-donations",
+    "incorporation-expenses"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Corporate donations now have a December 31, 2026 act-by date. Corporate entries claimed on a T2 are filed under June 30, 2027 on the deadlines page, the index rows and the deadline counts, not under the April 30 personal return."
+  },
+  {
+   "id": "K105",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "agents.html prompt rule 5, schema.md, breaks.md",
+   "problem": "The prompt tells AI tools to say an ended break is gone. Unused education and textbook amounts from before 2017 can still be carried forward and claimed on a 2026 return, so following the rule gives a wrong no.",
+   "proposed_fix": "Add a carryforward exception to rule 5 and the schema.",
+   "entries": [
+    "education-textbook-amounts"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Prompt rule 5, breaks.md, llms.txt and the schema now say an ended entry can still allow a carryforward of amounts from before it ended, as the education and textbook amounts do, and tell AI tools to ask before saying it is gone."
+  },
+  {
+   "id": "K106",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "agents.html prompt rule 5 and llms.txt",
+   "problem": "The prompt tells AI tools to flag status proposed but not the proposed 2027 changes stored on 20 entries that are law today, such as six Bill C-43 changes (workers benefit, RDSP, rental expenses, tradesperson tools, northern residents, volunteer firefighters).",
+   "proposed_fix": "Tell AI tools to mention the in_2027 proposed changes too.",
+   "entries": [
+    "canada-workers-benefit",
+    "rdsp",
+    "rental-property-expenses",
+    "tradesperson-tools",
+    "northern-residents-deduction",
+    "volunteer-firefighter-search-rescue"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Prompt rule 5, llms.txt and the schema now tell AI tools to mention a proposed 2027 change on an entry that is law today, and to say it is not law yet."
+  },
+  {
+   "id": "K107",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/<slug>.md for exempt entries",
+   "problem": "On the 13 exempt-income entries the HTML page shows both taxable incomes and labels the rows as taxed and exempt, but the per-entry Markdown file drops the taxable incomes and labels the rows before and after the example.",
+   "proposed_fix": "Print the same rows in the Markdown files.",
+   "entries": [
+    "principal-residence-exemption"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The per-entry Markdown files for exempt entries now print both taxable incomes and the same taxed and exempt row labels as the pages."
+  },
+  {
+   "id": "K108",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/<slug>.md for corporate and payroll entries, prompt rule 2",
+   "problem": "The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll.",
+   "proposed_fix": "Use a corporate header with the person and money type, and add payroll to rule 2.",
+   "entries": [
+    "small-business-deduction",
+    "incorporation-expenses",
+    "corporate-charitable-donations",
+    "ontario-employer-health-tax-exemption"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Corporate and payroll Markdown files now use an owner's-income header that says the figure belongs to the business, and give the example and the kind of money. Prompt rule 2 now lists payroll tax."
+  },
+  {
+   "id": "K109",
+   "found_by": "Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks-index.json and breaks.json",
+   "problem": "The JSON files lack fields the index page uses: where it is claimed (T2 or T2125), the kind of professional needed, which entries add together, and which income columns are masked.",
+   "proposed_fix": "Add these fields to both JSON files and the schema.",
+   "entries": [],
+   "fixed_on": "2026-12-14",
+   "fix": "breaks.json and breaks-index.json now carry return_form (T1, T1 with T2125, T2 or the EHT return), claim_where, done_by_kind, adds_with and income_columns_shown, and the schema documents them."
+  },
+  {
+   "id": "K110",
+   "found_by": "Grok 4.7 and Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "breaks/ontario-care-credit and flow-through-shares pages and files",
+   "problem": "The CARE credit's rates are the 2025 rates assumed unchanged, but the warning is only in the working note and breaks.md, not beside the key amounts or in the per-entry files. The flow-through shares second-row label is also missing from the per-entry files.",
+   "proposed_fix": "Show the warning beside the key amounts and in every file.",
+   "entries": [
+    "ontario-care-credit",
+    "flow-through-shares"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "The CARE credit now shows a rates-used warning beside its key amounts on the page and in its Markdown file. The flow-through shares second-row label now appears in the per-entry file and breaks.md."
+  },
+  {
+   "id": "K111",
+   "found_by": "Grok 4.7",
+   "found_on": "2026-12-14",
+   "severity": "major",
+   "where": "how.html coverage table",
+   "problem": "The row for faster write-offs on zero-emission vehicles links to the vehicle expenses entry, which does not cover that write-off or its 2027 end.",
+   "proposed_fix": "Mark the row not covered or add the measure.",
+   "entries": [],
+   "fixed_on": "2026-12-14",
+   "fix": "The zero-emission vehicle write-off row on the coverage table is now marked not covered, with a note that the vehicle expenses entry covers ordinary vehicle costs only."
   }
  ]
 }

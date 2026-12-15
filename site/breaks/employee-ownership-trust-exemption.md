@@ -11,7 +11,6 @@
 - Where to claim: T1 line 25395, with Form T2048. File the joint election on Form T24EOT first. Done by a CPA and a tax lawyer
 - Law: [Income Tax Act, s. 110.61](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.61.html)
 - What it costs Ottawa: $15 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K101, major): On nine entries the working shows the same tax bill before and after and puts the whole saving in other. For example, the lifetime exemption at $40,000 shows $4,610.78 twice. A reader cannot follow the sum. Suggested fix: Show the real bills before and after for these entries.
 
 If you sell the shares of your private corporation to an employee ownership trust, or to a worker co-operative, the first $10 million of capital gain is exempt from tax. The trust must be set up for your employees, and you must give up control of the business. The exemption was due to end after 2026. Bill C-30 became law on June 18, 2026 and made it permanent. Sellers can also spread the gain over up to 10 years with a reserve.
 
@@ -37,7 +36,29 @@ Individual owners aged 18 or older who sell shares of a private corporation to a
 What the figure is: tax saved. Example person: a single Ontario business owner who sells company shares to an employee ownership trust, with other income at the level shown.
 Only a sale that meets every test qualifies. The gain stays in your net income, so income-tested benefits can still bite. The alternative minimum tax does not count a gain this deduction covers: the Act deducts twice the deduction, which is the whole gain. Ask a professional before you rely on this.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Taxable income with the amount reported and nothing deducted | $1,040,000 | $1,075,000 | $1,120,000 | $1,180,000 | $1,300,000 |
+| Taxable income with the deduction claimed | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Tax without the deduction | $512,042 | $530,777 | $554,866 | $586,983 | $651,219 |
+| Tax with the deduction | $5,338 | $14,242 | $28,830 | $55,344 | $115,923 |
+| Less federal tax | $311,576 | $317,155 | $322,618 | $326,818 | $330,000 |
+| Less Ontario tax | $194,678 | $199,230 | $203,268 | $204,672 | $205,296 |
+| Lower Ontario Health Premium | $450 | $150 | $150 | $150 | $0 |
+
+Working for the second row:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Taxable income with the amount reported and nothing deducted | $5,040,000 | $5,075,000 | $5,120,000 | $5,180,000 | $5,300,000 |
+| Taxable income with the deduction claimed | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Tax without the deduction | $2,653,226 | $2,671,961 | $2,696,050 | $2,728,167 | $2,792,403 |
+| Tax with the deduction | $5,338 | $14,242 | $28,830 | $55,344 | $115,923 |
+| Less federal tax | $1,631,576 | $1,637,155 | $1,642,618 | $1,646,818 | $1,650,000 |
+| Less Ontario tax | $1,015,862 | $1,020,414 | $1,024,452 | $1,025,856 | $1,026,480 |
+| Lower Ontario Health Premium | $450 | $150 | $150 | $150 | $0 |
 
 ## How to claim it
 

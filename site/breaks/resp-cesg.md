@@ -39,6 +39,8 @@ The five incomes are 2024 income, from the 2024 return that sets this amount, no
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
 
+Working for the second row: the figure comes straight from that example's own rule. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
+
 ## How to claim it
 
 1. **Open an RESP** Use a bank, dealer or other provider. You will need the child's social insurance number.

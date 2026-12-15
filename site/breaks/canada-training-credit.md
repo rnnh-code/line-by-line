@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 122.91](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.91.html)
 - Returns that used line 45350: 643,900 for 2024, counting every kind of claim on that line
 - Needed for the figure: needs training credit room and tuition paid
-- KNOWN PROBLEM, NOT FIXED (K98, major): The $645 net figure is right, but the tax bills in the working leave out the tuition credit on the stated fees, so both bills are too high by about $280 at $75,000. Suggested fix: Include the tuition credit in both bills or label them as before tuition.
 
 Each year you file a return and meet the income tests, you add $250 of Canada training credit room, up to $5,000 in a lifetime. When you pay eligible tuition or exam fees, you can claim a refundable credit equal to the lesser of your room and 50% of those fees. You must be 26 to 65 at the end of the year. Your room is on your notice of assessment. The fees it pays for no longer count for the tuition credit. In an example, a $750 refund is paid to you, your federal tuition credit falls by $105, and your net gain is $645.
 
@@ -34,7 +33,7 @@ Canadian residents aged 26 to 65 at year end with credit room above zero, who pa
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | You have $750 of credit room and pay $2,000 in eligible tuition. The figure is the refundable credit you claim: $750 | $750 | $750 | $750 | $750 | $750 |
-| Net change after the tuition credit you give up on the same fees: $750 paid, less $105 (14% of $750) of federal tuition credit | $645 | $645 | $645 | $645 | $645 |
+| Net change after the tuition credit you give up on the same fees. Both tax bills include the federal tuition credit: on all $2,000 of fees without the training credit, and on the $1,250 left once $750 goes to the training credit. $750 paid, less $105 (14% of $750) of tuition credit | $645 | $645 | $645 | $645 | $645 |
 
 What the figure is: a refundable credit, paid even if you owe no tax. Example person: a single Ontario employee who claims only the basic personal amount.
 The first row is the $750 refundable credit claimed. It first pays down any tax you owe, and the CRA refunds what is left. The fees it covers no longer count for the tuition credit, which costs you $105 federally, so the second row is the net change: $645. Ontario has no current-year tuition credit. The $105 assumes you have enough federal tax to use the tuition credit this year.
@@ -45,8 +44,8 @@ Working for the second row:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $4,716 | $14,120 | $28,708 | $55,222 | $116,028 |
+| Tax before the example | $4,331 | $13,735 | $28,323 | $54,837 | $115,643 |
+| Tax after the example | $4,436 | $13,840 | $28,428 | $54,942 | $115,748 |
 | Less federal tax | -$105 | -$105 | -$105 | -$105 | -$105 |
 | Less Ontario tax | $0 | $0 | $0 | $0 | $0 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |

@@ -220,9 +220,9 @@
    }
   ],
   "deadline": {
-   "date": null,
-   "words": "Claimed on the T2 return for the tax year the gift was made. For a calendar 2026 year, give by December 31, 2026; the T2 is due June 30, 2027 (six months after year end)",
-   "type": "filing"
+   "date": "2026-12-31",
+   "words": "Give by December 31, 2026 for a calendar 2026 tax year. The gift is claimed on that year's T2 return, due June 30, 2027 (six months after year end)",
+   "type": "year-end"
   },
   "done_by": "a professional",
   "done_by_kind": "a CPA",

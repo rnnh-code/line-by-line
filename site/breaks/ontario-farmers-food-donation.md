@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form ON428: qualifying donations on line 62150, credit on line 87 (2025 form); the gift also goes on Schedule 9. Ontario: ON428 line 87 (2025 form)
 - Law: [Taxation Act, 2007 (Ontario), s. 103.1.2; O. Reg. 153/14](https://www.ontario.ca/laws/statute/07t11)
-- KNOWN PROBLEM, NOT FIXED (K100, major): The extra $500 needs the same gift claimed as a charitable donation, but neither tax bill in the working includes that donation claim. Suggested fix: Include the donation claim in both bills.
 
 If you farm in Ontario and donate Ontario-grown farm products to an eligible community food program, you get an Ontario credit equal to 25% of the value of the donation. It comes on top of the regular charitable donation credit. The food program must be a registered charity that gives food away free to relieve poverty, as food banks do, or one that runs student nutrition programs. You must claim the same gift as a charitable donation in the same year.
 
@@ -27,17 +26,17 @@ Ontario residents on December 31 who, or whose spouse or common-law partner, car
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| You donate $2,000 of Ontario-grown vegetables to a food bank | $500 | $500 | $500 | $500 | $500 |
+| You donate $2,000 of Ontario-grown vegetables to a food bank and claim the same gift as a charitable donation. Both tax bills include that donation claim, so the figure is only the extra 25% Ontario credit | $500 | $500 | $500 | $500 | $500 |
 
-What the figure is: tax saved. Example person: a farmer who donates Ontario-grown produce to a food bank.
+What the figure is: tax saved. Example person: a farmer with farm income at the level shown and no job income, who donates Ontario-grown produce to a food bank.
 This is only the extra 25%. Your regular donation credit on the same $2,000 comes on top (see charitable donations).
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $4,111 | $13,515 | $28,103 | $54,617 | $115,423 |
+| Tax before the example | $4,350 | $13,254 | $27,724 | $54,237 | $114,972 |
+| Tax after the example | $3,850 | $12,754 | $27,224 | $53,737 | $114,472 |
 | Less federal tax | $0 | $0 | $0 | $0 | $0 |
 | Less Ontario tax | $500 | $500 | $500 | $500 | $500 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |

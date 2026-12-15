@@ -204,7 +204,7 @@
   "in_2027": null,
   "value": {
    "scenario": "An employer pays you a $10,000 death benefit and you are the only recipient",
-   "person": "a surviving family member who receives an employer death benefit",
+   "person": "a surviving family member with job income at the level shown, who receives an employer death benefit",
    "components": [
     {
      "kind": "exempt_income",
@@ -792,7 +792,7 @@
    "investor"
   ],
   "status": "ended",
-  "status_note": "Ontario has eliminated its own credit, and the federal credit on a provincially registered fund applies only when a provincial credit is also available for those shares. The fund found that still earns the credit, the Fonds de solidarité FTQ, sells shares only to Quebec residents, so no fund open to an Ontario resident was found.",
+  "status_note": "Ontario has eliminated its own credit, and the federal credit on a provincially registered fund applies only when a provincial credit is also available for those shares. The fund found that still earns the credit, the Fonds de solidarit\u00e9 FTQ, sells shares only to Quebec residents, so no fund open to an Ontario resident was found.",
   "summary": "In practice an Ontario resident gets nothing from this federal 15% credit. It needs a matching provincial credit, and Ontario ended its own.",
   "answer": "The federal credit is 15% of up to $5,000 invested in approved shares of a provincially registered labour-sponsored venture capital corporation, worth at most $750. The CRA says it applies to a provincially registered fund only if a provincial credit is also available for those shares. A 2013 federal budget document says Ontario eliminated its credit. The fund found that still earns the credit sells only to Quebec residents. Do not buy a fund for this credit alone.",
   "who": "Individuals who were the first registered holder of an approved share of a prescribed labour-sponsored fund, directly or through an RRSP, where the share also qualifies under provincial rules. Check with the fund before buying.",
@@ -894,15 +894,15 @@
    {
     "n": 5,
     "url": "https://www.fondsftq.com/-/media/EspaceEpargnant/Files/Documents-Legaux/Prospectus_EN.pdf?la=en",
-    "publisher": "Fonds de solidarité FTQ (short form prospectus, June 23, 2026)",
-    "quote": "Only individuals 18 years of age or older residing in Québec may subscribe to Shares for their own account.",
+    "publisher": "Fonds de solidarit\u00e9 FTQ (short form prospectus, June 23, 2026)",
+    "quote": "Only individuals 18 years of age or older residing in Qu\u00e9bec may subscribe to Shares for their own account.",
     "figure": "",
     "primary": false
    },
    {
     "n": 6,
     "url": "https://www.fondsftq.com/en/personal/faq/understanding-rrsp-plus/rrsp-plus-benefits/eligible-for-tax-credits-when-contributing-to-the-fonds",
-    "publisher": "Fonds de solidarité FTQ (FAQ)",
+    "publisher": "Fonds de solidarit\u00e9 FTQ (FAQ)",
     "quote": "Under federal legislation, a federal tax credit will only be granted if you are also eligible for the Quebec tax credit.",
     "figure": "",
     "primary": false

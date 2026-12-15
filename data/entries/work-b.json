@@ -116,7 +116,7 @@
     "n": 4,
     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html",
     "publisher": "Justice Laws Website",
-    "quote": "C + D − $200,000 ... (a) $200,000, and",
+    "quote": "C + D \u2212 $200,000 ... (a) $200,000, and",
     "figure": "$200,000",
     "primary": true
    },
@@ -998,7 +998,7 @@
     "n": 3,
     "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/benefits-allowances/benefits-allowances-chart/premiums-contributions.html",
     "publisher": "Canada Revenue Agency",
-    "quote": "“All or substantially all” (90% or more) of the premiums paid relate to medical expenses that are eligible for the medical expense tax credit (METC)",
+    "quote": "\u201cAll or substantially all\u201d (90% or more) of the premiums paid relate to medical expenses that are eligible for the medical expense tax credit (METC)",
     "figure": "90%",
     "primary": true
    },
@@ -1293,7 +1293,7 @@
     "n": 1,
     "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-32300-your-tuition-education-textbook-amounts/transferring-carrying-forward-amounts.html",
     "publisher": "Canada Revenue Agency",
-    "quote": "You may transfer a maximum of $5,000 of the current year’s federal tuition amount",
+    "quote": "You may transfer a maximum of $5,000 of the current year\u2019s federal tuition amount",
     "figure": "$5,000",
     "primary": true
    },
@@ -1546,7 +1546,7 @@
   },
   "value": {
    "scenario": "You are a full-time qualifying student and receive a $5,000 scholarship",
-   "person": "a full-time student",
+   "person": "a full-time student whose income at the level shown is job income, such as a co-op placement",
    "components": [
     {
      "kind": "exempt_income",
@@ -1702,15 +1702,29 @@
    ],
    "note": "The first row is the $750 refundable credit claimed. It first pays down any tax you owe, and the CRA refunds what is left. The fees it covers no longer count for the tuition credit, which costs you $105 federally, so the second row is the net change: $645. Ontario has no current-year tuition credit. The $105 assumes you have enough federal tax to use the tuition credit this year.",
    "max": {
-    "scenario": "Net change after the tuition credit you give up on the same fees: $750 paid, less $105 (14% of $750) of federal tuition credit",
+    "scenario": "Net change after the tuition credit you give up on the same fees. Both tax bills include the federal tuition credit: on all $2,000 of fees without the training credit, and on the $1,250 left once $750 goes to the training credit. $750 paid, less $105 (14% of $750) of tuition credit",
     "components": [
      {
       "kind": "refundable",
       "amount": 750
      },
      {
-      "kind": "credit",
-      "fed": -750
+      "kind": "household",
+      "before": [
+       {
+        "label": "You",
+        "employment": "level",
+        "credit_fed": 2000
+       }
+      ],
+      "after": [
+       {
+        "label": "You",
+        "employment": "level",
+        "credit_fed": 1250
+       }
+      ],
+      "couple": false
      }
     ]
    }

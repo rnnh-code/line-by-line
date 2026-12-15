@@ -11,7 +11,6 @@
 - Where to claim: T1 line 30100, using the Federal Worksheet; Ontario line 58080 on Form ON428 (line number from the 2025 form). Ontario: ON428 line 58080 on the 2025 form
 - Law: [Income Tax Act, s. 118(2); Taxation Act, 2007 (Ontario), s. 9(8)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html)
 - Returns that used line 30100: 7,268,130 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K103, major): Some figures include the low-income workers credit (LIFT), which needs employment income, for people the page describes without a job: a surviving family member ($2,555 at $40,000, $2,055 without LIFT), a full-time student ($1,203, about $953 without), and a senior on pension income (same saving, wrong starting bill). Suggested fix: Say the person has job income, or drop LIFT.
 
 If you are 65 or older on December 31, 2026, you can claim an extra $9,208 on your federal return and $6,342 on your Ontario return. Each amount earns the lowest-rate credit, worth up to about $1,289 federally and $320 in Ontario. The amounts shrink by 15 cents for every dollar of net income above $46,432 federally ($47,210 in Ontario). They reach zero at about $107,819 federally and $89,490 in Ontario. You can transfer unused amounts to a spouse or common-law partner.
 
@@ -34,15 +33,15 @@ You were 65 or older on December 31, 2026. The credit starts to shrink once your
 |---|---:|---:|---:|---:|---:|
 | You are 66 and claim the age amount at each income level (net income equals income) | $1,609 | $799 | $0 | $0 | $0 |
 
-What the figure is: tax saved. Example person: a single senior aged 66 with net income at the level shown and no other credits.
+What the figure is: tax saved. Example person: a single senior aged 66 with pension income, not job income, at the level shown and no other credits.
 Credit dollars are calculated for a single person with no other credits; the amount fades out completely above about $108,000.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
-| Tax after the example | $3,001 | $13,216 | $28,603 | $55,117 | $115,923 |
+| Tax before the example | $5,111 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Tax after the example | $3,501 | $13,216 | $28,603 | $55,117 | $115,923 |
 | Less federal tax | $1,289 | $689 | $0 | $0 | $0 |
 | Less Ontario tax | $320 | $110 | $0 | $0 | $0 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |

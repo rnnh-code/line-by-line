@@ -36,12 +36,13 @@ Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $9,417 | $19,947 | $37,285 | $64,722 | $126,629 |
-| Tax after the example | $7,166 | $16,980 | $32,944 | $59,896 | $121,276 |
+| Taxable income if the amount were taxed | $60,000 | $95,000 | $140,000 | $200,000 | $320,000 |
+| Taxable income with it exempt | $50,000 | $85,000 | $130,000 | $190,000 | $310,000 |
+| Tax if the amount were taxed | $9,417 | $19,947 | $37,285 | $64,722 | $126,629 |
+| Tax with it exempt | $7,166 | $16,980 | $32,944 | $59,896 | $121,276 |
 | Less federal tax | $1,496 | $2,050 | $2,600 | $2,929 | $3,300 |
 | Less Ontario tax | $755 | $917 | $1,741 | $1,897 | $2,053 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
-| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

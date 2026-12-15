@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 40(2)(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-40.html)
 - Returns that used line 12700: 3,159,460 for 2024, counting every kind of claim on that line
 - Needed for the figure: only in a year you sell your home
-- KNOWN PROBLEM, NOT FIXED (K107, major): On the 13 exempt-income entries the HTML page shows both taxable incomes and labels the rows as taxed and exempt, but the per-entry Markdown file drops the taxable incomes and labels the rows before and after the example. Suggested fix: Print the same rows in the Markdown files.
 
 If your home was your principal residence for every year you owned it, you owe no tax on the gain when you sell. You still have to report the sale on Schedule 3 and designate the home on Form T2091(IND), or the CRA will not allow the exemption. Only one home per family can be designated for each year. A home you owned for less than 365 days is generally taxed as business income.
 
@@ -40,12 +39,13 @@ Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $59,896 | $77,016 | $99,864 | $131,982 | $196,217 |
-| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Taxable income if the amount were taxed | $190,000 | $225,000 | $270,000 | $330,000 | $450,000 |
+| Taxable income with it exempt | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Tax if the amount were taxed | $59,896 | $77,016 | $99,864 | $131,982 | $196,217 |
+| Tax with it exempt | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
 | Less federal tax | $33,841 | $38,123 | $42,345 | $46,545 | $49,500 |
 | Less Ontario tax | $21,144 | $24,729 | $28,766 | $30,170 | $30,794 |
 | Lower Ontario Health Premium | $300 | $150 | $150 | $150 | $0 |
-| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

@@ -34,6 +34,7 @@ Adoptive parents of a child who was under 18 when the adoption order was issued 
 
 What the figure is: tax saved. Example person: a single adoptive parent with job income who claims the eligible dependant amount for the child.
 The credit is non-refundable, so it cannot reduce tax below zero.
+Example person for the second row: an adoptive parent.
 
 Working:
 

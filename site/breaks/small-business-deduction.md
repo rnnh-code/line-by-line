@@ -10,7 +10,6 @@
 - Who does it: a CPA
 - Where to claim: T2 return page 4, lines 400 to 428 (small business deduction); Schedule 7 for passive income; Schedule 23 if associated. Done by a CPA
 - Law: [Income Tax Act, s. 125](https://laws-lois.justice.gc.ca/eng/acts/i-3.3/section-125.html)
-- KNOWN PROBLEM, NOT FIXED (K108, major): The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll. Suggested fix: Use a corporate header with the person and money type, and add payroll to rule 2.
 - KNOWN PROBLEM, NOT FIXED (K117, minor): The small business deduction and the manufacturing credit name the same June 30, 2027 filing date but store it differently. Suggested fix: Store the date the same way on both.
 
 A Canadian-controlled private corporation (CCPC) pays federal tax of 9% on its first $500,000 of active business income. Ontario tax is 3.2% for days before July 1, 2026 and 2.2% for days after June 30, 2026, blended by the days in your tax year. A calendar 2026 year pays about 11.7% combined, and a tax year that starts after June 30, 2026 pays 11.2%. The general rate is 26.5%. The limit shrinks for large groups and, federally, for passive investment income.
@@ -30,12 +29,12 @@ A CCPC earning active business income in Ontario. Associated corporations share 
 
 ## What it is worth
 
-| Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Owner's personal income (the figure is the same at each, because it belongs to the business) | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | Your corporation is a CCPC with a calendar 2026 tax year (T2 return due June 30, 2027) and earns $500,000 of active business income. Federal tax is 9%. Ontario's rate is 3.2% for 181 days and 2.2% for 184 days, about 2.7%, so the combined rate is about 11.7% instead of 26.5% at the general rates. | $74,021 | $74,021 | $74,021 | $74,021 | $74,021 |
 | Your corporation's tax year starts after June 30, 2026, so the full 2.2% Ontario rate applies. On $500,000 the combined rate is 11.2% instead of 26.5% at the general rates. | $76,500 | $76,500 | $76,500 | $76,500 | $76,500 |
 
-This figure is tax inside a corporation. Personal tax still applies when the money is paid out.
+What the figure is: tax inside a corporation; personal tax still applies when the money is paid out. Example: a CCPC with a calendar 2026 tax year, T2 return due June 30, 2027.
 This is corporate tax saved (about 14.8% of $500,000), the same at every personal income level. It is a corporate saving only. When you take the money out as salary or dividends, you still pay personal tax on it.
 
 ## How to claim it

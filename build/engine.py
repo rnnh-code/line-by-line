@@ -335,6 +335,14 @@ def breakdown(components, income, idx=None, lift=True, yr=None):
                "health_premium": h["health_premium"], "other": extra, "people": h["people"]}
         if h["oas_repayment"]: out["oas_repayment"] = h["oas_repayment"]
         return out
+    if len(components) == 1 and (components[0]["kind"] == "gain_deduction" or (components[0]["kind"] == "deduction_ti" and components[0].get("on_top"))):
+        # an amount reported on top of the income and then deducted on lines 24400 to 25600: two real bills, the same sum as _parts()
+        c = components[0]
+        add = _amount(c["amount"], income, idx) * (0.5 if c["kind"] == "gain_deduction" else 1)
+        a, b = tax(income + add, lift_on=lift), tax(income + add, ti_deduction=add, lift_on=lift)
+        return {"tax_before": a["total"], "tax_after": b["total"], "federal": a["federal"] - b["federal"], "ontario": a["ontario"] - b["ontario"],
+                "health_premium": a["health_premium"] - b["health_premium"], "other": 0.0, "reported": True,
+                "taxable_before": income + add, "taxable_after": income}
     if components and all(c["kind"] in ("exempt_income", "exempt_gain") for c in components):
         # tax if the amount were taxed on top of the income, against tax with it exempt: two real bills
         a0 = income + components[0].get("above", 0)
@@ -368,7 +376,11 @@ def amt_extra(employment, gain):
     add = AMT_ON_SHARE * fed_extra
     sur = lambda b: sum(max(0.0, b - thr) * rate for thr, rate in ON_SURTAX)
     on_extra = add + sur(on_basic + add) - sur(on_basic)
-    return {"federal": fed_extra, "ontario": on_extra, "total": fed_extra + on_extra}
+    return {"federal": fed_extra, "ontario": on_extra, "total": fed_extra + on_extra,
+            # the steps, so a page can show the working
+            "taxable_income": ti, "adjusted_taxable_income": ati, "exemption": FED_BRACKETS[3][0],
+            "gross_minimum": AMT_RATE * max(0.0, ati - FED_BRACKETS[3][0]), "credits_allowed": AMT_CREDIT_SHARE * credits,
+            "minimum": minimum, "regular_federal": reg["federal"], "ontario_basic_additional": add, "ontario_surtax_added": on_extra - add}
 
 
 def marginal(income, extras=False, step=1.0):

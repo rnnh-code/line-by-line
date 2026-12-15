@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form ON479 line 2 (box 63050) with Schedule ON479-A, on the 2025 form. Ontario: ON479 line 63050
 - Law: [Taxation Act, 2007 (Ontario), s. 103.0.2](https://www.ontario.ca/laws/statute/07t11)
-- KNOWN PROBLEM, NOT FIXED (K110, major): The CARE credit's rates are the 2025 rates assumed unchanged, but the warning is only in the working note and breaks.md, not beside the key amounts or in the per-entry files. The flow-through shares second-row label is also missing from the per-entry files. Suggested fix: Show the warning beside the key amounts and in every file.
 
 Ontario's CARE credit pays you back a share of the child care expenses you deduct federally. The share is 75% at family income up to $20,000 and drops in steps to 0% above $150,000. That means up to $6,000 for a child under 7, $3,750 for a child aged 7 to 16 and $8,250 for a child with a severe disability. It is refundable, so you get it even if you owe no tax. You must be able to claim the child care expenses deduction.
 
@@ -29,6 +28,8 @@ Ontario residents on the last day of the year who can claim the child care expen
 - Rate for family income over $74,400, up to $78,000: 41% [9]
 - Rate for family income over $117,600, up to $121,200: 17% [10]
 
+Rates: the 2025 rates, assumed unchanged for 2026 because the 2026 rates are not published yet. Do not present these figures as enacted 2026 law.
+
 ## What it is worth
 
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
@@ -38,8 +39,11 @@ Ontario residents on the last day of the year who can claim the child care expen
 
 What the figure is: a refundable credit, paid even if you owe no tax. Example person: a single parent.
 Each figure is the rate from the CRA's CARE table for that family income, times the fees. At $40,000 the rate is 59% (over $37,500, up to $40,000): 59% of $8,000 is $4,720. At $75,000 it is 41% (over $74,400, up to $78,000): $3,280. At $120,000 it is 17% (over $117,600, up to $121,200): $1,360. Above $150,000 there is no credit. The rates come from the 2025 form, the latest published, and the site assumes the 2026 table is the same. The CARE credit is extra, on top of the child care deduction. Both come from the same $8,000 of fees, so the tax saved in the child care expenses entry and this credit add up for those fees.
+Rates: the 2025 rates, assumed unchanged for 2026 because the 2026 rates are not published yet. Do not present these figures as enacted 2026 law.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
+
+Working for the second row: the figure comes straight from that example's own rule. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
 
 ## How to claim it
 

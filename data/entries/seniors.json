@@ -122,7 +122,8 @@
     }
    ],
    "note": "Credit dollars are calculated for a single person with no other credits; the amount fades out completely above about $108,000.",
-   "person": "a single senior aged 66 with net income at the level shown and no other credits"
+   "person": "a single senior aged 66 with pension income, not job income, at the level shown and no other credits",
+   "lift": false
   },
   "finance_measure": "Age Credit",
   "sources": [
@@ -1146,7 +1147,8 @@
       ],
       "couple": false
      }
-    ]
+    ],
+    "person": "a single person aged 66 with the same income, no OAS and no employment income"
    },
    "note": "At $120,000 on line 23400 you repay $3,702 of OAS before the deduction and $2,202 after, so $1,500 less OAS is repaid. The repayment is deducted on line 23500, so net and taxable income fall from $116,298 to $107,798: $8,500, not $10,000. Income tax falls by $3,061, so the move is worth $4,561 in all, against $3,881 for the same deduction with no OAS: the OAS adds $680. At $40,000 and $75,000 no OAS is repaid, and at $180,000 and $300,000 all of it is repaid either way, so both rows match. The RRSP part is tax put off until you withdraw, and a later withdrawal can bring the repayment back. The figure ignores the age amount, which also changes.",
    "nature": "deferred"

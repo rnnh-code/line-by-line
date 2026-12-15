@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 248(1), definition of death benefit](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html)
 - Returns that used line 13000: 4,367,870 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $10 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K103, major): Some figures include the low-income workers credit (LIFT), which needs employment income, for people the page describes without a job: a surviving family member ($2,555 at $40,000, $2,055 without LIFT), a full-time student ($1,203, about $953 without), and a senior on pension income (same saving, wrong starting bill). Suggested fix: Say the person has job income, or drop LIFT.
 
 A death benefit is money paid after an employee's death to recognize their service. Up to $10,000 of it is tax-free. If you are the only recipient, you report only the amount above $10,000 on line 13000. The $10,000 is a total limit across all recipients, all employers and all years for that employee. Ontario tax follows the lower income. CPP and QPP death benefits do not get this exemption.
 
@@ -31,19 +30,20 @@ Anyone, often a surviving spouse or family member, who receives an employer deat
 |---|---:|---:|---:|---:|---:|
 | An employer pays you a $10,000 death benefit and you are the only recipient | $2,555 | $2,965 | $4,341 | $4,779 | $5,353 |
 
-What the figure is: tax saved. Example person: a surviving family member who receives an employer death benefit.
+What the figure is: tax saved. Example person: a surviving family member with job income at the level shown, who receives an employer death benefit.
 Only the first $10,000 is tax-free. Any more is taxed as income.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $7,166 | $16,980 | $32,944 | $59,896 | $121,276 |
-| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Taxable income if the amount were taxed | $50,000 | $85,000 | $130,000 | $190,000 | $310,000 |
+| Taxable income with it exempt | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Tax if the amount were taxed | $7,166 | $16,980 | $32,944 | $59,896 | $121,276 |
+| Tax with it exempt | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
 | Less federal tax | $1,400 | $2,050 | $2,600 | $2,882 | $3,300 |
 | Less Ontario tax | $1,005 | $915 | $1,741 | $1,897 | $2,053 |
 | Lower Ontario Health Premium | $150 | $0 | $0 | $0 | $0 |
-| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

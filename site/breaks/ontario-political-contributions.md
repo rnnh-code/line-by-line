@@ -11,7 +11,6 @@
 - Where to claim: Form ON479: contributions on line 63110 and credit on line 16 (2025 form), using Worksheet ON479. Ontario: ON479 line 16 (2025 form)
 - Law: [Taxation Act, 2007 (Ontario), s. 102](https://www.ontario.ca/laws/statute/07t11)
 - Needed for the figure: only if you give to an Ontario party or candidate
-- KNOWN PROBLEM, NOT FIXED (K94, major): The working for a second example row prints the first row's rule and person. The figures are right, but the text beside them is not: the two-child disability benefit shows the one-child $3,570 and 3.2% rule, the two-child Ontario child benefit shows the one-child $1,760, the $3,863 political gift shows the $1,000 gift's $627, and the no-OAS comparison row on the OAS page is labelled with $9,150 of OAS. Suggested fix: Build the rule sentence and person from the second example's own components.
 
 If you live in Ontario on December 31, you can claim a credit for gifts to a registered Ontario party, constituency association, leadership contestant or candidate. For 2026 the credit is 75% of the first $509.42, 50% of the portion up to $1,698.08, and 33.33% of the portion up to $3,863.33, for a maximum credit of $1,698.08. It is refundable, so you are paid the credit even if you owe no tax.
 
@@ -37,6 +36,8 @@ What the figure is: a refundable credit, paid even if you owe no tax. Example pe
 Credit worked out from the 2026 levels: 75% of $509.42 plus 50% of the next $490.58.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $627. It does not shrink with income in this example. It cannot go below zero.
+
+Working for the second row: the figure comes straight from that example's own rule. The rule used: Starts at $1,698. It does not shrink with income in this example. It cannot go below zero.
 
 ## How to claim it
 

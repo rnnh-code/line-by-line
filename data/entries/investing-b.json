@@ -121,7 +121,7 @@
     "n": 3,
     "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000-d1-25e.pdf",
     "publisher": "Canada Revenue Agency",
-    "quote": "of your return (1) - B × 9.0301% = 6 ... Amount A minus amount B = C × 15.0198% = + 7",
+    "quote": "of your return (1) - B \u00d7 9.0301% = 6 ... Amount A minus amount B = C \u00d7 15.0198% = + 7",
     "figure": "15.0198%",
     "primary": true
    },
@@ -129,7 +129,7 @@
     "n": 4,
     "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d/5006-d-25e.pdf",
     "publisher": "Canada Revenue Agency",
-    "quote": "Amount from line 12010 of your return - B × 2.9863% = 1 ... Amount A minus amount B = C × 10% = + 2",
+    "quote": "Amount from line 12010 of your return - B \u00d7 2.9863% = 1 ... Amount A minus amount B = C \u00d7 10% = + 2",
     "figure": "2.9863%",
     "primary": true
    },
@@ -145,7 +145,7 @@
     "n": 6,
     "url": "https://www.budget.ontario.ca/2026/annex.html",
     "publisher": "Ontario Ministry of Finance",
-    "quote": "Ontario's small business (non‐eligible) dividend tax credit rate would be reduced from 2.9863 per cent to 1.9863 per cent, effective January 1, 2027.",
+    "quote": "Ontario's small business (non\u2010eligible) dividend tax credit rate would be reduced from 2.9863 per cent to 1.9863 per cent, effective January 1, 2027.",
     "figure": "1.9863",
     "primary": true
    },
@@ -188,7 +188,7 @@
   "status": "law",
   "status_note": "",
   "summary": "At lower incomes the federal and Ontario dividend credits can wipe out the tax on eligible dividends and even reduce tax on your other income.",
-  "answer": "Eligible dividends are reported at 138% of the cash you receive, then the federal credit (15.0198% of that amount) and the Ontario credit (10%) are subtracted. In the lowest federal and Ontario brackets the credits are bigger than the tax, so the combined rate is below zero. The dividends pay no tax and can absorb tax on other income. This holds only while your taxable income stays in the first brackets. The credits never create a refund.",
+  "answer": "Eligible dividends are reported at 138% of the cash you receive, then the federal credit (15.0198% of that amount) and the Ontario credit (10%) are subtracted. Up to $53,891 of taxable income the combined rate is minus 8.24%, and from $53,891 to $58,523 it is minus 2.58%, so in both bands the credits are bigger than the tax. The dividends pay no tax there and can absorb tax on other income. Above $58,523 the rate turns positive. The credits never create a refund.",
   "who": "Ontario residents with low taxable income who hold shares of Canadian public companies, or funds that pay eligible dividends, in a non-registered account. It suits retirees and adults with little other income. It does nothing inside an RRSP or TFSA, where dividends are not reported.",
   "amounts": [
    {
@@ -292,7 +292,7 @@
     "n": 2,
     "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000-d1-25e.pdf",
     "publisher": "Canada Revenue Agency",
-    "quote": "Amount A minus amount B = C × 15.0198% = + 7",
+    "quote": "Amount A minus amount B = C \u00d7 15.0198% = + 7",
     "figure": "15.0198%",
     "primary": true
    },
@@ -300,7 +300,7 @@
     "n": 3,
     "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d/5006-d-25e.pdf",
     "publisher": "Canada Revenue Agency",
-    "quote": "Amount A minus amount B = C × 10% = + 2",
+    "quote": "Amount A minus amount B = C \u00d7 10% = + 2",
     "figure": "10%",
     "primary": true
    },
@@ -761,7 +761,7 @@
     "n": 4,
     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
     "publisher": "Justice Laws Website",
-    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer's capital gain for the year from the disposition of the property;",
+    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of any property is \u00bd of the taxpayer's capital gain for the year from the disposition of the property;",
     "figure": "",
     "primary": true
    },
@@ -1140,7 +1140,7 @@
     "n": 6,
     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
     "publisher": "Justice Laws Website",
-    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer's capital gain for the year from the disposition of the property;",
+    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of any property is \u00bd of the taxpayer's capital gain for the year from the disposition of the property;",
     "figure": "",
     "primary": true
    }
@@ -1263,7 +1263,7 @@
     "n": 3,
     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
     "publisher": "Justice Laws Website",
-    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of any property is ½ of the taxpayer's capital gain for the year from the disposition of the property;",
+    "quote": "a taxpayer's taxable capital gain for a taxation year from the disposition of any property is \u00bd of the taxpayer's capital gain for the year from the disposition of the property;",
     "figure": "",
     "primary": true
    },
@@ -1522,7 +1522,7 @@
     "n": 10,
     "url": "https://www.ontario.ca/page/ontario-focused-flow-through-share-tax-credit",
     "publisher": "Ontario Ministry of Finance",
-    "quote": "The federal credit is calculated using the $1,000 investment minus the $50 Ontario credit ($950 × 15% = $142.50). You must include the $50 Ontario credit and the $142.50 federal credit in your income when you file your tax return for the following year.",
+    "quote": "The federal credit is calculated using the $1,000 investment minus the $50 Ontario credit ($950 \u00d7 15% = $142.50). You must include the $50 Ontario credit and the $142.50 federal credit in your income when you file your tax return for the following year.",
     "figure": "$142.50",
     "primary": true
    },
@@ -1683,7 +1683,7 @@
     "n": 6,
     "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
     "publisher": "Canada Revenue Agency",
-    "quote": "Amount from line 40427 of your return × 24.63% = 59",
+    "quote": "Amount from line 40427 of your return \u00d7 24.63% = 59",
     "figure": "24.63%",
     "primary": true
    },
@@ -1699,7 +1699,7 @@
     "n": 8,
     "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-24e.pdf",
     "publisher": "Canada Revenue Agency",
-    "quote": "Federal tax rate × 20.5% 97",
+    "quote": "Federal tax rate \u00d7 20.5% 97",
     "figure": "20.5%",
     "primary": true
    },

@@ -798,15 +798,30 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You donate $2,000 of Ontario-grown vegetables to a food bank",
+   "scenario": "You donate $2,000 of Ontario-grown vegetables to a food bank and claim the same gift as a charitable donation. Both tax bills include that donation claim, so the figure is only the extra 25% Ontario credit",
    "components": [
     {
-     "kind": "tax_credit",
-     "on": 500
+     "kind": "household",
+     "before": [
+      {
+       "label": "You",
+       "other": "level",
+       "donation": 2000
+      }
+     ],
+     "after": [
+      {
+       "label": "You",
+       "other": "level",
+       "donation": 2000,
+       "tax_credit_on": 500
+      }
+     ],
+     "couple": false
     }
    ],
    "note": "This is only the extra 25%. Your regular donation credit on the same $2,000 comes on top (see charitable donations).",
-   "person": "a farmer who donates Ontario-grown produce to a food bank"
+   "person": "a farmer with farm income at the level shown and no job income, who donates Ontario-grown produce to a food bank"
   },
   "finance_measure": null,
   "sources": [
