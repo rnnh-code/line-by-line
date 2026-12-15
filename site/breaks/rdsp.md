@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 146.4 (with the Canada Disability Savings Act)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.4.html)
 - What it costs Ottawa: $150 million projected for 2026
 - Needed for the figure: needs the disability tax credit
-- KNOWN PROBLEM, NOT FIXED (K93, blocker): Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income. Suggested fix: Set income_year from the entry (2024 or 2025) and say which return sets the payment.
 - KNOWN PROBLEM, NOT FIXED (K106, major): The prompt tells AI tools to flag status proposed but not the proposed 2027 changes stored on 20 entries that are law today, such as six Bill C-43 changes (workers benefit, RDSP, rental expenses, tradesperson tools, northern residents, volunteer firefighters). Suggested fix: Tell AI tools to mention the in_2027 proposed changes too.
 - KNOWN PROBLEM, NOT FIXED (K114, minor): The quotes on the energy and property tax credit and the RDSP stop before the parts of the rule the figures use (the 10% and $73 step, and the rule that gives $1,000 at higher incomes). Suggested fix: Extend the quotes.
 
@@ -40,6 +39,7 @@ A person approved for the DTC. Grants and bonds are paid up to December 31 of th
 
 What the figure is: a grant or bond paid into the plan, not to you. Example person: a 30-year-old beneficiary with no spouse, whose own 2024 net income was at this level.
 At family income up to $117,045, $1,500 earns $3 for each of the first $500 and $2 for each of the next $1,000, or $3,500. Above it, $1 for each of the first $1,000, or $1,000. For a beneficiary 18 or under, the parents' combined income sets the grant instead. Catch-up grants from up to 10 past years can add more. The grant is taxed only when withdrawn.
+The five incomes are 2024 income, from the 2024 return that sets this amount, not 2026 income.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
 

@@ -1949,7 +1949,8 @@
      }
     ]
    },
-   "note": "Your 2026 return sets the payments from July 2027, and those amounts are not published yet. The benefit shrinks as income rises. The 8% reduction rate and $26,865 start come from Ontario's published 2026 rates table (data.ontario.ca)."
+   "note": "Your 2026 return sets the payments from July 2027, and those amounts are not published yet. The benefit shrinks as income rises. The 8% reduction rate and $26,865 start come from Ontario's published 2026 rates table (data.ontario.ca).",
+   "income_year": 2025
   },
   "finance_measure": null,
   "sources": [
@@ -2506,7 +2507,7 @@
     "n": 2,
     "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
     "publisher": "Canada Revenue Agency",
-    "quote": "Add lines 74 to 76. = 77 Amount from line 77 above × 2 = 78 Amount from line 73 above - 79 Line 78 minus line 79 (if negative, enter \"0\") Ontario tax reduction",
+    "quote": "Add lines 74 to 76. = 77 Amount from line 77 above \u00d7 2 = 78 Amount from line 73 above - 79 Line 78 minus line 79 (if negative, enter \"0\") Ontario tax reduction",
     "figure": "",
     "primary": true
    },

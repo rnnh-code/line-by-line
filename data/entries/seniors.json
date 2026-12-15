@@ -503,7 +503,7 @@
     "n": 4,
     "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-60.03.html",
     "publisher": "Justice Laws Website",
-    "quote": "split-pension amount for a taxation year is the amount elected by a pensioner and a pension transferee in a joint election for the taxation year not exceeding the amount determined by the formula ... 0.5A × B/C",
+    "quote": "split-pension amount for a taxation year is the amount elected by a pensioner and a pension transferee in a joint election for the taxation year not exceeding the amount determined by the formula ... 0.5A \u00d7 B/C",
     "figure": "0.5A",
     "primary": true
    },
@@ -1815,7 +1815,7 @@
     "n": 2,
     "url": "https://www.ontario.ca/page/ontario-seniors-care-home-tax-credit",
     "publisher": "Ontario Ministry of Finance",
-    "quote": "turned 70 years of age or older in the year, or have a spouse or common‐law partner who turned 70 years of age or older in the year ... are resident in Ontario at the end of the tax year",
+    "quote": "turned 70 years of age or older in the year, or have a spouse or common\u2010law partner who turned 70 years of age or older in the year ... are resident in Ontario at the end of the tax year",
     "figure": "",
     "primary": true
    },
@@ -1839,7 +1839,7 @@
     "n": 5,
     "url": "https://www.ontario.ca/page/ontario-seniors-care-home-tax-credit",
     "publisher": "Ontario Ministry of Finance",
-    "quote": "The credit can be claimed in addition to the non‐refundable federal and Ontario medical expense tax credits for the same eligible expenses.",
+    "quote": "The credit can be claimed in addition to the non\u2010refundable federal and Ontario medical expense tax credits for the same eligible expenses.",
     "figure": "",
     "primary": true
    }
@@ -2098,7 +2098,8 @@
     }
    ],
    "note": "Your 2026 return sets the grant paid in 2027, and its figures are not published yet. A couple would use a $45,000 starting point instead of $35,000.",
-   "person": "a single senior homeowner aged 64 or older who paid at least $500 of property tax"
+   "person": "a single senior homeowner aged 64 or older who paid at least $500 of property tax",
+   "income_year": 2025
   },
   "finance_measure": null,
   "sources": [

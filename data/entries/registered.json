@@ -1644,7 +1644,7 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "You contribute $2,500 for a child, and your adjusted family net income on file for 2026 is the figure shown",
+   "scenario": "You contribute $2,500 for a child in 2026, and your adjusted family net income on your 2024 returns, which sets the 2026 extra grant, is the figure shown",
    "components": [
     {
      "kind": "fixed",
@@ -1660,7 +1660,7 @@
     }
    ],
    "max": {
-    "scenario": "You contribute $5,000 with unused grant room, and your family net income is the figure shown",
+    "scenario": "You contribute $5,000 in 2026 with unused grant room, and your adjusted family net income on your 2024 returns is the figure shown",
     "components": [
      {
       "kind": "fixed",
@@ -1677,7 +1677,8 @@
     ]
    },
    "note": "The grant is paid into the RESP, not to you. It is taxed to the student when paid out as an education payment. The $500 at the higher incomes is the basic grant for one year's contributions. The extra grant uses 20% on the first $500 below $58,523 and 10% from $58,523 to $117,045, as the CRA table puts it; at exactly those incomes, check with your RESP provider.",
-   "person": "a parent who gets the Canada child benefit for one eligible child with unused grant room. The income shown is the adjusted family net income the program uses for 2026, which is the one on file for the Canada child benefit (generally your 2024 income), not your 2026 income"
+   "person": "a parent who gets the Canada child benefit for one eligible child with unused grant room. The income shown is the adjusted family net income the program uses for 2026, which is the one on file for the Canada child benefit (generally your 2024 income), not your 2026 income",
+   "income_year": 2024
   },
   "finance_measure": "Registered Education Savings Plans",
   "sources": [
@@ -1841,7 +1842,7 @@
   ],
   "in_2027": null,
   "value": {
-   "scenario": "Your family income is the level shown, you have one to three children, and the child's first eligible year is this year ($500 paid into the child's RESP)",
+   "scenario": "Your adjusted family net income on your 2025 returns, which sets eligibility for July 2026 to June 2027, is the level shown. You have one to three children, and this is the child's first eligible year ($500 paid into the child's RESP)",
    "components": [
     {
      "kind": "fixed",
@@ -1875,7 +1876,8 @@
    },
    "note": "The bond is paid into the child's RESP, not to you. In the first row, only the $40,000 column is under the 2026 to 2027 income limit of $58,523 for one to three children. The second row is a lifetime total, so it is the same at every income. Each year's amount is earned in a year the family qualified, and a missed year can be claimed later.",
    "person": "a parent of one to three children, with family net income at the level shown",
-   "max_label": "$2,000 over a lifetime"
+   "max_label": "$2,000 over a lifetime",
+   "income_year": 2025
   },
   "finance_measure": "Registered Education Savings Plans",
   "sources": [

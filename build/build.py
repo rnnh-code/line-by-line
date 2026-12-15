@@ -363,7 +363,7 @@ def worth(en):
         out["note"] = v["note"]
     if v.get("max_label"): out["max_label"] = v["max_label"]
     out["nature"] = nature_of(en); out["nature_words"] = NATURE_WORDS_SLUG.get(en["slug"]) or NATURE_WORDS[out["nature"]]; out["person"] = person_of(en)
-    out["income_year"] = yr or 2026   # the tax year the income columns belong to
+    out["income_year"] = v.get("income_year") or yr or 2026   # the tax year the income columns belong to; a benefit set by an earlier return names that year
     if v.get("max") and v["max"].get("nature_words"): out["max_nature_words"] = v["max"]["nature_words"]
     if en.get("rates_assumed_from"): out["rates_assumed_from"] = en["rates_assumed_from"]
     if v.get("amt"):   # alternative minimum tax added in the sale year on a gain the lifetime exemption covers (engine.amt_extra)
@@ -761,7 +761,8 @@ def build_entry(en, w, by_slug, stats, cost):
     if w:
         head = "".join(f"<th>{money(lv)}</th>" for lv in LEVELS)
         wh = ("Not law. If it passes as proposed, the example saves" if en["status"] == "proposed" else
-              f'Refund on your {w["year"]} return, at {w["year"]} rates, if your {w["year"]} income was' if w.get("year") else NATURE_HEAD[w["nature"]])
+              f'Refund on your {w["year"]} return, at {w["year"]} rates, if your {w["year"]} income was' if w.get("year") else
+              NATURE_HEAD[w["nature"]].replace("at an income of", f'at a {w["income_year"]} income of') if w["income_year"] != 2026 else NATURE_HEAD[w["nature"]])
         nat_note = {"deferred": ("This is tax put off, not tax saved for good. " + (NATURE_WORDS_SLUG[en["slug"]].split(": ", 1)[1][0].upper() + NATURE_WORDS_SLUG[en["slug"]].split(": ", 1)[1][1:] + "." if en["slug"] in NATURE_WORDS_SLUG else "Tax is due when the money comes out, at your rate then.")),
                     "payroll": "This is Employer Health Tax the employer does not pay. It is a payroll tax, separate from income tax, and the exemption applies whether or not the business is incorporated.",
                     "plan": "This money goes into the plan. It is not paid to you and it does not change your tax bill.",
@@ -900,6 +901,7 @@ def entry_md(en, w, cost=None):
               "This figure is tax inside a corporation. Personal tax still applies when the money is paid out." if en["slug"] in CORPORATE else
               f'What the figure is: {w["nature_words"]}. Example person: {w["person"]}.']
         if w.get("note"): L.append(w["note"])
+        if w["income_year"] != 2026 and not w.get("year"): L.append(f'The five incomes are {w["income_year"]} income, from the {w["income_year"]} return that sets this amount, not 2026 income.')
         if not_add(en): L.append(not_add_words(en))
         if w.get("working") and all(x["tax_before"] == x["tax_after"] for x in w["working"]):
             rw = rule_words(en)   # a payment or grant: the person's tax bill is not part of the sum
@@ -1252,7 +1254,7 @@ def main():
             "illustrative": (y["value"].get("illustrative") if not y["worth"] else None),
             "known_issues": [k["id"] for k in y["known_issues"]], "first_step": y["steps"][0]["step"], "main_watch_out": first_sentence(y["watch_outs"][0]), "markdown": y["markdown"], "url": y["url"]} for y in out]
     meta = {"name": SITE, "about": TAG, "tax_year": 2026, "province": "Ontario", "checked": CHECKED, "count": len(out),
-            "assumptions": "Each worth block names its own example person in worth.person and says what kind of money the figure is in worth.nature (saved, deferred, paid, rebate, refund, plan, corporate, waived, payroll). worth.income_year is the tax year of the income columns. The default person is a single Ontario employee with only the basic personal amount. Figures count federal tax, Ontario tax and surtax, the Ontario Health Premium and, where the person has employment income, the LIFT credit. They leave out CPP, EI and benefit clawbacks unless an entry says otherwise. A figure applies to you only if the scenario does.",
+            "assumptions": "Each worth block names its own example person in worth.person and says what kind of money the figure is in worth.nature (saved, deferred, paid, rebate, refund, plan, corporate, waived, payroll). worth.income_year is the tax year of the income columns: 2026 for most entries, but a benefit or grant set by an earlier return uses that return's year (2024 or 2025), so compare it with that year's income. The default person is a single Ontario employee with only the basic personal amount. Figures count federal tax, Ontario tax and surtax, the Ontario Health Premium and, where the person has employment income, the LIFT credit. They leave out CPP, EI and benefit clawbacks unless an entry says otherwise. A figure applies to you only if the scenario does.",
             "schema": "schema.md", "index": "breaks-index.json",
             "currency": "CAD", "disclaimer": "General information, not tax advice. Not reviewed by a tax professional.",
             "status": (f"Work in progress: {KP} open, listed in known-issues.json. Entries they touch carry known_issues." if KNOWN else "Work in progress: no known problems are open. The fixes, listed in known-issues.json, have not been audited, and no tax professional has reviewed the site."),
@@ -1274,7 +1276,7 @@ def main():
           "", f"WORK IN PROGRESS: {KP.rsplit(" ", 1)[0]} from an outside audit {KP.rsplit(" ", 1)[1]} not fixed yet (known-issues.json). An entry they touch has a line starting KNOWN PROBLEM. Treat its figures as unconfirmed.",
           "", "Not covered: other provinces, non-residents, estates and trusts, large-company measures, and the US filing duties of US citizens and green-card holders. Ontario line numbers come from the 2025 forms, because the 2026 forms are not out until early 2027.",
           "", "Dollar figures are worked examples at incomes of " + ", ".join(money(x) for x in LEVELS) + ", in that order. Each entry says what kind of money the figure is. Unless an entry names an example person, the person is a single Ontario employee who claims only the basic personal amount. A figure applies to someone only if its example and its person fit them.",
-          "", "What the figures leave out, unless an entry says otherwise: CPP and EI premiums, the Canada employment amount, and the gain or loss of income-tested benefits. The income columns are 2026 income. A cash benefit is paid for the benefit year its entry names (usually July 2027 to June 2028, set by 2026 income), so check the year beside each benefit figure.",
+          "", "What the figures leave out, unless an entry says otherwise: CPP and EI premiums, the Canada employment amount, and the gain or loss of income-tested benefits. The income columns are 2026 income, except where an entry is set by an earlier return: then they are that year's income (2024 or 2025), and the entry says so. A cash benefit is paid for the benefit year its entry names, so check the year beside each benefit figure.",
           "", "Who is the eligibility rule. The for field is only a hint about who usually uses an entry, matched with OR. When they disagree, Who wins: never drop an entry because a for tag is missing, and never require one.",
           "", "Fields on each entry: kind (a planning move is kind strategy), status (law, proposed or ended), care (planning moves only: routine, needs care, or get advice first), for (who it fits), Worth, Deadline, First step, Watch out. The full entry, with every step, watch-out and quoted government source, is the linked file.", ""]
     dot = lambda t: t.strip().rstrip(".") + "."
@@ -1330,7 +1332,7 @@ Status: work in progress. {f"{KP} not fixed yet" if KNOWN else "No known problem
 - [breaks.json](breaks.json): everything, about {len(full.encode()) / 1048576:.1f} MB. Too large for most context windows: fetch the index, then single entries.
 - [schema.md](schema.md): what every field means
 
-How to read a figure: "worth.values" are dollars at incomes of $40,000, $75,000, $120,000, $180,000 and $300,000 for the example in "worth.scenario" and the person in "worth.person". "worth.nature" says whether it is tax saved, tax put off, cash paid, a rebate, a refundable credit, money paid into a plan, penalties and interest waived, payroll tax not paid, or tax inside a corporation. Do not add figures across entries. An entry with a "status_note" may have a part that is still in a bill.
+How to read a figure: "worth.values" are dollars at incomes of $40,000, $75,000, $120,000, $180,000 and $300,000 for the example in "worth.scenario" and the person in "worth.person". "worth.income_year" is the tax year of those incomes: 2026 for most entries, 2024 or 2025 for a benefit or grant set by an earlier return. "worth.nature" says whether it is tax saved, tax put off, cash paid, a rebate, a refundable credit, money paid into a plan, penalties and interest waived, payroll tax not paid, or tax inside a corporation. Do not add figures across entries. An entry with a "status_note" may have a part that is still in a bill.
 
 ## Pages
 - [All breaks](index.html)

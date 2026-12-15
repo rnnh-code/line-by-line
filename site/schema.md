@@ -6,7 +6,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 
 | File | Size | Use it for |
 |---|---|---|
-| `breaks.md` | about 59,000 words | Reading every entry in short form. A chat assistant should start here. |
+| `breaks.md` | about 58,000 words | Reading every entry in short form. A chat assistant should start here. |
 | `breaks/<slug>.md` | about 1,000 words each, up to 2,000 | One entry in full: steps, watch-outs, working, quoted sources. |
 | `breaks-index.json` | under 500 KB | The short form as JSON, for programs, plus `who`, `in_2027`, the example's note and upper case, and `illustrative` text where there is no figure. |
 | `breaks.json` | over 1 MB | Everything. Too large for most context windows. |
@@ -58,7 +58,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
   - `payroll`: Employer Health Tax the employer does not pay. A payroll tax, separate from income tax; any eligible employer qualifies, incorporated or not.
 - `working`: at each income, `tax_before`, `tax_after`, and the difference split into `federal`, `ontario` (with surtax and the low-income workers credit), `health_premium` and `other`. `other` is anything worked outside that subtraction: a benefit or grant computed from its own rule, or the tax on income that is moved to another person, added on top, or exempt. When `tax_before` equals `tax_after`, the whole figure is in `other`.
 - `note`: limits of the example.
-- `income_year`: the tax year of the income columns. 2026 unless `value.year` prices a refund on an earlier return at that year's rates.
+- `income_year`: the tax year of the income columns. 2026 unless `value.year` prices a refund on an earlier return at that year's rates, or the entry is a benefit or grant set by an earlier return (2024 for the RDSP grant and the RESP extra grant, 2025 for payments from July 2026 to June 2027 and the Ontario senior homeowners grant). Test the income for that year, not 2026.
 - `amt_values`, `max_amt_values`: on the lifetime capital gains exemption entries only, the alternative minimum tax added in the year of the sale for the first and second example, one figure per income column. It is an estimate from Form T691 (30% of the exempt gain counted, the exemption at the start of the fourth federal bracket, 20.5%, half the basic credits) and Ontario's worksheet (24.63% of the federal amount plus surtax). It is not subtracted from `values`, and it can be claimed back only against regular tax over the next seven years.
 - `max_nature_words`: present when the second row is a different kind of money from the first (for example tax saved plus a refundable credit).
 - `rates_assumed_from`: present when the 2026 rates are not published and the figures use an earlier year's rates. Do not present those figures as enacted 2026 law.

@@ -2,26 +2,6 @@
  "about": "Problems found by outside AI audits on December 9 and 10, 2026. \"issues\" are not fixed yet; \"fixed\" says what changed. Each is a lead, not a confirmed error: no tax professional has checked them.",
  "issues": [
   {
-   "id": "K93",
-   "found_by": "GPT-6.3 and Gemini 4",
-   "found_on": "2026-12-14",
-   "severity": "blocker",
-   "where": "breaks.json, breaks-index.json, breaks.md (worth.income_year)",
-   "problem": "Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income.",
-   "proposed_fix": "Set income_year from the entry (2024 or 2025) and say which return sets the payment.",
-   "entries": [
-    "rdsp",
-    "resp-cesg",
-    "ontario-energy-property-tax-credit",
-    "ontario-child-benefit",
-    "canada-disability-benefit",
-    "ontario-senior-homeowners-grant",
-    "ontario-sales-tax-credit",
-    "northern-ontario-energy-credit",
-    "canada-learning-bond"
-   ]
-  },
-  {
    "id": "K94",
    "found_by": "GPT-6.3",
    "found_on": "2026-12-14",
@@ -1612,6 +1592,28 @@
    "entries": [],
    "fixed_on": "2026-12-14",
    "fix": "The about text now names all three audits and says what each list holds."
+  },
+  {
+   "id": "K93",
+   "found_by": "GPT-6.3 and Gemini 4",
+   "found_on": "2026-12-14",
+   "severity": "blocker",
+   "where": "breaks.json, breaks-index.json, breaks.md (worth.income_year)",
+   "problem": "Nine benefit and grant examples say income_year 2026, but their own text says the five income columns are 2024 income (RDSP, RESP grant) or 2025 income (Trillium energy and property tax credit, Ontario child benefit, Canada disability benefit, senior homeowners grant, sales tax credit, northern energy credit, learning bond). An AI that trusts the field would test the wrong year's income.",
+   "proposed_fix": "Set income_year from the entry (2024 or 2025) and say which return sets the payment.",
+   "entries": [
+    "rdsp",
+    "resp-cesg",
+    "ontario-energy-property-tax-credit",
+    "ontario-child-benefit",
+    "canada-disability-benefit",
+    "ontario-senior-homeowners-grant",
+    "ontario-sales-tax-credit",
+    "northern-ontario-energy-credit",
+    "canada-learning-bond"
+   ],
+   "fixed_on": "2026-12-14",
+   "fix": "Each of the nine entries now sets worth.income_year to the year of the return that sets the amount: 2024 for the RDSP grant and the RESP extra grant, 2025 for the other seven. The value table heading names that year, the markdown says the five incomes are that year's income, and the RESP grant and learning bond examples now say which return sets them. breaks.md, llms.txt and the schema explain the field."
   }
  ]
 }

@@ -1170,7 +1170,7 @@
     "n": 2,
     "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
     "publisher": "Canada Revenue Agency",
-    "quote": "Low-income individuals and families tax (LIFT) credit (complete Schedule ON428-A) 62140 - • 85",
+    "quote": "Low-income individuals and families tax (LIFT) credit (complete Schedule ON428-A) 62140 - \u2022 85",
     "figure": "",
     "primary": true
    },
@@ -1291,7 +1291,8 @@
     }
    ],
    "note": "Your 2026 return sets the payments from July 2027, and those amounts are not published yet. Four people at $378 each is $1,512 (derived). A single person gets nothing at these five incomes.",
-   "person": "A couple with two children"
+   "person": "A couple with two children",
+   "income_year": 2025
   },
   "finance_measure": null,
   "sources": [
@@ -1456,7 +1457,8 @@
      ]
     }
    ],
-   "note": "The figure is the yearly entitlement. It is paid monthly with the Ontario Trillium Benefit only when your total yearly benefit is over $500; at $500 or less it comes as one payment in July. You can also choose one payment at the end of the benefit year. Your 2026 return sets July 2027 to June 2028, and those amounts are not published yet. Homeowners follow the same steps with property tax in place of rent. A senior or a couple has different limits."
+   "note": "The figure is the yearly entitlement. It is paid monthly with the Ontario Trillium Benefit only when your total yearly benefit is over $500; at $500 or less it comes as one payment in July. You can also choose one payment at the end of the benefit year. Your 2026 return sets July 2027 to June 2028, and those amounts are not published yet. Homeowners follow the same steps with property tax in place of rent. A senior or a couple has different limits.",
+   "income_year": 2025
   },
   "finance_measure": null,
   "sources": [
@@ -1612,7 +1614,8 @@
     }
    ],
    "note": "The figure is the yearly entitlement. It is paid monthly with the Ontario Trillium Benefit only when your total yearly benefit is over $500; at $500 or less it comes as one payment in July. You can also choose one payment at the end of the benefit year. Your 2026 return sets the payments from July 2027, and those amounts are not published yet. A single person with no children gets $189 up to an income of $50,833 and nothing at $75,000 or more.",
-   "person": "A couple who live in Northern Ontario all year and pay rent or property tax on their home"
+   "person": "A couple who live in Northern Ontario all year and pay rent or property tax on their home",
+   "income_year": 2025
   },
   "finance_measure": null,
   "sources": [
