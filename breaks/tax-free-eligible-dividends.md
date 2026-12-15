@@ -11,9 +11,8 @@
 - Where to claim: T1 lines 12000 and 40425; Ontario credit worked out on Worksheet ON428. Ontario: ON428 line 61520 (line 57 on the 2025 form)
 - Law: [Income Tax Act, s. 121](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html)
 - What it costs Ottawa: $350 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K97, major): The opening answer still says the negative rate holds only in the first brackets. The page's own figures show minus 2.58% from $53,891 to $58,523, which is past the first Ontario bracket. K61 was fixed in the details but not in the lead. Suggested fix: Rewrite the answer to give both negative bands.
 
-Eligible dividends are reported at 138% of the cash you receive, then the federal credit (15.0198% of that amount) and the Ontario credit (10%) are subtracted. In the lowest federal and Ontario brackets the credits are bigger than the tax, so the combined rate is below zero. The dividends pay no tax and can absorb tax on other income. This holds only while your taxable income stays in the first brackets. The credits never create a refund.
+Eligible dividends are reported at 138% of the cash you receive, then the federal credit (15.0198% of that amount) and the Ontario credit (10%) are subtracted. Up to $53,891 of taxable income the combined rate is minus 8.24%, and from $53,891 to $58,523 it is minus 2.58%, so in both bands the credits are bigger than the tax. The dividends pay no tax there and can absorb tax on other income. Above $58,523 the rate turns positive. The credits never create a refund.
 
 ## Who qualifies
 

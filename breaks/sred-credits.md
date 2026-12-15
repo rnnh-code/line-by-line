@@ -28,11 +28,11 @@ A corporation that does scientific research or experimental development in Canad
 
 ## What it is worth
 
-| Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Owner's personal income (the figure is the same at each, because it belongs to the business) | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | Your small qualifying CCPC has a calendar 2026 tax year and spends $200,000 on current SR&ED in Ontario, with no other government assistance and no proxy amount. You claim the 8% Ontario innovation credit, which is $16,000, and you renounce the 3.5% Ontario R&D credit. The innovation credit counts as government assistance, so the federal base is $184,000 and the 35% federal credit is $64,400. Together that is $80,400, both refundable. The T2 is due June 30, 2027 and the SR&ED forms by June 30, 2028 | $80,400 | $80,400 | $80,400 | $80,400 | $80,400 |
 
-This figure is tax inside a corporation. Personal tax still applies when the money is paid out.
+What the figure is: tax inside a corporation; personal tax still applies when the money is paid out. Example: a small qualifying CCPC with a calendar 2026 tax year, T2 return due June 30, 2027.
 These are corporate credits, the same at every personal income level. If you claim the 3.5% Ontario R&D credit instead of renouncing it, the federal credit falls to $62,146 (35% of $177,560), so you get $78,146 refundable plus a $6,440 Ontario credit that only reduces Ontario tax. The Ontario credit lowers the federal base, and the federal credit lowers the pool of expenses you can deduct.
 
 ## How to claim it

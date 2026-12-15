@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 56(1)(n) and s. 56(3)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-56.html)
 - Returns that used line 13010: 231,110 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $720 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K103, major): Some figures include the low-income workers credit (LIFT), which needs employment income, for people the page describes without a job: a surviving family member ($2,555 at $40,000, $2,055 without LIFT), a full-time student ($1,203, about $953 without), and a senior on pension income (same saving, wrong starting bill). Suggested fix: Say the person has job income, or drop LIFT.
 
 Scholarships, fellowships and bursaries for a post-secondary program are generally fully exempt if you are a full-time qualifying student. Part-time students can exempt their tuition fees and required program materials, plus a basic $500. If you are not a qualifying student, only the part above $500 is taxable. You still get a T4A with the full amount in box 105, and you only report the taxable part on line 13010.
 
@@ -31,18 +30,19 @@ Students enrolled in a qualifying program, which lasts at least three consecutiv
 |---|---:|---:|---:|---:|---:|
 | You are a full-time qualifying student and receive a $5,000 scholarship | $1,203 | $1,483 | $2,170 | $2,366 | $2,676 |
 
-What the figure is: tax saved. Example person: a full-time student.
+What the figure is: tax saved. Example person: a full-time student whose income at the level shown is job income, such as a co-op placement.
 
 Working:
 
 | | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
-| Tax before the example | $5,813 | $15,497 | $30,773 | $57,482 | $118,599 |
-| Tax after the example | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
+| Taxable income if the amount were taxed | $45,000 | $80,000 | $125,000 | $185,000 | $305,000 |
+| Taxable income with it exempt | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Tax if the amount were taxed | $5,813 | $15,497 | $30,773 | $57,482 | $118,599 |
+| Tax with it exempt | $4,611 | $14,015 | $28,603 | $55,117 | $115,923 |
 | Less federal tax | $700 | $1,025 | $1,300 | $1,417 | $1,650 |
 | Less Ontario tax | $502 | $458 | $870 | $948 | $1,026 |
 | Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
-| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

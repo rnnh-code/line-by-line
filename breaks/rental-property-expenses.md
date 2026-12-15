@@ -11,7 +11,6 @@
 - Where to claim: Form T776, Statement of Real Estate Rentals. The net amount goes on T1 line 12600
 - Law: [Income Tax Act, s. 20(1)(a)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html)
 - Returns that used line 12600: 1,962,400 for 2024, counting every kind of claim on that line
-- KNOWN PROBLEM, NOT FIXED (K106, major): The prompt tells AI tools to flag status proposed but not the proposed 2027 changes stored on 20 entries that are law today, such as six Bill C-43 changes (workers benefit, RDSP, rental expenses, tradesperson tools, northern residents, volunteer firefighters). Suggested fix: Tell AI tools to mention the in_2027 proposed changes too.
 
 You are taxed on net rental income, so you deduct what it costs to earn the rent. Current expenses, such as repairs that keep the property as it was, come off in the year you pay them. Capital costs, such as buying or improving the property, are deducted over several years as capital cost allowance (CCA). CCA cannot create or increase a rental loss, and when you sell you may have to add back recaptured CCA.
 

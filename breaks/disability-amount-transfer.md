@@ -34,6 +34,7 @@ A parent, grandparent, child, grandchild, sibling, aunt, uncle, niece or nephew 
 
 What the figure is: tax saved. Example person: someone with job income who supports a dependant with a disability.
 The child supplement shrinks by child care and attendant care costs above the threshold ($3,533 federally for 2026).
+Example person for the second row: a single parent claiming a child's unused disability amount.
 
 Working:
 

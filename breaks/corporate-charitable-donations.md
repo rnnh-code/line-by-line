@@ -6,12 +6,10 @@
 - Applies to: federal and ontario tax, tax year 2026
 - Kind: deduction
 - For: business owner
-- Deadline: Claimed on the T2 return for the tax year the gift was made. For a calendar 2026 year, give by December 31, 2026; the T2 is due June 30, 2027 (six months after year end) (claimed on the return due 2027-06-30)
+- Deadline: Give by December 31, 2026 for a calendar 2026 tax year. The gift is claimed on that year's T2 return, due June 30, 2027 (six months after year end) (act by 2026-12-31)
 - Who does it: a CPA
 - Where to claim: T2 line 311 with Schedule 2 (Charitable Donations and Gifts). Done by a CPA
 - Law: [Income Tax Act, para. 110.1(1)(a)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.1.html)
-- KNOWN PROBLEM, NOT FIXED (K104, major): The corporate donations entry tells companies to give by December 31, 2026, but has no act-by date in the data. Both new corporate entries are filed under the April 30, 2027 personal return heading although their file-by date is June 30, 2027. Suggested fix: Add the December 31 act-by date and file both under June 30, 2027.
-- KNOWN PROBLEM, NOT FIXED (K108, major): The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll. Suggested fix: Use a corporate header with the person and money type, and add payroll to rule 2.
 
 A corporation deducts gifts to registered charities and other qualified donees on T2 line 311, using Schedule 2. The deduction comes off net income to reach taxable income, so a corporation gets a deduction where an individual gets a credit. It is generally capped at 75% of net income (line 300), and unused gifts carry forward to any of the five following tax years. For a CCPC at about 11.7%, a $10,000 gift saves about $1,170 of company tax in a calendar 2026 year.
 
@@ -29,11 +27,11 @@ A corporation, including a CCPC, that gave to a registered charity or another qu
 
 ## What it is worth
 
-| Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Owner's personal income (the figure is the same at each, because it belongs to the business) | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | Your CCPC has a calendar 2026 tax year (T2 return due June 30, 2027) and earns $200,000 of active business income, under the $500,000 small business limit. It gives $10,000 to a registered charity, deducted on line 311 and well inside the 75% cap of $150,000. Combined small business rate: federal 9% plus Ontario about 2.7% (3.2% for 181 days, 2.2% for 184 days), about 11.7%. Company tax saved: $10,000 x 11.6959% = about $1,170. | $1,170 | $1,170 | $1,170 | $1,170 | $1,170 |
 
-This figure is tax inside a corporation. Personal tax still applies when the money is paid out.
+What the figure is: tax inside a corporation; personal tax still applies when the money is paid out. Example: a CCPC with a calendar 2026 tax year, T2 return due June 30, 2027.
 This is company tax saved, the same at every personal income level. The company is out $10,000 of cash, so the net cost of the gift is about $8,830. When you take money out as salary or dividends, personal tax still applies.
 
 ## How to claim it

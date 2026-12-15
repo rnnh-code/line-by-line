@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 8(1)(s) and (r)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-8.html)
 - Returns that used line 22900: 1,481,240 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $4 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K106, major): The prompt tells AI tools to flag status proposed but not the proposed 2027 changes stored on 20 entries that are law today, such as six Bill C-43 changes (workers benefit, RDSP, rental expenses, tradesperson tools, northern residents, volunteer firefighters). Suggested fix: Tell AI tools to mention the in_2027 proposed changes too.
 
 If you are an employed tradesperson and your employer requires you to buy your own tools, you can deduct up to $1,000 a year. The deduction is the cost of new tools above a $1,501 threshold for 2026, capped at $1,000. You need more than $1,501 of eligible tool costs to get anything, and $2,501 to reach the full $1,000. Apprentice mechanics can claim a second deduction on top, and they can carry its unused part forward.
 

@@ -6,7 +6,7 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 
 | File | Size | Use it for |
 |---|---|---|
-| `breaks.md` | about 58,000 words | Reading every entry in short form. A chat assistant should start here. |
+| `breaks.md` | about 57,000 words | Reading every entry in short form. A chat assistant should start here. |
 | `breaks/<slug>.md` | about 1,000 words each, up to 2,000 | One entry in full: steps, watch-outs, working, quoted sources. |
 | `breaks-index.json` | under 500 KB | The short form as JSON, for programs, plus `who`, `in_2027`, the example's note and upper case, and `illustrative` text where there is no figure. |
 | `breaks.json` | over 1 MB | Everything. Too large for most context windows. |
@@ -15,9 +15,12 @@ Tax year 2026, federal and Ontario. Amounts are in Canadian dollars. General inf
 
 - `slug`: the entry's id. `breaks/<slug>.md` and `breaks/<slug>.html` are its pages.
 - `kind`: deduction, credit, refundable credit, benefit, exemption, registered plan, deferral, rebate, rate, or strategy. A `strategy` is a planning move that no form names.
-- `status`: `law`, `proposed` (in a bill or budget that has not passed; do not treat as available) or `ended` (gone; listed so nobody claims it).
+- `status`: `law`, `proposed` (in a bill or budget that has not passed; do not treat as available) or `ended` (gone; listed so nobody claims it new). An `ended` entry whose `status_note` says unused amounts can still be carried forward, such as `education-textbook-amounts`, can still be claimed from that carryforward on a 2026 return: ask the user before saying it is gone.
 - `status_note`: required when status is proposed or ended. On a `law` entry it flags a part that is still in a bill or changed during the year. Read it out to the user.
-- `has_pending_note`: true when a `law` entry's `status_note` flags a part that is not law yet. `has_proposed_2027_change`: true when its `in_2027` change is proposed and not law, whether the entry itself is law or proposed.
+- `return_form`: the return or form the entry is claimed on: `T1 personal return`, `T1 personal return, with business income on Form T2125`, `T2 corporate return`, `Employer Health Tax annual return`, or null where the entry is not claimed on one of these (a separate rebate form, an application, a plan, or nothing to file): read `claim_where`. `claim_where` (index file) is the sentence on where to claim. `done_by_kind` names the kind of professional when `done_by` is `a professional`.
+- `adds_with`: the slug of another entry whose figure adds to this one from the same money (the child care deduction and the Ontario CARE credit). Every other pair must not be added.
+- `income_columns_shown`: on `oas-clawback` only, which of the five income columns the index shows the entry at: true where OAS is repaid. Elsewhere the move adds nothing beyond the RRSP deduction entry.
+- `has_pending_note`: true when a `law` entry's `status_note` flags a part that is not law yet. `has_proposed_2027_change`: true when its `in_2027` change is proposed and not law, whether the entry itself is law or proposed. Mention that change to the user and say it is not law yet, even when the entry itself is law.
 - `jurisdiction`: federal, ontario, or federal+ontario.
 - `for`: who it fits. Values: everyone, employee, self-employed, business owner, investor, parent, senior, student, homeowner, home buyer, renter, low income, caregiver, disability, farmer, donor, landlord, newcomer. `self-employed` means an unincorporated business on the personal return. `business owner` covers both that and an owner of a corporation; the entry's `who` text says which.
 - `summary`, `answer`, `who`: plain-language text. `who` is the eligibility rule.

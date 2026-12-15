@@ -34,7 +34,17 @@ Anyone with a net capital loss for the year. To carry back, you needed taxable c
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 The refund is on your 2025 return, worked out at 2025 rates: 14.5% for the first federal bracket that year. Your 2025 net income stays the same, because the loss comes off taxable income on line 25300, so credits and benefits based on 2025 net income do not change.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Taxable income with the amount reported and nothing deducted | $45,000 | $80,000 | $125,000 | $185,000 | $305,000 |
+| Taxable income with the deduction claimed | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Tax without the deduction | $6,015 | $15,877 | $31,444 | $58,271 | $119,582 |
+| Tax with the deduction | $5,038 | $14,394 | $29,273 | $55,872 | $116,906 |
+| Less federal tax | $725 | $1,025 | $1,300 | $1,450 | $1,650 |
+| Less Ontario tax | $252 | $458 | $870 | $948 | $1,026 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

@@ -33,7 +33,17 @@ People who received assistance for adult basic education tuition from a qualifyi
 What the figure is: tax saved. Example person: a student receiving adult basic education assistance.
 The $4,000 sits on top of the income shown, so net income is the income shown plus $4,000 with or without the deduction. The deduction lowers taxable income only, so income-tested benefits do not drop. The figure is the tax the deduction removes from the $4,000.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Taxable income with the amount reported and nothing deducted | $44,000 | $79,000 | $124,000 | $184,000 | $304,000 |
+| Taxable income with the deduction claimed | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Tax without the deduction | $5,573 | $15,201 | $30,339 | $57,000 | $118,064 |
+| Tax with the deduction | $4,811 | $14,015 | $28,603 | $55,124 | $115,923 |
+| Less federal tax | $560 | $820 | $1,040 | $1,117 | $1,320 |
+| Less Ontario tax | $202 | $366 | $696 | $759 | $821 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

@@ -10,9 +10,8 @@
 - Who does it: a CPA
 - Where to claim: No claim. Salary appears on your T4 and dividends on a T5 for the year paid (T1 lines 10100, 12000 and 12010)
 - Law: [Income Tax Act, s. 5(1) (salary) and s. 82(1) (dividends); Taxation Act, 2007 (Ontario), s. 19.1 (dividend credit)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-5.html)
-- KNOWN PROBLEM, NOT FIXED (K96, major): The page says a $100,000 non-eligible dividend paid in January costs about $1,150 more Ontario tax. That is the effect of the credit cut alone. With 2027 brackets indexed, the auditor works the full change at about $904 for a person with no other income. Suggested fix: Say the $1,150 is the credit cut alone and that bracket indexing changes the total.
 
-You are taxed on salary and dividends in the year you receive them, so the pay date picks the year. Pay by December 31 and it is 2026 income. Pay in January and it is 2027 income, on 2027 brackets. Salary paid in 2026 builds RRSP room for 2027. Ontario's non-eligible dividend credit falls from 2.9863% to 1.9863% on January 1, 2027, so a $100,000 non-eligible dividend costs about $1,150 more Ontario tax if paid in January.
+You are taxed on salary and dividends in the year you receive them, so the pay date picks the year. Pay by December 31 and it is 2026 income. Pay in January and it is 2027 income, on 2027 brackets. Salary paid in 2026 builds RRSP room for 2027. Ontario's non-eligible dividend credit falls from 2.9863% to 1.9863% on January 1, 2027, so a $100,000 non-eligible dividend paid in January loses about $1,150 of Ontario credit. That is the credit cut alone. Higher 2027 brackets and amounts claw some of it back, so for someone with no other income the net extra tax is closer to $900 (this site's estimate).
 
 ## Who qualifies
 
@@ -24,12 +23,12 @@ Owners who control their corporation's payroll and dividends. It matters most wh
 - Share of last year's earned income that builds RRSP room: 18% [3]
 - 2026 earned income needed to build the full 2027 limit: $196,612 [2] (worked out by this site: $35,390 divided by 18%)
 - Ontario non-eligible dividend credit rate: 2.9863% in 2026, 1.9863% from January 1, 2027 [4]
-- Extra Ontario tax on a $100,000 non-eligible dividend paid in 2027: $1,150 [4] (worked out by this site: 1 percentage point of credit x 115% gross-up x $100,000)
+- Ontario credit lost on a $100,000 non-eligible dividend paid in 2027 (the credit cut alone, before 2027 bracket indexing): $1,150 [4] (worked out by this site: 1 percentage point of credit x 115% gross-up x $100,000)
 - Federal indexation of 2027 bracket thresholds: 2.6% [5]
 
 ## What it is worth
 
-Moving pay between December and January shifts tax by a year. It saves tax only where rates or rules differ. The clear gap is Ontario's lower non-eligible dividend credit from January 1, 2027: a $100,000 non-eligible dividend costs about $1,150 more Ontario tax if paid in January (the credit falls 1 percentage point on a 115% gross-up). Salary timing moves RRSP room by a year and the tax bill by a year. That is a deferral: the tax comes due a year later, in the year the pay lands.
+Moving pay between December and January shifts tax by a year. It saves tax only where rates or rules differ. The clear gap is Ontario's lower non-eligible dividend credit from January 1, 2027: a $100,000 non-eligible dividend paid in January loses about $1,150 of Ontario credit (the credit falls 1 percentage point on a 115% gross-up). Higher 2027 brackets and amounts claw some back, so for someone with no other income the net extra tax is closer to $900, this site's estimate. Salary timing moves RRSP room by a year and the tax bill by a year. That is a deferral: the tax comes due a year later, in the year the pay lands.
 
 ## How to claim it
 
@@ -51,7 +50,7 @@ Moving pay between December and January shifts tax by a year. It saves tax only 
 - Moving pay across year end only shifts when you pay tax, and it saves money only if 2027 rates or rules beat 2026; pulling pay into December without a rate gain means paying the tax a year sooner. Never backdate a resolution or record to make January pay look like December pay, because bank records show the real date.
 - The payment date picks the year. The Act taxes salary and dividends when received, and the CRA says a T4 reports pay for the year it is paid, whenever it was earned. Bracket indexation helps very little: federal thresholds rise 2.6%, and the Ontario brackets move to $55,023 and $110,049.
 - Salary earned in 2026 builds 2027 RRSP room at 18% up to $35,390, which needs $196,612 of earned income. Salary paid in January moves that room to 2028. If you pull salary into December and your 2026 income is already high, you also pay tax on it a year sooner.
-- The Ontario credit cut is law: Bill 97 (Royal Assent April 24, 2026, S.O. 2026, c. 2, Schedule 15) amended s. 19.1 of the Taxation Act, 2007 for years ending after December 31, 2026. It changes the non-eligible dividend clause only, so eligible dividends keep their Ontario credit. The credit is non-refundable, so the $1,150 applies only if you have enough Ontario tax to use it.
+- The Ontario credit cut is law: Bill 97 (Royal Assent April 24, 2026, S.O. 2026, c. 2, Schedule 15) amended s. 19.1 of the Taxation Act, 2007 for years ending after December 31, 2026. It changes the non-eligible dividend clause only, so eligible dividends keep their Ontario credit. The credit is non-refundable, so the $1,150 of lost credit matters only if you have enough Ontario tax to use it.
 - Source deductions follow the pay date, and your remitter type sets the due date: the 15th of the next month for a regular monthly remitter. Check your own type before you choose the date. Salary the company accrues in 2026 and pays within 180 days after its year end is still deductible to the company for 2026 (ITA 78(4)), so a January payment need not cost the company a year of deduction. See accrue-a-bonus.
 
 ## What changes in 2027

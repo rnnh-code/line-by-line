@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 122.7](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.7.html)
 - Returns that used line 45300: 2,912,610 for 2024, counting every kind of claim on that line
 - Needed for the figure: a family example: a single worker with no children gets $0 at $40,000
-- KNOWN PROBLEM, NOT FIXED (K106, major): The prompt tells AI tools to flag status proposed but not the proposed 2027 changes stored on 20 entries that are law today, such as six Bill C-43 changes (workers benefit, RDSP, rental expenses, tradesperson tools, northern residents, volunteer firefighters). Suggested fix: Tell AI tools to mention the in_2027 proposed changes too.
 
 The Canada Workers Benefit pays cash to people who work and earn a low income, even if they owe no tax. For 2026 the most is $1,665 for a single person with no children and $2,869 for a family. It starts to shrink at adjusted net income of $27,392 for a single person and $31,251 for a family, by 15 cents per dollar. You claim it on Schedule 6, and up to 50% can come early as advance payments.
 

@@ -32,7 +32,17 @@ Anyone who received these payments in the year. If you reported net federal supp
 What the figure is: tax saved. Example person: An employee who also receives $10,000 of workers' compensation or social assistance.
 The payment is reported as income and then deducted on line 25000, so net income, and every income-tested benefit, still counts it. The figure shows income tax avoided only and does not include the benefits you could lose.
 
-Working: the figure is worked out apart from the model person's tax bill, in the way the example and the note describe.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Taxable income with the amount reported and nothing deducted | $50,000 | $85,000 | $130,000 | $190,000 | $310,000 |
+| Taxable income with the deduction claimed | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Tax without the deduction | $7,166 | $16,980 | $32,944 | $59,896 | $121,276 |
+| Tax with the deduction | $5,111 | $14,015 | $28,603 | $55,142 | $115,923 |
+| Less federal tax | $1,400 | $2,050 | $2,600 | $2,857 | $3,300 |
+| Less Ontario tax | $505 | $915 | $1,741 | $1,897 | $2,053 |
+| Lower Ontario Health Premium | $150 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 

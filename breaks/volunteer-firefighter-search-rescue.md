@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: T1 line 31220 (firefighters) or line 31240 (search and rescue). Ontario has no matching line
 - Law: [Income Tax Act, s. 118.06 and s. 118.07](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.06.html)
-- KNOWN PROBLEM, NOT FIXED (K106, major): The prompt tells AI tools to flag status proposed but not the proposed 2027 changes stored on 20 entries that are law today, such as six Bill C-43 changes (workers benefit, RDSP, rental expenses, tradesperson tools, northern residents, volunteer firefighters). Suggested fix: Tell AI tools to mention the in_2027 proposed changes too.
 
 If you volunteered at least 200 hours as a firefighter or search and rescue volunteer, you can claim a federal non-refundable credit on $6,000. At the 14% credit rate that is $840 off your federal tax. You can claim only one of the two credits, and you cannot claim either one if you take the $1,000 tax-free exemption on payments your employer reports in box 87 of your T4. Ontario has no matching credit.
 

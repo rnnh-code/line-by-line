@@ -12,7 +12,6 @@
 - Law: [Income Tax Act, s. 66(12.6)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-66.html)
 - Returns that used line 22400: 26,760 for 2024, counting every kind of claim on that line
 - What it costs Ottawa: $45 million projected for 2026
-- KNOWN PROBLEM, NOT FIXED (K110, major): The CARE credit's rates are the 2025 rates assumed unchanged, but the warning is only in the working note and breaks.md, not beside the key amounts or in the per-entry files. The flow-through shares second-row label is also missing from the per-entry files. Suggested fix: Show the warning beside the key amounts and in every file.
 
 A mining exploration company can pass its exploration spending to you when you buy flow-through shares. You deduct the renounced expenses on line 22400. Ontario adds a refundable 5% credit for Ontario spending. The federal Mineral Exploration Tax Credit is 15% of the spending left after that Ontario credit, and the critical mineral version is 30%. You add both credits to next year's income. The shares cost nil for tax, so the full sale price is a capital gain.
 
@@ -34,7 +33,7 @@ Ontario residents with enough tax to use a large deduction who accept the risk o
 | Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | You buy $20,000 of flow-through shares in an Ontario exploration company, which renounces $20,000 of qualifying mineral exploration spending. The figure is the drop in tax you owe in the first year: the $20,000 deduction plus the federal credit of 15% of $19,000, or $2,850 | $4,611 | $8,701 | $9,932 | $11,844 | $13,556 |
-| Total first-year relief, adding Ontario's 5% refundable credit of $1,000, which is paid even if you owe no tax | $5,611 | $9,701 | $10,932 | $12,844 | $14,556 |
+| Total first-year relief, adding Ontario's 5% refundable credit of $1,000, which is paid even if you owe no tax (plus a $1,000 Ontario refundable credit) | $5,611 | $9,701 | $10,932 | $12,844 | $14,556 |
 
 What the figure is: tax saved. Example person: a single Ontario employee who claims only the basic personal amount.
 First year only. The first row is tax reduced: the deduction, plus the federal credit only as far as it cuts your federal tax, so at $40,000 the row equals all the tax the person owes. The second row adds the $1,000 Ontario refundable credit, which is a payment, not a cut in tax owed. Next year you add both credits to your income, which gives back part of this relief. Unused federal credit carries back 3 years or forward 20. The shares cost nil for tax, so a sale triggers a gain.

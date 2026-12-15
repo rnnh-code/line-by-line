@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Not claimed on the return. Get your child approved for the disability tax credit on Form T2201 and the CRA adds the benefit to your CCB
 - Law: [Income Tax Act, s. 122.61](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.61.html)
-- KNOWN PROBLEM, NOT FIXED (K94, major): The working for a second example row prints the first row's rule and person. The figures are right, but the text beside them is not: the two-child disability benefit shows the one-child $3,570 and 3.2% rule, the two-child Ontario child benefit shows the one-child $1,760, the $3,863 political gift shows the $1,000 gift's $627, and the no-OAS comparison row on the OAS page is labelled with $9,150 of OAS. Suggested fix: Build the rule sentence and person from the second example's own components.
 
 The child disability benefit is a tax-free monthly top-up paid with your Canada child benefit. Your 2026 return sets the payments from July 2027 to June 2028, up to $3,570 a year for each child who qualifies for the disability tax credit (CRA indexation table, announced). From July 2026 to June 2027 it pays up to $3,480 a year ($290.00 a month). It stays at the full amount until adjusted family net income passes $85,001 from July 2027 ($82,847 now). If you already get the CCB for a child with an approved certificate, it arrives automatically.
 
@@ -38,6 +37,8 @@ What the figure is: cash paid to you, set by income. Example person: a family wi
 Every figure here is for July 2027 to June 2028 payments, the ones your 2026 return sets. They sit on top of the Canada child benefit. The CRA's 2027 table lists the $3,570 maximum and the $85,001 threshold only, so the 3.2% and 5.7% rates are taken as unchanged.
 
 Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: Starts at $3,570. It falls by 3.2 cents for each dollar of income over $85,001. It cannot go below zero.
+
+Working for the second row: the figure comes straight from that example's own rule. The rule used: Starts at $7,140. It falls by 5.7 cents for each dollar of income over $85,001. It cannot go below zero.
 
 ## How to claim it
 

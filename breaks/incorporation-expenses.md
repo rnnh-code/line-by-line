@@ -10,8 +10,6 @@
 - Who does it: a CPA
 - Where to claim: T2 return, in computing net income for tax purposes (Schedule 1 reconciles any difference from the financial statements). Costs above $3,000 go on Schedule 8 in class 14.1. Done by a CPA
 - Law: [Income Tax Act, para. 20(1)(b)](https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html)
-- KNOWN PROBLEM, NOT FIXED (K104, major): The corporate donations entry tells companies to give by December 31, 2026, but has no act-by date in the data. Both new corporate entries are filed under the April 30, 2027 personal return heading although their file-by date is June 30, 2027. Suggested fix: Add the December 31 act-by date and file both under June 30, 2027.
-- KNOWN PROBLEM, NOT FIXED (K108, major): The seven corporate and payroll Markdown files use the personal income column header and leave out the person and the kind of money. Prompt rule 2 lists 8 of the 9 money types and leaves out payroll. Suggested fix: Use a corporate header with the person and money type, and add payroll to rule 2.
 
 A corporation can deduct the first $3,000 of the expenses of incorporating it, such as legal and filing costs, in computing its business income. A CCPC paying tax at the small business rate of about 11.7% in a calendar 2026 year saves about $351 of company tax on the full $3,000. Costs above $3,000 are capital. They go into the capital cost allowance class that replaced eligible capital property, class 14.1, which is written off at 5% a year.
 
@@ -29,12 +27,12 @@ A corporation, including a CCPC, that incurred expenses to incorporate in the ye
 
 ## What it is worth
 
-| Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Owner's personal income (the figure is the same at each, because it belongs to the business) | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | Your CCPC has a calendar 2026 tax year (T2 return due June 30, 2027) and its income is under the $500,000 small business limit. It paid $2,500 of legal and filing costs to incorporate and deducts all $2,500 as a current expense. Combined small business rate: federal 9% plus Ontario about 2.7% (3.2% for 181 days, 2.2% for 184 days), about 11.7%. Company tax saved: $2,500 x 11.6959% = about $292. | $292 | $292 | $292 | $292 | $292 |
 | Your corporation's tax year starts after June 30, 2026, so Ontario's 2.2% applies all year and the combined small business rate is 11.2% (9% federal plus 2.2% Ontario). It paid $3,000 or more of incorporation costs and deducts the full $3,000: $3,000 x 11.2% = $336. | $336 | $336 | $336 | $336 | $336 |
 
-This figure is tax inside a corporation. Personal tax still applies when the money is paid out.
+What the figure is: tax inside a corporation; personal tax still applies when the money is paid out. Example: a CCPC with a calendar 2026 tax year, T2 return due June 30, 2027.
 This is company tax saved, the same at every personal income level. The deduction is a timing gain over writing the cost off at 5% a year, so the lasting benefit is smaller. When you take money out as salary or dividends, personal tax still applies.
 
 ## How to claim it

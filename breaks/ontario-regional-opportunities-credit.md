@@ -26,11 +26,11 @@ A CCPC with a permanent establishment in Ontario that invests in an eligible bui
 
 ## What it is worth
 
-| Income | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+| Owner's personal income (the figure is the same at each, because it belongs to the business) | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
 |---|---:|---:|---:|---:|---:|
 | Your small CCPC has a calendar 2026 tax year and spends $200,000 on an eligible building in a designated region. The credit is 10% of the amount over $50,000. You claim it on the T2 return due June 30, 2027. | $15,000 | $15,000 | $15,000 | $15,000 | $15,000 |
 
-This figure is tax inside a corporation. Personal tax still applies when the money is paid out.
+What the figure is: tax inside a corporation; personal tax still applies when the money is paid out. Example: a small CCPC with a calendar 2026 tax year, T2 return due June 30, 2027.
 This is a corporate refund, the same at every personal income level. The legal maximum is $45,000 a year, shown in the amounts above.
 
 ## How to claim it

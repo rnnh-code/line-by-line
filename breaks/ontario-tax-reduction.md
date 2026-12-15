@@ -10,7 +10,6 @@
 - Who does it: you
 - Where to claim: Form ON428 lines 74 to 80, with number of children at box 60969 and impaired dependants at box 60970 (2025 form). Ontario: ON428 line 80
 - Law: [Taxation Act, 2007 (Ontario), s. 20](https://www.ontario.ca/laws/statute/07t11)
-- KNOWN PROBLEM, NOT FIXED (K99, major): The working takes off the low-income workers credit first and says the tax bill does not matter. On Form ON428 the reduction comes first: it wipes out $807 of tax, which leaves $500 less room for that credit, so $307 is the extra saving. The figure is right and the explanation is not. Suggested fix: Explain the $307 in ON428 order.
 
 The Ontario tax reduction removes or trims provincial tax for low-income filers and families. For 2026 you get $300 plus $554 for each dependent child aged 18 or under and each dependant with an impairment, and $554 more for a child with an impairment. The total is doubled and your Ontario tax is subtracted from it. If the result is positive, that is your reduction. A parent with two children can owe no Ontario tax at about $40,000 of income.
 
@@ -32,9 +31,18 @@ People resident in Canada on January 1 and in Ontario on December 31 who owe lit
 | A single parent who lived in Ontario all year, earns the income shown from a job, has two children under 19, claims the eligible dependant amount for one of them, and gets the low-income workers credit (LIFT) | $307 | $0 | $0 | $0 | $0 |
 
 What the figure is: tax saved. Example person: a single parent with two children under 19, who claims the eligible dependant amount and LIFT.
-Worked out in the model: at $40,000 the parent's Ontario tax after the eligible dependant amount and LIFT is about $307, and the reduction (twice $300 plus twice $554 for each child, less that tax) cancels all of it. A parent with a spouse earning more cannot claim the child amounts, and family income can end LIFT, so a married parent can get much less.
+Worked out in Form ON428 order, where the reduction comes before the low-income workers credit (LIFT). At $40,000 the parent's Ontario tax after the eligible dependant amount is about $807. Without the reduction, LIFT would take off $500 and leave $307 to pay. With it, the reduction (twice $300 plus twice $554 for each child, less the $807) cancels all $807 first, so LIFT has nothing left to reduce. The reduction's real saving is the $307 LIFT would not have covered. A parent with a spouse earning more cannot claim the child amounts, and family income can end LIFT, so a married parent can get much less.
 
-Working: the figure comes straight from the rule in the example (its amount, rate and income test), not from a change in the person's tax bill. The rule used: The amount at each income is taken from the program's own table or formula, as the example describes.
+Working:
+
+| | $40,000 | $75,000 | $120,000 | $180,000 | $300,000 |
+|---|---:|---:|---:|---:|---:|
+| Tax before the example | $1,751 | $11,155 | $25,431 | $51,944 | $112,978 |
+| Tax after the example | $1,443 | $11,155 | $25,431 | $51,944 | $112,978 |
+| Less federal tax | $0 | $0 | $0 | $0 | $0 |
+| Less Ontario tax | $307 | $0 | $0 | $0 | $0 |
+| Lower Ontario Health Premium | $0 | $0 | $0 | $0 | $0 |
+| Worked outside the tax calculation (payment, grant, or tax on income moved, added or exempt) | $0 | $0 | $0 | $0 | $0 |
 
 ## How to claim it
 
